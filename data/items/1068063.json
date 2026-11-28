@@ -7,12 +7,12 @@
     }
   ],
   "listed_date": "2026-10-22",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-28",
   "brand": "GLOBAL WORK",
   "salepage_id": "12257968",
   "url": "https://www.dot-st.tw/SalePage/Index/12257968",
   "title": "GLOBAL WORK【網路限定55價】女休閒半拉鍊POLO領長袖上衣-五色-1068063",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12257968/0/639312242622900000?v=1",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12257968/0/639313813273630000?v=1",
   "current_price": 755,
   "original_price": 1490,
   "first_seen": "2026-11-25",
@@ -21,5 +21,6 @@
   "jp": {
     "checked_at": "2026-11-26",
     "status": "not_found"
-  }
+  },
+  "last_drop": null
 }
