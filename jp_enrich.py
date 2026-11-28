@@ -39,12 +39,6 @@ HEADERS = {
     "Referer": "https://www.dot-st.com/",
 }
 
-# 已由官網實際網址確認的品牌代號。其餘品牌一律透過官網搜尋頁比對，不亂猜。
-BRAND_SLUG_HINTS = {
-    "PAGEBOY": "pageboy",
-    "LEPSIM": "lepsim",
-}
-
 SECTION_DETAIL = "商品詳細"
 SECTION_REVIEW = "レビューの要約"
 
@@ -357,49 +351,79 @@ RENDER_UA = (
 # --------------------------------------------------------------------------- #
 # 官網商品頁網址比對
 # --------------------------------------------------------------------------- #
+# 日本官網（dot-st.com）各品牌的網址代號。來源：官網導覽列實際連結（/{代號}/）。
+# 商品頁網址格式：https://www.dot-st.com/{代號}/disp/item/{貨號}/
+BRAND_SLUGS = {
+    "LAKOLE": "lakole", "niko and ...": "nikoand", "studio CLIP": "studioclip",
+    "GLOBAL WORK": "globalwork", "repipi armario": "repipiarmario", "LOWRYS FARM": "lowrysfarm",
+    "JEANASIS": "jeanasis", "RAGEBLUE": "rageblue", "PAGEBOY": "pageboy", "LEPSIM": "lepsim",
+    "HARE": "hare", "Heather": "heather", "BARNYARDSTORM": "barnyardstorm",
+    "apart by lowrys": "apartbylowrys", "mysty woman": "mystywoman", "Andemiu": "andemiu",
+    "Elura": "elura", "ALAND": "aland", "Chaos": "chaos", "Curensology": "curensology",
+    "BABYLONE": "babylone", "BAYFLOW": "bayflow", "◎index": "index",
+}
+# 品牌對不上時，依序嘗試的代號（只在品牌未知時使用）
+FALLBACK_SLUGS = [
+    "nikoand", "studioclip", "globalwork", "lowrysfarm", "lakole", "lepsim", "pageboy", "jeanasis",
+    "rageblue", "repipiarmario", "hare", "heather", "index", "apartbylowrys", "mystywoman", "andemiu",
+    "elura", "elmira", "aland", "moodisme", "todaysspecial", "georges", "barnyardstorm", "babylone",
+    "chaos", "curensology", "bayflow", "brill",
+]
+MAX_CANDIDATES = 10
+RESOLVER_VERSION = 2  # 找頁面邏輯版本；提高後，先前「找不到」的商品會立刻重試
+
+
 def _abs(url: str) -> str:
     return url if url.startswith("http") else JP_BASE + url
 
 
+def jp_brand(rec: dict) -> str:
+    """商品的品牌；舊資料標成「其他品牌」時，依標題重新辨識（沿用爬蟲的辨識規則）"""
+    brand = rec.get("brand") or ""
+    if brand in ("", "其他品牌"):
+        try:
+            from scraper import match_known_brand
+
+            brand = match_known_brand(rec.get("title", "")) or brand
+        except Exception:
+            pass
+    return brand
+
+
+def candidate_urls(sku: str, brand: str, known_url: str | None) -> list[str]:
+    urls = [known_url] if known_url else []
+    slug = BRAND_SLUGS.get(brand)
+    slugs = [slug] if slug else []
+    if not slug:
+        guess = re.sub(r"[^a-z0-9]", "", brand.lower())
+        if guess:
+            slugs.append(guess)
+        slugs += FALLBACK_SLUGS
+    urls += [f"{JP_BASE}/{sl}/disp/item/{sku}/" for sl in dict.fromkeys(slugs)]
+    return list(dict.fromkeys(urls))[:MAX_CANDIDATES]
+
+
+def _is_item_page(resp, sku: str) -> bool:
+    if resp is None or resp.status_code != 200:
+        return False
+    final = str(getattr(resp, "url", "") or "")
+    if final:
+        return f"/disp/item/{sku}" in final
+    return f"/disp/item/{sku}" in resp.text and "product-jsonld" in resp.text
+
+
 def resolve_jp_page(sku: str, brand: str, known_url: str | None):
     """
-    回傳 (status, url, html)
-    status: ok / not_found / blocked
+    依品牌代號組出日本官網商品頁網址並確認頁面存在。
+    回傳 (status, url, html)；status: ok / not_found / blocked
     """
-    candidates = []
-    if known_url:
-        candidates.append(known_url)
-    slug = BRAND_SLUG_HINTS.get(brand)
-    if slug:
-        candidates.append(f"{JP_BASE}/{slug}/disp/item/{sku}/")
-
     blocked = False
-    for url in dict.fromkeys(candidates):
+    for url in candidate_urls(sku, brand, known_url):
         resp = fetch(url)
-        if resp is not None and resp.status_code == 200 and sku in resp.text:
-            return "ok", str(getattr(resp, "url", url)) or url, resp.text
-        if resp is not None and resp.status_code in (403, 429):
+        if _is_item_page(resp, sku):
+            return "ok", url, resp.text
+        if resp is not None and resp.status_code in (403, 429, 503):
             blocked = True
-
-    # 從官網搜尋頁找出該貨號實際的商品連結（取得正確的品牌代號）
-    resp = fetch(f"{JP_BASE}/disp/itemlist/?q={sku}")
-    if resp is not None and resp.status_code == 200:
-        m = re.search(
-            rf'href=["\']((?:https?://(?:www\.)?dot-st\.com)?/[A-Za-z0-9_\-]+/disp/item/{re.escape(sku)}/?)["\']',
-            resp.text,
-        )
-        if m:
-            url = _abs(m.group(1))
-            if not url.endswith("/"):
-                url += "/"
-            page = fetch(url)
-            if page is not None and page.status_code == 200:
-                return "ok", url, page.text
-            if page is not None and page.status_code in (403, 429):
-                blocked = True
-    elif resp is not None and resp.status_code in (403, 429):
-        blocked = True
-
     return ("blocked" if blocked else "not_found"), None, ""
 
 
@@ -464,41 +488,165 @@ def translate_claude(text: str, system: str) -> str | None:
     return None
 
 
-def translate_gtx(text: str) -> str | None:
-    """免金鑰備援：Google 翻譯公開端點（品質較生硬）"""
+# --- Google 翻譯（免金鑰備援）：全域節流、端點輪替、退避重試 ----------------------
+TR_VERSION = 1  # 翻譯後處理規則版本；改了對照表或轉換邏輯時提高，舊快取會作廢
+TR_CACHE_PATH = "data/jp_tr_cache.json"
+TR_MIN_INTERVAL = float(os.environ.get("JP_TR_INTERVAL", "0.45"))  # 兩次請求最短間隔（秒）
+_tr_lock = threading.Lock()
+_tr_next = 0.0
+_tr_cache: dict[str, str] = {}
+_tr_count: dict[str, int] = {}
+TR_STATS = {"requests": 0, "fail": 0, "hits": 0}
+_tr_fail_logged = 0
+
+
+def _throttle(extra: float = 0.0):
+    """所有執行緒共用的節流：確保兩次請求之間至少間隔 TR_MIN_INTERVAL 秒"""
+    global _tr_next
+    with _tr_lock:
+        wait = _tr_next - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _tr_next = time.time() + TR_MIN_INTERVAL + extra
+
+
+def _gtx_once(text: str, endpoint: int):
+    """回傳 (譯文或 None, 狀態說明)"""
     from curl_cffi import requests
 
-    chunks, cur = [], ""
-    for line in text.split("\n"):
-        if len(cur) + len(line) + 1 > 1500 and cur:
-            chunks.append(cur)
-            cur = ""
-        cur += line + "\n"
-    if cur.strip():
-        chunks.append(cur)
+    if endpoint == 0:
+        resp = requests.post(
+            "https://translate.googleapis.com/translate_a/single",
+            params={"client": "gtx", "sl": "ja", "tl": "zh-TW", "dt": "t"},
+            data={"q": text},
+            timeout=30,
+        )
+    else:
+        resp = requests.get(
+            "https://clients5.google.com/translate_a/t",
+            params={"client": "dict-chrome-ex", "sl": "ja", "tl": "zh-TW", "q": text},
+            timeout=30,
+        )
+    if resp.status_code != 200:
+        return None, f"HTTP {resp.status_code} {resp.text[:80]!r}"
+    data = resp.json()
+    if endpoint == 0:
+        return "".join(seg[0] for seg in data[0] if seg and seg[0]), "ok"
+    if isinstance(data, dict) and data.get("sentences"):
+        return "".join(x.get("trans", "") for x in data["sentences"]), "ok"
+    if isinstance(data, list) and data:
+        first = data[0]
+        if isinstance(first, str):
+            return "".join(x for x in data if isinstance(x, str)), "ok"
+        if isinstance(first, list) and first and isinstance(first[0], str):
+            return "".join(x[0] for x in data if x and isinstance(x[0], str)), "ok"
+    return None, "unexpected response"
 
-    out = []
-    for chunk in chunks:
-        ok = False
-        for attempt in range(3):
-            try:
-                resp = requests.post(
-                    "https://translate.googleapis.com/translate_a/single",
-                    params={"client": "gtx", "sl": "ja", "tl": "zh-TW", "dt": "t"},
-                    data={"q": chunk.strip("\n")},
-                    timeout=30,
-                )
-                if resp.status_code == 200:
-                    data = resp.json()
-                    out.append("".join(seg[0] for seg in data[0] if seg and seg[0]))
-                    ok = True
-                    break
-                time.sleep(3 * (attempt + 1))
-            except Exception:
-                time.sleep(3 * (attempt + 1))
-        if not ok:
-            return None
-    return "\n".join(out).strip() or None
+
+def gtx_translate(text: str) -> str | None:
+    """翻譯一段文字（可含換行）；失敗時換端點並退避重試，最後仍失敗回傳 None"""
+    global _tr_fail_logged
+    for attempt in range(5):
+        endpoint = attempt % 2
+        _throttle(extra=0 if attempt == 0 else 2.0 * attempt)
+        TR_STATS["requests"] += 1
+        try:
+            zh, why = _gtx_once(text, endpoint)
+        except Exception as exc:
+            zh, why = None, f"exception {str(exc)[:80]}"
+        if zh and zh.strip():
+            return zh
+        TR_STATS["fail"] += 1
+        if _tr_fail_logged < 8:
+            _tr_fail_logged += 1
+            print(f"[翻譯] 失敗（端點 {endpoint}，第 {attempt + 1} 次）：{why}", flush=True)
+        time.sleep(min(30, 4 * (attempt + 1)))
+    return None
+
+
+def load_tr_cache():
+    try:
+        with open(TR_CACHE_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if data.get("version") == TR_VERSION:
+            _tr_cache.update(data.get("lines", {}))
+    except Exception:
+        pass
+
+
+def save_tr_cache():
+    """只保存「出現過兩次以上」的行（各商品共用的注意事項、品牌固定文案等），避免快取無限膨脹"""
+    keep = {ln: zh for ln, zh in _tr_cache.items() if _tr_count.get(ln, 0) >= 2 or ln in _persisted}
+    try:
+        with open(TR_CACHE_PATH, "w", encoding="utf-8") as f:
+            json.dump({"version": TR_VERSION, "lines": keep}, f, ensure_ascii=False, indent=0)
+    except Exception as exc:
+        print(f"[翻譯] 快取寫入失敗：{exc}", flush=True)
+
+
+_persisted: set[str] = set()
+
+
+def translate_many(lines: list[str], kind: str):
+    """
+    把多行日文翻成台灣繁體。回傳 {日文行: 譯文}；任何一行失敗回傳 None。
+    相同的行只翻一次（命中快取），其餘合併成少數幾次請求。
+    """
+    result: dict[str, str] = {}
+    todo: list[str] = []
+    for ln in lines:
+        _tr_count[ln] = _tr_count.get(ln, 0) + 1
+        if ln in result:
+            continue
+        if ln in _tr_cache:
+            result[ln] = _tr_cache[ln]
+            TR_STATS["hits"] += 1
+        elif ln not in todo:
+            todo.append(ln)
+    if not todo:
+        return result
+
+    def store(ln, zh):
+        zh = zh.strip()
+        result[ln] = zh
+        _tr_cache[ln] = zh
+
+    # 有 Claude 金鑰時優先使用
+    if os.environ.get("ANTHROPIC_API_KEY", "").strip():
+        system = SYSTEM_DETAIL if kind == "detail" else SYSTEM_REVIEW
+        out = translate_claude("\n".join(todo), system)
+        parts = [p for p in (out or "").split("\n") if p.strip()]
+        if out and len(parts) == len(todo):
+            for ln, zh in zip(todo, parts):
+                store(ln, zh)
+            return result
+
+    # 免金鑰：把待翻的行合併成每批約 1200 字，一次請求
+    batches, cur, size = [], [], 0
+    for ln in todo:
+        if cur and size + len(ln) > 1200:
+            batches.append(cur)
+            cur, size = [], 0
+        cur.append(ln)
+        size += len(ln) + 1
+    if cur:
+        batches.append(cur)
+
+    for batch in batches:
+        zh_all = gtx_translate("\n".join(batch))
+        parts = [p for p in (zh_all or "").split("\n")]
+        if zh_all and len([p for p in parts if p.strip()]) == len(batch):
+            parts = [p for p in parts if p.strip()]
+            for ln, zh in zip(batch, parts):
+                store(ln, to_tw(zh))
+            continue
+        # 行數對不上（翻譯把行合併或拆開了）：逐行翻
+        for ln in batch:
+            zh = gtx_translate(ln)
+            if not zh:
+                return None
+            store(ln, to_tw(zh))
+    return result
 
 
 # --- 繁體中文（台灣）後處理 ---------------------------------------------------
@@ -567,36 +715,40 @@ def translate_review(ja: str):
     逐行處理：標題與免責聲明用固定的台灣繁體譯文（避免被機器翻譯弄壞，例如把 and ST 吃掉）；
     其餘正文才翻譯。回傳 (譯文或 None, 引擎名稱)
     """
-    out, engine = [], ""
+    slots, body = [], []
     for ln in ja.split("\n"):
         ln = ln.strip()
         if not ln:
             continue
         if ln in REVIEW_HEADINGS:
-            out.append(REVIEW_HEADINGS[ln])
+            slots.append(("fixed", REVIEW_HEADINGS[ln]))
             continue
         fixed = next((zh for key, zh in REVIEW_FIXED if key in ln), None)
         if fixed:
-            out.append(fixed)
+            slots.append(("fixed", fixed))
             continue
-        zh, eng = translate(ln, "review")
-        if not zh:
-            return None, ""
-        out.append(zh)
-        engine = eng or engine
-    return "\n".join(out), engine
+        slots.append(("tr", ln))
+        body.append(ln)
+    done = translate_many(body, "review") if body else {}
+    if done is None:
+        return None, ""
+    out = [val if kind == "fixed" else done[val] for kind, val in slots]
+    return "\n".join(out), _engine_name()
 
 
 def translate(text: str, kind: str):
-    """回傳 (譯文或 None, 引擎名稱)；結果一律整理為台灣繁體"""
-    system = SYSTEM_DETAIL if kind == "detail" else SYSTEM_REVIEW
-    zh = translate_claude(text, system)
-    if zh:
-        return to_tw(zh), "claude"
-    zh = translate_gtx(text)
-    if zh:
-        return to_tw(zh), "gtx"
-    return None, ""
+    """商品說明：逐行翻譯並保留原有分行與空行。回傳 (譯文或 None, 引擎名稱)"""
+    lines = text.split("\n")
+    body = [ln.strip() for ln in lines if ln.strip()]
+    done = translate_many(body, kind) if body else {}
+    if done is None:
+        return None, ""
+    out = [done[ln.strip()] if ln.strip() else "" for ln in lines]
+    return "\n".join(out).strip(), _engine_name()
+
+
+def _engine_name() -> str:
+    return "claude" if os.environ.get("ANTHROPIC_API_KEY", "").strip() else "gtx"
 
 
 # --------------------------------------------------------------------------- #
@@ -612,36 +764,77 @@ def days_since(date_str: str | None) -> float:
         return 9999
 
 
+def needs_translation(jp: dict) -> bool:
+    return bool(
+        (jp.get("detail_ja") and not jp.get("detail_zh")) or (jp.get("review_ja") and not jp.get("review_zh"))
+    )
+
+
 def priority(rec: dict) -> int | None:
-    """數字越小越優先；None 表示目前不需處理"""
+    """數字越小越優先；None 表示目前不需處理。
+    -1 舊版解析結果｜0 從未處理／找頁面邏輯已更新｜1 只缺翻譯｜2 已有靜態說明、待渲染取得使用心得
+    3 定期更新｜4 先前找不到／被擋，隔段時間重試"""
     jp = rec.get("jp") or {}
     status = jp.get("status")
     age = days_since(jp.get("checked_at"))
     if not status:
         return 0
-    if status in ("ok", "no_sections") and jp.get("parser_version") != PARSER_VERSION:
-        return -1  # 舊版處理的結果（可能有雜訊或簡體），優先重做
+    if status in ("ok", "no_sections", "pending_render") and jp.get("parser_version") != PARSER_VERSION:
+        return -1
+    if status in ("not_found", "blocked") and jp.get("resolver_version") != RESOLVER_VERSION:
+        return 0
+    if status == "pending_render":
+        return 1 if needs_translation(jp) else 2
     if status == "ok":
-        needs_tr = (jp.get("detail_ja") and not jp.get("detail_zh")) or (
-            jp.get("review_ja") and not jp.get("review_zh")
-        )
-        if needs_tr:
+        if needs_translation(jp):
             return 1
-        return 2 if age >= REFRESH_OK_DAYS else None
+        return 3 if age >= REFRESH_OK_DAYS else None
     if status == "blocked":
-        return 3 if age >= RETRY_BLOCKED_DAYS else None
-    return 3 if age >= RETRY_NOT_FOUND_DAYS else None
+        return 4 if age >= RETRY_BLOCKED_DAYS else None
+    if status == "no_sections":
+        return 4 if age >= RETRY_NOT_FOUND_DAYS else None
+    return 4 if age >= RETRY_NOT_FOUND_DAYS else None
 
 
-def process_item(rec: dict, debug: bool = False) -> dict:
-    """回傳新的 jp 欄位內容"""
+def apply_translation(jp: dict, old: dict, parsed: dict):
+    """把解析結果寫入 jp，需要時翻譯（原文沒變且已有譯文就不重翻）"""
+    for kind, key in (("detail", "detail"), ("review", "review")):
+        ja = parsed.get(key)
+        if not ja:
+            jp.pop(f"{key}_ja", None)
+            jp.pop(f"{key}_zh", None)
+            continue
+        if ja != old.get(f"{key}_ja") or not old.get(f"{key}_zh"):
+            jp[f"{key}_ja"] = ja
+            jp.pop(f"{key}_zh", None)
+            zh, engine = translate_review(ja) if kind == "review" else translate(ja, kind)
+            if zh:
+                jp[f"{key}_zh"] = zh
+                jp["translator"] = engine
+
+
+def translate_only(rec: dict) -> dict:
+    """已有日文原文、只缺譯文：不重新抓頁面，直接補翻"""
+    jp = dict(rec.get("jp") or {})
+    parsed = {"detail": jp.get("detail_ja"), "review": jp.get("review_ja")}
+    apply_translation(jp, {}, parsed)  # old 為空 → 一律重翻缺譯文的欄位
+    return jp
+
+
+def process_item(rec: dict, debug: bool = False, render: bool = True) -> dict:
+    """回傳新的 jp 欄位內容。render=False 時只抓靜態頁（快），使用心得留待第二階段渲染取得"""
     sku = rec["sku"]
     old = rec.get("jp") or {}
-    time.sleep(0.8 + random.uniform(0.1, 0.5))
-
-    status, url, html = resolve_jp_page(sku, rec.get("brand", ""), old.get("url"))
     jp = dict(old)
+    # 只缺翻譯、已有原文（且不需再渲染）：直接補翻
+    if old.get("status") in ("ok", "pending_render") and old.get("parser_version") == PARSER_VERSION \
+            and needs_translation(old) and not (render and old.get("status") == "pending_render"):
+        return translate_only(rec)
+
+    time.sleep(0.3 + random.uniform(0.0, 0.3))
+    status, url, html = resolve_jp_page(sku, jp_brand(rec), old.get("url"))
     jp["checked_at"] = TODAY
+    jp["resolver_version"] = RESOLVER_VERSION
 
     if status != "ok":
         jp["status"] = status
@@ -654,43 +847,38 @@ def process_item(rec: dict, debug: bool = False) -> dict:
             f.write(html)
 
     parsed = parse_jp_page(html)
-    if RENDER_ENABLED:
+    rendered_ok = False
+    if render and RENDER_ENABLED:
         rendered = render_page(url)
         if rendered:
+            rendered_ok = True
             if debug:
                 with open(f"debug/jp/{sku}.rendered.html", "w", encoding="utf-8") as f:
                     f.write(rendered)
             parsed_r = parse_jp_page(rendered, rendered=True)
-            # 渲染版較完整就採用；只有靜態版有說明時保留靜態版
             if parsed_r["detail"] or not parsed["detail"]:
-                parsed["detail"], parsed["detail_source"] = parsed_r["detail"] or parsed["detail"], parsed_r["detail_source"]
+                parsed["detail"], parsed["detail_source"] = (
+                    parsed_r["detail"] or parsed["detail"],
+                    parsed_r["detail_source"],
+                )
             parsed["review"] = parsed_r["review"]
-            jp["rendered"] = True
-        else:
-            jp["rendered"] = False
+        jp["rendered"] = rendered_ok
+    else:
+        jp["rendered"] = False
 
     jp["parser_version"] = PARSER_VERSION
+    if not render and not parsed["detail"]:
+        jp["status"] = "pending_render"  # 靜態頁沒有說明，交給第二階段渲染
+        return jp
     if not parsed["detail"] and not parsed["review"]:
-        jp["status"] = "no_sections"
+        jp["status"] = "no_sections" if (rendered_ok or not RENDER_ENABLED) else "pending_render"
         for k in ("detail_ja", "detail_zh", "review_ja", "review_zh"):
             jp.pop(k, None)
         return jp
 
-    jp["status"] = "ok"
-    for kind, key in (("detail", "detail"), ("review", "review")):
-        ja = parsed[key]
-        if not ja:
-            jp.pop(f"{key}_ja", None)
-            jp.pop(f"{key}_zh", None)
-            continue
-        if ja != old.get(f"{key}_ja") or not old.get(f"{key}_zh"):
-            jp[f"{key}_ja"] = ja
-            zh, engine = translate_review(ja) if kind == "review" else translate(ja, kind)
-            if zh:
-                jp[f"{key}_zh"] = zh
-                jp["translator"] = engine
-            else:
-                jp.pop(f"{key}_zh", None)
+    done_render = render and (rendered_ok or not RENDER_ENABLED)
+    jp["status"] = "ok" if done_render else "pending_render"
+    apply_translation(jp, old, parsed)
     jp["detail_source"] = parsed.get("detail_source", "page")
     return jp
 
@@ -708,13 +896,50 @@ def save_record(rec: dict):
         json.dump(rec, f, ensure_ascii=False, indent=2)
 
 
+def run_phase(name, targets, render, workers, deadline, args, stats):
+    """執行一個階段；回傳處理件數"""
+    if not targets:
+        return 0
+    print(f"[{name}] 預計處理 {len(targets)} 件", flush=True)
+    done = 0
+
+    def work(sku: str):
+        rec = load_record(sku)
+        if not rec or time.time() > deadline:
+            return sku, rec, None
+        try:
+            return sku, rec, process_item(rec, debug=args.debug, render=render)
+        except Exception as exc:  # 單件失敗不影響整批
+            print(f"[錯誤] {sku}：{str(exc)[:150]}", flush=True)
+            return sku, rec, None
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        for sku, rec, jp in ex.map(work, targets):
+            done += 1
+            if jp is None:
+                continue
+            rec["jp"] = jp
+            save_record(rec)
+            stats[jp["status"]] = stats.get(jp["status"], 0) + 1
+            if jp["status"] == "ok" and needs_translation(jp):
+                stats["untranslated"] += 1
+            if args.debug:
+                print(json.dumps(jp, ensure_ascii=False, indent=2), flush=True)
+            if done % 100 == 0 or done == len(targets):
+                print(f"[{name}] 進度 {done}/{len(targets)} | {stats} | 翻譯 {TR_STATS}", flush=True)
+                if _tr_cache:
+                    save_tr_cache()
+    return done
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int, default=1500, help="本次最多處理幾件")
-    ap.add_argument("--budget-min", type=int, default=120, help="超過此分鐘數就不再開始新的項目")
+    ap.add_argument("--limit", type=int, default=3000, help="每個階段最多處理幾件")
+    ap.add_argument("--budget-min", type=int, default=240, help="超過此分鐘數就不再開始新的項目")
     ap.add_argument("--sku", help="只處理指定貨號（測試用）")
     ap.add_argument("--debug", action="store_true", help="儲存原始 HTML 並印出解析結果")
     ap.add_argument("--no-render", action="store_true", help="不啟動瀏覽器渲染（只抓靜態商品說明，不含使用心得摘要）")
+    ap.add_argument("--workers", type=int, default=3, help="瀏覽器渲染階段的同時處理數")
     args = ap.parse_args()
     global RENDER_ENABLED
     RENDER_ENABLED = not args.no_render
@@ -729,57 +954,38 @@ def main():
     with open("data/index.json", "r", encoding="utf-8") as f:
         index_items = json.load(f).get("items", [])
 
-    if args.sku:
-        targets = [args.sku]
-    else:
-        # 只處理目前仍在架上的商品，新上架者優先
+    load_tr_cache()
+    _persisted.update(_tr_cache.keys())
+    print(f"翻譯引擎：{'Claude' if os.environ.get('ANTHROPIC_API_KEY') else 'Google 免金鑰備援'}；快取 {len(_tr_cache)} 行", flush=True)
+
+    deadline = time.time() + args.budget_min * 60
+    stats = {"ok": 0, "pending_render": 0, "no_sections": 0, "not_found": 0, "blocked": 0, "untranslated": 0}
+
+    def collect(pset):
         ordered = sorted(index_items, key=lambda x: x.get("listed_date", ""), reverse=True)
-        scored = []
+        out = []
         for it in ordered:
             rec = load_record(it["sku"])
             if not rec:
                 continue
             p = priority(rec)
-            if p is not None:
-                scored.append((p, it["sku"]))
-        scored.sort(key=lambda x: x[0])  # 穩定排序：同優先度維持新品在前
-        targets = [sku for _, sku in scored][: args.limit]
+            if p in pset:
+                out.append((p, it["sku"]))
+        out.sort(key=lambda x: x[0])
+        return [sku for _, sku in out][: args.limit]
 
-    print(f"本次預計處理 {len(targets)} 件；翻譯引擎："
-          f"{'Claude' if os.environ.get('ANTHROPIC_API_KEY') else 'Google 免金鑰備援'}", flush=True)
+    if args.sku:
+        run_phase("單件", [args.sku], True, 1, deadline, args, stats)
+    else:
+        # 階段一：靜態抓取（快）＋翻譯補齊，讓大多數商品先有「商品詳細」
+        run_phase("靜態", collect({-1, 0, 1}), False, 2, deadline, args, stats)
+        # 階段二：瀏覽器渲染，取得使用心得摘要與動態載入的說明
+        if RENDER_ENABLED:
+            run_phase("渲染", collect({2, 3, 4}), True, args.workers, deadline, args, stats)
 
-    deadline = time.time() + args.budget_min * 60
-    stats = {"ok": 0, "no_sections": 0, "not_found": 0, "blocked": 0, "untranslated": 0}
-    done = 0
-
-    def work(sku: str):
-        rec = load_record(sku)
-        if not rec:
-            return sku, None, None
-        if time.time() > deadline:
-            return sku, rec, None
-        return sku, rec, process_item(rec, debug=args.debug)
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
-        for sku, rec, jp in ex.map(work, targets):
-            done += 1
-            if jp is None:
-                continue
-            rec["jp"] = jp
-            save_record(rec)
-            stats[jp["status"]] = stats.get(jp["status"], 0) + 1
-            if jp["status"] == "ok" and (
-                (jp.get("detail_ja") and not jp.get("detail_zh"))
-                or (jp.get("review_ja") and not jp.get("review_zh"))
-            ):
-                stats["untranslated"] += 1
-            if args.debug:
-                print(json.dumps(jp, ensure_ascii=False, indent=2), flush=True)
-            if done % 50 == 0 or done == len(targets):
-                print(f"進度 {done}/{len(targets)} | {stats}", flush=True)
-
-    print(f"完成：{stats}", flush=True)
-    if stats["blocked"] and not stats["ok"]:
+    save_tr_cache()
+    print(f"完成：{stats} | 翻譯 {TR_STATS}", flush=True)
+    if stats["blocked"] and not stats["ok"] and not stats["pending_render"]:
         print("[警告] 日本官網拒絕連線（可能封鎖資料中心 IP），本次沒有取得任何頁面。", flush=True)
 
 

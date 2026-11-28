@@ -8,6 +8,7 @@ concurrency:
 on:
   schedule:
     - cron: '0 20 * * *' # UTC 20:00 = 台灣時間隔日 04:00（避開中午的價格爬蟲）
+    - cron: '0 8 * * *'  # UTC 08:00 = 台灣時間 16:00（第二輪，加速補齊全站）
   workflow_dispatch:
     inputs:
       sku:
@@ -15,9 +16,9 @@ on:
         required: false
         default: ''
       limit:
-        description: '批次處理件數上限（每件需開瀏覽器渲染，較慢）'
+        description: '每個階段處理件數上限'
         required: false
-        default: '600'
+        default: '3000'
       debug:
         description: '儲存原始 HTML 供除錯（會附加為 Artifacts）'
         type: boolean
@@ -29,7 +30,7 @@ permissions:
 jobs:
   enrich:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 330
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -57,7 +58,7 @@ jobs:
           if [ -n "$INPUT_SKU" ]; then ARGS="$ARGS --sku $INPUT_SKU"; fi
           if [ -n "$INPUT_LIMIT" ]; then ARGS="$ARGS --limit $INPUT_LIMIT"; fi
           if [ "$INPUT_DEBUG" = "true" ]; then ARGS="$ARGS --debug"; fi
-          python jp_enrich.py $ARGS
+          python jp_enrich.py --budget-min 270 $ARGS
 
       - name: Upload debug HTML
         if: ${{ inputs.debug }}

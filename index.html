@@ -10,7 +10,7 @@
 <body class="bg-white text-gray-800 min-h-screen">
   <!-- 頂部導覽列 -->
   <header class="bg-white border-b border-gray-200 sticky top-0 z-20">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
       <div class="flex items-center gap-4">
         <a href="?" class="flex items-center gap-2 shrink-0">
           <span class="w-7 h-7 rounded bg-red-600 text-white font-bold text-xs flex items-center justify-center">ST</span>
@@ -44,7 +44,7 @@
   <!-- 商品詳情與歷史價格主區塊 -->
   <section id="detailSection" class="hidden border-b border-gray-200 bg-white">
     <div class="border-b border-gray-200">
-      <div class="max-w-6xl mx-auto px-4 flex items-center justify-between overflow-x-auto">
+      <div class="max-w-7xl mx-auto px-4 flex items-center justify-between overflow-x-auto">
         <div class="flex items-center gap-6 text-sm whitespace-nowrap">
           <span class="py-3 font-bold text-gray-900 border-b-2 border-red-600">歷史價格</span>
           <a id="tabTwLink" href="#" target="_blank" rel="noopener" class="py-3 text-gray-600 hover:text-gray-900">台灣官網商品頁 &nearr;</a>
@@ -56,7 +56,7 @@
       </div>
     </div>
 
-    <div class="max-w-6xl mx-auto px-4 py-6">
+    <div class="max-w-7xl mx-auto px-4 py-6">
       <h2 class="text-lg font-bold text-gray-800 pb-3 border-b border-gray-200 mb-6">歷史價格</h2>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
@@ -136,43 +136,72 @@
     </div>
   </section>
 
-  <!-- 首頁：只顯示近期搜尋過的商品 -->
-  <main id="homeSection" class="max-w-6xl mx-auto px-4 py-8">
-    <div id="recentQueriesWrap" class="hidden mb-6">
-      <div class="text-xs font-semibold text-gray-500 mb-2">近期關鍵字</div>
-      <div id="recentQueries" class="flex flex-wrap gap-1.5"></div>
-    </div>
-
-    <div id="recentProductsWrap" class="hidden">
-      <div class="flex items-center justify-between mb-3">
-        <h2 class="text-sm font-bold text-gray-800">近期搜尋過的商品</h2>
-        <button id="clearRecentBtn" type="button" class="text-xs text-gray-400 hover:text-gray-700">清除紀錄</button>
+  <!-- 瀏覽區：左側固定篩選欄（商品種類、品牌）＋ 右側內容；首頁與搜尋結果都顯示 -->
+  <div id="browseLayout" class="max-w-7xl mx-auto px-4 py-6 lg:flex lg:gap-6 lg:items-start">
+    <aside
+      id="sidebar"
+      aria-label="商品篩選"
+      class="hidden lg:block lg:w-56 xl:w-60 shrink-0 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pr-1"
+    >
+      <div class="flex items-center justify-between lg:hidden mb-3">
+        <h2 class="text-base font-bold text-gray-900">篩選商品</h2>
+        <button id="closeSidebarBtn" type="button" class="px-3 py-1 text-sm bg-gray-900 text-white rounded">完成</button>
       </div>
-      <div id="recentGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
-    </div>
 
-    <div id="homeEmpty" class="hidden text-center py-20">
-      <div class="text-gray-500 text-sm">輸入關鍵字、品牌或貨號，按 Enter 開始搜尋</div>
-      <div class="text-gray-400 text-xs mt-1">看過的商品會保留在這裡，方便下次快速回來查看</div>
-    </div>
+      <section>
+        <h3 class="text-xs font-bold text-gray-500 tracking-wide mb-2">商品種類</h3>
+        <div id="categoryList" class="space-y-0.5"></div>
+      </section>
 
-    <div class="mt-10 text-center">
-      <button id="browseAllBtn" type="button" class="text-xs text-gray-500 hover:text-gray-900 underline underline-offset-2">瀏覽全部商品</button>
-    </div>
-  </main>
+      <section class="mt-6">
+        <h3 class="text-xs font-bold text-gray-500 tracking-wide mb-2">品牌</h3>
+        <div id="brandList" class="space-y-0.5"></div>
+      </section>
 
-  <!-- 搜尋結果：品牌篩選、排序與商品網格 -->
-  <div id="resultsSection" class="hidden">
-    <section class="bg-gray-50 border-b border-gray-200">
-      <div class="max-w-6xl mx-auto px-4 py-3 space-y-3">
-        <div class="flex items-start gap-2">
-          <span class="text-xs font-semibold text-gray-500 shrink-0 pt-1.5">品牌篩選：</span>
-          <div id="brandFilterBar" class="flex flex-wrap gap-1.5 flex-1"></div>
+      <button id="clearFiltersBtn" type="button" class="hidden mt-5 w-full text-xs py-1.5 border border-gray-300 rounded text-gray-600 hover:border-gray-500">
+        清除品牌與種類篩選
+      </button>
+    </aside>
+
+    <div class="flex-1 min-w-0">
+      <div class="lg:hidden mb-4">
+        <button id="filterToggleBtn" type="button" class="w-full flex items-center justify-between px-3 py-2 text-sm border border-gray-300 rounded bg-white text-gray-700">
+          <span>篩選：品牌／商品種類</span>
+          <span id="filterToggleBadge" class="text-xs text-red-600"></span>
+        </button>
+      </div>
+
+      <!-- 首頁：只顯示近期搜尋過的商品 -->
+      <main id="homeSection">
+        <div id="recentQueriesWrap" class="hidden mb-6">
+          <div class="text-xs font-semibold text-gray-500 mb-2">近期關鍵字</div>
+          <div id="recentQueries" class="flex flex-wrap gap-1.5"></div>
         </div>
 
-        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-gray-200/80">
-          <div class="flex flex-wrap items-center gap-2 text-xs text-gray-500">
+        <div id="recentProductsWrap" class="hidden">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="text-sm font-bold text-gray-800">近期搜尋過的商品</h2>
+            <button id="clearRecentBtn" type="button" class="text-xs text-gray-400 hover:text-gray-700">清除紀錄</button>
+          </div>
+          <div id="recentGrid" class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+        </div>
+
+        <div id="homeEmpty" class="hidden text-center py-20">
+          <div class="text-gray-500 text-sm">輸入關鍵字、品牌或貨號，按 Enter 開始搜尋</div>
+          <div class="text-gray-400 text-xs mt-1">也可以從左側選擇品牌或商品種類瀏覽；看過的商品會保留在這裡</div>
+        </div>
+
+        <div class="mt-10 text-center">
+          <button id="browseAllBtn" type="button" class="text-xs text-gray-500 hover:text-gray-900 underline underline-offset-2">瀏覽全部商品</button>
+        </div>
+      </main>
+
+      <!-- 搜尋結果：已套用的篩選、排序與商品網格 -->
+      <div id="resultsSection" class="hidden">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 mb-4 border-b border-gray-200">
+          <div class="flex flex-wrap items-center gap-1.5 text-xs text-gray-500 min-w-0">
             <span id="resultSummary">載入商品中...</span>
+            <span id="activeFilters" class="contents"></span>
             <button id="clearSearchBtn" type="button" class="hidden px-2 py-0.5 rounded-full border border-gray-300 bg-white text-gray-600 hover:border-gray-500">清除搜尋 &times;</button>
           </div>
           <div class="flex items-center gap-2">
@@ -190,28 +219,33 @@
             </select>
           </div>
         </div>
-      </div>
-    </section>
 
-    <div class="max-w-6xl mx-auto px-4 py-6">
-      <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
-      <div id="emptyState" class="hidden text-center py-16 text-gray-400 text-sm">
-        找不到符合條件的商品，請嘗試調整品牌、排序或關鍵字。
-      </div>
-      <div class="mt-8 text-center">
-        <button id="loadMoreBtn" class="hidden px-6 py-2 text-sm bg-white border border-gray-300 rounded hover:bg-gray-50 text-gray-700">
-          載入更多商品
-        </button>
+        <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+        <div id="emptyState" class="hidden text-center py-16 text-gray-400 text-sm">
+          找不到符合條件的商品，請嘗試調整品牌、種類、排序或關鍵字。
+        </div>
+        <div class="mt-8 text-center">
+          <button id="loadMoreBtn" class="hidden px-6 py-2 text-sm bg-white border border-gray-300 rounded hover:bg-gray-50 text-gray-700">
+            載入更多商品
+          </button>
+        </div>
       </div>
     </div>
   </div>
 
+  <script src="category.js"></script>
   <script>
     const DAY_MS = 86400000;
     // 本站開始逐日記錄價格的第一天；舊資料若沒有 first_seen，早於此日的紀錄視為舊版補的假資料
     const TRACKING_START_FALLBACK = '2026-11-23';
     const JP_BASE = 'https://www.dot-st.com';
-    const JP_SLUG_HINTS = { PAGEBOY: 'pageboy', LEPSIM: 'lepsim' }; // 已由官網網址確認的品牌代號
+    const JP_SLUG_HINTS = {
+      LAKOLE: 'lakole', 'niko and ...': 'nikoand', 'studio CLIP': 'studioclip', 'GLOBAL WORK': 'globalwork',
+      'repipi armario': 'repipiarmario', 'LOWRYS FARM': 'lowrysfarm', JEANASIS: 'jeanasis', RAGEBLUE: 'rageblue',
+      PAGEBOY: 'pageboy', LEPSIM: 'lepsim', HARE: 'hare', Heather: 'heather', BARNYARDSTORM: 'barnyardstorm',
+      'apart by lowrys': 'apartbylowrys', 'mysty woman': 'mystywoman', Andemiu: 'andemiu', Elura: 'elura',
+      ALAND: 'aland', Chaos: 'chaos', Curensology: 'curensology', BABYLONE: 'babylone', BAYFLOW: 'bayflow', '◎index': 'index',
+    }; // 日本官網各品牌網址代號（取自官網導覽列）
     const STORE_PRODUCTS = 'andst_recent_products';
     const STORE_QUERIES = 'andst_recent_queries';
     const MAX_RECENT_PRODUCTS = 20;
@@ -234,16 +268,17 @@
       ['BABYLONE', /babylone/i],
       ['BAYFLOW', /bayflow/i],
       ['PAGEBOY', /pageboy/i],
-      ['Heather', /\bheather\b/i],
+      ['Heather', /(?:^|[^A-Za-z])heather(?![A-Za-z])/i],
       ['Andemiu', /andemiu/i],
       ['LEPSIM', /lepsim/i],
       ['LAKOLE', /lakole/i],
-      ['Elura', /\belura\b/i],
-      ['ALAND', /\baland\b/i],
-      ['Chaos', /\bchaos\b/i],
-      ['HARE', /\bhare\b/i],
+      ['Elura', /(?:^|[^A-Za-z])elura(?![A-Za-z])/i],
+      ['ALAND', /(?:^|[^A-Za-z])aland(?![A-Za-z])/i],
+      ['Chaos', /(?:^|[^A-Za-z])chaos(?![A-Za-z])/i],
+      ['HARE', /(?:^|[^A-Za-z])hare(?![A-Za-z])/i],
       ['Me%', /me%/i],
-      ['e/rm', /\be\/rm\b/i],
+      ['◎index', /[◎〇○]\s*index/i],
+      ['e/rm', /(?:^|[^A-Za-z])e\/rm(?![A-Za-z])/i],
     ];
     const NON_BRAND_KW = ['預購', '現貨', '特價', '限定', '任選', '免運', '滿額', '優惠', '新品', '熱銷', '推薦', '出清', '組合', '折', 'SALE', 'NEW', 'HOT'];
 
@@ -253,6 +288,8 @@
     let visibleCount = 40;
     let currentMode = 'all';
     let currentBrand = 'ALL';
+    let currentCategory = 'ALL'; // 商品種類：上衣／外套／…／配件／雜貨
+    let currentSub = 'ALL';      // 配件的細分：帽子／包包／飾品…
     let currentSort = 'listed_desc';
     let currentQuery = '';      // 已送出的搜尋字串（輸入中的文字不會影響畫面）
     let browseAll = false;      // 使用者按「瀏覽全部商品」
@@ -261,6 +298,13 @@
     let currentSku = '';
 
     const $ = (id) => document.getElementById(id);
+    // 商品種類：由 category.js 依標題品名判斷（載入失敗時一律歸「其他」，網站仍可使用）
+    const categorize = (item) => {
+      const r = typeof window.classifyTitle === 'function' ? window.classifyTitle(item.title, item.brand) : { cat: '其他', sub: null };
+      return { cat: r.cat, sub: r.sub };
+    };
+    const CAT_ORDER = window.CATEGORY_ORDER || ['上衣', '外套', '洋裝・連身', '褲子', '裙子', '配件', '雜貨', '其他'];
+    const ACC_SUBS = window.ACCESSORY_SUBS || [];
     const escapeHtml = (str) =>
       String(str ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     const httpsUrl = (u) => String(u || '').replace(/^http:\/\//i, 'https://');
@@ -302,7 +346,8 @@
     }
 
     function detectBrand(item) {
-      if (item.brand && item.brand.trim()) return item.brand.trim();
+      // 舊資料的「其他品牌」可能是辨識漏掉的（例如品名接中文的 Heather、HARE），一律重新辨識
+      if (item.brand && item.brand.trim() && item.brand.trim() !== '其他品牌') return item.brand.trim();
       const title = item.title || '';
       for (const [name, regex] of BRAND_PATTERNS) {
         if (regex.test(title)) return name;
@@ -417,6 +462,7 @@
           ...item,
           brand: detectBrand(item),
           salepage_num: Number(item.salepage_id) || 0,
+          ...categorize(item),
         }));
         skuMap = new Map(allItems.map((i) => [i.sku, i]));
 
@@ -436,18 +482,23 @@
     }
 
     // ---------- 檢視切換 ----------
+    function filtersNeutral() {
+      return currentBrand === 'ALL' && currentCategory === 'ALL' && currentSub === 'ALL';
+    }
+
     function isHomeView() {
-      return !currentQuery && currentMode === 'all' && !browseAll;
+      return !currentQuery && currentMode === 'all' && !browseAll && filtersNeutral();
     }
 
     function refreshView() {
       const home = isHomeView();
       $('homeSection').classList.toggle('hidden', !home);
       $('resultsSection').classList.toggle('hidden', home);
+      renderSidebar();
       if (home) {
+        $('activeFilters').innerHTML = '';
         renderHome();
       } else {
-        renderBrandFilter();
         applyFilter();
       }
     }
@@ -474,7 +525,6 @@
     function submitSearch(raw, opts = {}) {
       const q = String(raw || '').normalize('NFKC').trim();
       currentQuery = q;
-      currentBrand = 'ALL';
       browseAll = false;
       $('searchInput').value = q;
       if (!opts.fromUrl) updateUrl();
@@ -491,7 +541,6 @@
 
     function clearSearch() {
       currentQuery = '';
-      currentBrand = 'ALL';
       $('searchInput').value = '';
       updateUrl();
       refreshView();
@@ -513,41 +562,110 @@
       $('homeEmpty').classList.toggle('hidden', products.length > 0 || queries.length > 0);
     }
 
-    // ---------- 結果頁 ----------
-    function renderBrandFilter() {
-      const counts = new Map();
+    // ---------- 左側篩選欄 ----------
+    // 判斷商品是否符合目前所有條件；skip 可略過某一類條件，用來計算「各選項還有幾件」
+    function matchItem(item, skip, ctx) {
+      if (skip !== 'brand' && currentBrand !== 'ALL' && item.brand !== currentBrand) return false;
+      if (skip !== 'category') {
+        if (currentCategory !== 'ALL' && item.cat !== currentCategory) return false;
+        if (currentSub !== 'ALL' && item.sub !== currentSub) return false;
+      }
+      if (ctx.tokens.length) {
+        const hay = `${item.sku} ${item.title} ${item.brand}`.toLowerCase();
+        if (!ctx.tokens.every((t) => hay.includes(t))) return false;
+      }
+      if (currentMode === 'sale') return item.price < item.original_price;
+      if (currentMode === 'lowest') return item.price <= item.min_price && item.price < item.original_price;
+      if (currentMode === 'new') return (item.listed_date || '') >= ctx.thirtyDaysAgo;
+      return true;
+    }
+
+    function filterContext() {
+      const baseMs = parseYmdToUtcMs(latestUpdateDate) || parseYmdToUtcMs(getTodayTaipeiYmd());
+      return {
+        tokens: currentQuery.toLowerCase().split(/\s+/).filter(Boolean),
+        thirtyDaysAgo: formatUtcMsToYmd(baseMs - 30 * DAY_MS),
+      };
+    }
+
+    function sideBtn(attrs, label, count, active, indent) {
+      const dim = count === 0 && !active;
+      return `<button type="button" ${attrs} class="side-btn w-full flex items-center justify-between gap-2 text-left text-[13px] rounded px-2 py-1 ${indent ? 'pl-6' : ''} ${
+        active ? 'bg-red-50 text-red-600 font-semibold' : dim ? 'text-gray-300' : 'text-gray-700 hover:bg-gray-100'
+      }"><span class="truncate">${escapeHtml(label)}</span><span class="text-[11px] ${active ? 'text-red-400' : 'text-gray-400'} shrink-0">${count.toLocaleString()}</span></button>`;
+    }
+
+    function renderSidebar() {
+      if (!allItems.length) return;
+      const ctx = filterContext();
+
+      // 種類：計算時略過種類條件（但保留品牌、搜尋、分頁籤條件）
+      const catCount = new Map();
+      const subCount = new Map();
+      let catTotal = 0;
       allItems.forEach((item) => {
-        counts.set(item.brand, (counts.get(item.brand) || 0) + 1);
+        if (!matchItem(item, 'category', ctx)) return;
+        catTotal++;
+        catCount.set(item.cat, (catCount.get(item.cat) || 0) + 1);
+        if (item.cat === '配件' && item.sub) subCount.set(item.sub, (subCount.get(item.sub) || 0) + 1);
       });
 
-      const sortedBrands = [...counts.entries()].sort((a, b) => {
-        if (a[0] === '其他品牌') return 1;
-        if (b[0] === '其他品牌') return -1;
-        return b[1] - a[1];
+      let html = sideBtn('data-cat="ALL"', '全部商品', catTotal, currentCategory === 'ALL' && currentSub === 'ALL', false);
+      CAT_ORDER.forEach((cat) => {
+        const n = catCount.get(cat) || 0;
+        if (n === 0 && currentCategory !== cat) return;
+        html += sideBtn(`data-cat="${escapeHtml(cat)}"`, cat, n, currentCategory === cat && currentSub === 'ALL', false);
+        // 配件：選到「配件」或其細項時，展開細項
+        if (cat === '配件' && currentCategory === '配件') {
+          ACC_SUBS.forEach((sub) => {
+            const sn = subCount.get(sub) || 0;
+            if (sn === 0 && currentSub !== sub) return;
+            html += sideBtn(`data-cat="配件" data-sub="${escapeHtml(sub)}"`, sub, sn, currentSub === sub, true);
+          });
+        }
       });
+      $('categoryList').innerHTML = html;
 
-      const bar = $('brandFilterBar');
-      const allActive = currentBrand === 'ALL';
-      let html = `
-        <button data-brand="ALL" class="brand-pill px-2.5 py-1 rounded-full text-xs border transition ${
-          allActive ? 'bg-gray-900 text-white border-gray-900 font-medium' : 'bg-white text-gray-600 border-gray-300 hover:border-gray-500'
-        }">
-          全部品牌 <span class="opacity-70">(${allItems.length})</span>
-        </button>
-      `;
+      // 品牌：計算時略過品牌條件
+      const brandCount = new Map();
+      let brandTotal = 0;
+      allItems.forEach((item) => {
+        if (!matchItem(item, 'brand', ctx)) return;
+        brandTotal++;
+        brandCount.set(item.brand, (brandCount.get(item.brand) || 0) + 1);
+      });
+      const brands = [...new Set([...brandCount.keys(), ...(currentBrand !== 'ALL' ? [currentBrand] : [])])].sort((a, b) => {
+        if (a === '其他品牌') return 1;
+        if (b === '其他品牌') return -1;
+        return (brandCount.get(b) || 0) - (brandCount.get(a) || 0);
+      });
+      let bhtml = sideBtn('data-brand="ALL"', '全部品牌', brandTotal, currentBrand === 'ALL', false);
+      brands.forEach((brand) => {
+        bhtml += sideBtn(`data-brand="${escapeHtml(brand)}"`, brand, brandCount.get(brand) || 0, currentBrand === brand, false);
+      });
+      $('brandList').innerHTML = bhtml;
 
-      html += sortedBrands.map(([brand, count]) => {
-        const active = currentBrand === brand;
-        return `
-          <button data-brand="${escapeHtml(brand)}" class="brand-pill px-2.5 py-1 rounded-full text-xs border transition ${
-            active ? 'bg-red-600 text-white border-red-600 font-medium' : 'bg-white text-gray-700 border-gray-300 hover:border-gray-500'
-          }">
-            ${escapeHtml(brand)} <span class="opacity-70">(${count})</span>
-          </button>
-        `;
-      }).join('');
+      const active = !filtersNeutral();
+      $('clearFiltersBtn').classList.toggle('hidden', !active);
+      const n = (currentBrand !== 'ALL' ? 1 : 0) + (currentCategory !== 'ALL' ? 1 : 0);
+      $('filterToggleBadge').textContent = n ? `已套用 ${n} 項` : '';
+    }
 
-      bar.innerHTML = html;
+    function renderActiveFilters() {
+      const chips = [];
+      const chip = (kind, label) =>
+        `<button type="button" data-clear="${kind}" class="px-2 py-0.5 rounded-full border border-red-200 bg-red-50 text-red-600 hover:border-red-400">${escapeHtml(label)} &times;</button>`;
+      if (currentCategory !== 'ALL') chips.push(chip('cat', currentSub !== 'ALL' ? `${currentCategory}／${currentSub}` : currentCategory));
+      if (currentBrand !== 'ALL') chips.push(chip('brand', currentBrand));
+      $('activeFilters').innerHTML = chips.join('');
+    }
+
+    function openSidebar() {
+      $('sidebar').className = 'fixed inset-0 z-40 bg-white p-4 overflow-y-auto lg:static lg:inset-auto lg:z-auto lg:bg-transparent lg:p-0 lg:pr-1 lg:w-56 xl:w-60 shrink-0 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)]';
+    }
+
+    function closeSidebar() {
+      $('sidebar').className = 'hidden lg:block lg:w-56 xl:w-60 shrink-0 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pr-1';
     }
 
     function sortItems(list) {
@@ -605,23 +723,8 @@
 
     function applyFilter() {
       // 多個關鍵字以空白分隔，需全部符合（貨號、商品名稱或品牌）
-      const tokens = currentQuery.toLowerCase().split(/\s+/).filter(Boolean);
-      const baseMs = parseYmdToUtcMs(latestUpdateDate) || parseYmdToUtcMs(getTodayTaipeiYmd());
-      const thirtyDaysAgo = formatUtcMsToYmd(baseMs - 30 * DAY_MS);
-
-      const matched = allItems.filter((item) => {
-        if (currentBrand !== 'ALL' && item.brand !== currentBrand) return false;
-        if (tokens.length) {
-          const hay = `${item.sku} ${item.title} ${item.brand}`.toLowerCase();
-          if (!tokens.every((t) => hay.includes(t))) return false;
-        }
-
-        if (currentMode === 'sale') return item.price < item.original_price;
-        if (currentMode === 'lowest') return item.price <= item.min_price && item.price < item.original_price;
-        if (currentMode === 'new') return (item.listed_date || '') >= thirtyDaysAgo;
-        return true;
-      });
-
+      const ctx = filterContext();
+      const matched = allItems.filter((item) => matchItem(item, null, ctx));
       filteredItems = sortItems(matched);
       visibleCount = 40;
       renderGrid();
@@ -675,7 +778,8 @@
       const summary = $('resultSummary');
       $('clearSearchBtn').classList.toggle('hidden', !currentQuery);
 
-      const brandLabel = currentBrand === 'ALL' ? '全部品牌' : currentBrand;
+      renderActiveFilters();
+      const brandLabel = filtersNeutral() ? '全部商品' : '篩選結果';
       const queryLabel = currentQuery ? `「${currentQuery}」｜` : '';
       if (filteredItems.length === 0) {
         grid.innerHTML = '';
@@ -1092,13 +1196,40 @@
       applyFilter();
     });
 
-    $('brandFilterBar').addEventListener('click', (e) => {
-      const btn = e.target.closest('.brand-pill');
+    $('categoryList').addEventListener('click', (e) => {
+      const btn = e.target.closest('.side-btn');
+      if (!btn) return;
+      currentCategory = btn.dataset.cat;
+      currentSub = btn.dataset.sub || 'ALL';
+      browseAll = false;
+      refreshView();
+    });
+
+    $('brandList').addEventListener('click', (e) => {
+      const btn = e.target.closest('.side-btn');
       if (!btn) return;
       currentBrand = btn.dataset.brand;
-      renderBrandFilter();
-      applyFilter();
+      browseAll = false;
+      refreshView();
     });
+
+    $('clearFiltersBtn').addEventListener('click', () => {
+      currentBrand = 'ALL';
+      currentCategory = 'ALL';
+      currentSub = 'ALL';
+      refreshView();
+    });
+
+    $('activeFilters').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-clear]');
+      if (!btn) return;
+      if (btn.dataset.clear === 'brand') currentBrand = 'ALL';
+      else { currentCategory = 'ALL'; currentSub = 'ALL'; }
+      refreshView();
+    });
+
+    $('filterToggleBtn').addEventListener('click', openSidebar);
+    $('closeSidebarBtn').addEventListener('click', closeSidebar);
 
     ['productGrid', 'recentGrid'].forEach((id) => {
       $(id).addEventListener('click', (e) => {

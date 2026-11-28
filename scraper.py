@@ -43,16 +43,17 @@ BRAND_PATTERNS = [
     ("BABYLONE", re.compile(r"babylone", re.IGNORECASE)),
     ("BAYFLOW", re.compile(r"bayflow", re.IGNORECASE)),
     ("PAGEBOY", re.compile(r"pageboy", re.IGNORECASE)),
-    ("Heather", re.compile(r"\bheather\b", re.IGNORECASE)),
+    ("Heather", re.compile(r"(?<![A-Za-z])heather(?![A-Za-z])", re.IGNORECASE)),
     ("Andemiu", re.compile(r"andemiu", re.IGNORECASE)),
     ("LEPSIM", re.compile(r"lepsim", re.IGNORECASE)),
     ("LAKOLE", re.compile(r"lakole", re.IGNORECASE)),
-    ("Elura", re.compile(r"\belura\b", re.IGNORECASE)),
-    ("ALAND", re.compile(r"\baland\b", re.IGNORECASE)),
-    ("Chaos", re.compile(r"\bchaos\b", re.IGNORECASE)),
-    ("HARE", re.compile(r"\bhare\b", re.IGNORECASE)),
+    ("Elura", re.compile(r"(?<![A-Za-z])elura(?![A-Za-z])", re.IGNORECASE)),
+    ("ALAND", re.compile(r"(?<![A-Za-z])aland(?![A-Za-z])", re.IGNORECASE)),
+    ("Chaos", re.compile(r"(?<![A-Za-z])chaos(?![A-Za-z])", re.IGNORECASE)),
+    ("HARE", re.compile(r"(?<![A-Za-z])hare(?![A-Za-z])", re.IGNORECASE)),
     ("Me%", re.compile(r"me%", re.IGNORECASE)),
-    ("e/rm", re.compile(r"\be/rm\b", re.IGNORECASE)),
+    ("◎index", re.compile(r"[◎〇○]\s*index", re.IGNORECASE)),
+    ("e/rm", re.compile(r"(?<![A-Za-z])e/rm(?![A-Za-z])", re.IGNORECASE)),
 ]
 
 NON_BRAND_BRACKET_KEYWORDS = (
