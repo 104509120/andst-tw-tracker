@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/902703/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "世界の名作をゆるいタッチでデザインした人気シリーズ。\nパネルにビーズを貼りつけて完成させる、ビーズアート。\n完成後は飾ってお楽しみいただけます。\n\n【使用方法】\nビーズをトレーに入れます。\n専用ペンにビーズキャッチ用シリコンを挿入し、ビーズ表面をくっつけます。\nキャンバスのフィルムを剥がしながら、ビーズを番号の上に貼っていきます。\n番号にビーズを全て貼り終えたら、平らなもので上から軽く押し当ててビーズを定着させて完成です。\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

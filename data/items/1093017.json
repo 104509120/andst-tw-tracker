@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1093017/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルスタイルのアクセントに♪ 単体でもセットでも付けられるヘアピン\n\nモードなスタイルにも、甘めスタイルの外しアイテムとしても合わせやすいアイテム。\n大きすぎないサイズ感で、幅広いスタイルに馴染みます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

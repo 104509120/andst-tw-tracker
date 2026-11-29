@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1055737/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デイリーユースから少しきれいめなお出かけまで、幅広いスタイリングにマッチするボストンバッグ。\n厚手のコートの上からでもゆとりを持ってスマートに肩掛けが可能です。\n\n【素材】\n・毎日のお出かけに嬉しい、軽やかな使い心地\n・リアルレザーのようなしっとりとした滑らかな質感\n【デザイン】\n・コーディネートに合わせて選べるシックなカラー展開\n・マチがしっかりと確保されており、見た目以上の収納力",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

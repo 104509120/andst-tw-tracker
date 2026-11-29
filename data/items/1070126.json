@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1070126/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ベーシックなリブ編みデザインで、手元を暖かく包み込むシンプルなリブニットアームウォーマー。\n指先が自由に使えるフィンガーレスタイプなので、スマートフォンの操作や作業もスムーズに行えます。\n袖口からくしゅっと覗かせるだけで手軽にレイヤードスタイルが楽しめ、秋冬のスタイリングにアクセントをプラスします。",
+    "detail_zh": "一款簡單的羅紋針織保暖手臂，採用基本的羅紋針織設計，讓您的雙手保持溫暖。\n由於它是無指型，可以自由使用指尖，因此您可以順利地操作和處理智慧型手機。\n只要從袖口露出來，即可輕鬆享受層次感，為秋冬造型增添亮點。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

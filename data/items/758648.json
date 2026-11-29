@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/758648/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふんわり軽く心地よい、カシミヤタッチ\n\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン/アップデート カシミヤのような柔らかさにハリのある素材が特徴的なニット。\nリラックスしたサイジングに、袖はすっきりとしたシルエットです。\n程よい襟あきでこなれ感があり、前後差のついた着丈でお尻まわりをカバー。\n去年より襟もとの空きを小さくして、より着用しやすくなっています。\n・おすすめスタイリング レースキャミソールに重ねた、レイヤードスタイルがおすすめです。\n洗える 家庭洗濯 通勤 通学 デイリー使い お出かけ 冬 秋 レイヤード 体型カバー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

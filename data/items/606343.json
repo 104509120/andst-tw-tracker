@@ -19,8 +19,16 @@
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/606343/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シャギー素材を使用したニットキャップ\n\npoint □柔らかく肌触りの良い生地を使用 □伸縮性があり、頭にフィットする為、着用しやすい □サイドの垂れる紐を長めに設定し、アクセントに □紐幅は程よく存在感を出せる幅に設定することで小顔効果あり◎ styling カジュアルな要素なので、綺麗目のジャケットやアウター、ニットなどとの合わせがおすすめ。",
+    "detail_zh": "由毛茸茸的材質製成的針織帽\n\n重點 □ 採用柔軟舒適的布料 □ 具有伸縮性，貼合頭部，方便穿戴 □ 側面有長長的吊繩，可凸顯氣質 □ 繩帶的寬度被設定為恰到好處的寬度，使您的臉看起來更小 ◎ 造型 由於具有休閒元素，建議搭配好看的夾克、外套或針織衫。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

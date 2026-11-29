@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/144344/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nシーズンムードを高めてくれるクラシックな印象の ビッグジャケット。\nカジュアルなスタイルからフォーマルまで 幅広いスタイリングに合わせやすく着回しも万能◎ 今っぽいオーバーシルエットにテーラードスタイルで こなれ感のある装いが叶います。\n\n【スタイリング】\n同素材を使用した「1057355 Winter コンパクトショートパンツ」 とのセットアップコーデがおすすめです。\nカジュアルダウンさせたデニムコーデや、 お尻がすっぽり隠れる丈感を活かした ミニボトム×ブーツコーデもおすすめ！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1048996/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふんわり軽く心地よい、カシミヤタッチ\n\n・デザイン 襟ぐりと前端にレースがついたVネックカーディガン。\nトレンドの襟元のレースが身頃同色なので、 甘すぎずボタンを閉じてプルオーバーのようにも着用できます。\n・おすすめスタイリング やや縦長なシルエットがすっきり見え、 ボトム問わずあわせやすくなってます。\n通勤 通学 デイリー使い 着回し 羽織り 体型カバー 秋 冬 レイヤード",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

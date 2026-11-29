@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1050556/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "先の予定まで確認しやすいカレンダー 3か月が一度に見えて便利な卓上カレンダー。\nデスクなどに置いても邪魔にならないコンパクトサイズで、キーボードとデスクトップの間などに置いても邪魔になりません。\n毎月変わる季節感が感じられるかわいいイラストも見ていて癒されるポイントです。\n■原産国：日本 ■仕様\n・1月始まり\n・月曜始まり\n\nカレンダー 卓上 月曜始まり 3か月",
+    "detail_zh": "可以輕鬆檢視未來計劃的日曆 方便的臺歷，可以讓您一次檢視三個月。\n緊湊的尺寸使其可以放置在桌子上而不妨礙，並且可以放置在鍵盤和桌面之間而不妨礙。\n可愛的插圖也能讓你感受到每月更換的季節，讓人心曠神怡。\n■原產國：日本 ■規格\n・一月開始\n・週一開始\n\n日曆臺 3 個月從星期一開始",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

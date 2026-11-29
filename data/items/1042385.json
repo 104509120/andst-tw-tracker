@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1042385/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "人気のキルトシリーズにコンパクトなレジャーシートが仲間入り。\n1～2人用でお使いいただけるサイズ感です。\nふんわりした素材でおしりも痛くなりにくくコンパクトに収納、持ち手付きで持ち運びに便利です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

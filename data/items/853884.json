@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/853884/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レイヤードも楽しめる薄手ブルゾン\n\n・機能 イージーケア 洗濯後シワになりにくい マシンウォッシャブル 軽量\n・デザイン 後ろ身頃にギャザーを入れてボリューム感を出したフーディーブルゾン。\n軽量素材のドロップショルダーシルエットで、さらっと羽織れるストレスフリーな着心地に仕上げています。\n裾にはゴム入り。\nしわになりにくく、持ち運びに便利で旅行にも最適です。\n・おすすめスタイリング アウターとしてはもちろん、テーラードジャケットの中に着てレイヤードスタイルを楽しむのも今年らしくておすすめ。\nスカートにもパンツにも合わせやすいバランスになっています。\n羽織 ハオリ ジップ 重ね着 薄手 季節の変わり目 気温調整 アウトドア カジュアル",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

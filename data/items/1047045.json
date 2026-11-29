@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047045/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスの食卓を可愛く盛り上げて 毎年人気のガラスピックが今年も登場！\n今年は、サンタ、スノーマン、テディベア、ツリーとクリスマスお馴染みのモチーフをガラスでお作りしました。\nフルーツやピンチョスなど、パーティーの料理に添えればテーブルが可愛く華やかになります。\n■原産国：中国\n※鋭利な部分がありますのでお子様のお取り扱いには十分にご注意ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈キッチン雑貨全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ガラス キッチン テーブルウェア",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

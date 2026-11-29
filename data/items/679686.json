@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/679686/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バッグ、ポーチなどに付いておきたい可愛いチャーム 韓国クリエイターの感性が詰まったデザインを、日常のステーショナリーとして楽しめるCREATORS CIRCUS。\n海外クリエイターのデザインや韓国テイストの文具を楽しみたい方に適したアイテムが魅力的。\n実用性の中に、クリエイティブな感性を感じられるシリーズです。\nこちらのチャームは、バッグポーチなどにジャラジャラ付けてお楽しみください。\n■原産国：中国\n\nCREATORS CIRCUS クリエーターサーカス チャーム キーホルダー NEONMOON",
+    "detail_zh": "可愛的小飾品，你會想加到你的包包、小袋子等。 CREATORS CIRCUS 可以讓你在日常文具中享受充滿韓國創作者情感的設計。\n為想要欣賞海外創作者的設計和韓國風格的文具的人們準備的極具吸引力的商品。\n這是一個在實用性中感受到創意感的系列。\n將其掛在您的包包上即可享受這種魅力。\n■原產地：中國\n\nCREATORS CIRCUS Creator Circus 吊飾鑰匙圈 NEONMOON",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1049545/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クラシカルなチェック柄生地にフロントの立体的なアルファベット刺繍が映えるロゴキャップ。\nフロント中央の立体感のある刺繍ロゴがポイント。\n被るだけでプレッピームードや今っぽいレトロなニュアンスをコーデにプラスしてくれます。\nシンプルなスタイリングのアクセントから、カジュアルな日常使いまで幅広く重宝するアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

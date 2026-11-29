@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047360/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "手刺繍であたたかみのあるオーナメント 毎年人気の手刺繍オーナメントが今年も登場。\nラメや金銀糸でベルベット生地などに刺繍を施しました。\nキラキラした光や、生地のマット感など色々な要素が組み合わさって、高見えするオーナメントです。\n単体で玄関や壁面に飾っても素敵に仕上がります。\n■原産国：インド\n※手刺繍の為、個体差がございます。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント モチーフ ビーズ 手刺繍 ベルベット",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

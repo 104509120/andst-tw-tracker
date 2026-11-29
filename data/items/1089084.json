@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1089084/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン フロントの大きめデザインが目を惹くスウェットトップス。\nカレッジロゴはワッペン＆刺繍で高見えします。\nお袖と裾部分はリブ仕様なのでゆるっとしたシルエットですが だる着に見えないメリハリのある着こなしに。\n◆素材 シワになりにくく着心地の良いスウェット素材。\n◆サイズ感 ゆったりコンパクト\n\n◆スタイリング 絶妙なショートの丈感でどんなボトムスとも相性の良いアイテム。\nホックデニムパンツやカーブデニムパンツなど ルーズなデニムパンツと合わせるとカワイイ。\n裾プリーツスカートやミニカーゴパンツ合わせも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

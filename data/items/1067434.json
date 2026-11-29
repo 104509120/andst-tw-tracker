@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1067434/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "総柄が映える、通すだけであったかいミニマフラー 秋冬のスタイリングに華やかなアクセントをプラスする、総柄デザインのミニマフラー。\n柔らかく肌当たりの良いフリース素材を使用し、首元を優しく温めてくれるアイテムです。\n端を通すだけできれいに形が決まるループ仕様のため、着脱がスムーズで解けにくいのも嬉しいポイント。\nちょっとしたお出かけから、通勤・通学やレジャーシーンなど、幅広い用途で活躍してくれます。\n\nティペット マフラー 巻き物 チェック柄 レオパード柄",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

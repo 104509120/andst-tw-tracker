@@ -19,8 +19,14 @@
   "min_price": 190,
   "max_price": 190,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1049182/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスムードを高める可愛らしいオーナメント どこに飾っても映える、気球に乗ったサンタとスノーマンのユニークなオーナメント。\n個性豊かなモチーフで、ちょっぴり変わったものをお探しの方にもぴったり◎ niko and ...のツリーやインテリアと合わせて自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 カラフル オーナメント 飾り サンタクロース スノーマン",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

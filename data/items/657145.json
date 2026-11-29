@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657145/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\nジャガード織りでイラストを表現したスリッパ。\n糸の重なりによって生まれる立体感と、やさしく温かみのある質感が特長です。\n名作を足元に編み込むことで、履くだけで空間の印象が変わるインテリア性の高いスリッパに仕上げました。\n自宅用はもちろん、ギフト需要にも対応します。\n\n■対応サイズ：23～25cm ▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

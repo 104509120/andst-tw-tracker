@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1085745/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ヴィンテージな風合いのこなれ感たっぷりなキャップ。\nツバ部分にはトレンドの、存在感ある月桂樹デザインが。\n後ろにはアジャスター付きでサイズ調整も楽ちんです。\n秋冬ムード高まる素材感もさり気なくてカワイイ◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

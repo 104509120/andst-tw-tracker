@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000098/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ガラス特有のを美しさを楽しめるオーナメント 豊富なカラー展開でお好みのデザインが見つかります studio CLIPでお馴染みのガラスデザインオーナメント。\nラメやビーズで繊細なデザインは高級感がたっぷり。\n透明感や光の反射などのガラス特有の素材感でツリーを華やかに彩ってくれます。\nこちらのオーナメントは、大きめなツリーに丁度良いサイズです。\n一緒に展開している小さめのボールや他のオーナメントと組み合わせるとツリーに立体感が生まれます。\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ガラス オーナメント",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

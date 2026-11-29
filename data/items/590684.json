@@ -19,8 +19,16 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/590684/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nふんわりとした肌触りのボリュームフリンジマフラー。\nたっぷりとした長さがあるので、巻き方のアレンジを楽しめるのもポイント。\nデザインのアクセントになった革パッチが高見え感UP◎ 首元をしっかりと包み込むので暖かく、防寒しながら 可愛くおしゃれに仕上げてくれるアイテムです！",
+    "detail_zh": "【設計】\n體積感十足的流蘇消音器，觸感柔軟。\n它的長度足夠長，因此您可以享受如何包裹它的方式。\n設計上的皮革貼片讓它看起來更貴了◎它緊緊地纏繞在你的脖子上，保暖禦寒，同時也給你一種可愛又時尚的感覺！",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

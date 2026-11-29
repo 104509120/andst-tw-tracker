@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1089546/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "丸みのあるシルエットが魅力♪ トグルボタンでスタイリングの主役になるニットフーディ\n\n■Design 程よくゆったりとしたサイズ感で、秋の羽織として活躍するニットフーディ。\nトグルボタンがスタイリングにトレンド感をプラス♪ 後の着丈を少し長く設定しているので、丸みのあるシルエットに仕上げました。\n首元は少し開いているので、顔回りがスッキリ見えるところも嬉しいポイントです。\n■Material 綿を使用したニット生地チクチクしにくく、肌当たりが良いところが◎ 程よい厚みであたたかく、秋口の防寒対策としても活躍します。\n■Styling ナロースカートやミニボトムなどのスッキリとしたボトムと合わせたスタイルがオススメ♪ カジュアルボトムとも好相性です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

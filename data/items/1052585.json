@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052585/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "くしゅっとたるませたゆるいシルエットがこなれ感を演出する、リブ編みのアームウォーマー。\n指先が出るフィンガーレスデザインで、手元を暖かく包み込みながらスマートフォンの操作や細かな作業がスムーズに行えます。\nアウターやスウェットの袖口からチラリと見せるだけで、手軽に秋冬の重ね着スタイルやトレンド感をプラスできる万能防寒アイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047044/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ころんとした可愛いフォルムにきゅん♪ ガラスのクリスマスモチーフ箸置きが今年も登場！\nサンタ、スノーマン、テディベア、ツリーとクリスマスお馴染みのモチーフをガラスでお作りしました。\nちょこんと置くだけで、簡単にクリスマス感が出るお手軽なアイテムです。\n■原産国：中国\n※こちらの商品はハンドメイドであるため、個体差がありますが製品の特徴としてご理解ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈キッチン雑貨全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas キッチン 箸置き ガラス ミニ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

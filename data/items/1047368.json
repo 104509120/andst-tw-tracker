@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047368/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ポージングが可愛い、あわてんぼうのサンタクロース 陶器製のサンタモチーフ箸置き。\n転んだり尻もちをついたあわてんぼうのサンタさんを立体的に表現しました。\nクリスマスディナーと一緒に、クリスマスケーキと一緒に並べると更に愉快なテーブルコーディネートに仕上がります。\n箸置き以外にカトラリーレストとしてはもちろん、ミニオブジェとしてちょこんと飾っても可愛いアイテムです。\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈キッチン雑貨全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas 箸置き オブジェ 陶器 サンタ 立体",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

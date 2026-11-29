@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/812956/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふんわり軽く心地よい、カシミヤタッチ\n\n・機能 マシンウォッシャブル\n・デザイン やわらかくハリがある素材を使用したカーディガン。\n着心地が良く、リブ地でも身体のラインをきれいにカバーしてくれます。\nトレンドのペプラムにパールボタンがアクセント。\nボタンを閉じてプルオーバーのようにも着られます。\n・おすすめスタイリング ボリュームあるパンツや、細身のスカートとのスタイリングがおススメ。\n洗える 家庭洗濯 通勤 通学 トレンド 体型カバー お出かけ 旅行 きれいめ 羽織 ハオリ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

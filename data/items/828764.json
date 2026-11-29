@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/828764/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ボトムを選ばないバランスのとりやすい丈感 さらっと羽織りやすいフードコート\n\n【素材】\nウール混の柔らかく軽いリバー生地を使用。\n着心地の良さも特徴です。\n【デザイン】\nゆったりとしたサイズ感が楽な着心地のフードコート。\nバランスのとりやすい丈感で、幅広いスタイリングとお楽しみいただけます。\n顔周りをふわっと包み込んでくれるフードと、中にしっかり着込めるサイズ感も◎ 袖は裏地付きなので、インに冬トップスを着用したときももたつかずに着用できるのも嬉しいポイントです。\nアウター フード\n\n【スタイリング】\nスカートやワイドパンツなど、ボリュームのあるボトムスとも合わせやすい一着。\nカジュアルなスタイリング合わせがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

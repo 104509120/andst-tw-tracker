@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1046174/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "かわいい天使に癒されるデザイン 羊毛でお作りした天使のオーナメント。\n柔らかい雰囲気で飾るだけで、あたたかみのあるツリーに仕上がります。\n見るたびに笑顔になる可愛らしいデザインは、子ども部屋のインテリアとしてもおすすめです。\nstudio CLIPのツリーやオーナメントと組み合わせてお楽しみください♪ ■原産国：ネパール\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント 天使 フェルト 羊毛",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1067431/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "かぶるだけで季節感アップ スエードタッチな素材と、もこもこのボアを組み合わせたムートン風のロールキャップ。\n秋冬らしい温もりのあるデザインで、ツバのないすっきりとしたシルエットが特徴です。\nパイピングと折り返し部分のボリューム感で、さりげない小顔効果も期待！\nいつものコーディネートにプラスするだけで、一気に季節感のある雰囲気に仕上がります。\n\n帽子 ロールキャップ フィッシャーマンキャップ スエード調 ボア",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

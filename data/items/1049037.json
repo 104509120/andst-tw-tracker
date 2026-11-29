@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1049037/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふんわりとしたウォーム感溢れる表情と、洗練されたフォルムを兼ね備えたシャギーニットバケットハット。\n丸みのあるクラウン（頭頂部）から裾に向かって緩やかに広がるベル型（チューリップハット風）デザイン。\n深めに被ることで目元に影を作り、自然な小顔効果とモードな雰囲気を演出します。\nふわふわとしたシャギーの立体感がスタイリングにやわらかな印象を与え、シンプルな着こなしも一気に秋冬らしい季節感のある表情へとアップデートします。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

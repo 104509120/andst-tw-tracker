@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1074932/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さびにくく、傷つきにくい、長く使えるステンレス素材 シンプルなニュアンスデザインがセットになったリング。\nオンオフ問わず、幅広いコーディネートに合わせやすいデザインです。\n単品使いやセット使い、お手持ちのアクセサリーとの重ね付けも楽しめます。\n\nアクセサリー 指輪 リング ステンレス ニュアンス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

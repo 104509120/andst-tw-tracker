@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1017506/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "『ハリー・ポッター』スペシャルコレクション Start your journey to magical moments 魔法を味方に、新しい一歩を。\n毎日を前に進むための内なる力となるような 新しい変化を前向きにできる魔法のようなコレクションです。\n\n・デザイン 守護霊をモチーフにした、繊細なデザインのピアス。\n立体感のある造形で、今にも動き出しそうな躍動感が魅力です。\nそれぞれの守護精霊の主をイメージした美しいストーンをあしらい、物語の世界観を贅沢に表現しました。\n日々のお出かけに連れていきたくなる、特別なアクセサリーです。\n\n『ハリー・ポッター』コレクション アイテム一覧はこちら アプリの方はこちら アイテム一覧\n※一部店舗のみでの展開となります。\nアイテムごとに展開店舗が異なります。展開店舗は下記よりご確認ください。\n▼展開店舗一覧▼ 『GLOBAL WORK』『BAYFLOW』『PAGEBOY』『ALAND』の4ブランドが織りなす特別なHarry Potterコレクション。\n作中の印象的なモチーフや世界観を、日常でも。\n世代を超えて愛され続ける「Harry Potter」とともに、Play Fashion!",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

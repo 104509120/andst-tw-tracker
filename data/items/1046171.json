@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1046171/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ポケットティッシュの持ち運びに便利な巾着型ポーチです。\n内袋を外側に引き出して、ふき取りお手入れができる仕様のため、巾着本体を外出時のちょっとしたごみ入れとして使用できるアイテムです。\n\n【対応サイズ】\n一般的なポケットティッシュ（H12xW8cm ）が収納できるサイズ ■洗濯機、手洗い、乾燥機：不可\n※お手入れの際は、乾いたやわらかい布などでふき取ってください。\n※アルコールや洗剤などは使用しないでください。変色や劣化の原因となります。\n※濡れた場合には、乾いた布などで水分をふき取り、よく乾燥させてください。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/barnyardstorm/disp/item/821876/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スラリと着こなすジャージー素材のサイドラインデザイン 太すぎないストレートシルエット。\nサイドのピンタックラインが縦ラインを強調し、 スラっと見せてくれるだけでなく、 さりげないデザイン性でジャージー素材をカジュアルに転ばせない効果も。\n\n【スタイリング】\n横から見たデザインがシャープで素敵です。\nきれいめなアイテムと合わせても、 Tシャツやシャツ等と合わせてトレンド感のある大人カジュアルスタイルにも、 幅広いスタイリングを楽しめます。\n【素材】\nお手入れ方法：ハンドウォッシャブル 滑らかな肌触りと落ち感がきれい見えするジャージー素材。\nストレッチ性があって動きやすく皴になりにくいので、 一日中快適にお召し頂けます。中肉で身体のラインも拾いません。\n【原産国】\n中国",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

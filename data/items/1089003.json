@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1089003/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "古着のようなビンテージライクな生地がポイント★ ほっこりしすぎないコーデュロイパンツ\n\n■Design ワイドシルエットで、身体のラインを拾いにくいパンツ。\nあえてウエストを緩めなサイズ感に設定しているので、腰まで落として穿くスタイルも◎ 裾にドロストを施しているので、シルエットや丈感の調節も叶います。\n■Material コーデュロイ生地の立体感を控えめにすることで、古着のようなドライタッチな肌触りに仕上げています。\n見た目以上に軽く、着やすいところも嬉しいポイント♪ ■Styling コンパクトなシルエットのトップスとの合わせがオススメです。\nカジュアルなトップスとの合わせはもちろん、モードなアイテムとの合わせも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

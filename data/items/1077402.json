@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1077402/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "くったりとした柔らかい質感と外側の立体ポケットがアクセントになった、こなれ感あふれるトートバッグ。\nA4サイズやPCもすっぽり収まる大容量サイズで、長めのショルダーストラップにより厚手のコートの上からでもストレスなく肩掛けが可能です。\nフロントのアウトポケットにはスマホやパスケースなど使用頻度の高い小物をサッと収納でき、デイリーユースから通勤・通学まで幅広く活躍します。",
+    "detail_zh": "一款成熟感十足的托特包，質地柔軟，外側設有立體口袋。\n它的容量很大，可以容納 A4 尺寸和電腦，長肩帶讓您可以毫無壓力地將其套在厚外套上。\n前面的外袋可以快速存放經常使用的小物品，例如智慧型手機和通行證盒，使其具有多種用途，從日常使用到通勤上班或上學。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

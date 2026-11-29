@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1085073/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "つけるだけでトレンドのスタイルに★ スタイリングを引き締めるポーチ付きベルト\n\n幅広いスタイルに取り入れやすいアイテム。\n立体感がすくなく、身体に沿うので馴染やすいところが嬉しいポイント♪ ポーチを外してベルトだけでも使える2WAY仕様です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

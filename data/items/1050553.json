@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1050553/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "日々の暮らしをステッチで表現 日々のクラスを刺繍で表現したあたたかみのある壁掛けカレンダー。\nモチーフによって縫い方が異なり、作家さんのこだわりが詰まっています。\n毎月異なるデザインはめくる時の楽しみに♪ 予定も書き込めるので使いやすいお好きな場所に飾ってお楽しみください。\n■原産国：日本 ■仕様\n・1月始まり\n・日曜始まり\n\nカレンダー 壁掛け ステッチ 刺繍",
+    "detail_zh": "用針跡表達日常生活 用刺繡表達日常生活的溫暖掛曆。\n根據圖案的不同，縫製方法也不同，縫製中反映了藝術家的熱情。\n您可以期待每個月翻閱不同的設計。您還可以編寫您的日程安排，因此可以將其展示在您最喜歡的地方。\n■原產國：日本 ■規格\n・一月開始\n・週日開始\n\n日曆壁掛繡",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

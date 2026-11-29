@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1048161/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ツリーを彩る華やかな煌めきが魅力のオーナメント 透き通るガラスの光沢と煌めきが美しいオーナメント。\n華やかなデザインがツリーを上品に彩ります。\nワンカラーでまとめても、カラフルに組み合わせても◎ niko and ...のツリーやインテリアと合わせて、自分好みのスタイリングをお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り ガラス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

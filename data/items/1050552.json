@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1050552/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "優しいイラストに癒されるカレンダー 日本最南端の島、波照間島と大阪の２拠点で活躍するイラストレーター「Honjo Ayako」さんが手がける、のんびり優しい水彩タッチのイラストの壁掛けカレンダー。\nコンパクトサイズながらに六曜も入っていて、使い勝手も◎ シールを貼ったりして予定管理にもぴったりです。\n■原産国：日本 ■仕様\n・1月始まり\n・日曜始まり\n\nカレンダー 壁掛け 水彩 イラスト Honjo Ayako",
+    "detail_zh": "帶有柔和插圖的舒緩日曆由活躍在日本最南端島嶼波照間島和大阪的插畫家「本條綾子」創作的帶有輕鬆柔和水彩插圖的掛曆。\n儘管尺寸緊湊，但它包含六夜並且易於使用。它也非常適合透過貼上貼紙來管理您的日程。\n■原產國：日本 ■規格\n・一月開始\n・週日開始\n\n日曆壁掛水彩插圖 Honjo Ayako",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

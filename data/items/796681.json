@@ -19,8 +19,14 @@
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/barnyardstorm/disp/item/796681/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ワードローブに迎えたい最旬シアーロンT\n・コーディネートにプラスするだけで、一気に今っぽく垢抜けたムードを演出してくれるシアーロンT。\n・開き過ぎないネックライン、ゆとりはありつつほっそり見える絶妙なサイズ感。\n・今シーズン注目の新色レッド、定番カラーのホワイト、ブラックの3色展開です。\n\n【スタイリング】\n1枚着としてはもちろん、インナーやライトなレイヤードアイテムとしてロングシーズン大活躍。\n程良いシアー具合でスタイリングに大人の抜け感を演出します。\n【素材】\nお手入れ方法：マシンウォッシャブル ナイロン混のさらっとしたシャリみのある風合い。\n毛羽感がなく、通年でお召し頂けます。\n【原産国】\nベトナム",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

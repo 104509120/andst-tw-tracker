@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052162/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "職人が丁寧に付けたツバメデザイン 波佐見焼の蔵元『永泉窯』で作られた八角皿。\n柞灰釉を使用したベースにツバメのモチーフをひとつひとつ職人が丁寧に付けたデザイン。\nワンポイントになるブルーのカラーは、食卓の雰囲気を格上げしてくれます。\n副菜やデザート、ちょっとした取り皿などマルチに使える大きさです。\n■電子レンジ、食洗機：可 ■オーブン：不可 ■原産国：日本\n【永泉窯】\n長崎県東彼杵郡波佐見町にて、伝統的な波佐見焼の技術を継承しつつ、現代のライフスタイルに合わせたモダンで透明感のある色合いの器を生産しています。\n※本製品は色の濃淡等、一点ずつ仕上がりに個体差がございます。\n\n波佐見焼 永泉窯 ツバメ 小皿 八角皿 四角 プレート",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

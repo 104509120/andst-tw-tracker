@@ -19,8 +19,14 @@
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/barnyardstorm/disp/item/824540/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ほんのり透けるベロアで魅せる、秋の先取り大人ワイドパンツ ウエストドロストで気軽に穿け、 コーディネート次第でカジュアルにも華やかにも見せることができます。\n軽くコンパクトになるので、旅行や出張ワードローブとしてもおすすめ。\n\n【スタイリング】\nふんわりとしたフェザーのブラウスに合わせたり、 カジュアルなスウェットにロンTをレイヤードしたリラックススタイルもおすすめです。\nワントーンのブラックコーデもベロア素材がアクセントになりこなれた印象に。\n【素材】\nお手入れ方法：ハンドウォッシャブル 秋冬らしいベロア素材もほんのりシアーな質感で今年らしく。\n【原産国】\n中国",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

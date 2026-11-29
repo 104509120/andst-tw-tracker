@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1050551/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "優しいイラストに癒されるカレンダー トリコロールカラーが印象的なシンプルさが可愛い壁掛けカレンダー。\nスケジュールがたっぷり書き込め、下にはフリーメモスペースも◎ 家族間でのスケジュール共有としてはもちろん、職場などに飾るのもおすすめです。\n■原産国：日本 ■仕様\n・1月始まり\n・日曜始まり\n\nカレンダー 壁掛け シンプル 2027 日曜始まり",
+    "detail_zh": "帶有柔和插圖的日曆，可以讓您安心。簡單可愛的掛曆，具有令人印象深刻的三色色彩。\n可以寫很多日程，底部還有免費的備忘錄空間◎不僅適合與家人分享日程，也適合在工作場所展示。\n■原產國：日本 ■規格\n・一月開始\n・週日開始\n\n日曆壁掛簡約2027年週日開始",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

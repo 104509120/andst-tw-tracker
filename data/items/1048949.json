@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048949/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "たたんで、ゴムでまとめるとコンパクトサイズになる、保冷付きレジカゴバッグ。\n大容量なので、スーパーやコンビニの買い物に限らず、行楽時などでも活躍するアイテムです。\n外側のポケットにはお財布やスマホ、水筒などを入れられるのも嬉しいポイント。\n\n※レジカゴによっては、本製品のサイズが合わない場合がございます。予めご了承ください。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1046299/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ほっこりしたイラストのステンレスマグ イラストレーター松尾ミユキさんが描き下ろした猫デザインのステンレスマグ。\nぐびっと飲める直のみタイプで、ウッド模様模様の蓋がデザインポイントに。\nこちらのサイズは、480mlでたっぷり持ち歩くのにちょうど良いサイズ。\nよりコンパクトな350mlもご用意しておりますので、用途に合わせてお選びください。\n350mlサイズはこちら＞＞ ■原産国：中国\n※炭酸飲料や塩分のあるスープ、お茶の葉、果肉のあるドリンクは入れないでください。\n\nステンレス 水筒 ドリンク ボトル マグ ボトル 猫 松尾ミユキ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

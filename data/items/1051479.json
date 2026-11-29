@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1051479/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラフルでおしゃれなマスキングテープ「mt」 ちぎって、貼って、はがして。\n暮らしに気軽に色やデザインをプラスできるマスキングテープ。\n豊富なラインナップでつい何個も集めたくなります。\n手帳やノート、シール帳のデコレーションやラッピングなど、様々な用途で自由にお楽しみください。\n■原産国：日本\n\nマスキングテープ mt 和紙 デコレーション",
+    "detail_zh": "色彩繽紛、時尚的遮蔽膠帶「mt」 撕下、黏貼、撕下。\n美紋膠帶可讓您輕鬆為日常生活增添色彩和設計。\n如此豐富的陣容，你會想盡可能多地收集。\n裝飾、包裝筆記本、記事本、貼紙書等，用途廣泛。\n■原產地：日本\n\n美紋膠帶 mt 日式紙裝飾",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

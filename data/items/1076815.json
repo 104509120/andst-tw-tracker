@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1076815/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さっと巻くだけでこなれ感アップ！ふんわり軽い、トライアングルニットストール\n\n【素材】\nほんのりウールをブレンドした、ふんわりと柔らかく暖かみのあるニット素材を使用。\n【デザイン】\nアクセサリーのようにご着用できる薄手でコンパクトなニットスカーフ。\nサッと羽織るだけで綺麗に決まる三角フォルムになっています。\n【スタイリング】\nアウターの上からや、ニットやブラウス、ワンピースにアクセサリー感覚でプラスするだけで、旬なスタイリングが完成します。\n肩から羽織ってバックスタイルを見せる使い方も大人っぽく決まります。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

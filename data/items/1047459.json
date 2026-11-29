@@ -19,8 +19,14 @@
   "min_price": 350,
   "max_price": 350,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1047459/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ライトを飾ってクリスマスムードを高めよう！\n電池式でコンセントの場所を気にせず使えるガーランド。\n小さくて可愛い電球がカラフルに光り、空間を彩ります。\nツリーはもちろん、窓辺や壁面にデコレーションするのもおすすめ◎ ■単3電池×2本（別売り） ★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り クリスマスツリー LEDライト デコレーション イルミネーション",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

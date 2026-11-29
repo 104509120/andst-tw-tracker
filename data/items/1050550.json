@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1050550/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "予定管理のしやすいシンプルさ◎ シンプルなイラストとカラーで使いやすい卓上カレンダー。\n落ち着いたカラーなので、どんなインテリアにも馴染みます。\n予定を書き込めるスペースもたっぷりあるので、お仕事用のデスクにもぴったりです。\n■原産国：日本 ■仕様\n・1月始まり\n・日曜始まり\n\nカレンダー シンプル 卓上 日曜始まり",
+    "detail_zh": "簡單方便的日程管理◎ 帶有簡單插圖和顏色的易於使用的臺歷。\n由於它是一種平靜的顏色，因此可以融入任何室內裝飾。\n有足夠的空間來寫下您的計劃，所以它非常適合用作辦公桌。\n■原產國：日本 ■規格\n・一月開始\n・週日開始\n\n日曆簡單桌面週日開始",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

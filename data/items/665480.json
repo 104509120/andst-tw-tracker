@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/665480/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "絡みにくい特性をもつヘアゴム。\n合計約300本入りです。\n1パックにお得な3カラーが各100本入っています。\n\n▼その他、ベビー・キッズ向けアイテム ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

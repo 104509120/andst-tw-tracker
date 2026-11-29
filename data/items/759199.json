@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759199/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ワイドスリーブと配色デザインが光る一着\n\n・機能 マシンウォッシャブル アンチピリング 毛玉になりにくい 静電気軽減\n・デザイン もっちりしてツヤ感のあるモール素材のクループルオーバー。\n太めのワイドスリーブで、袖口が折り返しで配色見えにできます。\nラグラン線がアウトリンキングになって、カジュアル感アップ。\n長めの後ろ着丈で、お尻周りもカバーできます。\n・おすすめスタイリング 前着丈が短くなっているため、ワイドなボトムスにもバランスよく合わせやすいです。\n洗える 家庭洗濯 バイカラー 配色 カラーニット お出かけ 短丈 クリスマス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

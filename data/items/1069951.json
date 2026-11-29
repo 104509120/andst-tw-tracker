@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1069951/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドの丈感とシルエット★ 今シーズン欠かせないスティックパンツ\n\n■Design シンプルながらもトレンドのシルエットで、スタイリングをワンランクアップさせてくれるアイテム。\n細身ながらも伸縮性のある生地で窮屈感が少ないところも◎ 程よくフィットするので、脚をまっすぐ綺麗に見せます。\nカジュアルにも綺麗めにも合わせやすく、オールシーズン穿きやすいパンツです。\n■Material 程よく薄手でさらっとした生地を使用しているので、着心地が良いところが◎ 伸縮性があり、細身ながらも動きやすい素材で仕上げました。\n■Styling オーバーサイズのトップスと合わせたスタイリングがオススメです。\n足元はショートブーツや女性らしいパンプスとの合わせが今年らしく◎\n※本製品は生産の過程で風合い、色味に個体差が生じます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

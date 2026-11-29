@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1054485/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "小さなミニチュアのようなマグネットセット 1個サイズ約2cmほどのミニチュアマグネット。\n立体的で色んな種類の犬猫がセットになっています。\n強力な磁石が付いているので、お気に入りの場所にくっつけてお楽しみいただけます。\n猫好きさん、犬好きさんへのギフトにもおすすめです。\n■原産国：ベトナム\n※6歳未満のお子様には与えないでください。また、手の届かない場所で保管し、誤飲にはご注意ください。\n※誤飲防止のために、マグネットの裏面に苦味剤を塗布しています。\n\nマグネット セット 犬 猫 ミニチュア ネオジム磁石 強力",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

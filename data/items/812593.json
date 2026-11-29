@@ -19,8 +19,16 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/812593/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン サッと羽織るだけでスタイリングが決まる、秋冬本命のマルチウェイコート。\n衿を立てればモードでクールな「スタンドカラー」、ボタンを開けて衿を寝かせればクラシカルな「ピーコート風」にガラリと表情が変わるデザインです。\nすっきりとしたラインで、カジュアルからオフィススタイルまで幅広いコーデにマッチします。",
+    "detail_zh": "■設計 一款多用途外套，秋冬季節的最愛，只需穿上即可打造時尚造型。\n當領子翻起時，就是酷炫的立領，而當羈扣開啟、領子放下時，設計就戲劇性地轉變為經典的豌豆大衣款式。\n簡潔的線條可搭配各種服裝，從休閒風格到辦公室風格。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

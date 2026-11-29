@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1084933/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "立体的でボリュームのあるシルエットが魅力★ トレンドの着こなしが叶う3Dシルエットデニム\n\n■Design ワイドシルエットに切り替え、タックを入れることで丸みのあるボリュームシルエットを表現。\n気になるヒップ・太もも周りをカバーしつつ、裾に向かってキュっと絞った立体的なデザインが魅力です。\nJEANASISらしいヴィンテージライクな加工感のデニムを使用することで、通年利用できる万能アイテムに仕上げました。\n■Material 柔らかい綿100%デニムを使用。\n柔らかく、見た目よりも軽やかに着用できます。\n肌当たりも良いのでストレスのない着心地が魅力です。\n■Styling コンパクトトップスを合わせた、トレンド感のある着こなしがオススメです。\nシャツやジャケットのキレイめアイテムを合わせたスタイリングも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

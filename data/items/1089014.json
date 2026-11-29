@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1089014/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンド感◎ シンプルなスタイリングでもサマになるミディ丈スカート\n\n■Design 上品な印象のピンストライプスカートです。\nトレンディなミディ丈で、取り入れるだけで今年らしいスタイリングが完成します。\nフロントタックがウエスト周りをさりげなくカバーし、スタイリッシュな印象に。\n台形シルエットなので、足さばきが良いところも◎ ■Material サラッと軽やかな着心地の生地を使用。\nフラットな生地なので、キレイめにもカジュアルにも楽しめます。\nウエストにゴムが入っているので、ストレスなく着用できるところも魅力です。\n■Styling 足元にブーツを合わせると今年らしいスタイリングが完成します。\nスウェットやニットを合わせたカジュアルミックススタイルがオススメです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

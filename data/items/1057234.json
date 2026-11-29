@@ -19,8 +19,16 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1057234/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ このままフードをかぶってマフラーをたらしても、マフラーを結んでも、フードをかぶらずに肩にかけてもスタイリングとして遊べるフード付きマフラーです。\n今年はボーダー柄が仲間入り。",
+    "detail_zh": "■設計■ 這款連帽圍巾可用作造型功能，無論您直接穿戴兜帽並懸掛圍巾、繫上圍巾，還是不戴兜帽直接將其披在肩上。\n今年，邊框圖案加入了這個群體。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

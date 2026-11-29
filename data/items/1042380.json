@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1042380/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気のキルトシリーズが帰ってきました！\nキルト素材のトートバッグ。\nショルダー紐つきで、ショルダーとしてもトートとしてもお使いいただける2WAY仕様。\nたくさん入るサイズ感は、日常でもレジャーでも使いまわししやすいサイズ感です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

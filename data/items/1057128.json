@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1057128/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "存在感抜群の大判マフラー。\n\n■ポイント 太めのフリンジを採用した、ボリューム感たっぷりの大判マフラー。\n暖かさはもちろん、顔回りを華やかに見せてくれるボリューム感になっています。\n起毛感のある生地を使用することで、ふんわりと肌触りの良い付け心地に。\nブランドロゴ入りのレザーパッチを付け、高級感もプラスしました。\nブロックチェックとタータンチェックの2種類の柄をご用意しているので、 お好みのスタイルに合わせて身に着けていただけます。\nユニセックスでも着用いただけるので、ギフトやプレゼントにもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

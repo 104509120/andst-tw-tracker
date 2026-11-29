@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1057247/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "くたっと柔らかな立体フォルムと華奢なショルダーラインが美しい、モダンなダブルフェイスレザートートバッグ。\n細身の持ち手をダブルで仕上げることで、繊細でエレガントな印象を演出。\nアウターの上からでもしっかりと肩掛けしやすい絶妙な長さです。\n\n【素材】\nリアルレザーのようなしなやかさと軽さを両立した、一枚仕立て風のダブルフェイスエコレザー。\n【スタイリング】\n無駄を削ぎ落としたミニマルなデザインとシックなニュアンスカラーを活かし、オフィスカジュアルから休日のキレイめストリートまで幅広くマッチします。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

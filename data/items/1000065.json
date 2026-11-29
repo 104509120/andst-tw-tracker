@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000065/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスの街並みをお部屋に取り入れて クリスマスの街並みが再現された動くオブジェ。\nスイッチを入れるとサンタさんのまわりをくるくると回り、楽し気な雰囲気に♪ おうちの明かりもついてよりあたたかみのある雰囲気が出ます。\n雪景色もきれいで見ていて癒されるオブジェです。\n■電池：単三乾電池×3本(別売り) ■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オブジェ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas 動く サンタ オブジェ 雪景色 ライト LED",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

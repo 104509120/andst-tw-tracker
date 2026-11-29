@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1042796/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "焼き物の一大産地で作られる、日本製の美濃焼き。\n耳付きで熱いものを入れても持ちやすいボウル。\nあたたかみのある釉薬を施し、煮物やサラダボウル、ラーメンなどの麺鉢としてもおすすめです。\n\n■食洗機、電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。\n※ご使用にあたり問題はございません。\n▼同シリーズのラインナップはコチラ\n・ミミ付きボウル(S) ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ ▼その他、美濃焼きのラインナップはコチラ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

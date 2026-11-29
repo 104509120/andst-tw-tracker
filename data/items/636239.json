@@ -19,8 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/636239/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "風合いがナチュラルなインド綿エプロン インド生地の風合いがナチュラルテイストなエプロン。\nチェック柄にしたことで、着るだけで明るい印書に。\nH型で簡単に着脱が出来て、前にはポケット付きなのも◎ 使い勝手の良さもポイントのエプロンです。\n■原産国：インド\n※洗濯ネット推奨。\n※インド綿を使用しているので、生地の織りむらやネップ、染色むら、多少サイズのばらつきがございます。\n\nエプロン H型 チェック インド綿",
+    "detail_zh": "具有天然紋理的印度棉圍裙 由印度織物製成的具有天然紋理的圍裙。\n格紋圖案，光是穿上就變成了亮眼的印花。\nH 造型方便穿脫，正面還設有口袋。圍裙使用方便。\n■原產地：印度\n*建議使用洗衣網。\n*由於我們使用印度棉，因此可能會出現編織不均勻、拉毛、染色不均勻以及織物尺寸略有差異的情況。\n\nH型格紋印度棉圍裙",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

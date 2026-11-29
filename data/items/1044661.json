@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1044661/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "手軽にシーズンムードを盛り上げてくれるクリスマスオブジェ レトロな汽車に乗ったサンタとトナカイが可愛いスノードーム。\nそのまま飾っても素敵ですが、LEDを付けると中が照らされて、さらに雰囲気UP！\nツリーが置けない場所でも気軽にクリスマス気分を味わえます。\nプレゼントにもオススメです◎ ■使用電池：LR44 3個 ★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 オブジェ 置き物 光る スノードーム サンタ 汽車 レトロ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759459/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "華やかなビジューボタンが目を引くカーディガン\n\n・機能 マシンウォッシャブル 静電気軽減 アンチピリング 毛玉になりにくい\n・デザイン ほどよいツヤ感のあるモール素材をハリ感をもって編み立てた、カーディガン。\nポケット付きでジャケットライクな雰囲気で、品よく着られます。\n1個ずつデザインを変えた、ビジューボタンがアクセント。\n羽織りとしても、アウターの中にも着やすいアイテムです。\n・おすすめスタイリング ジャケットライクな見え方なので、キレイ目にもカジュアルにも合わせやすいです。\nハオリ ハート 防寒 オフィス 仕事 着回し お出かけ クリスマス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

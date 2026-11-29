@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1063217/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デザートタイムをちょっと特別な時間にしてくれるデザートグラス ガラスの表面に凹凸テクスチャーが涼し気なリサイクルガラスのグラス。\n脚付きでどこか懐かしいレトロなデザインが魅力的。\nアイスやプリンなどのデザートにピッタリで、乗せるだけでいつものデザートをちょっと特別な雰囲気にしてくれます。\nスタッキングで重ねてコンパクトに収納できるのも嬉しいポイントです。\n■容量：140ml ■原産国：インド\n※ハンドメイドでお作りしているため、つなぎや歪み、継ぎ目などに一つ一つ個体差がございます。リサイクルガラスの味わいとしてお楽しみください。\n\nデザート グラス アイスクリームグラス 脚付き レトロ リサイクルガラス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

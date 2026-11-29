@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1089011/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "古着のようなビンテージな雰囲気が魅力★ 身体のラインを拾い過ぎないナロースカート\n\n■Design シンプルなデザインで幅広いアイテムと合わせやすいコーデュロイスカート。\nウエストのバック部分委はベルトを施しているので、ウエストサイズの調節が可能♪ 身体のラインを拾いにくい、程よくワイドなサイズ感も魅力です。\n■Material コーデュロイ生地の立体感を控えめにすることで、古着のようなシャリ感のある生地に仕上げています。\n見た目以上に軽い生地感で、着心地が良いところも◎ ■Styling ボリュームのあるトップスやアウターと相性抜群♪ シンプルなデザインで幅広いアイテムと合わせやすいアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }
