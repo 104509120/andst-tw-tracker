@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090222/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "『CLIP BY STAFF』MINAKO企画！\nセットでも別々でも楽しめるキャミセットプルオーバー\n\n【素材】\nテープヤーンともエアライクな糸を引きそろえ、冬らしい表情感のある素材を使用。\n柔らかな着心地が特徴です。\n【デザイン】\nマルチに使えるインナーサテンキャミワンピース付きのニットプルオーバー。\nニットはシンプルなデザインながら、ほんのりフォルム感のあるお袖がポイント。\nセットで簡単にレイヤードコーデが完成するお得なアイテムです。\nそれぞれ単品でもお使いいただけるので、お持ちのアイテムとの組み合わせもお楽しみください。\n\n【スタイリング】\nサテンキャミをインに着たり、アウトで合わせたりとセットで着ていただくのがおすすめ。\nそれぞれ単品でも着用できるので、何通りもの着こなしをお楽しみいただけます。\n■MINAKOプロデュースアイテム一覧はこちら ブラウザ版＞＞＞ アプリ版＞＞＞ MINAKO キレイめカジュアル・シンプルコーデを中心に、細見えスタイリングが得意なママさんスタッフです♪ MINAKOのstaff boardはこちら MINAKOのinstagramはこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "max_price": 390,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048445/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルなデザインが特徴的なデコレーションライト。\n70球の電飾が華やかさを演出してくれるアイテムです。\nツリーやリース、窓際などいろいろな場所に飾ってお楽しみいただけます。\n\n【使用電池＋個数】単３電池２本\n【使用電池同梱の有無】無\n※強く引っ張ったりすると断線の原因になりますので、おやめください。\n※室内装飾品です、水のかからない居場所で使用してください。\n※濡れた手で商品を触らないでください。\n※ライトは発行色や明るさにまれにバラつきがあります。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1068127/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "顔周りがパッと華やかに 1枚で着映えするブラウス\n\n【素材】\n縦と緯に間隔を空けてポリウレタンを入れて、自然なシャーリング感のある生地を使用。\n製品洗いの加工をしています。\n【デザイン】\nフリル襟の端に、フリルレースを合わせたブラウスです。\n襟元はフリルで、ボタン開きをスキッパーシルエットにした事で、大人の甘さ(抜け感)に仕上がりました。\n一色かなり細いチェック柄を入れて展開をしています◎ トップス シャツ ブラウス フリル\n\n【スタイリング】\nゆったりしたボトムに合わせて楽に着ても、 しっかりお出かけ感もあるフリルディテールがコーディネートの主役になります！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

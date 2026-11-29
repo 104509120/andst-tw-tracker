@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/884153/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バッグにつけて一緒にお出かけ♪ バッグのアクセントにぴったりな、フカフカのぬいぐるみチャームが登場！\n思わずなでなでしたくなる触り心地と、個性豊かな愛くるしいデザインがポイントです。\nストライプ柄やカラーコードのひもが付いているので、取り外しも簡単。\n思わず愛でたくなるフカフカぬいぐるみチャームです。\n\nぬい キーチャーム ふかふか 犬 動物 ぬいぐるみ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

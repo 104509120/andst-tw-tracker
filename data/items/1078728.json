@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078728/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "秋冬コーデにプラスワンしたい 裾のフリルが大人フェミニンなニットベスト\n\n【素材】\n起毛感のある軽くソフトな風合いが特徴の素材を使用。\n【デザイン】\n5ゲージで作成された透かし柄のニットベスト。\nAラインシルエットがポイントの透かし柄のニットベスト。着用時の自然な裾のフレア感が新鮮な1枚です。\nベスト ジレ\n\n【スタイリング】\nブラウスやTシャツの上に重ねたレーヤードトップスコーデがおススメ。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

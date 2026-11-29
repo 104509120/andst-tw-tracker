@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1095029/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カラーによって異なるロゴデザインがポイント★ オールシーズン楽しめるキャップ\n\n普段のスタイリングにプラスするだけで新鮮なスタイリングを楽しめるアイテムです。\nインパクトのある刺繍ロゴがデザインアクセントに♪ 綿100%なので、季節問わず楽しめるところがうれしいポイントです。\n後ろで頭回りの調節が可能です。\n※本製品は生産の過程で、加工感・色味に個体差が生じます。",
+    "detail_zh": "重點是根據顏色不同的標誌設計★ 四季皆宜的帽子\n\n只需將其新增到日常造型中即可享受清新的造型。\n極具衝擊力的刺繡標誌是設計亮點♪採用100%棉製成，無論什麼季節都可以享受。\n頭圍可以在後面調整。\n*在生產過程中，本產品的質感和顏色可能存在個體差異。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

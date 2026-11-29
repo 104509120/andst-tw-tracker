@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1081704/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "手元を彩るビーズアクセ 揺れるハートモチーフとパール調ビーズを使用した大人ガーリーなリングセット。\n程よいボリューム感で、メリハリのある手元に仕上がります。\nキレイめからカジュアルまで、幅広いコーディネートと相性抜群です◎\n\nアクセサリー 指輪 リング ハート パール調 ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663492/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "小ぶりなハーフフープのフレームに、ビジューをあしらったピアス。\n甘くなりすぎず、上品な印象のアイテム。\nオンオフ問わずにお使いいただけます。",
+    "detail_zh": "耳環以小半圈框架裝飾，並飾有珠寶。\n這款商品給人一種優雅的印象，但又不會太甜。\n它可以開啟和關閉使用。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

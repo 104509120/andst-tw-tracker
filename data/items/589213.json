@@ -20,7 +20,13 @@
   "max_price": 1690,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/589213/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気のマフラーが今年も登場！\n配色デザインがポイントのふわふわシャギーマフラー\n\npoint □しっかりボリューム感があり、温かいのがポイント □フワッとした柔らかい風合いが特徴のシャギー素材を使用し、軽い着け心地 □バイカラーデザインでシンプルながらもおしゃれな印象に styling 使いやすい落ち着いたカラーから、コーデのアクセントになる様なカラーまで多くのカラー展開をご用意しており様々なシーンで着用いただけます。\n巻くだけでこなれ感を出せるので、ニット一枚着のスタイリングなどシンプルなスタイリングも一枚でワンランクアップ◎",
+    "detail_source": "jsonld"
   }
 }

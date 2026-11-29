@@ -20,7 +20,13 @@
   "max_price": 2990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1095960/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン 毛足の長いシャギー素材とインパクトのあるアニマルモチーフが目を惹く、ユニセックスデザインのシャギーニットです。\n存在感抜群のアニマル柄を、ウォーム感溢れるシャギーニットで表現した主役級セーター。\n毛足の長いフワッとした表面感が、大胆なデザインに柔らかさと程よい抜け感をプラスしてくれます。\n\n■スタイリング ワイドデニムやカーゴパンツと合わせたストリートライクな着こなしや、スラックスで上品さをプラスしたモードスタイルがおすすめ。\nまた、ョートパンツにロングブーツを合わせたミニワンピ風の着こなしも女性らしく着れます。",
+    "detail_source": "jsonld"
   }
 }

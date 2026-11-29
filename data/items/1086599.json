@@ -20,7 +20,13 @@
   "max_price": 1990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086599/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "透かし編みのダイヤ柄がポイントのニットベスト\n\n【素材】\nふっくらとした風合いでウール見えするメランジカラーが特徴の素材を使用。\n【デザイン】\nウール見えのザックリとした素材で作成された透かし柄が鮮度のある1枚。\n袖口回りはゆったりとした作りなので、インナーにも着込みやすいデザインになっています。\nトップス ベスト ジレ ニットベスト\n\n【スタイリング】\nインナーに裾レースのインナーでを合わせてェミニンに。デニムシャツの上に着用しカジュアルにと、様々なコーデが楽しめるのもうれしいポイント。\n透かし編みの部分からインナーのカラーをちらっと覗かせても素敵です。",
+    "detail_source": "jsonld"
   }
 }

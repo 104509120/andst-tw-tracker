@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663477/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "樹脂ポストタイプのピアス。\nフレームデザインのハートモチーフがポイント。\n抜け感があり甘くなりすぎないので、カジュアルにも合わせやすいアイテムです。",
+    "detail_zh": "樹脂柱型耳環。\n框架設計的心形圖案是亮點。\n給人一種輕鬆的感覺，又不會太甜膩，是很容易搭配休閒裝的單品。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

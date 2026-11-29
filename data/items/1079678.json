@@ -19,8 +19,14 @@
   "min_price": 700,
   "max_price": 700,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1079678/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "niko and ...で人気のニコロゴアイテムから 毎日使いたくなるハンドル付きスープジャーが登場！\nニコロゴが映えるシンプルなデザインのスープジャー。\n夏は冷たいメニュー、冬は温かいメニューを楽しめて、1年中活躍します。\n毎日のお弁当や休日のレジャーにもぴったりな万能アイテム。\nぜひ同じデザインのシリーズアイテムと一緒にお使いください！\n■保温効力：51℃以上(6時間) ■保冷効力：11℃以下(6時間)\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル ニコロゴ スープジャー ボトル ランチ お弁当 保温 保冷 通勤 通学 アウトドア レジャー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

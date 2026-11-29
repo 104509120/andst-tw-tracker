@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081466/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ヴィンテージライクな仕上がりがポイント\n\n【素材】\n綿のローンに特殊染料を使用して加工を入れました。\n家庭での色落ちの心配がない、優しい加工感を楽しめるアイテムです。\n【デザイン】\nダブルフロントで着用できるブラウスです。\nフリルの端を断ち切りに仕上げた抜け感のあるフリル襟です。\n袖口にはゴムシャーリングを入れてフリル仕立てのカフスになっています。\n優しいヴィンテージライクな加工感がデザインのボリューム感と合わせて、ヴィンテージライクな仕上がりです。\nトップス ブラウス シャツ フリル\n\n【スタイリング】\n襟フリルを生かしたコーディネートがおすすめです。\nコットンのブラウスなので一年を通して羽織りやインナーとして幅広く活躍するブラウスです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

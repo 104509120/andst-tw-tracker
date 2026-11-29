@@ -20,7 +20,13 @@
   "max_price": 240,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1081380/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンド感満載なお手軽ヘアアクセ フワフワのレオパード柄がこれからの季節にぴったりなヘアピンセット。\n前髪やサイドなど、幅広いスタイリングのアクセントにぴったり！\nぱちっと留めるだけの手軽さで、忙しい朝やアレンジが苦手な方にもおすすめです。\n\nアクセサリー ヘアピン パッチンピン レオパード柄",
+    "detail_source": "jsonld"
   }
 }

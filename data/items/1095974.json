@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1095974/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 綺麗な光沢感が特徴的なメッシュベロアにシルバーのビジューを施したトレンド感のある素材です。\n■デザイン■ 袖口、裾脇にギャザーをいれたのがポイント。\n1枚でもインナーとしても使いやすくしました。適度にゆとりがあり着やすいサイズ感です。\n\n■スタイリング■ キャミワンピのインナーや、ジャケット合わせなど様々なアイテムとの合わせを楽しんでいただけます。\nニットやウラケ等のインナーとして、袖などを見せるスタイリングも◎",
+    "detail_source": "jsonld"
   }
 }

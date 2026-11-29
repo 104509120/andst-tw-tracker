@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1084965/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クラフトラインがアクセントに★ シーズンムードを盛り上げるニットワッチ\n\nややゆとりのあるサイズ感で、トレンド感抜群なニットワッチ。\nシンプルスタイルにプラスするだけで、こなれた印象に♪ 程よく厚みのある柔らかいニット生地で、素肌にあたってもチクチクしにくいところも嬉しいポイントです。",
+    "detail_zh": "工藝線條點綴★ 活躍季節氣氛的針織腕錶\n\n尺寸稍顯寬鬆、充滿時尚感的針織手錶。\n只需將其新增到簡單的款式中即可打造出成熟的外觀。柔軟的針織布料厚度恰到好處，因此不會刺激裸露的皮膚，這是一個很棒的特點。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

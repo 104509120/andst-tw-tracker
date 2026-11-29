@@ -20,7 +20,13 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1084561/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人のロゴニット\n\n・機能 マシンウォッシャブル\n・デザイン 首元と袖口からのぞくレイヤード風配色と、アソートロゴデザインがポイントのニット。\nスウェットライクな質感と抜け感のあるサイジングで、カジュアルになり過ぎず、ロゴを楽しめます。\n着まわしやすいベーシックなカラーもポイント。\n・おすすめスタイリング 一枚でも、シャツとレイヤードしたプレッピーなスタイルもおすすめ。\nスカートでもパンツでも合わせやすいサイズ感で、様々なスタイリングに活躍します。\nカレッジ 洗える 家庭洗濯 防寒 カラーニット",
+    "detail_source": "jsonld"
   }
 }

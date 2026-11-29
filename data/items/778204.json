@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/778204/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人のワークスペースに映える 無骨でスタイリッシュなツールボックス 銘品 東洋スチールのツールボックスに、niko and ... [OLD SMITH] の別注カラーが登場。\nミリタリーテイストの別注カラーバージョンは、工具だけでなく、インテリアの小物入れとしても使えます。\n普遍的なデザインと耐久性に優れた品質で、愛用者は一般ユーザーからコアユーザーまで幅広くプロの出張用にも対応。\nBOX190（T型工具箱）は積み重ねタイプでスペース活用に最適です。\n【OLD SMITH(オールドスミス)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【OLD SMITH HARDWARE Co., （オールドスミス ハードウェア）】\n『ペンシルベニア州チェンバーズバーグ。アパラチア山脈を近くに覗む、中規模な街に３世代に渡って営まれているOld Smith hardware Co., プロ用品からDIY用品まで幅広く取り扱っているこのお店がより愛されるようにと3代目が始めたオリジナルロゴの入ったアイテム。\nDIY用品を中心にバケツやツールボックス、プラスチック用品など、アメリカのオーセンティック風なロゴが入ったアイテムが街では人気です。』 そんなイメージで作られた、niko and ...のツールアイテムシリーズです。\n\nOLD SMITH オールドスミス 東洋スチール ツールボックス DIY 工具 インテリア",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

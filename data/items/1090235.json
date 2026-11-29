@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1090235/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "いつもの持ち物を可愛くアップデート 猫のフェイスモチーフがとってもキュートなぬいぐるみチャーム。\nバッグやポーチなどに付けるだけで、簡単デコレーションが完成！\n単品使いはもちろん、他のチャームと組み合わせて自分だけのカスタマイズも楽しめます♪ お友達とお揃いにしたり、ちょっとしたプレゼントにもおすすめです。\n\nアクセサリー チャーム ぬいぐるみ カスタム デコレーション 猫",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

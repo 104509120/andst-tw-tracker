@@ -20,7 +20,13 @@
   "max_price": 390,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1061759/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バラエティに富んだゴーストのマグネット 人気イラストレーターHONGAMAさんが描くユーモア溢れる世界観をマグネットにしました！\n色んな種類のゴーストたちを半立体で表現し、ひとつひとつ表情が違うのも愛らしいポイントに。\n冷蔵庫や玄関など、磁石がくっつくお気に入りの場所に飾ってお楽しみ下さい。\n■原産国：中国\n【HONGAMA】\n幅広いメディアを横断しながら活動しているイラストレーター。\n独特の視点から生み出されるシュールでユーモアに富んだイラスト作品を中心に、陶器やアニメーション作品なども手掛ける。アパレルブランドやミュージシャン、広告、雑誌などに作品を提供している。\n〈HONGAMA全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)HONGAMA\n\nHONGAMA マグネット 磁石 半立体 ゴースト",
+    "detail_source": "jsonld"
   }
 }

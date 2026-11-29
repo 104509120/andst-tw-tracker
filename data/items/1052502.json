@@ -20,7 +20,13 @@
   "max_price": 2090,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052502/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "温もりを感じるふわふわな風合い 好評なニットが今季も登場\n\n【素材】\nツブツブとしたMIXカラーネップがアクセントとなった軽くふわふわ風合いが特徴の素材を使用。\n【デザイン】\n3ゲージで作成されたツブツブヤーンの配色ラインプルオーバー。\n毎年好評なツブツブヤーン企画が今季もブラッシュアップして登場！\nザックリとしたオーバーサイズはそのままに、今季はアームホールにも配色ラインをプラス。\nより全体を引き締めるアクセントポイントになります。\nトップス ニット\n\n【スタイリング】\nニットが主役になり、この1枚で様になるスタイリングが完成。\nボトムスを選ばずどんなシルエットとも相性が良いのもうれしいポイントです。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663500/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "小粒のベビーパールを贅沢に並べたピアス。\nメタルのフリンジ加工との組み合わせで、奥行きのある華やぎを添えてくれるアイテムです。",
+    "detail_zh": "耳環奢華內襯小珍珠。\n結合金屬流蘇處理，增添深度和優雅。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

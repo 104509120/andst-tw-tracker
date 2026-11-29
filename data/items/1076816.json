@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1076816/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "機能性も抜群！暖かい素材とデザインのフワモコミトン\n\n【素材】\nあまりカールしていないフワモコなボア生地を使用した暖かいミトン。\n【デザイン】\n取り外し可能なコード付きで、掌にはスリットが入っており必要に応じて指を出せるような仕様になっている機能性にも富んでいます。\nコードはベロア調で、パーツはメタルカラー、落ち着いた色展開なので使いやすく色々なコーディネートにマッチ。\n【スタイリング】\n暖かな素材感とデザインで、秋冬のコーディネートに季節感をプラスします。\nカジュアルなアウターやニットとの相性が良く、アクセサリー感覚でコーディネートのワンポイントとしても！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

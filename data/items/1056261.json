@@ -20,7 +20,13 @@
   "max_price": 390,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1056261/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お気に入りキャラクターを身に着けて♪ 人気イラストレーターHONGAMAさんが描くユーモア溢れる世界観をミニチュアチャームにしました！\n小さなミニチュアをぎゅっと袋に閉じ込めたポップなデザイン。\nパッケージには、HONGAMA×studio CLIPのコラボロゴ入り。\n一緒に展開しているトートや他のチャームと組み合わせて使うのもおすすめです◎ ■原産国：中国\n【HONGAMA】\n幅広いメディアを横断しながら活動しているイラストレーター。\n独特の視点から生み出されるシュールでユーモアに富んだイラスト作品を中心に、陶器やアニメーション作品なども手掛ける。アパレルブランドやミュージシャン、広告、雑誌などに作品を提供している。\n〈HONGAMA全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)HONGAMA\n\nHONGAMA キーホルダー チャーム ミニチュア シャカシャカ",
+    "detail_source": "jsonld"
   }
 }

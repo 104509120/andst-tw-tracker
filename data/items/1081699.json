@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1081699/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人カジュアルなビーズアクセ 異なるカラーのビーズを並べたカジュアルなネックレス。\nさっと付けるだけでデコルテラインにアクセントをプラスし、華やかな印象に。\nシーズン問わず、幅広いスタイリングに合わせていただけます。\n\nアクセサリー ネックレス ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

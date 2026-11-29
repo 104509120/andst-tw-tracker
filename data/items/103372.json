@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/103372/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚持っているだけで今年らしいスタイリングに◎ 程よいフィット感がうれしいリブロンT\n\n縦ラインを強調するリブがすっきりした印象に。\n肌触りが良く、身体のラインを拾い過ぎない程よいフィット感がポイントです。\n透け感も少なく、1枚で着てもサマになります。\nグレー系その他(ラメ)(12)、ブラック系その他(ラメ)(18)は動くたびにキラキラ光るラメ糸を使用しています。\nベーシックカラーを取り揃えているので、スタイリングによってはカラーを揃えたいアイテムに仕上げました。\nシャツやジャケットのインナーとして、様々なスタイリングが楽しめます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

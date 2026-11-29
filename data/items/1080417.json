@@ -20,7 +20,13 @@
   "max_price": 790,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1080417/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "まるで着けていないような軽快ストレッチ手袋\n\n・素材/機能 ストレッチ\n・デザイン 着けているけれど、着けていないような滑らかな動きを目指したストレッチ性のグローブ。\n手のひらには導電素材を用い、ストレスなくスマートフォンの操作をすることができます。\n使用しない際は小さなバックルでつなぎ、紛失を防ぎます。\n\n・おすすめスタイリング 着け心地が非常に軽やかで動きやすいため、日常の通勤や通学はもちろん、 自転車などのアクティブなシーンにも活躍します。",
+    "detail_source": "jsonld"
   }
 }

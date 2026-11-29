@@ -20,7 +20,13 @@
   "max_price": 1690,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081463/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "いつものコーデにプラスワン トレンドのレイヤードスタイルが楽しめるレースフードプルオーバー\n\n【素材】\n柔らかめの天竺xコットンレースを使用。\n【デザイン】\n柔らかめの天竺xコットンレースを使用したフード付きインナー。\n1枚でも着られるので、春先もお使いいただけます。\nトップス インナー レース\n\n【スタイリング】\nやや緩めのサイズ感なので1枚着としてスタイリングしたり、 ニットやスウェットのインナーに着用してフードを見せるコーディネイトがオススメです。",
+    "detail_source": "jsonld"
   }
 }

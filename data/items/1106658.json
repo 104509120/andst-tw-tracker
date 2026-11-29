@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1106658/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタイリング映え間違いなし！\nシーズンムードを盛り上げるノルディック柄ニット\n\n■Design 程よくゆとりのあるサイズ感で、年代問わず楽しめるアイテム。\nオリジナルのノルディック柄は、直線的な幾何学模様と文字を入れることでJEANASISらしいエッジを効かせています。\n首元をクルーネックで仕上げ、1枚でも、シャツをレイヤードしてもサマになるデザインです。\n■Material ニット特有のチクチク感を感じにくい、アクリルニットを使用。\n伸縮性に優れているので、着用の際のストレスが少ないところが魅力です。\n■Styling デニムと合わせた定番スタイルが◎ シャツやロンTを合わせたレイヤードスタイルも今季気分。\nプリーツスカートやスラックスのクラシカルなアイテムを合わせたスタイルもオススメです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

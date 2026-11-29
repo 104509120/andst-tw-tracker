@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663494/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "3つのラインを束ねたようなデザインのピアス。\nシンプルながらも存在感があり、顔回りを華やかに演出してくれるアイテムです。\n上品にもカジュアルにも活躍します。",
+    "detail_zh": "耳環的設計看起來像是三條線綁在一起。\n這個單品雖然簡單，但存在感很強，可以提亮你的臉。\n它既可以優雅地使用，也可以隨意地使用。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

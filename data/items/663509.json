@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663509/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワイドデザインのフープピアス。\nシンプルながらも存在感のあるアイテムです。\n上品にもカジュアルにもおすすめ。",
+    "detail_zh": "寬圈設計環形耳環。\n這個專案很簡單，但具有很強的存在感。\n推薦用於優雅和休閒服裝。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

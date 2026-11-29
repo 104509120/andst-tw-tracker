@@ -20,7 +20,13 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1078760/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ビーズならではの立体感と光沢があり、インテリアのアクセントとしても活躍します。\n普段の食卓にはもちろん、大切なゲストをお迎えする日のおもてなしや、ちょっとしたプチギフトとしても喜ばれるアイテムです。\n\n※濡れたままご使用すると色移りすることがございます。\n※お洗濯はできません。破損の際、ビーズなどで怪我などせぬようにお気を付けてご使用ください。\n※ハンドメイドの為、商品に個体差がございます。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

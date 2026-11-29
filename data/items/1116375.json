@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1116375/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタイリングの主役に◎ 大胆なニュアンス柄がポイントのナロースカート\n\n■Design シンプルなトップスと合わせるだけで旬な着こなしが叶うアイテムが登場♪ ストレート寄りのナローシルエットですっきりとした印象で着用できます。\nウエストゴムのイージー仕様で、ストレスフリーな着心地も魅力。\n裾付近まで裏地が付いているので、安心して着用できるところもうれしいポイントです。\n■Material 柔らかく肌触りがよいベロア生地を使用。\nJEANASISオリジナルのニュアンス柄で表情豊かな印象に仕上げました。\n裏地は柔らかくさらっとした生地を使用しています。\n■Styling 素材を問わず、オーバーサイズのアイテムとのスタイリングが◎ スカートを主役に、トップスはシンプルなアイテムとの合わせがオススメです。\n※本製品は生産の過程で、柄目・風合い・色味に個体差が生じます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

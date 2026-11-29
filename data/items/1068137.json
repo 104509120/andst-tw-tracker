@@ -20,7 +20,13 @@
   "max_price": 2090,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1068137/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタイリングに華やかさをプラス 一枚でもインナーとしても活躍するフリルカラーブラウス\n\n【素材】\nレピア織機でゆっくりと織り上げました。\n柔らかで膨らみのある優しい風合いが特徴です。\n【デザイン】\n一枚で着映えするフリルがポイントのブラウス。\n衿ぐりとフロントのギャザーフリルが、華やかさをプラスします。\nインにもアウトにも使いやすい程よくゆとりのあるサイズ感です。\nトップス ブラウス シャツ ギャザー フリル\n\n【スタイリング】\nデニム合わせでカジュアルに、スラックスやスカートと合わせれば上品なスタイリングに。\nニットやスウェットのインに合わせて襟ぐりのフリルを覗かせた着こなしもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1077251/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "付けるだけで首元がモードに映える、新感覚のスカーフネックレス\n\nDESIGN 落ち感のあるスカーフに重厚感のあるメタルパーツを組み合わせた、モード感を高める上品なデザイン。\nワンタッチで着脱可能で、シャツやカットソーのボタンに装着するだけで首元に品のあるアクセントをプラス。\nスカーフ留め部分には「HARE」のブランドロゴを刻印し、細部までこだわりの詰まったアイテムです。\nフラワーモチーフのシルバーボタンに無地ブラックのカラーとミニマルなシルバーボタンにモノトーンのグラデーション柄のカラーの2色展開。",
+    "detail_source": "jsonld"
+  }
 }

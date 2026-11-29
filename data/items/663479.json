@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663479/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フリンジデザインがアクセントになったフープピアス。\n耳元で揺れて、顔回りを華やかにしてくれるアイテムです。",
+    "detail_zh": "環形耳環飾有流蘇設計。\n該產品在您的耳朵周圍搖擺並照亮您的臉。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

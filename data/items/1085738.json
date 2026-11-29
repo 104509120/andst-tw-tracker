@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1085738/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "裏起毛で温かい ふっくらしたフォルムが女性らしいスウェット\n\n【素材】\nやや綺麗めな表面感のスウェットで、生地裏面を起毛してふっくら仕上げています。\nふっくらした肉感で温かみがありますが、軽く着心地のいい素材感です。\n【デザイン】\n今年らしいモックネックのデザインと、肩からドロップさせたパフスリーブがポイントのスウェット。\nベーシックなカラーリングにしているのでお手持ちのボトムスに合わせやすいカラーがお選びいただけます。\nトップス スウェット パフ\n\n【スタイリング】\nシンプルなシルエットなのでタートルを合わせたり、レースアイテムとのスタイリングにも活用いただけます！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

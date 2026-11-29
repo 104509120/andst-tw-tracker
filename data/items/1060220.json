@@ -19,8 +19,14 @@
   "min_price": 1400,
   "max_price": 1400,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1060220/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "思わず笑顔になる、ものまねフレンズ 話しかけると声をまねしてくれる、ユニークなぬいぐるみ「マイムフレンズ 」。\nふわふわとした愛らしい見た目に、思わず笑顔になるものまね機能が付いた、遊び心たっぷりのアイテムです。\n自分用にはもちろん、クリスマスプレゼントにもぴったり。\n■単4アルカリ電池×3本使用（テスト用電池付属） ■対象年齢：8歳以上 ★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス ホビー ぬいぐるみ おもちゃ プレゼント ギフト Xmas",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "max_price": 1990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/612487/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "SOLOTEX(R)を使用した多機能スラックス\n\n・素材/機能 シワ防止 マシンウォッシャブル 2WAYストレッチ 吸水速乾 「伸びる」「柔らかい」「形態回復」など様々な特長がある高機能な繊維SOLOTEX(R)を一部使用しています。\nご自宅で簡単にお手入れができ、ソフトな肌触りで動きやすく、快適な着心地です。\n・デザイン 脚長効果のあるきれいなスリムテーパードシルエットです。\n細すぎないスリムシルエットが、窮屈感なく美しく脚をカバーしてくれます。\nウエストの後ろ部分はゴム仕様で、内側にはドローコードを入れたイージーなスラックスです。\n\n・おすすめスタイリング 同素材のSOLOTEX(R)お手入れらくらく/ジャケット/612492との合わせがオススメです。\nアプリの方はこちらSOLOTEX(R)お手入れらくらく/ジャケット/612492",
+    "detail_source": "jsonld"
   }
 }

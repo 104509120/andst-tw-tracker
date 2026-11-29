@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1102159/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ウールによる温かみとレーヨンによるなめらかな肌触りを持つシアー天竺です。\nポリウレタンが入っていることで伸縮性に優れています。\n■デザイン■ タイトすぎないサイズ感で、１枚でもインナーとしても使いやすくしました。\n衿はメロー仕様にすることで軽さのある仕上がりに。\n\n■スタイリング■ ベーシックなアイテムなので様々なアイテムと合わせて着ていただけます。\nキャミやジャケット等のインナーとして着用したり、ニットや裏毛のインナーとしても活躍します。\n1枚持っておくと便利なアイテムです。",
+    "detail_source": "jsonld"
   }
 }

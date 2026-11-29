@@ -20,7 +20,13 @@
   "max_price": 1990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090270/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "裾のボリューム感がパンツとの相性抜群 ふわりと広がるギャザープルオーバー\n\n【素材】\nオリジナルのフリルリブを編み立て、落ち綿の粉雪の様なふんわりとした天竺に合わせています。\n【デザイン】\n襟と袖に、フリルリブを使用しています。\nバスト切り替えの下にたっぷりと入れたギャザーが、ボリュームあるシルエットのカットソーブラウスです。\n柔らかい肌触りと落ち感もある生地がデザインのボリュームが広がり過ぎずちょうどいい優しい一枚着になっています。\n\n【スタイリング】\n襟と袖をレイヤーでフリルポイントを見せる、ノーカラーのアウターに合わせるコーディネートがおすすめです！",
+    "detail_source": "jsonld"
   }
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/338089/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "職人がひとつひとつ丁寧に削ぎ目加工を施した、温かみのある陶器プレート。\n陶器ならではの風合いを生かし、釉薬をかけて滑らかで艶のある上品な質感に仕上げました。\n和食にも洋食にも合わせやすく、和テイストの器はナチュラルライフにもよく馴染みます。\nUNISEXで使えるので父の日のプレゼントにも最適です。\n\n■電子レンジ対応、食器洗浄機対応 ■日本製",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

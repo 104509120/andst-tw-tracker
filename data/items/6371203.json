@@ -23,8 +23,9 @@
   "brand": "◎index",
   "first_seen": "2026-11-23",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "not_found",
+    "resolver_version": 2
   },
   "last_drop": {
     "date": "2026-11-24",

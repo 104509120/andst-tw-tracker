@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663512/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "樹脂ポストタイプのピアス10点セット。\nニュアンス感のあるラインデザインが、シンプルながらもアクセントになるアイテムです。",
+    "detail_zh": "一組 10 個樹脂柱式耳環。\n細緻入微的線條設計是一款簡單而有特色的單品。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

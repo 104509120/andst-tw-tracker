@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1095696/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さりげないペプラムシルエットが大人可愛い一枚 スタイリングに華を添えるニットベスト\n\n【素材】\nウール混でモヘアのような膨らみが特徴。\n柔らかな肌触りが特徴です。\n【デザイン】\n3ゲージで作成された裾の透かし柄が特徴のニットベスト。\nさりげないペプラムシルエットがフェミニンになり過ぎず、大人可愛い一枚です。\n普段のスタイリングに華を添える、この秋おすすめのレイヤードアイテム◎ ジレ ベスト\n\n【スタイリング】\nブラウスやTシャツに合わせたレイヤードコーデがおすすめ。\nロングワンピースに重ねた着こなしも素敵です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081481/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふっくらした温もりのある花柄がポイント ジャガード編みのVネックカーディガン\n\n【素材】\nモチっとした滑らかな素材を使用し、立体感のあるフクレジャカードの表面感が特徴です。\n【デザイン】\n14ゲージで作成された花柄のフクレジャカード編みのVネックカーディガン。\n大胆な大柄フラワー柄が目を惹く1枚です。\nハリ感があるため肌離れがよく、キレイなシルエットで着用できるのもうれしいポイント◎ トップス ニット カーデ フラワー\n\n【スタイリング】\n裾からインナーTのレースを見せたレイヤードトップスコーデがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

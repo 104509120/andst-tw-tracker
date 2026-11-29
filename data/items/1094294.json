@@ -19,8 +19,14 @@
   "min_price": 1990,
   "max_price": 1990,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1094294/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン 繊細なレースディテールをプラスした、着映え抜群のショートパンツ。\nハイウエストでもコンパクトに見えるようなシルエットにこだわりました。\n２．スタイルアップ 腰回りがスッキリとしたラインになっていて、腰回りを気にせずきれいに着用できます◎ 裾幅にゆとりがあり、太ももとの間に隙間ができるため、脚をスッキリ見せてくれます。\n\n【スタイリング】\nゆったりのトップスと合わせられるようなデザインなので、オーバーサイズのニットとの合わせは冬の定番でオススメです♪ コンパクトトップスと合わせればレースデザインに目が行き着映え間違いなし〇",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

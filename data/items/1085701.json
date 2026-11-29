@@ -20,7 +20,13 @@
   "max_price": 1990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1085701/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n糸の表情が豊かなウール混のスラブヤーンを使用しています。\n【デザイン】\n糸の表情を活かしたシンプルな天竺編みのカーディガンです。\nダブルフロントでプルオーバーとしても着ることができます。\nローゲージでゆる編みなので、あえてショート丈にしてバランスをとりやすくしています。\nカジュアル過ぎないマットな質感のボタンに ハンドニットのようなラフさのあるローゲージなアイテムです。",
+    "detail_source": "jsonld"
   }
 }

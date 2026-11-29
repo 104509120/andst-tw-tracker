@@ -20,7 +20,13 @@
   "max_price": 590,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1046342/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "『和』のイラストで季節感を楽しんで 米津 祐介さんの和を中心としたイラストの壁掛けカレンダー。\n日本人が慣れ親しんだものたちが柔らかなタッチで描かれています。\n日付を確認するたびに心温まるカレンダーです。\n■原産国：日本 ■仕様\n・14枚つづり\n・日曜始まり\n\nカレンダー 米津 祐介 壁掛けカレンダー イラスト 和",
+    "detail_source": "jsonld"
   }
 }

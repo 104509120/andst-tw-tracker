@@ -20,7 +20,13 @@
   "max_price": 390,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048444/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クラック(ひび割れ)デザインのボールの中に、ライトをセットしたデコレーションライト。\n小さめのツリーやリース、窓際などいろいろな場所に飾ってお楽しみいただけます。\n\n【使用電池＋個数】\n単3電池2本\n【使用電池同梱の有無】\n無\n※室内装飾品です、水のかからない居場所で使用してください。\n※濡れた手で商品を触らないでください。\n※ライトは発行色や明るさにまれにバラつきがあります。",
+    "detail_source": "jsonld"
   }
 }

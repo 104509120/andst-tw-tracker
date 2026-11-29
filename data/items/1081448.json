@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081448/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n裏起毛であたたかく、ふくらみのある柔らかなスウェット地を使用。\n【デザイン】\nゆったりとしたドルマンシルエットのスウェットにレースをあしらいました。\n杢グレーはフロントにチュールレースを、ブラウンは後ろに綿レースを。色に合わせて印象を変えています。\n裏起毛でやわらかく着心地のよい1枚に仕上がっています。\n重ね着なしでもあたたかく着られて、ニットが苦手な方にもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

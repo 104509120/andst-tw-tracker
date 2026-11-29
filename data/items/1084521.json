@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1084521/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "冬のコーデにプラスワン 冬らしい温もりのあるニットのネックレス。\nご自身で結んで調整できるのでその日の気分で長さや結び方を楽しめます。\nチョーカーのようにしたり、長くつけたりとお洋服に合わせてかえられるマルチタイプです。\n【注意】\n着用中の摩擦により他の衣類等へ毛羽が付着したり、毛玉が発生することがございます。\n素材の特性としてご了承ください。\n■素材：ポリエステル、樹脂",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

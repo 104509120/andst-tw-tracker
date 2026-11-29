@@ -20,7 +20,13 @@
   "max_price": 2290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1089036/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "裏起毛とフリースで真冬でもあったかい\n\n・機能 インナー：裏起毛テレコ使用 ボトム：フリース使用\n・デザイン 1セットで旬なレイヤードコーデが完成する3点セット。\nそれぞれ単品でも着回しやすく、多彩なスタイリングを楽しめます。\nパンツ右側にポケット、ウエスト裏にゴム替え口が付いており、機能性も抜群です。",
+    "detail_source": "jsonld"
   }
 }

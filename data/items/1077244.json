@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1077244/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "洗える柔らかニットと着回せるインナー\n\n・素材/機能 マシンウォッシャブル イージーケア(インナーのみ)\n・デザイン ミックス調のブークレーニットカーディガンとロゴロンTのアンサンブル。ふ んわり柔らかく自宅でお洗濯可能なイージーケア仕様です。\nインナーのロゴTシャツも単体で着回しやすく、手軽にトレンド感のあるレイヤードが楽しめます。\n\n・おすすめスタイリング ボタンを閉めてプルオーバー風に着こなすのが今季のトレンド。\nフルレングスボトムスでもルーズにならずバランス良く決まる絶妙な着丈で、ワイドデニムやカーゴパンツとも相性抜群です。",
+    "detail_source": "jsonld"
   }
 }

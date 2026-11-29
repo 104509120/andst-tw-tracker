@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663493/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "樹脂ポストタイプのピアス。\nコロンとしたフォルムがかわいらしいキューブ型のパーツがポイント。\n動くたびに揺れるスウィングデザインで、顔回りを華やかに演出します。",
+    "detail_zh": "樹脂柱型耳環。\n關鍵是立方體的零件加上可愛的圓形。\n每次移動時擺動設計都會搖擺，讓您的臉部看起來華麗。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

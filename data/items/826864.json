@@ -19,8 +19,14 @@
   "min_price": 270,
   "max_price": 270,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/826864/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LEDライトの明かりがXmasやパーティを華やかに演出するオーナメント まるまるとしたサンタとペンギンがキュートなオーナメント。\nLEDライトを付ければ、鼻部分が光るユニークなアイテムです！\n定番のオーナメントでは物足りない方にオススメ◎ ボタン電池を3個使用し配線がないので、他のオーナメントと合わせて、自分好みの装飾をお楽しみください♪ ■電池：LR44型ボタン電池3個使用 ★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り 光る",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

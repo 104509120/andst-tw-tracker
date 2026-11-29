@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1081700/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デコルテラインを華やかに演出 異なるカラーの小粒ビーズをあしらった2連ネックレス。\n細身のシルエットながらも程良い存在感を放ち、デコルテラインのアクセントにぴったりです。\nキレイめからカジュアルまで、幅広いコーディネートにおすすめです。\n\nアクセサリー ネックレス 2連 ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

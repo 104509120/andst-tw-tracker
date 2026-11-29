@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1074401/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "充実したポケット配置で優れた収納力を発揮する、ミリタリー・ワークテイストのユーティリティトートバッグ。\n付属のショルダーストラップを取り付けることで手持ちと斜め掛けの2WAYで使え、シーンに応じた使い分けが可能です。\n頑丈で実用的なデザインは、デイリーの使いから通勤・通学、アクティブなお出かけまでタフに活躍します。",
+    "detail_zh": "軍用工作風格實用手提包，有充足的口袋和出色的儲存容量。\n透過安裝附帶的肩帶，您可以透過兩種方式使用它：手提或斜挎，讓您可以根據場合使用它。\n堅固實用的設計非常適合日常使用、上班或上學通勤以及戶外活動。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

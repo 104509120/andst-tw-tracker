@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1081716/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "オンオフ使える大人可愛いピアス ハートマークがあしらわれた大人可愛いフープピアス。\nシックなカラーで幅広いスタイリングに合わせやすいデザインになっています。\nオンオフ問わず、オールシーズン活躍します。\n\nアクセサリー ピアス ハート フープ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

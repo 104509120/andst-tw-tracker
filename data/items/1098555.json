@@ -20,7 +20,13 @@
   "max_price": 2290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098555/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン トレンド感たっぷりなショートパンツ。\nフロントボタンのナポレオンデザインがコーデのアクセントに。\nツイード素材で季節感もたっぷり◎ 自然にスタイル良く見えるシルエットで、 フロントボタン＆ウエストの後ろはゴム仕様なので着脱も楽ちんです。\n◆素材 高見えするツイード素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング ニットと合わせる甘めなコーデがオススメ。\nショート丈のアイテムと合わせてコーデの主役にしたり、 ルーズなシルエットやミニワンピの丈のアイテムと合わせて トップスの裾からちらっと見えるのもカワイイ！\n足元はレースアップブーツやエンジニアブーツ、ローファー合わせが◎",
+    "detail_source": "jsonld"
   }
 }

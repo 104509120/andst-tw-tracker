@@ -19,8 +19,14 @@
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/591815/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふんわりとしたやわらかい肌触りが特徴で どんなスタイルにも馴染む万能なシャギーマフラーの登場\n\nPOINT □どんなコーデにも合わせやすい無地カラー2色とアクセントになるチェック柄2色を展開。\n□毛足が長く、空気を含んだようなふんわり感が特徴のシャギー素材を使用。顔まわりにボリュームを持たせることで、小顔効果も期待できます。\n□スタイリングは自由自在。長さがあるので首元にぐるっと巻くのはもちろん、肩から羽織ったり、コートの上からさっとかけるだけでもサマになります。これ一つで、いつもの冬コーデを何通りも楽しめます。\n□フェイクレザー部分にロゴを加え、ワンポイントに。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

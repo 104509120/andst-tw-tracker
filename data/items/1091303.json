@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1091303/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなスタイリングにこなれ感をプラス♪ シーズンムードを盛り上げるボアキャップ\n\nベーシックなカラー展開でスタイリングに取り入れやすいフライトキャップが登場。\nキルティング×ボアの異素材ミックスがトレンディなアイテムです。\n耳当て部分を垂らせば、寒い冬でも暖かく過ごせます。\nアジャスターで頭回りの調節が可能。",
+    "detail_zh": "簡單的造型中增添成熟感♪ 為季節氣氛注入活力的圍巾帽。\n\n隆重介紹一款飛行帽，有多種基本顏色可供選擇，可輕鬆融入您的造型。\n絎縫和蟒蛇材質混合而成的時尚單品。\n如果讓耳垂垂下來，即使在寒冷的冬天也能保持溫暖。\n頭圍可以用調節器調整。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

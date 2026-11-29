@@ -20,7 +20,13 @@
   "max_price": 1690,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1092150/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "伸縮性のあるシャーリングを入れた 大人フェミニンなプルオーバー\n\n【素材】\nキレイめなプレーティング天竺を使用したプルオーバー。\n【デザイン】\n衿はシフリーレースにスモッキングというテクニックを施しています。\n袖口も衿と同じシフリーレースにシャーリングを入れたフリルカフスで、 クリップならではのロンT に仕上がっています。\n\n【スタイリング】\n程よくゆったりしたサイズ感なので、 インナーとしても、1枚着としても着用できます！",
+    "detail_source": "jsonld"
   }
 }

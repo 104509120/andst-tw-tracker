@@ -20,7 +20,13 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1069731/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さっとはけて暖かい、2WAYスリッポン\n\n・機能 撥水 抗菌防臭 軽量\n・デザイン サッとそのままはけて暖かい、お出かけに便利なスリッポン。\nライニングにフェイクファーを使い、つま先までしっかり暖か。\n厚みのあるソールは非常に軽く、クッション性もあるので楽ちんです。\nスエードとファーを同トーンにまとめることで、カジュアルながら大人もはきやすい落ち着いた雰囲気に仕上げています。\nゴールドパーツがポイントとなり、シンプルながらこなれた印象に。\n踵には芯材を入れず、かかとを踏んでスリッパタイプとしてもはける2WAYです。\n防寒 雪 雨 旅行 お出かけ ファー クリスマス",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663513/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "樹脂ポストタイプのピアスセット。\nニュアンス感のあるハートやリボンモチーフの組み合わせがかわいらしいアイテムです。",
+    "detail_zh": "樹脂柱式耳環組。\n心型和緞帶圖案巧妙結合的可愛單品。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

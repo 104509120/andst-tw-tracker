@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078452/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "首元を華やかにボリュームアップ\n\n【素材】\n表生地は柔らかいボア生地、裏生地には起毛したジャージ生地を使用。\n【デザイン】\n大きめでボリュームがあるので初冬のアウター替わりにもなってくれます。\n差し込み式とボタン留めの2WAY仕様で、ボタンで留めればアシンメトリーなシルエット、 うら側のループに通せばショールのようにと用途に合わせてご使用いただける便利な仕様です。\n【スタイリング】\nシンプルなコートやニットにサッと添えるだけで、普段のコーディネートを格上げしてくれる万能アイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

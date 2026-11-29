@@ -18,5 +18,17 @@
   "first_seen": "2026-11-28",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-11-29",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663490/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "パールとビジューを組み合わせたピアス。\n華やかながらも小ぶりなサイズ感で、シーンを問わずにお使いいただけます。",
+    "detail_zh": "結合了珍珠和珠寶的耳環。\n華麗而小巧的尺寸使其適合任何場合。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

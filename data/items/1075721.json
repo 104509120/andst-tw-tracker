@@ -20,7 +20,13 @@
   "max_price": 2190,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075721/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n柔らかく滑らかなタッチで上質な獣毛混素材を使用しています。\n【デザイン】\nアンゴラ、ラクーン混ならではの繊細な毛ふきが上品な1枚です。\nゆったり目なつくりで袖通ししやすく、ストレスフリーで着ていただけます。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "max_price": 590,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1046346/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "注目の絵本作家の作品集のようなカレンダー 絵本作家『ミロコマチコ』の絵画を楽しめるカレンダー。\n大胆な筆致で描く動物たちは躍動感にあふれ、空間にエネルギーを与えます。\n新作を集めたような作品集のような仕上がりで、ファンにはたまらないカレンダーになりました。\n今年のカレンダーは、絵を飾るような感覚でお気に入りの場所に取り入れてみてはいかがでしょうか。\n■原産国：中国 ■仕様\n・14枚つづり\n・日曜始まり\n\nカレンダー ミロコマチコ 壁掛け",
+    "detail_source": "jsonld"
   }
 }

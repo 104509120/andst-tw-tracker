@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1076819/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "立体感のある型崩れのしないバケットハット\n\n【素材】\n柔らかい風合いの糸とサーモ糸を使用したスタンダードなフォルムのニットバケットハット。\n【デザイン】\nブリムが短めなコンパクトなシルエットなのでボリュームのあるアウターにも合わせやすくかぶりやすい仕上がりです。\nサーモ加工しているので程よく形が保たれていて型崩れしにくく扱いやすいハットです。\n【スタイリング】\nトレンド性がありながら、ベーシックカラーなのでいつものコーデに合わせやすいです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

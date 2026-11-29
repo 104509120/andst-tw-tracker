@@ -20,7 +20,13 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759456/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もっちりと弾んでふんわりソフトな着心地、Hug meシリーズ\n\n・素材/機能 思わずハグしたくなるような、モチフワな質感の素材 マシンウォッシャブル 静電気軽減\n・デザイン フワフワで、軽く柔らかい素材を使用したハイネックプルオーバー。\n畦編みの凹凸が特徴です。\nコンパクトめなサイズ感で、すっきりと着こなせます。\n・おすすめスタイリング お手持ちのデニムシャツをインしたり、裾からレースインナーをのぞかせるレイヤードスタイルが今年らしくておすすめです。\n重ね着 洗える 家庭洗濯 冬 防寒 短丈 クロップド",
+    "detail_source": "jsonld"
   }
 }

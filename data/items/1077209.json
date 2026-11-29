@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1077209/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "裏地がフリースであったかい\n\n・機能 マシンウォッシャブル 保温性\n・デザイン 両サイドのリボンがポイントのカーゴパンツです。\n裏地にフリース生地を使用しており、暖かく快適な秋冬用のボトムです。\n裾口はゴム仕様のため、地面に付着するのを防ぎ快適にはいていただけます。\n\n・おすすめスタイリング ゆったりしたサイジングのニットや、スウェットとのコーディネートがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

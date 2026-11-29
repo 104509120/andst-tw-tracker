@@ -20,7 +20,13 @@
   "max_price": 1690,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1067917/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "好評だった袖配色ニットが今季も登場！\n新たに新色加わりバリエーション豊富に展開\n\n【素材】\n滑らかな肌触りが心地よい綿MIX素材を使用。\n【デザイン】\n12ゲージで作成された袖配色がポイントのタートルネック。\n今期はボーダー展開を加えバリエーションが広がりました。\n身体のラインを拾い過ぎない適度なシルエットでありながら、インナー使用したときもモタつかない絶妙なサイズバランスが◎ トップス ニット タートル バイカラー\n\n【スタイリング】\n1枚着としてもインナーとしても着用可能な便利な1枚。\n今季らしい配色とボリュームのあるボトムスにタイトトップスシルエットでトレンドのコーデバランスが楽しめます。",
+    "detail_source": "jsonld"
   }
 }

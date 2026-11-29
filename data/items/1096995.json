@@ -20,7 +20,13 @@
   "max_price": 2990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1096995/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■スキッパーデザインのシンプルニット。\n首元があいているので、すっきり大人っぽく着ていただけます。\nユニセックスならではの、オーバーシルエットのサイズ感。\n\n■スタイリング スラックスなどきれい目なパンツと合わせて、 大人カジュアルにまとめていただくのがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

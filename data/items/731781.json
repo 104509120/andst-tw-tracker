@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/731781/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "天然木に鉄を組み合わせたシンプルなキッチントレー。\n気取らないデザインで、食器の持ち運びにはもちろん、インテリアの置き場所にもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

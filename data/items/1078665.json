@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078665/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "昨年好評だったアイテムがブラッシュアップして今季も登場！\n秋のレイヤードスタイルにぴったりなニットキャミベスト\n\n【素材】\n起毛感のあるふっくらとしたストレッチヤーンを使用。\n柔らかな肌触りが特徴です。\n【デザイン】\n7ゲージで作成された裾切り替えフレアシルエットのニットキャミベスト。\n昨年好評だったキャミベストが素材・シルエットをブラッシュアップして今季も登場です！\n好評だったフレアシルエットはそのままに、すっきりとしたシルエットになっています。\nベスト ジレ\n\n【スタイリング】\nインナー次第で様々なスタイリングを楽しめる一着。\nシャツやブラウス、Tシャツ合わせがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

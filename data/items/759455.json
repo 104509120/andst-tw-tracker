@@ -20,7 +20,13 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759455/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もっちりと弾んでふんわりソフトな着心地、Hug meシリーズ\n\n・素材 思わずハグしたくなるような、モチフワな質感の素材\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン ふわふわとした柔らかな着心地のプルオーバー。\nヘンリーネックがアクセントになり、程よく力の抜けたカジュアルな印象になります。\n・おすすめスタイリング Tシャツやシャツをレイヤードし、首元からのぞかせた抜け感の出るスタイリングがおすすめ。\nナロースカートとブーツなどと合わせると、カジュアル感が軽減され柔らかな雰囲気に仕上がります。\n洗える 家庭洗濯 通勤 通学 デイリー使い 旅行 お出かけ カラバリ フワフワ",
+    "detail_source": "jsonld"
   }
 }

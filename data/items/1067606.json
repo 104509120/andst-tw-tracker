@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1067606/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "一枚で着映える！コーデの主役になるデザインスウェット ■デザイン■ 遊び心のあるグラフィックで、アメカジキッズコーデが完成！\nヴィンテージ感漂うグラフィック＆ロゴデザインが目を引くトップス。\n肌触りが良く程よい厚みの裏毛素材を使用しているため、 肌寒い季節から春先まで長く大活躍します。\nカラーごとに異なるプリントデザインを取り揃えており、 一枚でしっかり着映えるのが魅力。\n\n■スタイリング■ デニムやスウェットパンツと合わせてカジュアルにまとめるのはもちろん、 スカートやワイドパンツと合わせたMIXコーデもおすすめです。\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }
