@@ -19,8 +19,16 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1092851/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 程よい厚みと柔らかな着心地が特徴のリブ素材です。\n伸縮性に優れたデイリーユースな1枚です。\n■デザイン■ 袖のレイヤードデザインがポイント。シアー素材なので重くならずインナーとしても使いやすくしました。\n袖口や裾、衿ぐりはメロー始末にして甘さのある仕上がりに。\n\n■スタイリング■ 1枚でももちろん、ニットや裏毛等のインナーとしても活躍します。\nカーデ等前開きアイテムともバランスよく着ていただけます。",
+    "detail_zh": "■材質■ 羅紋材質，厚度適中，柔軟舒適。\n彈性極佳，適合日常使用。\n■設計■ 袖子的層次感設計是亮點。由於它是透明材料，因此不重且易於用作內層。\n袖口、下擺和領口採用柔和的設計，營造出甜美的感覺。\n\n■造型■ 可單獨穿著，也可作為針織品、抓絨衣等的內層穿著。\n它可以很好地搭配開襟單品，例如開襟衫。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

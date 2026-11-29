@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/496284/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "小花柄がポイントのシュシュ。\nモノトーンなので甘くなりすぎず、幅広いスタイリングに合わせやすいアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1069957/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "キラキラしたグリッターがちりばめられたフォトフレーム型のオーナメント。\n写真やメッセージを入れられ、クリスマス飾りにもギフトにもぴったりです。\nクリスマスツリーをいっそう華やかで高級感のある雰囲気に演出します。\n\n※商品の性質上グリッターが落ちますが、使用上には問題ありません。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "鑲嵌著閃光的相框形狀的裝飾品。\n您可以在其中放入照片和訊息，使其成為聖誕裝飾品和禮物的完美選擇。\n它將使您的聖誕樹看起來更加華麗和奢華。\n\n*由於產品的性質，閃光可能會脫落，但這不會在使用中造成任何問題。\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

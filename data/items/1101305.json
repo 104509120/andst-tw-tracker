@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1101305/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "思わずなでたくなる モフモフ触感のクリスマスカード サンタ棒をかぶった動物たちがかわいいクリスマスカードが登場。\nおなかが、ふわふわのフェイクファーになっています。\n本物の動物なでているような、やさしい手ざわりに癒されます。\n「WARM WISHES TO YOU」のメッセージとともに、あたたかな気持ちを届けてください。\n■セット内容：カード、封筒 ■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas カード もふもふ ギフト プレゼント",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/605736/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 膨らみと暖かみのある糸を使用しているので、 ケーブル柄が引き立って冬には欠かせない素材感です。\nイージーケアもうれしいポイント。\n■デザイン■ 存在感たっぷりのケーブル編みデザインで、立体感ある編地がシンプルながらもアクセントに。\nゆるっとしたリラックスシルエットでトレンドの抜け感と着心地の良さを両立してくれます。\nヒップが隠れる丈感で体型カバーができて安心感もあります。\n\n■スタイリング■ カジュアルにデニムやスラックスと合わせたり、フェミニンにスカート合わせも。\nシャツやワンピースに重ねて旬な着こなしでレイヤードも自在にお楽しみいただけます。\n.",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

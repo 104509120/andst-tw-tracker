@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680664/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "なめらかな肌触りがクセになる極上ニット\n\n・素材/機能 家庭洗濯可能 好評のメルティ素材です。\nなめらかな肌触りが特徴です。\nラインは天竺組織、ブロックはダブルジャカード組織でそれぞれ展開しています。\n・デザイン ブロック、ラインそれぞれ縦の切り替えもさりげなくデザインしています。\n\n・おすすめスタイリング きれいめボトムでもカジュアルボトムでも合わせられます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

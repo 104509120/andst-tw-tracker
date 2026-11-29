@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051997/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "松ぼっくりなどのナチュラル素材のリース。\n紐がついてるので、お部屋の玄関や壁などにかけて使え、そのまま置いても使えます。\nご自宅用にはもちろん、クリスマスシーズンのギフトにも喜ばれるアイテムです。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "由松果等天然材料製成的花環。\n它配有一條繩子，因此您可以將其掛在房間的入口或牆壁上，也可以保持原樣。\n這是一件很棒的家居用品或作為聖誕節禮物。\n\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

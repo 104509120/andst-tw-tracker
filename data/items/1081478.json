@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081478/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着回し力抜群な秋冬アイテム 幅広い着こなしが楽しめるケーブルニットプルオーバー\n\n【素材】\nふっくらとしたソフトな風合いが特徴の素材を使用。\n軽量で着心地が良いのも特徴です。\n【デザイン】\n3ゲージで作成されたケーブルニットプルオーバー。\nオーセンティックなケーブル柄が、秋冬のスタイリングに鮮度をプラスします。\nコーデの主役になるカラー展開も◎ トップス ニット ケーブル\n\n【スタイリング】\nカジュアルにも女性らしくも着こなせる一着。\nレーススカートと合わせたフレンチカジュアルなコーデがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

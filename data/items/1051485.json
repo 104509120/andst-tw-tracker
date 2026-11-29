@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1051485/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラフルでおしゃれなマスキングテープ「mt」 ちぎって、貼って、はがして。\n暮らしに気軽に色やデザインをプラスできるマスキングテープ。\n豊富なラインナップでつい何個も集めたくなります。\n手帳やノート、シール帳のデコレーションやラッピングなど、様々な用途で自由にお楽しみください。\n■原産国：日本\n\nマスキングテープ mt 和紙",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

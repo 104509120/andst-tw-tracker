@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075674/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フリンジがアクセント 初秋から使える7分袖丈ニットプルオーバー\n\n【素材】\nロービングと細番手ストレート糸を組み合わせ、カラーに奥行きを持たせた2素材を使用。\n【デザイン】\n3ゲージで作成されたフリンジがアクセントになった7分袖丈ニットプルオーバー。\n裾と袖口に付いたループ編みのボリュームがアクセントとなり、7分袖丈との相性も◎ トップス ニット フリンジ\n\n【スタイリング】\n袖からレースのインナーTを覗かせたレーヤードコーデがおすすめです。\nツィードドットパンツとのスタイリングも素敵です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1088380/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "首元にさりげないアクセントを。アレンジ自在な万能ビーズネックレス 華奢なビーズの質感が上品な印象を与える、使い勝手抜群のビーズネックレスです。\n首元に収まりやすい絶妙な長さで設計されており、カジュアルな装いにはもちろん、きれいめなスタイリングの外しアイテムとしても幅広く活躍します。\n軽い着け心地でストレスがなく、1本でシンプルに魅せるのはもちろん、他のネックレスとレイヤードして胸元にボリュームを出すスタイルもおすすめです。\n季節を問わず通年で着回せるため、ご自分用にはもちろんプチギフトにもおすすめです。\n\nビーズネックレス メタル シンプル",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

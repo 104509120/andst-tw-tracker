@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1084783/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "首元まで暖かく軽い優秀アノラック\n\n・機能 アンチピリング イージードライ 裏起毛\n・デザイン 首元まで包み込むような暖かさと、軽やかな着心地を両立した裏起毛アノラックスウェットです。\nハーフジップやボタンの開閉で簡単に温度調節ができ、着こなしのアレンジも楽しめます。\n前立てや襟裏に効かせた配色デザインがさりげないアクセント。\n程よいドロップショルダーとワイドシルエットが、旬な抜け感を演出します。\n\n・おすすめスタイリング ベイカーパンツなどのカジュアルボトムスと合わせたトレンドスタイルはもちろん、ロングスカートを合わせた甘辛ミックスな着こなしもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

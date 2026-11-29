@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000101/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "プラスチックに見えない毎年人気のオーナメント プラスチックでお作りしたフロッキー素材のオーナメント。\n温かみある素材感が特徴で高級感があり、ラメも合わさってツリーが一気に華やかに♪ 割れないのでお子さんやペットがいるご家庭でも安心してお楽しみいただけます。\nstudio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas プラスチック フロッキー オーナメント",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

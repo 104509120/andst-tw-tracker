@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048344/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "キラキラしたグリッターがちりばめられたツリー型オーナメント。\nツリーに飾るのはもちろん、単品で壁などに飾っても◎\n\n※商品の性質上グリッターが落ちます。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "鑲嵌著閃閃發光的樹形裝飾。\n不僅可以展示在樹上，還可以單獨展示在牆上。\n\n*由於產品性質，閃光可能會脫落。\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

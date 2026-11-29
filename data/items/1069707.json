@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1069707/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚で上品に着映えるペプラムプルオーバー\n\n・素材/機能 アンチピリング 2WAYストレッチ イージーケア 静電気防止 遮熱 やわらかくきれいな表面感のダンボール素材を使用しています。\nスウェットのようなラクな着心地が特徴です。\n・デザイン 襟付きデザインのペプラムプルオーバーです。\n布帛の襟とペプラムデザインの効果で、1枚で着ても様になるアイテムです。\n\n・おすすめスタイリング キレイ目な素材なため、ボトムはデニムなどのカジュアルパンツがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

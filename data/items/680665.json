@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680665/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "極上の肌触りと上品さを叶えるメルティニット\n\n・素材/機能 家庭洗濯可能 好評のメルティ素材です。\n天竺組織を使用しており、なめらかな肌触りが特徴です。\n・デザイン 継続型のベーシックなデザインです。\n\n・おすすめスタイリング きれいめスタイリングにおすすめです。\nまた、ジャケットインでも着用可能なサイズ感です。\nメルティニットシリーズ一覧はこちら メルティニットシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

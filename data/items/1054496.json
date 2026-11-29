@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054496/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "快適な着心地と美しさを両立する服\n\n・素材/機能 2WAYストレッチ マシンウォッシャブル イージーケア シワ防止 コーデュロイの温かみのある表情はそのままに、 たて編みジャージ素材にすることで ノンストレスな着心地を実現。\n自宅の洗濯機で洗えて イージーケア機能付きシワ防止機能まで付いた高機能素材。\n・デザイン 2WAYストレッチ機能付きで動きやすく 快適な着心地です。\nマシンウォッシャブル対応で お手入れも簡単です。\n\n・おすすめスタイリング カジュアルからきれいめまで 幅広く合わせられる便利な1枚です。\nお持ちのボトムと合わせて さまざまなコーディネートをお楽しみいただけます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079335/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ニュアンスフォルムのアソートパールピアス ひとつひとつ異なるニュアンスフォルムが愛らしいアソートパールピアス。\n肌なじみの良いゴールドパーツとモチーフが揺れるデザインで、横顔まで印象的に魅せてくれます。\n\nパール ピアス ニュアンス シンプル きれいめ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

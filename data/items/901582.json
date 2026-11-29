@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/901582/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "個性派ぞろいのフェルトキーホルダー なんとも言えない表情がクセになる、「ヘンナイキモノ」キーホルダー。\n羊毛ならではのふわふわとした素材感と、個性豊かな色や表情が魅力です。\nバッグやポーチ、鍵などに付けるだけで、遊び心のあるアクセントに。\nそれぞれ異なるデザインなので、お気に入りの「ヘンナイキモノ」を見つけるのも楽しいアイテムです。\nちょっとしたギフトやプレゼントにもおすすめ◎\n\nオリジナル キーリング ステーショナリー キーチャーム ストラップ フェルト ギフト プレゼント カラフル ユニーク",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

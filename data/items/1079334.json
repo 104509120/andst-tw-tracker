@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079334/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "重ね付けに迷わない。1本で決まる大人の上質ニュアンスネックレス 長さやデザインの違うチェーンが絶妙なバランスを生み出すレイヤードネックレス。\n表情豊かなプレートモチーフが光を拾い、顔まわりをパッと華やかに魅せてくれます。\n普段使いはもちろん、ちょっとしたお出かけやオフィスカジュアルにも幅広く活躍します。\n\nネックレス レイヤード シンプル ニュアンス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

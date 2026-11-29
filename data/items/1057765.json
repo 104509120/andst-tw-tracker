@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1057765/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "色んな柄を楽しめるメモパッドセット 水縞が今までにデザインした色々なグラフィックのかけらを集めたメモパッド。\n無造作にカットすることで不思議な余白が生まれたり、意外な部分が切り取られたりして 加工に作られたグラフィックが新たにまた新鮮なデザインとして生まれ変わります。\nメモや一言添える便箋にしたり、切り貼してデコレーションを楽しんだり…と使い方はアイディア次第！\n全てアソートになっており、どんな組み合わせかは届いてからのお楽しみです。\n■内容数：50枚 ■原産国：日本\n※画像とは異なる柄が入っているアソート商品となります。柄の出方は、それぞれ異なります。\n\n水縞 パステル メモ アソート",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

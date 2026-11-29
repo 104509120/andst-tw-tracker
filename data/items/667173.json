@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/667173/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "旅心をくすぐる、レトロモチーフキーホルダー ルーペをモチーフにした、オリジナルのキーホルダー。\nヴィンテージライクな真鍮の風合いと、クラシカルなルーペデザインが魅力です。\nねじ式で簡単に取り付けができ、バッグや鍵などのワンポイントに。\nユニセックスで取り入れやすく、ちょっとしたギフトにもおすすめです。\n\nオリジナル ブラスキーリング ストラップ キーチャーム ヴィンテージ ルーペ レトロ 虫眼鏡",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

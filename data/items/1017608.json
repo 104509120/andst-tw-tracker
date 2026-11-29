@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1017608/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "パーティーにピッタリ！飛び出すポテトにご用心！\n子どもから大人まで、みんなで楽しめるドキドキのおもちゃ。\n順番にポテトを1本ずつ引き抜いていき、ハズレのポテトを引くと、ポテトが勢いよく飛び出す仕掛け！\nシンプルなルールで誰でも気軽に楽しめるので、家族や友人との集まりにもぴったり。\nパーティーを盛り上げるアイテムとしてはもちろん、ほかのゲームと組み合わせて遊ぶのもおすすめです。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス ギフト ホビー おもちゃ ゲーム フライドポテト",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

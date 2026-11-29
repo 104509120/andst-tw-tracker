@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1076055/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンド継続中のフードとマフラーが一つになったフードマフラー。\nストール部分は垂らしても、首もとで結んでもカワイイ。\nフードは被らなくてもこなれた雰囲気に♪ いつものコーデにプラスするだけでレイヤードのコーデが完成します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

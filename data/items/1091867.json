@@ -19,8 +19,16 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1091867/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 去年に引き続き、装着したときにリボンの形がかわいい温かい付け心地のティペット。",
+    "detail_zh": "■設計■ 延續去年的設計，這款披肩採用可愛的絲帶形狀，穿著溫暖舒適。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052831/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "軽くてあたたかい中綿入りのロングベスト。\n直線的なシルエットとミニマルなVネックが、性別を問わず取り入れやすいデザインです。\n前開きのフラットなラインがスタイルをすっきり見せ、幅広いコーデに自然と馴染みます。デイリーにもワンマイルにも使える、シンプルで汎用性の高い一枚です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

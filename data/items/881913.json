@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/881913/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ワークテイスト×ペールトーン ふんわりボアの暖かさと抜け感シルエットで魅せる 大人のためのトラッカーブルゾン ■素材特性 表地には奥深い色合いと表情を持つシャンブレーコーデュロイを採用。\n内側にはふんわりとしたボアを使い、柔らかく体を包み込むような羽織り心地が魅力です。\n■デザイン ワークウェアの定番であるトラッカージャケットをベースにドロップショルダーでオーバーシルエットへとアップデート！\n首元から覗くボアの襟が、着こなしのアクセントになりつつ顔周りに立体感を演出します。\nアイシーでクリーンなカラー展開もポイント◎ ■おすすめスタイリング 同素材コーデュロイVジャンスカ【MODE NORM CORE】2026冬アイテム一覧をCHECK！\n>>アプリ版 >>ブラウザ版\n\nMODENORMCORE モードノーム ジャケット ブルゾン ボア 冬",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

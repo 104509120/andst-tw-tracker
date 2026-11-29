@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1054028/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "通気性の良いポーチで衛生面も◎ カラフルなメッシュをミックスして作ったポーチ。\nポップな柄と色合いは、持つだけで気分が上がります。\nメッシュで程よく透けて見えるので、何が入っているかすぐに分かるのでとても便利。\n通気性の良さや軽さなどの機能面も嬉しいポイントです。\nサイズ違いもご用意しております。\nLサイズはこちら＞＞ ■原産国：中国\n\nポーチ メッシュ カラフル ドット ストライプ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

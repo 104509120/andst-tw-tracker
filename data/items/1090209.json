@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090209/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "緩やかなカーブシルエットがポイント 穿き心地の良いコクーンパンツ\n\n【素材】\n起毛ツイルの柔らかな質感が特徴の素材を使用。\n温かみがあり秋冬らしい素材感です。\n【デザイン】\nトレンド感のあるカーブシルエットのコクーンパンツ。\nウエストは総ゴムで穿きやすく、履き心地もラクラク◎ メランジ調のカラーなので、幅広いアイテムと合わせやすいのも嬉しいポイントです。\nボトム パンツ コクーン バレル カーブ\n\n【スタイリング】\nニットやクリーンなシャツなどにも合わせやすい一着。\nボリュームのあるスウェット合わせもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

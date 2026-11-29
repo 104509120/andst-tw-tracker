@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1094812/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "チェック生地がシーズンムード高まるシュシュ。\n大きいデザインなのでコーデのアクセントに。\n髪を結ぶのはもちろん、手首に付けたりバッグの持ち手に付けても◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086543/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "秋のワードローブに欠かせない定番アイテム 幅広いボトムスに合わせやすいロゴスウェット\n\n【素材】\n柔らかい綿ポリエステルのミニ裏毛を使用。\n着心地の良さも特徴です。\n【デザイン】\nリメイク風の切り替えがポイントのカレッジロゴスウェット、 程よいAラインと短丈で、ボリュームのあるボトムスともバランスよく着こなせる一着。\nゆとりがあり、インナーとのレイヤードもお楽しみいただけます。\nトップス スウェット ロゴ\n\n【スタイリング】\nフレアスカートやワイドパンツなど、ボリュームのあるボトムスとも好相性◎ インにシャツやレーストップス、薄手のカットソーなどを合わせたレイヤードコーデもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

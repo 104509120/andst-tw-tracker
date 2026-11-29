@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1056814/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスシーズンにお部屋を彩るタペストリーです。\nツリーを置くスペースがなくても、これ一枚でクリスマスの主役に。\nツリーが描かれた、見ているだけで心がほっこり温まるデザインです。\n\n※壁にかけて使用してください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "聖誕節期間裝飾您房間的掛毯。\n即使您沒有空間放置一棵樹，這件作品也將成為您聖誕節的中心裝飾。\n設計中有一棵光是看著就會讓人心生溫暖的樹。\n\n*請將其掛在牆上。\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

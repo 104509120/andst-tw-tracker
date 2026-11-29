@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1069649/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ウールライクな高級感漂う大人トラッカー\n\n・素材/機能 型崩れしにくい イージーケア マシンウォッシャブル 2WAYストレッチ ウールのような高級感のある見た目ながら、シワになりにくく、微起毛で肌ざわりのよいジャージー素材。\nTEIJIN開発のSOLOTEXを使用しています。\n・デザイン ゆったりしたシルエットのシンプルなトラッカージャケット。\nステッチ配色がアクセントになっています。\n\n・おすすめスタイリング カジュアルなアイテムながら大人っぽい見た目で、どんなコーディネートにも合わせやすいアイテムです。\n同素材のSOLOTEX ジャージー/ペインターパンツ/1069639 とセットアップもよいですが、アーバンシリーズなどのスラックスとも相性が良いです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

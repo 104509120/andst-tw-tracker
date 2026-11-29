@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1102420/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふっくらとしたロゴがポイント 大人カジュアルに着られるニット\n\n【素材】\nウール見えする奥行きのあるメランジカラーが特徴の素材を使用。\n【デザイン】\n7ゲージで作成されたパイル編みで『SWANK』のロゴを表現したニットプルオーバー。\nSWANKとは、『洒落た』『優雅さ』を意味する言葉です。\nロゴをパイル編みによる編地変化の表面感で表現した1枚。\nロゴが主張しすぎず、大人カジュアルに着こなせるのがうれしいポイント◎ トップス ニット ロゴ\n\n【スタイリング】\n無地見えするのでボトムスを選ばず、コーデの幅が広がる1枚です！\n合わせるアイテム次第でカジュアルにも綺麗めにもお使いいただけます。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

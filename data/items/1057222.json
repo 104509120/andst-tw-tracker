@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1057222/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 花柄などのこ今年らしい花がかわいい、ボア風のコード付きミトンです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

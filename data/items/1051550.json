@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1051550/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "空間を上手に使っておしゃれに オープン型で飾るように収納できるシェルフ。\n小物などが落ちないようになっているので見せる収納にピッタリ。\nお気に入りのインテリアや推し活グッズなど…素敵に収納することが出来ます。\nブラックのアイアンと木のぬくもりは、どんなお部屋にもマッチしてくれます。\n一緒に展開している 扉付き内スチールSと同じサイズ感で作っておりますので、並べて使うのもおすすめです。\n家具ご注文についてはこちら＞＞＞ ■原産国：中国\n\nシェルフ 棚 アイアン 天然木 木製 収納 飾り棚",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

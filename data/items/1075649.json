@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075649/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nやわらかでふくらみのあるウール混のブークレ糸を使用しています。\n【デザイン】\nブークレならではの糸の表情を活かしたシンプルなカラーカーディガン。\n甘さのある糸なのでVネックでスッキリと縦長のシルエットに仕上げました。\nマットな質感のボタンで上品に、 また見た目より軽く、柔らかいのでボリュームを感じすぎず着やすい1枚になっています。\nカラー展開は、ナチュラルなモカベージュと顔回りが華やかになるピンクとティーブルーの3色展開。\nメランジ調のでカラーでもパキッっとですぎず、優しい印象にまとまります。\n色が苦手な方や大人の方もチャレンジしやすいカラーリングにこだわりました。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

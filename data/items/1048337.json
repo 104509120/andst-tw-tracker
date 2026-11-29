@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048337/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "キラキラしたグリッターがちりばめられたリース型オーナメント。\nきらめく星たちを贅沢に繋ぎ合わせた華やかで大人可愛いサークル型のスターリースです。\nワンポイント飾るだけで、お部屋をパッと明るいムードに変えてくれるアイテムです。\n\n※ツリーやリースにかけてデコレーションしてください\n※商品の性質上グリッターが落ちますが、使用上には問題ありません。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

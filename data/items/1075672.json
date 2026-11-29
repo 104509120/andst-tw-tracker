@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075672/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚で異素材MIXが楽しめる ブラウスプルオーバー\n\n【素材】\nニットベストには軽く膨らみのあるバルキー素材を使用。布帛にはソフトタッチの軽量な素材を使用。\n【デザイン】\nニットベストがドッキングされ、この1枚でレイヤードトップスが完成する便利な1枚。\n脇ベルト仕様のベストから見える布帛のボリュームが高見えするポイントです。\nトップス ニット ベスト ジレ\n\n【スタイリング】\nカジュアルパンツとのコーデがおススメ◎ 腰回りを隠してくれる丈感・ボリュームがあるので細身のパンツとの相性抜群です。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

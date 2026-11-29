@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/858610/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "冬支度をした姿に癒されるオブジェ ニット×フェルトでお作りした可愛いアニマルたちのオブジェ。\n寒い季節に恋しくなる、羊毛ならではのあたたかな質感でお作りしました。\nちょこんとたたずむ姿はとても愛らしく、見ているだけで癒されます。\n紐付きなのでオーナメントとしてツリーに飾るのも◎ ■原産国：ネパール\n※本製品は天然素材を使用しているため、仕上がりに個体差がございます。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas 羊毛 オブジェ オーナメント ハンドメイド アルパカ イエティ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

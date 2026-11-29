@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090211/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ゆったりとした着心地の良い一枚 安心感のある長め着丈のドルマンチュニック\n\n【素材】\n適度に地厚でしなやかさもある裏毛素材を使用。\n着心地の良さも特徴です。\n【デザイン】\n安心感のある長め丈のドルマンチュニック。\nゆったりとしたドルマンスリーブで、女性らしい印象に◎ パンツにもスカートにも合わせやすいので着こなしの幅が広がります。\n\n【スタイリング】\nデニムやチノパン合わせでカジュアルにご着用いただくのがおすすめ。\nナロースカートやフレアスカートと合わせた女性らしい着こなしも素敵です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

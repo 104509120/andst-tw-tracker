@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1067137/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "オンオフ使えるコンパクトなポロ襟ニット\n\n・デザイン ふわっとエアリーな、表情ある素材を使用したニット。\nクラシックなポロ襟で、トレンド感のあるスタイルを楽しめるアイテムです。\nコンパクト目なサイズ感で上品な印象になるので、オンでもオフでも着られます。\n・おすすめスタイリング ボタンを少し開けて、首元の抜け感を出すとこなれた着こなしになります。\nハイウエストボトムスと合わせると、スタイルアップ効果が期待できます。\nカラーニット レイヤード 短丈",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,16 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1091868/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ ふわっと軽い触り心地のオリジナルノルディック柄のマフラーです。",
+    "detail_zh": "■設計■ 原廠北歐圖案消音器，觸感柔軟輕盈。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

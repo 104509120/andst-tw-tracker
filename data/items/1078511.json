@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078511/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "メタル×フォルムで魅せるシンプルイヤリング たたき感のある表情豊かなスクエアデザインが目を惹くメタルイヤリング。\nニュアンスのある立体的なラインが光を拾い、付けるだけで耳元に自然なこなれ感を演出してくれます。\n肌なじみが良く華やかなゴールドと、クールで洗練された印象のシルバーの2色展開。\nどんなコーディネートにもすっと馴染み、毎日のスタイリングのアクセントにぴったりです。\n\nシンプル イヤリング スクエア ゴールド シルバー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

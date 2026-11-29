@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086589/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nシルキーバイオ加工を施したコットン100%の天竺素材を使用しています。\n【デザイン】\n大人気のロゴT長袖バージョン。\n体型を拾わない程よいゆとりのシルエットで、1枚でもレイヤードでもお使いいただけます。\n色によってロゴやフォントを変えています。\nスモークは、デザイナーが今回のために書き下ろしたオリジナルブランドロゴになっています。\nオフホワイト：Ｔhere is beautiful in ordinary days.(何気ない日々の中に美しさがある） スモーク：natural by clip モカブラウン：TAKE YOUR TIME.YOUARE GETTING THERE.(焦らなくて大丈夫、ちゃんと前へ進んでいる)",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1101301/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "くすっと笑えるサンタさんのオフタイム 筋トレの後はっビールで乾杯！サンタさんのオフタイムをクリスマスカードにしました。\n一年で一番忙しいクリスマスを前に「オフタイム」を楽しむ姿をユーモアたっぷりに描いたイラストが可愛い一枚。\n飛び出して、プレゼントに添えれば思わずくすっと笑顔に。\n筋トレやビールを好きな方に贈るのもおすすめです。\n■セット内容：カード、封筒 ■原産国：韓国\n\nクリスマスカード サンタさん 筋トレ ビール",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

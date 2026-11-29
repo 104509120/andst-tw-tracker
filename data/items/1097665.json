@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1097665/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン ふんわりとしたチュールが目を引く、華やかさのある1枚で着映えする主役級スカート！\n動くたびに揺れる軽やかなシルエットで、コーデをぐっとフェミニンな印象に仕上げてくれます！\n２．スタイルアップ たっぷりとしたチュールなので、コンパクトトップスと合わせることで上半身の華奢さが際立ちます♪ ボリューム感はありつつ、腰回りは広がりすぎないシルエットで安心です。\n\n【スタイリング】\n短丈のトップスと合わせることでバランスのよいスタイルに♪ スウェットやパーカーを合わせて甘さをカジュアルダウンするのもオススメ！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

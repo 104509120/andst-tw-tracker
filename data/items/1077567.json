@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1077567/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "羽織るだけでパッと華やぐラメニットセット\n\n・機能 マシンウォッシャブル\n・デザイン 繊細に輝くラメ糸を編み込んだニットカーディガンと、着回しに重宝するリブ長袖Tシャツのセットアイテム。\n羽織るだけで華やかさを添えるカーディガンは、キャンディのようなフロントボタンと控えめなきらめきが目を惹くアクセント。\nインナーのリブTシャツはシンプルで扱いやすく、それぞれ単品でも幅広く活躍します。\n\n・おすすめスタイリング ワイドデニムやカーゴパンツなどのカジュアルなパンツと合わせると、バランスの良いスタイリングが完成します。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

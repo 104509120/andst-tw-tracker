@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075667/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nしなやかで落ち感のあるレーヨン混のカルゼ素材を使用しています。\n【デザイン】\nたっぷりと入ったタックギャザーのロングスカートです。\n落ち感のある素材で着ぶくれせず、スッキリと着ることができます。\n軽やかに揺れ動くヘムも女性らしさを演出してくれます。\nどんな色味のトップスとも合わせやすい万能チェックスカートです。\n華美になりすぎない落ち着いた色味にこだわりましたので、この秋冬ぜひ使ってみてください。\n\n【スタイリング】\n同シリーズのブラウスと合わせてセットアップでワンピースのようにも着ることができます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

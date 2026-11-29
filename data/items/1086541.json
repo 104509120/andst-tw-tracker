@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086541/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ディレクター金原広和さんとのコラボレーション企画が今季も登場！\n一枚で着映えする大人可愛いブラウス\n\n【素材】\nインド製ならではの程よいナチュラル感を感じられるコットンキャンブリックを使用。\n軽やかでなめらかな風合いが特徴です。\n【デザイン】\n毎シーズンご好評をいただいているフリルブラウスの新作が登場！\n立体的なぺプラムと衿元のフリルが映える大人可愛いデザイン◎ 無地とオリジナル花柄のバリエーションで、お気に入りの一枚が見つかります。\n一枚でも羽織でも使える着回し力抜群なブラウスです。\n\n【スタイリング】\n一枚ではもちろん、ボタンを外して羽織としても着用可能◎ スウェットやニットのインに合わせて、裾や襟元からフリルを出すレイヤードコーデもおすすめです。\n【金原広和】\n静岡県出身。\n「INDIA IS BEAUTIFUL」、「crinkle crinkle crinkle」ディレクター。\n大学卒業後、テキスタイルデザイン会社にて企画営業に従事し、コレクションやメゾンブランド、セレクトショップを担当。\n21年に「INDIA IS BEAUTIFUL」、23年に「crinkle crinkle crinkle」をスタートさせ、ブランドのディレクターとデザイナーを兼任している。\nInstagram @kin.summer.summer",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

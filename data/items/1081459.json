@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081459/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人なカジュアルスタイリングにおすすめ 今年らしい着こなしが楽しめる襟付きプルオーバー\n\n【素材】\nリラックス感のある柔らかな着心地の素材を使用。\n肌触りの良さも特徴です。\n【デザイン】\n今年らしいハーフボタンのプルオーバー。\n長すぎない着丈でボリューム感のあるボトムとも相性が良く、程よくゆとりをもたせたサイズです。\nボタンの開け具合で首回りのニュアンスを変えられえるので、着こなしに変化が付けられるのも◎\n\n【スタイリング】\n一枚ではもちろん、トレンド感のあるレイヤードスタイルもおすすめ。\nカジュアルにTシャツやシャツを合わせたり、シアートップスや裾フリルを合わせても素敵です。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

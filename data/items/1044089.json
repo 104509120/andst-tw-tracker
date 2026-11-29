@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1044089/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ほわっとあたたかい光。\nホリデーシリーズはもちろん、日常のインテリアとしてもかわいいデザインライトです。\nBOX入りなのでプレゼントにもおすすめです。\n\n【使用電池＋個数】\n単3電池2本使用\n【使用電池同梱の有無】\n無\n※単3電池2本を入れて頂きスイッチを入れて頂いてご使用頂けます。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

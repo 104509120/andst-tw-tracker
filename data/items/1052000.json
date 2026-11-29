@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052000/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "松ぼっくりなどのナチュラル素材のスタンド型ツリー。\n玄関の棚やテーブルの上にも飾りやすいサイズで、いろいろな場所に置けます。\n立体感とボリュームがあり、これ一つでお部屋の雰囲気をガラリとクリスマスムードに◎\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "由松果等天然材料製成的直立樹。\n其尺寸使其可以輕鬆展示在入口的架子上或桌子上，因此可以放置在各種地方。\n它具有三維的感覺和體積，它會將您的房間氣氛完全轉變為聖誕節氣氛。\n\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

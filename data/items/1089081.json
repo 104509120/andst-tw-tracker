@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1089081/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n着るだけで即映え♪ ナポレオンディティールがアクセントになったレディライクなニット。\n首元からのぞく繊細なレースや、裾と袖口にあしらわれたフリルで 大人の甘さを詰め込んだ主役級のアイテムです。\nすっきり着られるショート丈に、フロントホック仕様なので トップスとしてはもちろん、さっと羽織るだけでもこなれ感抜群◎\n\n【スタイリング】\nボリュームのあるミニボトムやシーズンムード高めな素材を使用した レディライクなボトムスにブーツ合わせがおすすめ！\nいつものコーデにプラスするだけでとにかく今っぽい 今季イチオシのアイテムです♪",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

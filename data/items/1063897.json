@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063897/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ hoodマフラーのケーブル柄タイプ。\nこのままフードをかぶってマフラーをたらしても、マフラーを結んでも、フードをかぶらずに肩にかけてもスタイリングとして遊べるフード付きマフラーです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

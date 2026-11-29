@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1085309/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ビンテージライクなデザインが魅力★ スタイリングにプラスワンしやすいメッシュベルト\n\nシンプル過ぎないデザインで、スタイリングのアクセントに♪ 甘めのスタイルの外しアイテムとしても活躍します。\nシーズンレスで使えるところも嬉しいポイントです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

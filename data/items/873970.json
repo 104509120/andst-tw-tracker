@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/873970/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着心地の良さと品格を両立したデザイン\n\n・素材/機能 マシンウォッシャブル 好評のメルティ素材 なめらかな肌触りが特徴です。\n天竺組織を使用しています。\n・デザイン/アップデートポイント 袖デザインをセットインからサドルショルダーにアップデートしました。\nやわらかめのサドルショルダーで、ニットらしさを少し強調しています。\n\n・おすすめスタイリング きれいめボトムでもカジュアルボトムでも合わせられます。\nメルティニットシリーズ一覧はこちら メルティニットシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

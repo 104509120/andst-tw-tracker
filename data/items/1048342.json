@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048342/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "3Dスタイルの小ぶりなツリートップ。\nどんなデザインのツリーにも美しく調和する上品なゴールドカラーです。\nクリスマスのデコレーションの仕上げに、ぜひお役立てください。\n\n※ツリーの先端に取り付けてください。\n※商品の性質上グリッターが落ちますが、使用上には問題ありません。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "3D風格的小樹頂。\n優雅的金色與任何樹木設計完美融合。\n請用它來為您的聖誕裝飾品做最後的修飾。\n\n*請將其貼在樹尖上。\n*由於產品的性質，閃光可能會脫落，但這不會在使用中造成任何問題。\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

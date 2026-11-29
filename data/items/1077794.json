@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1077794/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "秋冬気分を高める起毛レースパンツ\n\n・素材/機能 マシンウォッシャブル 秋冬らしい起毛感のあるレース素材です。\n・デザイン 表面が起毛した意匠感あるレース素材のイージーパンツです。\n幾何柄のレースに起毛を施しているので、はくだけでトレンド感あるスタイリングが完成します。\nウエストの内側にはドロスト紐があり、調整も可能です。\nオフ白にはベージュの袋布でポケットの透け感を軽減しています。\n・おすすめスタイリング すっきりとしたセミフレアのシルエットなので、ボリューム感のあるニット、カットソーやオーバーサイズのシャツなど、幅広く合わせていただけます。\nトレンド 秋 冬 レース お出かけ 旅行",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

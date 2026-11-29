@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1067689/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふわふわな着心地が魅力のカーデセット\n\n・素材/機能 家庭洗濯可能 ニットはふわふわした肌触りの素材を天竺で使用。\nインナーはMVS素材で透けにくい厚さの天竺を使用しています。\n・デザイン ケーブル柄のVカーディガンのセットです。\nニットはシンプルなデザイン。\nインナーは袖口リブ仕様のクルーネック。\nニット、インナーともに単体でも着用しやすいデザインです。\n\n・おすすめスタイリング シンプルなデザインなので合わせを選びません。\n迷うことなくトップスを着用できます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

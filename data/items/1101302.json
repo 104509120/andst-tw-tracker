@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1101302/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "プレゼントに添えたいポップカード 陽気なサンタと動物たちが車に乗ったパーティーしているポップカード。\n立体的なデザインで、届いたあとも飾って楽しめます。\nギフトに添えたり、クリスマスのご挨拶にぴったりです。\n■セット内容：カード、封筒 ■原産国：韓国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas カード ギフト プレゼント",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

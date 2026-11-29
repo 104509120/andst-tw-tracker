@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1092194/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "配色フリルが華やかさを添えるニットワンピ\n\n・デザイン アクセントの利いた配色フリルが、装いに洗練された華やかさを添えるニットワンピースです。\n甘さを程よく抑えた絶妙なカラーリングに仕上げており、大人っぽく上品な印象を演出。\n1枚でコーディネートの主役になり、お出かけからデイリーまで品よく映えるアイテムです。\n\n・おすすめスタイリング デイリー使いからお出かけまで幅広く活躍します。\n綺麗なボトムやシンプルなアウターと合わせていただくのがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

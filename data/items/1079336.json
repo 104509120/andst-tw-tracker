@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079336/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1本で洗練されたレイヤードが完成する、2連メタルビーズネックレス 遊び心のあるボールチェーンと、ニュアンスのあるメタルパーツがあしらわれた華奢なチェーンがセットになったネックレスです。\n計算された2本のラインが首元に美しい立体感を生み出し、派手すぎない繊細な輝きで顔周りを明るく魅せてくれます。\nそれぞれのチェーンが異なる光を反射するため、シンプルなコーディネートにプラスするだけで旬なスタイリングへとシフトできます。\n重ね付けの組み合わせに迷うことなく手軽におしゃれを楽しめる、デイリーに持っておきたいおすすめの一品です。\n\nチェーンネックレス 2連 シルバー ゴールド シンプル",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

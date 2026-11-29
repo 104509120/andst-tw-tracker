@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1092240/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 秋冬のムードを高める温かみのある「ボア」素材と、洗練された大人っぽい印象の「フェイクレザー」の2つの素材から選べるウエストポーチです。\nミニマルでコンパクトなサイズ感ながら、スマートフォンやミニ財布など、ちょっとしたお出かけに必要な小物をすっきりと収納できます。\n\n■スタイリング■ いつものカジュアルスタイルにはもちろん、ワンピースやスカートなどフェミニンな装いのハズしアイテムとしても活躍します。\nアウターの上からウエストマークとして合わせるなど、幅広いアレンジが楽しめるアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

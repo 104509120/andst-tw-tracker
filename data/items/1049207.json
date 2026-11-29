@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1049207/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ビーズを使ったモダンなデザインのクリスマスデコレーション。\nクリスマスだけではなくお部屋の飾りとして、オールシーズンお使いいただけます。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "使用珠子的現代聖誕裝飾。\n它不僅可以用於聖誕節，還可以作為全年房間的裝飾。\n\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1042847/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "思わず触りたくなるカーディガン ■デザイン■ 毛足のあるふんわりとしたシャギー素材が愛らしいカーディガン。\n暗くなりがちな秋冬コーデを彩る映えアイテム！\nボタンを閉めてトップス風に着ても、サッと羽織ってもサマになる1枚。\n見た目の可愛さはもちろん、軽い着心地であたたかく、デイリーからお出かけまで幅広く活躍します。\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

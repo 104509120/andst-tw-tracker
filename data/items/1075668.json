@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075668/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nしなやかで落ち感のあるレーヨン混のカルゼ素材を使用しています。\n【デザイン】\n襟フリルの2WAYブラウスです。\n襟元はドロスト仕様で、絞ってたっぷりフリル、広げて緩いシャツ襟と気分に合わせて楽しめます。\nフロントリボンを垂らしてボタンを開けてスキッパーのように着るのもおすすめです。\n柔らかく、しわが目立ちにくい素材なのもうれしいポイント。\n\n【スタイリング】\n寒くなったらニットINとしてはもちろん、首元を調整して中にタートルを重ねたりとレイヤードの幅も広がります。\n同シリーズのスカートと合わせてセットアップでワンピースのようにも着ることができます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

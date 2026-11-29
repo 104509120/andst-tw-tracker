@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000085/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ちょこんとした可愛いオブジェ 羊毛フェルトでお作りしたかわいいミニサイズのオブジェ。\nフェルトで温かみがあり、お部屋がほっこりとした雰囲気に。\n落としても床も傷つけず、壊れたりする心配もありません。\n見るたびに笑顔になる可愛らしいデザインは、子ども部屋のインテリアとしてもおすすめです。\nstudio CLIPのツリーやオーナメントと組み合わせてお楽しみください♪ ■原産国：ネパール\n※こちらの商品はハンドメイドであるため、個体差がありますが製品の特徴としてご理解ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント 羊毛フェルト ミニ サンタ 子ども",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

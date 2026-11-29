@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1056182/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "表面に凹凸があり、ふわふわなさわり心地で裏面も起毛になっています。生地の厚みがしっかりあり暖かいブランケット。\nシンプルでどんなインテリアにも合わせやすいアイテムです。\nお家やオフィスでのひざ掛けに最適なサイズ感です。\n\n■洗濯機、手洗い：可 ■乾燥機：不可\n※洗濯ネットを使用してください。\n※色落ちする場合がありますので他のものと一緒に洗濯しないでください。\n※濡れたまま放置すると色落ちや色移りの原因になりますので、浸け置きはせず、すぐに形や毛羽を整えて干してください。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1051551/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "空間を上手に使っておしゃれ見えするシェルフ お部屋の角に丁度よいサイズの折り畳み式のシェルフ。\n組み立ての必要がないので、届いたらすぐに使えるのも嬉しいポイント。\nちょっとしたお部屋のスペースに置いて、お気に入りのインテリアや小さな植物を飾るのにピッタリ◎ ブラックのアイアンと木のぬくもりは、どんなお部屋にもマッチします。\n家具ご注文についてはこちら＞＞＞ ■原産国：中国\n※天然木を使用しているため、木目や色の濃淡には個体差がございます。\n\nコーナーシェルフ 棚 アイアン 天然木 木製 折り畳み",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1084510/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n首元アレンジでこなれ感UP♪ 着るだけで華奢見え＆即旬顔になれる タイ付きのペプラムニット。\nトレンドのナロータイが付属したデザイン性の高いVネックリブニットです。\nタイは首元に巻いてチョーカー風にしたり、 そのまま垂らしてニュアンスを出したりと、 気分に合わせてマルチなアレンジを楽しめます。\nすっきりとしたリブ編みが縦ラインを強調しつつ、 ウエストからふんわり広がる裾ペプラムが気になるお腹周りや腰まわりを自然にカバー。\nキュッと締まったメリハリのある「くびれシルエット」を叶えてくれます。\n\n【スタイリング】\nミニボトムやレディライクなファー付きデニムを合わせて とことんフェミニンな大人コーデに◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

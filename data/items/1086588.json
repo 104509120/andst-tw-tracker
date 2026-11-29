@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086588/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nきれいな表面感でカジュアル過ぎないコットン100%の素材を使用しています。\n【デザイン】\n1枚はほしい、万能ボーダーTシャツです。\n春や秋は1枚で、冬はカーディガンのINとして3シーズン活躍してくれます。\n体型を拾わないゆったりとした身幅のリラックスシルエットも、キレイ目な素材感や首元のあしらいで部屋着に見えないようこだわりました。\n厚地過ぎないので、レイヤードしてもごわつかず、心地よく着られます。\n定番のブラック×アイボリーと今年らしいブラウン×ピンクの2色展開。\n配色に合わせたボーダーピッチにもこだわりました。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

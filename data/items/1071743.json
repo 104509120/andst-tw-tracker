@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1071743/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n柔らかなコットン100%のシャツコール素材を使用しました。\n【デザイン】\nたっぷりギャザーのスカーチョで広がりすぎず、ボリュームがあるのにスッキリ見えます。\nウエストひも付きでご自身の体形に合わせて調整可能。\nこれからの季節に合わせやすい3色展開にしました。\n\n【スタイリング】\n同素材のシャツと合わせてセットアップでも楽しめます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

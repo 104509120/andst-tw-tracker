@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078510/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "首元や顔周りにこなれ感をプラスするWリングピアス 大小ふたつのリングが揺れる、ニュアンス感たっぷりのWリングピアス。\n輝きを抑えたマット加工を施すことで、大ぶりのデザインでありながら主張しすぎず、落ち着いた大人の上品さを演出してくれます。\n顔まわりに程よい立体感を与え、洗練された印象に。\nカジュアルなデイリーコーデからきれいめスタイルまで、幅広いスタイリングのアクセントとして活躍する万能アイテムです。\n\nリング ピアス シンプル ゴールド シルバー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

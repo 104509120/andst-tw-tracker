@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911708/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 触り心地バツグンな大人見せシャギーニット。\nそのままで着るのはもちろんワンショルとしてもオフショルとしても、 首元の紐はボタンで簡単に取り外しが可能なので コーデやシーンによってお好きな着方をしていただけます◎ 首元はVネックでデコルテ周りが自然に華奢見えします。\n◆素材 ふわふわで肌触りの良いシャギーニット素材。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング ちょうど良い丈感で、どんなボトムスとも相性バツグン！\nミニボトム合わせでGIRLYに、ロングボトム合わせでカジュアルに。\n首元の紐も前でリボン結びをしたりそのまま垂らしたり、外して ネックレスを付けるのもオススメです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

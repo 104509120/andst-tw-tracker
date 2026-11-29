@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075675/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロヴィンテージがポイント シンプルながら細部のディテールにこだわった長袖ニット\n\n【素材】\nスッキリと見える肌触りの良い綿混素材を使用。\n【デザイン】\n14ゲージで作成されたパターンメッシュアイレット柄のボトルネックプルオーバー。\n身体を拾い過ぎない程よいサイズ感で1枚着としても着用可能。インナーとしてももたつかずスッキリとしたサイズ感が◎ 今季トレンドのパターンメッシュ柄を取り入れ、レトロヴィンテージな印象に。\n\n【スタイリング】\nサロペットのインナー使いやボリュームのあるボトムスにスッキリトップスのバランスコーデがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000078/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "踊る♪ユニークな帽子＆ツリー スイッチを入れると音楽と共にくねくねと踊る楽しいオブジェ。\nトップは点灯します。\nいつもの飾りに追加するだけでユニークな空間になり、お子様やゲスト受けにも◎ ■仕様：単3電池×3本(別売り) ■原産国：中国\n※対象年齢6歳以上 ■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オブジェ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ダンス オブジェ ユニーク ツリー 帽子 サンタ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

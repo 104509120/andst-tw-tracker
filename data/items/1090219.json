@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090219/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "『CLIP BY STAFF』MINAKO企画！\nマルチに使える大人デザインのロゴZIPニット\n\n【素材】\n軽くて柔らかい糸を使用。\n肌触りもよく、ストレスのない着心地です。\n【デザイン】\n昨年好評だったZIPニットが新色&新柄にアップデート！\n前後で着用できるマルチなロゴニットは、羽織としてもプルオーバーとしても着用可能◎ カジュアルな印象がありながら、ロゴやカラーリングは大人な雰囲気に仕上げました。\nトレンドのダブルジップ仕様もポイントです。\n\n【スタイリング】\nインにシャツやシアーインナー、パンツやスカート合わせで大人カジュアルなスタイリングに。\nフードシャツやフリルブラウスを合わせたトレンド感のある着こなしもおすすめです。\n■MINAKOプロデュースアイテム一覧はこちら ブラウザ版＞＞＞ アプリ版＞＞＞ MINAKO キレイめカジュアル・シンプルコーデを中心に、細見えスタイリングが得意なママさんスタッフです♪ MINAKOのstaff boardはこちら MINAKOのinstagramはこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1073322/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "表情豊かな猫ちゃんが胸元を愛らしく彩るフェイスブローチ 温かみのあるフェルト素材に、繊細な手刺繍とキラリと光るビーズをあしらった、表情豊かな猫ちゃんのフェイスブローチ。\nバリエーションは、個性豊かな「三毛猫」「ハチワレ」「茶トラ」の3種類。\nハンドクラフト感あふれる温もりと、それぞれの猫ちゃんなんとも言えない愛くるしい表情が魅力です。\nニットやコート、バッグや帽子などのワンポイントとしてつけるだけで、ほっこりとした癒やしとアクセントをプラス。\n猫好きな方へのちょっとしたギフトにもおすすめのアイテムです。\n\n猫 ブローチ フェルト",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

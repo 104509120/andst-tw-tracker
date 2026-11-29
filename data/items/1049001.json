@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1049001/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎年大人気のスノードーム。\n誰にでも親しみやすく、季節感がしっかり伝わる定番のクリスマスアイテム◎ クリスマス感たっぷりのかわいらしいスノーマンモチーフです。\n\n※ハンドメイドで色付けを行っている為、個体差が発生します。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "雪球每年都很受歡迎。\n大家熟悉的經典聖誕單品，傳達季節感◎可愛的雪人圖案，充滿聖誕氣息。\n\n*由於每件商品都是手工製作和著色，因此可能會出現個體差異。\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1099999/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "立体的なローズモチーフが手元にアクセントを添える、モードなアートフラワーリング\n\nDESIGN HAREがオリジナルで金型から作製したアートフラワーモチーフのリング。\n線画アートのようなフラワーモチーフリングで華奢でシャープな印象に。\n可動式でサイズがご自身で調整可能な仕様なので、お好きな指に着用して頂けます。（最大で19号程度） 男女問わず付けられるデザインとお買い求め易いプライスで、プレゼントにもオススメのアイテムです。\nシルバー10とブラック09の2色展開で、スタイリングに合わせてシャープにもシックにも表情を変えられます。",
+    "detail_source": "jsonld"
   }
 }

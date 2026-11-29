@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1093267/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン スキースタイルを思わせるレトロポップなデザインと、保温性の高さを併せ持ったハイネックトップス。\n程よくフィットするシルエットがカジュアル過ぎない印象にしてくれます。\n首元を優しく包み込むハイネック仕様。\n体に心地よくフィットするサイジングのため、アウターやジャケットを重ねてもゴワつきません。\nどこか懐かしいボーダー柄が、秋冬のスタイリングにスポーティーなアクセントを添えます。\n\n■スタイリング ダウンジャケットやナイロンブルゾンのインナーに差し込んで、ストリート感のあるスポーティースタイルに。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

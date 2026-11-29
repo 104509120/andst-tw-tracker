@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1084524/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "結ぶだけで季節感アップ。ほっこり愛らしいニットリボンポニー 冬らしい温かみのあるニット素材でリボンを形作った、ほっこりとかわいらしいヘアポニーです。\nコード状の編み地で作られた華奢なリボンと、モチーフを引き立てる配色ゴムの組み合わせが、派手すぎず大人っぽい印象を与えてくれます。\nサッとひとつ結びにするだけで手軽に秋冬らしいアクセントをプラスでき、いつものヘアアレンジをぐっとこなれた印象に仕上げてくれます。\n\nリボン ヘアゴム ニット ヘアアレンジ かわいい ナチュラル",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

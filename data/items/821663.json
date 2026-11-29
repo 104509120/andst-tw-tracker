@@ -23,8 +23,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/821663/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "すっきり決まる洗練されたスリムフィット\n\n・素材/機能 裏起毛 ストレッチ イージーケア 抜群の伸縮性でストレスフリーな穿き心地です。\n肌触り暖かな裏起毛素材です。\n洗濯後のシワも残りにくいイージーケアを備えています。\n・デザイン 肌触り暖かな裏起毛素材を使用し、抜群の動きやすさとすっきりとしたスリムフィットを両立しました。\nウエストの内側ゴムが程よく伸縮することで、お腹まわりの窮屈感を軽減してくれます。\n・おすすめスタイリング ジャケットを合わせたオンスタイルから、ニットを合わせたカジュアルスタイルまで幅広いコーディネートに使えるパンツです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-25",

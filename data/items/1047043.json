@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047043/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LEDガーランドでデコレーションをより華やかに 小さなボールの形をした白灯のLEDガーランド。\n全長1.5mなので、60～90cmのコンパクトなツリーにピッタリの長さ。\nツリー以外にもガラスの瓶に入れたり、オブジェとしてシーズン以外にもお楽しみいただけます。\n■仕様：単3電池×2本(別売り) ■長さ：1.5m ■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ライト全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ライト LED イルミネーション ツリー",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

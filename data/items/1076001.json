@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1076001/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "存在感のあるボーンモチーフが目を惹く１着\n\n■ポイント フロントに大きなボーンモチーフがあしらわれたZIPパーカーが登場。\nパッチワークは同色で仕立てているので、インパクトがありながらもコーデに馴染みやすいデザインです。\nダブルジップ仕様なので、ジップの開け具合で抜け感を出したり、インナーを見せる着こなしも可能です。\n■素材 表面に退色感のあるフェード加工を施した素材で、ヴィンテージな風合いを演出してくれます。\n綿100%でできているので、吸湿性が高く快適な着心地です。\nさらに、リブ部分には少量のポリウレタンを混ぜることで、伸縮性が高まり動きやすさを実現しました。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

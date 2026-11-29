@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086580/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "春先まで着られる 大人フェミニンなブラウス\n\n【素材】\n落ち感のあるレーヨンとナチュラルなリネン混の素材を使用した襟のフリルがポイントのブラウス。\n【デザイン】\n襟元のリボンにフリルがポイント、程よくゆとりのあるサイジングなので、 インでもアウトでもどちらでも決まる1枚です！\nリボンをほどけば抜け感が出て甘すぎないデザインに変化します。\nトップス ブラウス シャツ フリル リボン ストライプ\n\n【スタイリング】\n袖口はカフス始末なのでニットやスウェットとのレイヤードスタイルも決まります。\nベーシックなニットやスウェットと合わせてフリルを見せるスタイリングがおすすめです！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

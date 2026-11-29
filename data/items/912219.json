@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/912219/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "今年らしいトレンド感のある一着 大人可愛いドットボアブルゾン\n\n【素材】\n温かみのあるファーにドットをのせました。\n柔らかい着心地も特徴です。\n【デザイン】\n今年らしい大人可愛いボアブルゾン。\nヒップまで隠れるゆったりとした安心丈で、裾のドローコードを絞れば丸みのあるシルエットに◎ 優しいカラーリングのドットなので可愛くなりすぎずに着こなせるます。\nアウター ブルゾン ドット\n\n【スタイリング】\nパンツにもスカートにも合う一着。\nジップを開けて襟を折り返した着こなしもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

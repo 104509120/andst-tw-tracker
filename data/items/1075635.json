@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075635/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nふっくらと柔らかな太番手の糸を使用しています。\n【デザイン】\nざっくりとした編地でハンドニットのようなニットジャケット。\nふくらみのあるエアリーな糸で軽めに仕上げ着やすくしました。\n柔らかくごわつきがないので、真冬はコートインも可能です。\nボタンの見えない比翼仕立てで、カジュアル過ぎないデザインもポイント。\nスナップは同色生地でくるんで、開けて着た時も金具が見えないスッキリとした仕様にしました。\nヴィンテージのような黄色味のあるアイボリーとシックなネイビーの2色展開で、 どんなアイテムとも合わせやすく企画しています。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

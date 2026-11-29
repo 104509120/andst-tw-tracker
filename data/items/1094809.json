@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1094809/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "透け感がカワイイ、お姉さん見えするシュシュ。\n細めのリボンでサイドがぎゅっとした GIRLYなシルエットになっているデザインです。\n髪を結ぶのはもちろん、手首に付けたりバッグの持ち手に付けても◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

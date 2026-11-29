@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1089093/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン クラシックなアーガイル柄を現代的なビッグシルエットに落とし込んだ、性別を問わず楽しめるユニセックスのクルーネックニット。\n女性がオーバーサイズで着る華奢見せスタイルにも、男性のストリート・トラッドミックスにもマッチします。\n■スタイリング デニムやチノパンを合わせた王道カジュアルから、スラックスと合わせたきれいめモード、シャツをインナーに重ねたレイヤードスタイルまで幅広く対応します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

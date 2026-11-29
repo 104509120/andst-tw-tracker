@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/888131/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ツリーに追加したいときに◎ツリーを華やかに プラスチック素材で軽い小ぶりなオーナメントセット。\nレッド、ゴールド、シルバーなどの色んなカラーとサイズをミックスし、ボリュームある28個セットにしました。\n色んなサイズが入っているのでツリーの隙間を埋めるのにちょうど良く、お手持ちのツリーをより華やかにアップデートしてくれます。\nプラスチック素材なので割れる心配もなく、お子様と一緒に飾りつけを楽しむことも♪ studio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメントセット ミニ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

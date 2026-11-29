@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1095948/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 アクリル・ポリエステル混の軽やかで柔らかな風合いと、ウールの保温性を兼ね備えた16G天竺編みニットになります。\n■デザイン 程よく身体に沿うフィットのハイネックニットです。\nすっきりとしたシルエットで、インナーとしても一枚着のトップスとしても使いやすいデザインです。\nシンプルなハイネックとしてはもちろんのこと、タートルネックの釦を開ければ衿付きトップスのように着用でき、2WAYデザイン仕様になっています。\n衿を変えることで印象を変えられるため、一枚で幅広いスタイリングに対応します。ベーシックなハイネックニットの着こなしに変化を加えたい方におすすめの一枚です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

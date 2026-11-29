@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-29",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1054072/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ガラスの透明感とビーズの模様が高級感のある冬らしさのあるオーナメントです。\nツリー全体に上品な立体感と華やかさをプラスします。\nイルミネーションに照らされると、うっとりするほど綺麗に◎\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "玻璃的透明度和串珠圖案使其成為奢華的冬季裝飾。\n為整棵樹增添了優雅的立體感和華麗感。\n燈光照射下，美麗得令人著迷◎\n\n▼同系列的陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }
