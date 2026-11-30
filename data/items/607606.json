@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/607606/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ボトルにメタリック加工を施した、リードディフューザー。\n香りは人気のカモミール。\n大人っぽく高級感のあるデザインです。\n付属のリードスティックを挿してご使用いただけます。\n\n■容量：150ml\n【香りイメージ】\nみずみずしくフローラルなカモミールの香り ▼同シリーズの香り違いのアイテムはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

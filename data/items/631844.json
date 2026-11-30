@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/631844/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ポスターのようなおしゃれデザイン インド綿を使用したキッチンクロス2枚セット。\n飲食店のポスターのようなプリントは、キッチンに引っかけておくだけでもおしゃれな雰囲気に。\n食器拭き、手拭き、水切りマット、ラックの目隠しなどマルチに使えるキッチンクロスをお気に入りの柄に変えてみるのはいかがでしょうか。\n■セット枚数：2枚 ■原産国：インド\n※洗濯ネットをご使用ください。\n※この製品は、洗濯で若干縮むことがあります。\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n※プリント部分は使用していくうちに薄くなることがあります。\n\nキッチンクロス マルチクロス キッチン",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639808/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "置くだけで華やかな印象に 花瓶の表面に半立体のお花をデザインしたミニ花瓶。\n花やグリーンを飾るだけではなく、オブジェとして置くだけでも空間を華やかにしてくれます。\n気軽におけるコンパクトなサイズ感なのも嬉しいポイントです。\n■原産国：中国\n※本製品は一点ずつ仕上がりに個体差がございます。\n※黒点やピンホール、釉薬のムラ等が見られる場合がございますが素材の特性としてご理解ください。\n\n花瓶 フラワーベース 花柄",
+    "detail_source": "jsonld"
+  }
 }

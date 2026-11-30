@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/647383/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏に快適な多機能シリーズ\n\n・素材/機能 高通気 接触冷感 シワ防止 UVカット 吸水速乾\n・デザイン 清涼感のある薄手素材で仕立てた、ドラマチックなティアードブラウス。\n立体感のあるフリルが、一枚で華やかな着映えを叶えます。\n前後どちらでも着られる2WAY仕様で、ボタンを前にして可愛らしく、後ろにして大人っぽく。\nその日の気分に合わせた二通りの表情を楽しめます。\n\n・おすすめスタイリング 同素材のキュロットと合わせるのがおすすめです。\nAiry Breezeキュロット/キッズ/647373 アプリの方はこちら Airy Breezeキュロット/キッズ/647373",
+    "detail_source": "jsonld"
+  }
 }

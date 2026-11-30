@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/665889/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタラボ -GLOBAL WORK STAFF LAB- airiプロデュ－ス コーデの格が簡単に上がるサテンスカート\n\n・機能 マシンウォッシャブル イージーウエスト\n・デザイン トレンド感のあるサテン生地の、セミフレアスカート。\nウエストゴムで着脱楽ちん。\nフロントにはギャザーを寄せず、すっきり見えにこだわりました。\n表面感のあるサテンできれいめ過ぎず、デイリー使いしやすいです。\nドット柄と無地で雰囲気の違う2色展開。\n・おすすめスタイリング airiプロデュ－ス/切り替えギャザーブラウス/665888合わせでキレイ目に。\nサテン生地で、いつものTシャツ合わせでもサマになります。\n秋冬はニット合わせで、オールシーズン活躍します。\nブラウザ・PCの方はこちら airiプロデュ－ス/切り替えギャザーブラウス/665888 スタラボ スタッフラボ STAFFLABO ママ 公園 お出かけ 旅行 水玉 ドット Aライン 体型カバー ウエストゴム 細見え",
+    "detail_source": "jsonld"
+  }
 }

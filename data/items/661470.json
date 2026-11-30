@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/661470/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "安定感のあるシンプルなフォルムに名作シリーズのゆるいタッチが光る、アクリルスタンド時計。\nインテリアとしてどこにおいても存在感のあるデザインで、ちょっとした贈り物にもオススメです。\n\n■使用電池：単3電池1本(同梱無し) ■スイープ針\n※別売りの単3電池を入れてください。\n※裏のダイヤルを回して時間調整してください。\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642103/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気FLOWERリードディフューザーの詰め替えボトル。\nたっぷり容量の250mlで、約2回詰め替え可能です。\nお手持ちのボトルに入れてお使いいただくこともできます。\n\n■容量：250ml\n【香りイメージ】\n果実の透明感にジャスミンがそっと重なる、やわらかなホワイトフローラル。\nムスクとサンダルウッドが優しく香る心地よい香り。\n▼リードディフューザー本体はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼詰め替え用の他の香りはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

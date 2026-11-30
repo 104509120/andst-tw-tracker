@@ -36,5 +36,15 @@
     "to": 755,
     "amount": 35,
     "pct": 4.4
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/759671/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "伸縮性・穿き心地抜群のドレープスカート\n\n【デザイン】\n程良く厚みのある素材で、身体のラインを拾いにくく綺麗なシルエットのデザインスカートです。\n丈の長さが違うサイズ展開なので身長やお好みの丈に合わせてお選びいただけます！\nまた暑い夏に嬉しい接触冷感・イージーケアの機能付きです◎\n【スタイリング】\n・プリントTシャツやロゴTシャツなどを合わせてカジュアルさをプラスするのが◎",
+    "detail_source": "jsonld"
   }
 }

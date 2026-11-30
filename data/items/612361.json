@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/612361/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お手入れらくらくステンレス\n\n・素材 ステンレス シルバーは素材の色味を生かしています。\n硬く、傷が付きにくい素材で、水・汗でもさびにくく変色しにくいです。\nゴールドは密着性の高いイオンプレーティング加工。\n一般的なメッキと異なり、耐久性が高く、水・汗でも変色しにくいです。\n金属アレルギー反応の出にくい、チタンを使用しています。\n・デザイン ステンレス製のリング。\nボリューム感もデザイン性もあるので、一つだけでも手元を華やかにしてくれます。\nどれもつけやすいニュアンスデザインで、コーデを選びません。\nサイズは約11号です。",
+    "detail_source": "jsonld"
+  }
 }

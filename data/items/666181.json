@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/666181/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びが楽しいエコバッグ 色んなポーズのノンタンがプリントされたポーチ付き保冷エコバッグ。\n大人気絵本『ノンタンぶらんこのせて』がそのままポーチになっています。\nポーチはボールチェーン付きで、エコバッグを畳んで入れてチャームの様に持ち運びも可能。\nかわいい見た目と保冷機能がついている、お買い物に便利なアイテムです。\n■原産国：中国\n※この製品は簡易保温・保冷バッグです。保冷で使用の際は、保冷剤の併用をおすすめします。\n※防水ではありませんので、結露により濡れる場合がございます。\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n〈ノンタン全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)SACHIKO KIYONO/MIKA KIYONO/KAISEI-SHA\n\nノンタン エコバッグ ポーチ",
+    "detail_source": "jsonld"
+  }
 }

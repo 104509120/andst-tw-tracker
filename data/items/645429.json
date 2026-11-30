@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/645429/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 着るだけで即コーデが完成する！\nGIRLYさんにオススメのSETUP。\nトップスはお袖部分のラインとリボンデザイン、 フロント部分の大きめロゴデザインがあまめな印象に。\nボトムスはどんなアイテムとも合わせやすくトレンド継続中の フリルスカートなので、着回し力バツグンのSETUPです◎ ◆素材 着心地の良いスウェット素材。\n\n◆スタイリング そのまま合わせていただくSETUPスタイルがオススメ。\n足元は厚底スニーカーやローファー、レースアップブーツや マニッシュシューズにニーハイやハイソックス、 シアーソックスを合わせると超カワイイ。\nトップスはデニムパンツ合わせのカジュアルGIRLYスタイルも♪ ボトムスはニット合わせやロンT、ピチTなど どんなトップスとも合わせていただけます。\nネックレスやヘアアクセ、ソックスにリボンモチーフを取り入れると 統一感が出てよりオシャレ見えするGIRLYコーデが完成します◎",
+    "detail_source": "jsonld"
+  }
 }

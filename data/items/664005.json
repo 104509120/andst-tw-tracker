@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/664005/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "楽ちんとスタイルUPを両立\n\n・機能 マシンウォッシャブル アンチピリング 毛玉になりにくい\n・デザイン すっきりとした印象で着こなせるリブスカート。\nサラッとした肌触りで、ロングシーズン着られます。\nウエストゴムと細めリブで、快適な穿き心地ときれいなシルエットを両立。\n後ろスリットで足さばきが良いのもポイントです。\n・おすすめスタイリング シャツやロゴTシャツ合わせで、カジュアルからキレイめまで、幅広いシーンで活躍するスカートです。\n通勤 通学 きれいめ 大人カジュアル 家庭洗濯 洗える サマーニット 細見え 体型カバー 総ゴム\n\n一部AI生成画像を使用しております。仕様自体に大きな差はございません。\n実際のサイズは、「サイズ」欄の各項目をご参照ください。",
+    "detail_source": "jsonld"
+  }
 }

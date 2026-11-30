@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1042464/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■ポイント\nオリジナルのサークルロゴを刺繍したユーズド感のあるローキャップ。\nピグメント加工の古着感とダメージ要素を加えることで、トレンドのストリート感を演出。\nシンプルになりやすい夏のアクセントとして、男女問わずにおススメです。\n\n素材：表地：綿100％ 裏地：ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

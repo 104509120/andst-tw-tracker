@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/666897/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "艶のあるプリントがコーデのアクセントに 綺麗めかカジュアルな着こなしにぴったりなロゴプリントTシャツ\n\n【素材】\n手触りの滑らかな綺麗めの天竺を使用。\n同色系のマット箔プリントをのせています。\n【デザイン】\n程よく艶のあるロゴプリントがポイントのTシャツ。\nベーシックなサイズ感で幅広いスタイリングに取り入れやすい一枚。\nマット箔が大人なスタイルにも馴染み、綺麗めカジュアルな着こなしをお楽しみいただけます。\nトップス Tシャツ ロゴ ロゴT ロンT\n\n【スタイリング】\nベーシックな半袖Tシャツなので、ボトムスを選ばず様々な着こなしをお楽しみいただけます。\nシャツやジャケット、キャミワンピースのインナーにも◎",
+    "detail_source": "jsonld"
+  }
 }

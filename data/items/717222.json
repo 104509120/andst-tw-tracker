@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/717222/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "程よい抜け感で大人カジュアルを楽しむ\n\n・デザイン クラフト感のあるレース生地を使用した襟付きシャツ 少し大きめの襟とゆるっとしたサイズ感が特徴です。\n上までボタンを留めても首回りに抜け感の出るサイズで、かっちりし過ぎず着苦しさもありません。\nインナーにキャミを合わせて一枚ではもちろん、これからの季節の羽織りとしてもおすすめです。\n・おすすめスタイリング カジュアルなコクーンパンツやワイドパンツ合わせ、ナロースカートなど、様々なシルエットのボトムに合います。\nオールインワンやワンピースの羽織りとしてもおすすめです。\nレース 透け シアー ハオリ 羽織 レイヤード 重ね着 お出かけ 旅行 着回し インナー",
+    "detail_source": "jsonld"
+  }
 }

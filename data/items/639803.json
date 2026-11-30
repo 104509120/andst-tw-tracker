@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639803/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "季節感の演出にも 春らしいお花を揃えた天然素材のブーケ。\nそのままスワッグの様に飾ったり、お手持ちの花瓶にさして季節感の演出にも。\n他の商品と合わせてギフトにしても◎ ■原産国：中国\n※本製品は天然素材を使用した手作りのため、サイズや配置等、一点ずつ仕上がりに個体差がございます。\n※ワイヤーを使用しておりますので、お取り扱いにはご注意ください。\n※カビの発生原因になりますので、高温多湿の場所を避けて保管して下さい。\n\n花 造花 天然 ギフト プレゼント",
+    "detail_source": "jsonld"
   }
 }

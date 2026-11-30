@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/643334/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルで使いやすいミニ財布。\nフロントのレピピロゴがワンポイントに。\n小銭部分はファスナーで大きく開くので使いやすい。",
+    "detail_source": "jsonld"
+  }
 }

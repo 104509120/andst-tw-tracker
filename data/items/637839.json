@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/637839/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "GOODデニムシリーズ\n\n・デザイン 気温調整にちょうど良い、デニム生地の長袖フードシャツです。\nTシャツの上に羽織るのはもちろん、ボタンを閉じて一枚のトップスとしても活躍します。\nスウェットやニットの中に重ねてフードを出せば、コーディネートのアクセントに。\n季節の変わり目に重宝する、着まわし力の高いアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

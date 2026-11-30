@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636672/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "涼やかな透け感で魅せるシアーシャツ\n\n・機能 高通気 イージードライ 洗濯後乾きやすい 接触冷感\n・デザイン 程よいシアー感が涼し気なシャツ。\nポケット付きで、羽織りとしても一枚着としてもサマ見えします。\n5分袖で、気になる二の腕周りをカバーしてくれるのも嬉しいポイント。\nカジュアルからキレイめまで幅広く、使いやすいアイテムです。\n・おすすめスタイリング キャミやタンクに、羽織るスタイルがおススメ。\nイージーパンツやチノ、デニムのカジュアルボトムはもちろん、キレイめなワイドパンツ等と合わせてもマッチする素材です。\n羽織 ハオリ 透け 微シアー 重ね着 レイヤード 冷房 日焼け 半端袖 オフィス 仕事 通勤 着回し 旅行",
+    "detail_source": "jsonld"
+  }
 }

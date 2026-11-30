@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639506/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "強めの楊柳加工で凹凸がしっかりと出たナチュラルな雰囲気のシャツ\n\n【デザイン】\nトレンドのヘンリーネックデザインの薄手シャツです。\n前後2WAYで着用することができます。\nルーズシルエットと薄手素材の為、夏でも涼しく着用でき長く活躍するおすすめの1枚です！\n【スタイリング】\n・ボタンを外してスキッパー風に抜け感を出して着用するのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

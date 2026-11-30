@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/352776/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ナチュラルなドライフラワーがセットになった、リードディフューザー。\nお部屋に置くだけで、インテリアのアクセントになるアイテムです。\n\n【香りイメージ】\n■SAVON MUSK/サボンムスク ムスクをベースにした、フレッシュで爽やかなせっけんの香り ■FREESIA MUSK/フリージアムスク ムスクをベースにした、芳醇んで華やかなフリージアのお花を感じる香り ■FRESH FREESIA/フレッシュフリージア フレッシュな酸味の中に上品なフリージアを感じる香り\n※天然素材を使用しているため、若干の個体差がございます。予めご了承ください。\n▼詰め替え用ボトルはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズの他の香りはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655860/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑さ対策にぴったりな、シェード付きハット。\nコード紐は取り外し可能で、シーンによってお使いいただけます。\n裏側に遮熱効果を施した生地を使用し、未着用状態との比較で-14℃※の温度差があります。\n紫外線防止、抗菌防臭、撥水加工と機能性が抜群なのも嬉しいポイント。\n\n※検査機関による遮熱性試験による",
+    "detail_source": "jsonld"
+  }
 }

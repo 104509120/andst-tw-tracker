@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/638291/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "付けるだけでこなれた印象に★ 1つで目を惹くチャンキーチェーンネックレス\n\nシンプルなスタイルのアクセントにピッタリなネックレス。\n目を惹く少し太めのチェーンを使用しているので、スタイリングのポイントにピッタリです。\n大きめのフックで着脱しやすいところも嬉しいポイント♪",
+    "detail_source": "jsonld"
+  }
 }

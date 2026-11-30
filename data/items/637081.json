@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/637081/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "独自開発素材により立体的で美しいフォルムを実現\n\n【Design／Detail】\nNUMERALS独自で開発したポンチ素材を使用した、ワイドテーパードシルエットのパンツ。\n通常のポンチ素材よりも軽く、適度なハリ感があるため、立体的で美しいフォルムを演出します。\n吸水速乾機能を備え、長時間の着用でも快適な穿き心地をキープ。\n腰まわりはゆとりがありつつ、裾に向かって緩やかにテーパードをかけることで、ワイドながらもすっきりとした印象に仕上げています。\n同素材のアウターも展開しており、セットアップでの着用が可能。\nカジュアルからきれいめまで幅広いスタイリングに対応する、汎用性の高い一本です。\n【Fabric】\n強撚糸を高密度に編み上げることで、ハリ感を持たせた素材になります。\nカットソーながらも布帛のような素材感が特徴です。\n【Function】\n＞MOISTURE ABSORPTION & QUICK DRYING－No11 吸湿速乾機能が備わっています。\n\n【Set-up available】\n品名：[NUMERALS]SOFT TAILORED JACKET 品番：637086 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]SOFT STADIUM BLOUSON 品番：637069 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
+  }
 }

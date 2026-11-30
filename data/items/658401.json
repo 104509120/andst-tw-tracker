@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 890,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/658401/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ティアードデザインのワンピース。\n広がりのあるシルエットが軽やかでリラックス感のある着心地の1枚です。\n深Vのネックラインはデコルテを綺麗に見せてくれ、着丈が長めなので大人っぽい印象で着用いただけます。\n【素材】\nシボ感のある楊柳生地。\n肌離れが良くさらさらした肌ざわりで涼しく気温の上がる時期にも着やすい素材感です。\n\n【スタイリング】\nベーシックカラーからアクセントカラーまで、スタイリングの主役になるアイテムです。\nやや透け感が出るのでデニムなどのボトム合わせのスタイリングもおすすめです。\n▼同素材のシリーズはコチラ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

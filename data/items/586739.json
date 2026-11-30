@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/586739/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ざっくりとしたロープが可愛らしい、ティッシュケース。\nナチュラル・北欧・韓国風インテリアにマッチします。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

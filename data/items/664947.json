@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/664947/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "発色の良い糸が混じったMIXニットベスト\n\n【デザイン】\n今年らしいナチュラルな色味にすることで、スタイリングに馴染みやすい1枚です。\nオーバーサイズでゆったりとしているので、インナーを選ばずレイヤードスタイリングをお楽しみいただけます。\nドライタッチな糸を使用している為、夏は1枚で着用するのもおすすめです。\n【スタイリング】\n・シアーインナーなどと合わせたトレンド感のあるスタイリングがおすすめです。\n・身幅、丈感もあるのでドレープパンツなどの細めボトムスが相性抜群です◎",
+    "detail_source": "jsonld"
+  }
 }

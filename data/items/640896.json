@@ -28,5 +28,15 @@
     "to": 343,
     "amount": 147,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/640896/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "優しい色合いのマーブル模様が素敵なフラワーベース。\n少し小さめの可愛らしいフォルムで、色々な場面でお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

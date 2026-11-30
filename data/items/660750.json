@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660750/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ビジューをあしらったイヤリング。\nオーバルモチーフの華やかな印象のアイテムで、オンオフ問わずにお使いいただけます。\n\n素材：真鍮 合金 ガラス アクリル 止め具:真鍮",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\nデザインが可愛らしく、耳たぶを挟む部分が快適で痛くなりにくいとの声が多く寄せられています。ビジューが美しく、カジュアルな洋服にも合うため、幅広いシーンで使用できると好評です。キラキラと揺れるデザインが特に可愛いと感じる方が多く、存在感がある点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

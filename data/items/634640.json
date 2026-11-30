@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/634640/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キャンディースリーブのレース袖がポイントになるシャツブラウス\n\n【デザイン】\nジャケットのインナーに合わせた時に、袖から見えるレースが大人可愛い1枚！\n前開きのデザインなので、フェミニンな印象になりすぎず合わせやすく◎ また襟もスキッパーデザインですっきり見えも叶います！\n【スタイリング】\n・程良い肌見せでバイカーパンツと合わせるのがおすすめです。\n・デニムパンツと合わせてカジュアルさをプラスするのも◎",
+    "detail_source": "jsonld"
+  }
 }

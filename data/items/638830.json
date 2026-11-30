@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638830/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "イニシャルシリーズ2026年が新登場！\nstudio CLIPで毎回人気のイニシャルシリーズが今年も登場！\n自分用にはもちろん、贈り物にもピッタリなアイテムを揃えました。\nリップクリームを収納できるリップケース。\n一緒にイニシャルを刺繍したミラーがついているので、メイク直しの時にとっても便利◎ バッグに付ければチャームとしてアクセントにもなります。\n一緒に展開しているリップクリームと組み合わせてギフトにするのもおすすめです。\n■原産国：中国\n\nイニシャル リップケース ポーチ チャーム ミラー プレゼント ギフト",
+    "detail_source": "jsonld"
   }
 }

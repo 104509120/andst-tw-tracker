@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/672125/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワーク感とリラックスさを両立した一本\n\n・素材/機能 適度なタフさを備えた、穿き心地の良い10オンスのコットンデニムを採用しました。\n穿き込むほどに風合いが増し、経年変化を楽しめるコットンデニムです。\n・デザイン ペインターパンツのディテールはそのままに、軽快なショート丈にアレンジしました。\n脇のゴムと、ドローコードのイージー仕様です。\nワーク感とリラックスさを両立した一本です。\n\n・お勧めスタイリング カジュアルアイテムと合わせるのがお勧めです。",
+    "detail_source": "jsonld"
+  }
 }

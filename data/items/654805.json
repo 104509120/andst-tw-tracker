@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/654805/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "袖にデザインされたレースが特徴のインナー。\n繊細なレースが上品な雰囲気の1枚です。\nカットソー部分は伸縮性もあり、大きすぎないサイズ感もポイントです。\n【素材】\n綿混の柔らかく伸縮性のある素材感。\n\n【スタイリング】\nジャケットやベストのインナーとしてはもちろん、サロペットなどとのスタイリングも〇",
+    "detail_source": "jsonld"
+  }
 }

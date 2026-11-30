@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/631260/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暖かみのある切り替えデザイン コーデのポイントになるモックネックプルオーバー\n\n【素材】\n柔らかく肌触りの良い素材を使用。\nお袖とヒップ周りにはボアを使用しています。\n【デザイン】\nボア切り替えが暖かみのあるモックネックプルオーバー。\n身頃とボアが微配色になっており、コーデのポイントになるような映える一枚です。\n程よいゆとりのあるサイズ感で、腰回りが隠れる安心丈もポイント◎ トップス ボア 切り替え\n\n【スタイリング】\nパンツにもスカートにも合う丈感で、幅広い着こなしが楽しめる一枚。\nパンツ合わせでカジュアルに、スカート合わせでガーリーに。",
+    "detail_source": "jsonld"
+  }
 }

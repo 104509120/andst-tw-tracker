@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633898/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトながらも収納力があるボストンバッグ。\nメインポケットは3つあり、内側にはポケット付き。\nさらに、マチが広く収納力が抜群で、入口が大きく開くので荷物の出し入れがしやすくなっています。\nショルダー紐が付属しており、2WAYでお使いいただけます。\n両サイドが配色になった幅広のテープデザインで、肩への負担も軽減。\nオンオフ問わず、デイリーにお使いいただけるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

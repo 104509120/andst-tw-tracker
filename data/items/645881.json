@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/645881/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お部屋のアクセントになるデザイン タフトでフレームで周りを飾ったフォトフレーム。\nふわふわの柔らかな見た目で、お部屋に取り入れるだけで新鮮な気分に♪ そのまま飾ってもかわいいデザインですが、 お気に入りの写真やカードを飾ってアレンジもおすすめです。\n■原産国：中国\n※本製品は一点ずつ仕上がりに個体差がございます。\n\nフォトフレーム タフト 韓国 デザイン インテリア",
+    "detail_source": "jsonld"
+  }
 }

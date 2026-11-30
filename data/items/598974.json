@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/598974/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "撥水加工であしらったラインが特徴的な、日本製、美濃焼きのトンスイ。\n鍋料理を取り分ける小鉢の他、天ぷら用の天つゆを入れる器としても使えます。\n他にも、煮物や漬物などを入れる小鉢として使ってもOK。\n色々なシーンで使える食器なので、お鍋の時期が終わった後も食卓で長く活躍してくれます。\n\n■容量：250ml ■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可",
+    "detail_source": "jsonld"
+  }
 }

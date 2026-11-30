@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 295,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/633985/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "安心して着られる、シルエット・着心地・デザイン。\nBeauteeシリーズ\n\n・機能 抗菌防臭\n・デザイン 肌触りが良く着心地が良いテレコ素材を使用した機能付きインナー。\nオールシーズン使えるベーシックなクルーネック。\n広すぎず狭すぎない首元の開きの形にこだわりました。\nインナー使いに便利なオフ、ブラック、チャコールグレーの3色展開。\n・おすすめスタイリング シャツのインナー使いにぴったり。\n同色系シャツとのワントーンコーデもおすすめです。\nタンクトップ 重ね着 レイヤード デイリー ベーシック 買い替え 夏 汗",
+    "detail_source": "jsonld"
+  }
 }

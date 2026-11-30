@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/645536/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カーディガンとＴシャツの2セットアイテム\n\n・素材/機能 立体感のある畦組織が特徴で、見た目よりも軽さがあります。\n季節を問わない素材感のため、暑い時期以外はほぼ着用いただけます。\nマシンウォッシャブル可能なのでお手入れしやすいです。\n・デザイン/アップデートポイント 配色畔にする事で立体感と抜け感がでて、サマ見えする印象に。\nインナーのプリントデザインを変更し、カラーバリエーションもアップデートしました。\n\n・おすすめスタイリング Tシャツのプリントもシンプルで大人っぽいデザインなので、きれいめボトムスと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636395/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "綺麗な素材感で一枚でもサマになる\n\n・素材/機能 吸水速乾 接触冷感 綺麗な素材感でサマ見えする一枚。\n吸水速乾・接触冷感と暑い夏の時期にも嬉しい機能付きで、 毎日着用しても襟回りがよれにくく綺麗に着用できます。\n・デザイン ベーシックな程よいリラックスシルエットです。\nクセがないデザインでコーディネートに取り入れやすいです。\n\n・おすすめスタイリング 細身のボトムスと合わせて、きれいめにまとめたコーディネートがおすすめです。\nリラックス感のあるボトムスと合わせて、大人リラックススタイルとしてまとめるのも◎",
+    "detail_source": "jsonld"
+  }
 }

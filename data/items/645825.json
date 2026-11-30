@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/645825/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びに便利なポーチ カードなどが入るL字ファスナーポーチ。\n明るい春色のカラー展開でお作りしました。\n大きく開くため、中に入れた物の確認や出し入れがしやすいのも嬉しいポイント。\nカラビナが付いているので、スマホショルダーやバッグに付ければ持ち運びにも便利。\n旅行やレジャーシーンでのお財布代わりとしても◎ ■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n\nポーチ カード入れ カラビナ 小物収納",
+    "detail_source": "jsonld"
+  }
 }

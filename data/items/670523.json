@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/670523/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シャリ感が心地よい、ペーパーベレー帽◎\n\n■ポイント リバーシブルで着用できる、万能ベレー帽が登場。\n表はさり気ない柄編み、裏は縁が配色になっているこなれ感抜群のアイテム。\nベーシックなカラー展開なので、幅広いスタイルと相性抜群◎ どちらの面で被ってもお洒落な印象に。\nペーパー素材を使用しているので、暖かい時期でも快適に着用いただけます。\nスタイリングのワンポイントに一つは持っておきたいアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

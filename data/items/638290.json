@@ -28,5 +28,15 @@
     "to": 413,
     "amount": 177,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638290/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手描きフラワーのナチュラルデザイン お弁当を包んだりランチョンマットとして使えるランチクロス。\n同じデザインのお弁当箱やタッパーもご用意しております。\nランチタイムで一緒にお使いいただくのもおすすめです。\nおにぎり弁当箱はこちら＞＞ タッパーこちら＞＞ ■洗濯：可 ■原産国：中国\n※洗濯で若干縮むことがございます。\n※直射日光により退色することがありますので、お取り扱いにはご注意ください。\n\nランチクロス お花 フラワー ルペタル",
+    "detail_source": "jsonld"
   }
 }

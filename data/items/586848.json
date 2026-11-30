@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/586848/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "毎日使いたくなる波佐見焼茶碗 波佐見焼のくわらんか茶碗。\n飽きのこないデザインを2種類ご用意しました。\nカラーごとで形状が少し違うので、お好きなタイプをお選びください。\n毎日使う茶碗なので持ちやすさはもちろん 電子レンジや食洗機OKなのも嬉しいポイント。\n夫婦茶碗としてもおすすめです◎ ■電子レンジ、食洗機：可 ■オーブン：不可 ■原産国：日本\n※本製品は、柄の出方や仕上がりに多少個体差がございます。\n\n茶碗 波佐見焼",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/815915/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "高通気と吸水速乾で夏を快適にする上品な大人ポロ\n\n・素材/機能 高通気 吸水速乾 UVカット よれにくい首回り AIRY BREEZEシリーズにカットソー群が新登場いたしました。\n・デザイン 一枚でサマ見えするリラックスシルエットです。\nカラーリングを含め、大人上品なカジュアルスタイルを楽しめるポロシャツデザインにアップデートしました。\n\n・おすすめスタイリング ワイドめな綺麗めスラックスやチノパンがおすすめです。\nすっきりしたボトムスでもバランスがとりやすく、上品な大人リラックススタイルをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

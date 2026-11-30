@@ -28,5 +28,15 @@
     "to": 133,
     "amount": 57,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/328479/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "「Ｍ」のイニシャル刺繍を施した、吸水速乾機能つきのハンドタオル。\n自分用はもちろん、おそろいのデザインのコンパクトミラーと組み合わせてギフトにしてもおすすめです。\n\n▼コンパクトミラーはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

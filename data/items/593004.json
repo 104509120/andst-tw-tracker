@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/593004/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "優しいドットのフリーカップ 隆成窯さんの特徴のマット釉薬の柔らかな印象のドット模様のフリーカップ。\n口当たりの良い風合いでお作りしてもらいました。\n手作業の商品となりますので、柄の出方には個体差がありますが商品の特性としてお楽しみください。\n【美濃焼 隆成窯】\n絵付けや釉薬にこだわった手仕事で優しい器を作る窯元です。食卓に温もりと笑顔を届け、お料理が楽しくなるような、心あたたまる美濃焼を制作しています。\n■容量：270ml ■電子レンジ、食洗器：可 ■オーブン：不可 ■原産国：日本\n※本製品は、個体差があります。\n\nマグカップ コップ 日本製 美濃焼 隆成窯",
+    "detail_source": "jsonld"
+  }
 }

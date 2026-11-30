@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/661448/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIM定番商品！メッシュニットが今年も登場！\n\n【デザイン】\n清涼感のあるメッシュ素材にネップ糸を加えることで、より奥行きのあるMIXカラーに仕上げました。\nゆったりとしたドルマンシルエットなので、真夏でも快適に着用することができます！\n【スタイリング】\n・春夏らしく爽やかにデニムパンツと合わせるのがおすすめです。\n・スカートと合わせて女性らしいスタイリングも◎",
+    "detail_source": "jsonld"
+  }
 }

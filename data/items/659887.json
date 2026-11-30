@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/659887/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デコルテを綺麗に魅せてくれるスクエアネックデザインのタンクトップ。\n下着を気にしない安心感のある太めの肩紐なので1枚でも着やすいデザインの1枚です。\nシーズンレスでお使いいただけるアイテムです。\n【素材】\n14ゲージ(ハイゲージ)の薄手の素材感。\n滑らかな質感で肌触りも良い1枚です。\n\n【スタイリング】\n羽織アイテムインナーとしてはもちろん、Tシャツとのレイヤードスタイルもおすすめ。\nシーズンレスで活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

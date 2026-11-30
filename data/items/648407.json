@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/648407/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "《PUDDING BEFORE DINNER》ひとつあるとマルチに使えるキッチンクロス キッチンでの食器拭き、台布巾、水切りマットなど ひとつあると何かと便利なキッチンクロス。\nマイクロファイバーで吸水性・速乾性に優れた生地でお作りしました。\nキッチンに引っかけて置いてもかわいいシンプルなデザインも嬉しいポイント。\nリボンで束ねてあるので、ちょっとしたギフトにもおすすめです。\n■洗濯：可 ■原産国：中国\n※この商品は濃色の場合、色が落ちることがございます。洗濯の際は他のものとは別にお取り扱いください。\n\nPUDDING BEFORE DINNER キッチンクロス 布巾 クロス",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/678838/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デニムの自分に、グッとくる ＧＯＯＤ ＤＥＮＩＭ 何気なくはいて、鏡に映った自分のデニム姿が、 いつもより少しだけ素敵でジブンのことが好きになる、 毎日がグッと楽しくなる。\n\nさらっとしたデニム生地を使用したオープンカラーシャツ。\n首元が適度に開いたデザインで、顔周りやデコルテをすっきりと見せ、こなれた印象を与えます。\n着丈違いのSHORTとREGULARの2サイズ展開。\nお好みのスタイリングや体型に合わせて選べます。\n羽織 ハオリ ダンガリー 着回し クロップド 短丈",
+    "detail_source": "jsonld"
+  }
 }

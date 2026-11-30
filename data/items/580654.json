@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/580654/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カバンに付けて簡単に持ち運びができる、カラビナ付きポーチ。\nパスケースや小物入れとして様々なシーンで活躍するアイテムです。\n\n※カラビナに指を挟まないようにご注意ください。",
+    "detail_source": "jsonld"
+  }
 }

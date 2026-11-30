@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/660932/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "楽しそうなノンタンの表情にほっこり ノンタンがバナナを持って楽しそうにしている姿がプリントされたプレート。\n撥水加工でイラストを表現しています。\n取り皿やケーキ皿にしたりと使いやすいサイズ感です。\n■電子レンジ・食洗機：可 ■オーブン：不可 ■原産国：中国\n※本製品は、一点ずつ仕上がりに個体差がございます。また、釉薬のたまりが見られる場合がございますが、製品の特性としてご理解ください。\n〈ノンタン全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)SACHIKO KIYONO/MIKA KIYONO/KAISEI-SHA\n\nノンタン お皿 プレート",
+    "detail_source": "jsonld"
+  }
 }

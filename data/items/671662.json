@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/671662/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大胆なムラブリーチ加工が目を引く、ワイドフレアデニム。\n\nDESIGN フロントに入るタックとサイドのカットオフディテールが視線を縦に誘導。ワイドシルエットながら、脚長効果抜群のデニムパンツです。\nブリーチ加工にムラを出すことで霧がかったような独特なフェード感が奥行きとヴィンテージライクな雰囲気を出してくれます。\nサイドのカットオフもアクセントになりシンプルなトップスと合わせてもモードかつストリートな雰囲気になります。\nMATERIAL しっかりとした肉感のあるコットン100%の生地を使用。\n分量感のあるワイドシルエットでも形が崩れにくく、穿き込むことでさらに風合いが増していく、デニム本来の質感を楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

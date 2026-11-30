@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/865480/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メンズライクでカジュアルな裏毛のハーフパンツ\n\n【デザイン】\n裾を切りっぱなしにしており、シンプルながらもアクセントを入れました！\nウエストは総ゴム仕様で、調節ができる紐もついています。\n【スタイリング】\n・BIGシャツ×ソックス・スニーカーとの合わせや、今年トレンドのレースや甘めのトップスとの相性も◎",
+    "detail_source": "jsonld"
+  }
 }

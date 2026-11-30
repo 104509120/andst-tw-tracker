@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/654154/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やわらかいフェイクレザーを使用したトートバッグ。\nコンパクトなサイズ感でデイリー使いに便利なアイテムです。\n取り外し可能なショルダー付きで、トートバッグとしても、ショルダーバッグとしてもお使いいただける2WAY仕様。\n程よいシボ感が上品な印象で、オンオフ問わずにお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

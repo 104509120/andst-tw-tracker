@@ -28,5 +28,15 @@
     "to": 483,
     "amount": 207,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/627975/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハンドル付きで持ち歩きやハンギング使用ができるライト。\n乾電池とUSB接続の2WAY仕様です。\nダイヤル式調光で簡単に明るさ調節ができます。\n\n【使用電池】アルカリ単4乾電池×3本(別売り) ■電源：アルカリ単4乾電池3本(別売)・USB給電式(Type-C) ■調光機能：あり（ダイヤル 無極調光） ■USB差込口：Type-C",
+    "detail_source": "jsonld"
   }
 }

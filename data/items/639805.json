@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639805/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "履き心地や歩きやすさにこだわったスリッパ 足裏部分を足の形に添った形状のスリッパ。\n足の形に寄り添う設計で、土踏まずの形にも優しくフィットします。\n料理など長時間立ちっぱなしでもストレスフリーな楽な履き心地。\nシンプルなデザインで、デイリー使いにおすすめです。\nMサイズもご用意しております。\nこちら＞＞ ■対応サイズ：26～27.5cm ■洗濯：不可 ■原産国：中国\n※洗濯はお避け下さい。\n※水に濡れていたり滑りやすい場所では使用しないでください。\n\nスリッパ ルームシューズ 足なり",
+    "detail_source": "jsonld"
   }
 }

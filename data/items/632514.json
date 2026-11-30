@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 19,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/632514/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大きめのビーズがアクセントのハンドストラップ。\n付属のプレートを外して、チャームとしても使用できます。",
+    "detail_source": "jsonld"
   }
 }

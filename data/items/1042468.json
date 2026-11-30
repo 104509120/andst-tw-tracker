@@ -18,5 +18,15 @@
   "first_seen": "2026-11-25",
   "min_price": 990,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1042468/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nドッキングデザインが目を引く、1枚で着映えるカットソー。\n裾のフリルディテールがふんわりとしたかわいさをプラスしてくれます！\n胸元にはリボン紐をあしらい、さりげないガーリー感を演出。\nさらにフリルデザインを重ねることで、顔まわりまで華やかに見せてくれる1枚に仕上げました。\n\n【スタイリング】\nコンパクトなシルエットなので、デニム合わせのカジュアルMIXスタイルにもおすすめ！\nスカートで思いっきりフェミニンにまとめるのも〇",
+    "detail_source": "jsonld"
+  }
 }

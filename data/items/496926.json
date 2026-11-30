@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/496926/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "かわいさも存在感も◎手のひらサイズのニコロゴパーカー！\nニコロゴがプリントされたパーカーモチーフのキーリング。\n本物のスウェットのような生地で、見た目も手ざわりもリアルで可愛いアイテムです！\nバッグや鍵につけるだけで存在感があり、ワンポイントに◎ 自分用はもちろん、お友達やご家族でお揃いにしたり、ギフトにもピッタリ！\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nニコロゴ キーホルダー キーチャーム ストラップ ミニチュア 鍵 ギフト プレゼント",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/647554/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "レピピオリジナルのマーカーチャーム。\nREPIPIロゴ×チェリーとREPIPIロゴ×クマの2種類で、 ロゴの裏側にはお名前を書くことができるデザイン◎ 傘や自分の持ち物に付けてかわいくデコってね！",
+    "detail_source": "jsonld"
+  }
 }

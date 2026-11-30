@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/659786/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着こなしの幅が広がるダブルフロント仕様 ざっくりとした透け感がアクセントなニットベスト\n\n【素材】\nテープヤーン素材のニットベスト。\n太いテープヤーンを使用し、ザックリとした表面感が特徴です。\n【デザイン】\n様々な着こなしが楽しめるダブルフロント仕様。\n裾は透かし柄で切り替え、デザインにアクセントと軽さをプラス。\n前にリボンを垂らし抜け感を作ったり、後ろに結んでかわいらしい印象にするのも◎ トップス ジレ ベスト 2WAY\n\n【スタイリング】\nリボンを結んでガーリーに着こなすもよし、垂らして抜け感を演出するもよし。\nシアー素材のトップスやボーダーと重ねるのもおすすめ。\n透け感もあるため夏でもさらりとご着用いただけます。",
+    "detail_source": "jsonld"
+  }
 }

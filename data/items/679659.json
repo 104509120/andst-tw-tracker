@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/679659/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "HAREらしいモードな印象に仕上げたネクタイネックレス\n\npoint □トレンドのネクタイをHAREらしくモードに落とし込んだアイテム。\n□細めのチェーンを使用し、程よいポイントに。\n□チェーンは長さ調節可能でトップスに合わせて使用できます。\n□シャツなど襟のあるトップスと合わせて綺麗な雰囲気はもちろん、カットソーなどと合わせてちょっとカジュアルな雰囲気で合わせるのも〇",
+    "detail_source": "jsonld"
+  }
 }

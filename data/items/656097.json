@@ -28,5 +28,15 @@
     "to": 516,
     "amount": 129,
     "pct": 20.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/656097/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "立体感のあるサガラ刺繍ワッペンがアクセントの、 ヴィンテージライクなキャップ。\n同系色でまとめることで、存在感がありながらも主張しすぎないので コーデに合わせるだけでこなれ感のあるコーデに。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/654162/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リバーシブル仕様のバケットハット。\n表はさりげない刺繍ロゴがポイントに、裏はペイズリー柄がアクセントになっています。\nスタイリングに合わせて、裏表を変えてお楽しみいただけるアイテム。",
+    "detail_source": "jsonld"
+  }
 }

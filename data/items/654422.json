@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/654422/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "指針のカラーがワンポイント つるんとした白い陶器でお作りしたシンプルな置き時計。\n指針は赤と青で変えて分かりやすく且つデザインポイントにしています。\n既に飾ってあるインテリアの邪魔をしないので、色んな場所に置いてお楽しみください。\n■電池：単三乾電池×1本(別売) ■原産国：中国\n※針は柔らかい素材で出来ているので、曲がっても手で簡単に戻すことが出来ます。針は曲げたり引っかけないようにご注意ください。\n\n時計 置き時計 オブジェ 陶器",
+    "detail_source": "jsonld"
+  }
 }

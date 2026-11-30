@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/632320/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メタリック生地タブレットケース。\n便利な外ポケット付きです。\n11インチ以下までのサイズ対応可能。\n\n▼同シリーズのラインナップはこちら\n・メタリックPCケース[タテ] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・メタリックスクエアポーチ(S) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・メタリックカラビナ付きポーチ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

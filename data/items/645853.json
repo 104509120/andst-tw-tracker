@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/645853/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お部屋のインテリアに 木製フレームに押し花を落とし込みました。\n裏に脚をつけているので自立もしますし、 フックが付いているので壁掛けも可能。\nお気に入りの場所に飾ってお楽しみください。\n形違いもご用意しております。\nタイプBはこちら＞＞ タイプCはこちら＞＞ ■原産国：中国\n※本製品は、天然素材を使用しているため色味やサイズ仕上がりに個体差がございます。\n\nフレーム インテリア 押し花",
+    "detail_source": "jsonld"
+  }
 }

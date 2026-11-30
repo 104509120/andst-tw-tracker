@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 990,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/788763/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "表面感がしっかりあるデザインナロースカート\n\n【デザイン】\nシンプルながらスタイリングにポイントを付けくわえられるデザインスカートです！\n表面感がある素材なので、身体のラインや下着のラインが見えることなく安心して着用することができます。\n【スタイリング】\n・BIGTシャツやシャツチュニックなどと合わせるだけで、普段とは違った装いに◎",
+    "detail_source": "jsonld"
+  }
 }

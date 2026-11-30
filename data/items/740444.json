@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/740444/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンド感◎ 足元に軽やかな抜け感をプラスするバレエシューズ\n\n■Design 程よいシアー感がトレンディな1足。\nボリュームのあるギャザーがスタイリングのアクセントになります。\nギャザー部分にはゴムが入っており、伸縮するので脱ぎ履きしやすいところも◎ カラーによって異なる素材のメッシュを使用し、スタイリングの印象が変わるところもポイントです。\nフラットなソールと足首のギャザーで安定感のある履き心地も魅力。\n■Styling 肌寒い時期はソックスを合わせて季節対応が可能。\nトレンドのワイドボトムとのスタイリングが今年らしくオススメです。",
+    "detail_source": "jsonld"
+  }
 }

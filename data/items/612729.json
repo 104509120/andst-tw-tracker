@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/612729/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ギフトにもおすすめなデザインポーチ デザイナー皆川明氏が描いた「フォレスト・ウェーブ」をホビーラホビーレの色づけ生地で作ったポーチ。\nマチがあるので、収納力はたっぷり。\nコスメ収納やガジェット系など、かさばるものを持ち運ぶのにもおすすめです。\n同じデザインのハンドタオルもご用意しております。\n合わせてお使いいただくのもおすすめです。\nこちら＞＞ ■原産国：日本\n※濡れた状態は色移りの原因になりますので、組み合わせにはご注意ください。\n\nポーチ 日本製",
+    "detail_source": "jsonld"
   }
 }

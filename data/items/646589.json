@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/646589/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルでベーシックなシャツ。\n中肉の素材感で季節を問わずお使いいただけます。\n無地と柄があり、色違いで揃えてもコーディネートの幅が広がります。\n【素材】\n軽さとさらっとした肌触り。\nシワになりにくくお手入れが楽なのも特徴です。\n\n【スタイリング】\n一枚着はもちろん、羽織にしたりアウターやカーディガンのインナーにしたりスタイルや季節によって使いわけられて着こなしの幅が広いです。",
+    "detail_source": "jsonld"
+  }
 }

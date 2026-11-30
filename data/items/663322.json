@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/663322/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お気に入りの一枚が見つかる豊富なカラーバリエーション 体型カバーも叶うパフスリーブTシャツ\n\n【素材】\nさらりとした肌触りのUSA天竺を使用。\n暑くなるこれからの時期にぴったりなイージーケア・接触冷感・部屋干し菌抑制機能・紫外線防止の嬉しい機能付きです。\n【デザイン】\n昨年春夏にも登場したパフスリーブTシャツがアップデート！\n一枚でもきちんと感の出るデザイン。\nお袖のすっきりとしたタック感は継続し、シルエットはAラインにアレンジしました。\nお洒落を楽しみながら、さりげなく体型カバーが叶う一枚です。\nトップス カットソー ボーダー\n\n【スタイリング】\n定番のデニムやチノパン合わせはもちろん、綺麗め素材のパンツとも好相性◎ キャミワンピースやサロペットのインにもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

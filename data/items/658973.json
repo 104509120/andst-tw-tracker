@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/658973/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "1本で2色楽しめるリバーシブルベルト\n\n･機能 2cm幅のベーシックなベルト ブラックとダークブラウンのリバーシブル ･デザイン 1本で着回しが広がるリバーシブル仕様が特徴です。\nビジネスからカジュアルまで幅広く対応できる、汎用性の高いデザインに仕上げました。\n・おすすめスタイリング オンオフ問わず使いやすいデザインのため、スラックスやデニムなど様々なボトムスに合わせられます。\nその日の靴の色に合わせてカラーを選べる便利なアイテムです。\n通勤 通学 ベーシック 小物 プレゼント 高見え プチプラ 大人カジュアル きれい目",
+    "detail_source": "jsonld"
+  }
 }

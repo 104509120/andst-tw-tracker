@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/647563/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンド感のあるレース生地を使用したパッチワークシャツ\n\n【デザイン】\n繊細なレースをパッチワークのように切り替えて織られたデザインシャツです。\n形はシンプルな半袖シャツですが、オーバーシルエットにすることでカジュアル感を演出しています。\nレースですが、甘くなり過ぎず取り入れやすいデザインに仕上がっています！\n【スタイリング】\n・王道のレース×デニムパンツで今年らしく着こなすのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

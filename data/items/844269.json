@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/844269/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのボトムレイヤードスタイルが簡単に完成するカプリパンツ\n\n■Design ミニスカートがドッキングしたカプリパンツが登場★ 足元に軽やかな抜け感を添えるカプリパンツは今年1枚は手元に持っていたいアイテムです。\nトレンドルックに挑戦しやすく、1枚でスタイリングが完成するところが魅力。\nサイドのドローコードでスカートのシルエットに変化をつけられます。\n■Material ニット特有のチクチク感が少ない、柔らかいニット生地を使用。\n夏でも楽しめる厚みで、長い期間楽しめます。\nウエストゴムのイージー仕様なので、過ごしやすいところも魅力。\n■Styling オーバーサイズのシャツやジャケットとのスタイリングがオススメです。",
+    "detail_source": "jsonld"
+  }
 }

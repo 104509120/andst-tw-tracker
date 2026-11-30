@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/628081/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "中身を活かす、シンプルなニコロゴクリアケース クリアな背面に、ニコロゴが映えるiPhone16対応ケース。\niPhone本体のデザインを活かしながら、さりげないアクセントをプラスします。\nステッカーや写真を入れて自分仕様にカスタマイズしても◎ 側面にはTPU素材を使用し、着脱しやすく手になじむ持ち心地に。\n日常使いしやすいシンプルなデザインで、シーンを選ばずお使いいただけます。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nニコロゴ ガジェット スマホケース スマホグッズ iPhoneケース モバイルグッズ クリア シンプル",
+    "detail_source": "jsonld"
+  }
 }

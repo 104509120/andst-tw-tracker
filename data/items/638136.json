@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638136/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハリのある生地で上品な肌離れを実現\n\n・デザイン 着丈を若干短くしたことにより、これまで以上に羽織りシャツとしての汎用性が増しました。\n\n・おすすめスタイリング 展開ラインナップの中でも最もきれいな表面感のシャツですので、きれいなシルエットのスラックスと合わせてサマになります。\n春先の清潔感あるスタイリングにおすすめです。\nサラサマシリーズ一覧はこちら サラサマシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

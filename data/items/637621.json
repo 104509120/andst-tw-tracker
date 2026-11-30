@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/637621/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "＼ 高橋愛さん着用アイテム ／\n\n暑い夏でも快適に穿けるデニムパンツ\n\n【デザイン】\n薄手で軽い素材を使用し、さらっと着用できるデニムパンツです。\nシルエットは程良く肌離れする太すぎないシルエットにしています。\n様々なスタイリングに合わせやすい万能アイテムです！\n【スタイリング】\n・インナーにタンクトップを合わせてシャツを羽織ると涼しげな春らしいスタイリングが完成します。",
+    "detail_source": "jsonld"
+  }
 }

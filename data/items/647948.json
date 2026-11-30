@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/647948/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "全体に大きめのスパンコールをあしらったバッグ。\n取り外し可能なショルダー紐付きで、ショルダーバックとしても、ハンドバッグとしてもお使いいただける2WAY仕様になっています。\n軽量で、コンパクトすぎず程よいサイズ感なので、幅広いシーンで活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

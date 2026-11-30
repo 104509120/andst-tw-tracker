@@ -18,5 +18,16 @@
   "first_seen": "2026-11-26",
   "min_price": 1390,
   "max_price": 2790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/870466/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ヴィンテージ感のあるオリジナルの\nレリーフ金具がポイントのミニ巾着ショルダー＆ハンドバッグ\npoint\n□金具は一から作成し、ハレオリジナルで人と被らないデザイン\n□彫刻の様なデザインで、上品でモードな印象\n□ショルダーでも手持ちでも使える仕様でトレンド感抜群\n□内側に小分けのポケット付きで、細々している物も入れやすく機能性〇\n□ソフトな生地で作成している為、肌触りが良く普段使いしやすい\nset item\n同じレリーフ金具を使用した財布のご用意あり。\n★ブラウザの方はこちらから\n【同デザインアイテムはコチラ】\n★アプリの方はこちらから\n【同デザインアイテムはコチラ】\n\n素材：表地：合成皮革 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

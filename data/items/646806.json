@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/646806/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかくて嵩張らない！\n大好評のミニ財布に新デザインが登場 コンパクトで軽く、使い勝手抜群の二つ折り財布。\n小さめのバッグにも入るサイズ感ながら、出し入れしやすい小銭入れやお札スペース、カードポケットなど機能面も充実！\nフロントには金具の「n」のロゴマークを付けており、シンプルながらもさりげないアクセントになっています。\nメインとしてお使いいただくのはもちろん、ちょっとしたお出掛けや荷物を増やしたくない旅行などにもおすすめです。\n\nミニ財布 L字財布 ウォレット ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

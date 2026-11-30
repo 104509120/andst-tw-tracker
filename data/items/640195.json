@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/640195/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなリブニットワッチ。\n綿だけではなくペーパー由来の素材を混ぜ込んでおり、汗ばむ季節でもサラッと快適に着用いただけます。\nベーシックで合わせやすいライトグレーとチャコール、スタインリングのアクセントになるブルーをご用意しました。",
+    "detail_source": "jsonld"
+  }
 }

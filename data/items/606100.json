@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 78,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/606100/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "吸盤で壁に貼り付けて、手元の定点撮影などが可能なスマートフォンケース。\nスタンドとしてもお使いできます。\n鏡、窓、その他の清潔で平らな表面に貼り付けてご使用ください。\n\n▼サイズ違いの[iPhone13/14/15]用はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

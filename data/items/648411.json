@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/648411/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "母の日などのギフトにもおすすめ バッククロスタイプのデザインにお花の刺繍を施したエプロン。\nあえて刺繍糸を控えめな色にしたので、生地に馴染んで自然な仕上がりにしました。\n着脱しやすい日常使いしやすいデザインは、プレゼントにもおすすめです。\n■原産国：インド\n※この製品は、織の特性上、多少の縮みがございます。\n※濃色の場合は、色が落ちることがありますので、洗濯の際は他の物と別にお取り扱いください。\n※刺繍の裏側の当て布は洗濯により脱落しますが品質上、問題ございません。\n\nエプロン 母の日 プレゼント ギフト 刺繍 お花 フラワー",
+    "detail_source": "jsonld"
+  }
 }

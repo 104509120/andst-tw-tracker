@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 207,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652866/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オールシーズンで活躍するシンプルTシャツ。\nややゆったりとしたシルエットでリラックス感のある着こなしができる1枚です。\n\n【素材】\n適度な厚みでさらっとした肌触り。\n【スタイリング】\n1枚着としてはもちろん、羽織アイテムやカットソーとのレイヤードスタイルもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

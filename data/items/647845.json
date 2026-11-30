@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 716,
   "max_price": 1790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647845/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ベーシックで使いやすいデザイン シンプルで着回しのきくニットカーディガン\n\n【素材】\n程よく厚みのある生地を使用。\n着心地がよく肌触りが良いのも特徴です。\n【デザイン】\nシンプルなデザインの春らしいニットカーディガン。\nVネック開きですっきりと見える胸元のデザインは、インナーを変えた着回しもお楽しみいただけます。\nサークル状になった丸い裾もデザインポイントです。\n\n【スタイリング】\nインナーはカットソーやシアートップス、キャミソールなど幅広いアイテムと好相性◎ フリルブラウスなどをインに合わせて、襟のデザインをカーディガンからのぞかせた着こなしもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

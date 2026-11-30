@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/687289/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ボリューム感が大人可愛い一枚 様々なレイヤードを楽しめるタンクトップ\n\n【素材】\n本体はベーシックな天竺を使用。\n切り替え下は優しめなコットン布帛生地を使用しています。\n【デザイン】\n異なる生地を組み合わせたタンクトップ。\n布帛部分はボリュームがありながら、大きめな襟ぐりで華奢に見えるシルエットが特徴です。\n大人な雰囲気でお楽しみいただけます。\n\n【スタイリング】\nシンプルなニットのインナーやゆったりシャツと合わせたスタイリングがおすすめ。\nカーディガンのインにも◎",
+    "detail_source": "jsonld"
+  }
 }

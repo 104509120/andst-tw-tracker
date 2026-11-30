@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/588220/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ベアモチーフのキーホルダー。\nやわらかい肌ざわりで、ふっくらしたシルエットが可愛らしいアイテム。\nバッグやポーチ、鍵等につけやすいコンパクトなサイズ感です。\n\n▼その他、ベビー・キッズ向けアイテム ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

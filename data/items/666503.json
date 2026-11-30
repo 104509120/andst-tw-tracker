@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/666503/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\n上半身を華やかに演出するラッフルデザインがポイントの ワンショルブラウス。\nウエストをシェイプさせたメリハリのあるペプラムシルエットも可愛い♪ 共布を使用したチョーカーが付属しているので デコルテのアクセントにもおすすめ◎ 大人っぽくて甘さも漂わす、1枚で主役になるアイテムです。\n\n【スタイリング】\nルーズなシルエットのワイドデニムを合わせて抜け感をプラス！\n甘さと辛さのコントラストがトレンド感のあるスタイリングに◎",
+    "detail_source": "jsonld"
+  }
 }

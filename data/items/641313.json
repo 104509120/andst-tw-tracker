@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/641313/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚着はもちろん、レイヤード使いも可愛い\n\n・デザイン ふんわりとしたフリルカラーとキャンディスリーブが目を惹く、チュニック丈ブラウスです。\n袖口にもフリルを施すことで、スウェットやニットとレイヤードした際にも手元が可愛らしく見えるようこだわりました\n\n・おすすめスタイリング 肌寒い時期は、ニットカーディガンを上から羽織るコーディネートがオススメです。",
+    "detail_source": "jsonld"
+  }
 }

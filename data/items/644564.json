@@ -28,5 +28,15 @@
     "to": 483,
     "amount": 207,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644564/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メッシュ素材の保冷ソフトクーラーバッグ。\n内側にはメッシュポケット付きなので、保冷剤を入れて飲み物の持ち運びに便利です。\n500mLのペットボトルが約8本入ります。\nアウトドアはもちろん、部活動などのスポーツ時やお買い物等のデイリー使いにもおすすめ。",
+    "detail_source": "jsonld"
   }
 }

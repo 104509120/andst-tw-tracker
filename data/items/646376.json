@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/646376/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "甘すぎない大人のメタルハート\n\nチェーンの先にあしらった、メタルハートパーツがポイントのネックレス。\nパーツは程よい立体感とツヤ感があり、大人っぽい印象。\nハートながら甘くなりすぎず、大人っぽい印象に仕上げています。\n甘さを抑えたデザインとゴツめのチェーンで、さりげなくアクセントやフェミニンさをプラスしたい時におすすめです。\nプチプラ お出かけ ポイント 太 ぷっくり モチーフ",
+    "detail_source": "jsonld"
+  }
 }

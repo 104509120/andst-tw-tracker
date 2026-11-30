@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/710515/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "上品さと程よいカジュアル感を両立したボーダーTシャツ\n\n・素材/機能 マルチボーダーTeeが今回新登場。\n綺麗なコットン糸を使用しながらも、生地洗いをかけて程よいカジュアル感を演出した天竺素材を使用。\n・デザイン 合わせやすいリラックスシルエット。\n程よいカジュアル感で大人っぽい配色感のマルチボーダーTeeデザイン。\n\n・おすすめスタイリング カジュアルボトム合わせがおすすめ。\n綺麗めのパンツと合わせて上品さとカジュアルのミックススタイルも楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

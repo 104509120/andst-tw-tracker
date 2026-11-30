@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/492254/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "醤油や薬味を入れる仕切りがついた、日本製美濃焼きの角皿。\nサイドの絵柄が高級感があり、お刺身を盛り付けるだけでも特別感を演出してくれます。\nお刺身以外にも天ぷら、おつまみの盛り付け等、様々な料理にお使いいただけます。\n醤油皿を別で用意しなくて良いので洗い物も少なく済むのも嬉しいポイント。\nスタッキングも可能なので、便利な逸品です。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：可\n※生産工程上、釉薬のムラなど多少の個体差があります。\nご使用に際しては問題ございませんので、予めご了承ください。",
+    "detail_source": "jsonld"
+  }
 }

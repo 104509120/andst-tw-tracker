@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/647492/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ドライタッチでシアー感のある糸を使用したニットカーディガン\n\n【デザイン】\nショートな丈感とワイドな袖がポイントのカーディガンです。\n身頃と袖がリブ切り替えになっており、シンプルですがデザイン性のある1枚に仕上げています。\n【スタイリング】\n・セパレートスタイルはもちろん、ジャンスカやサロペットのインナー使いでも活躍します！",
+    "detail_source": "jsonld"
+  }
 }

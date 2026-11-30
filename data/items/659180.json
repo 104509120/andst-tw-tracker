@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/659180/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 着るだけで即大人GIRLYが叶うトレンド襟ブラウス。\n広めのVネックと大胆なラッフルで、お顔周りが華やかに、 小顔見えも叶う優秀アイテム。\nフロントのリボンとお袖部分のリボンは、 大きめですがリボン自体は細いので程よくあまめな雰囲気に。\nワンポイントのバーロゴプレートが大人っぽいデザイン。\n◆素材 さらっと楽ちんで、しわが付きにくい素材。\n\n◆スタイリング トキメキデニムやホックデニムパンツと合わせてカジュアルコーデや ショートパンツ、プリーツスカートにニーハイソックスや ハイソックス、シアーソックスにローファーや厚底スニーカー、 レースアップブーツ、サンダルやメリージェーンなどと合わせて あまあまな大人GIRLYコーデがカワイイ。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639354/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "サイズ展開豊富なリブレギンス\n\nTシャツの下やワンピースと合わせると可愛いレギンスパンツです。\n100cm～130cmの4サイズ展開で身長に合わせてお選びいただけて、伸縮性もあるので動きやすく着脱もしやすく◎ ピスネームがポイントで、子どもらしい色味なので履くだけで可愛くなるレギンスパンツです。",
+    "detail_source": "jsonld"
+  }
 }

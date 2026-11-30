@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/815993/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロントタックから生まれるペプラムシルエットが魅力のデザインTシャツ\n\n【デザイン】\n立体感のあるデザインが自然なメリハリを演出し、女性らしい印象に仕上げてくれます！\n後ろにギャザーが入ることで、自然なペプラムラインになり、気になる腰回りもカバーしながら着用することができます。\nまた前後2WAY仕様なのでギャザーの方を前にすることも◎\n【スタイリング】\n・すっきりとしたシルエットのボトムスと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

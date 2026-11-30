@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/666477/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "今年トレンドの刺繍を全面に施したトレンド感のある開襟シャツ\n\n【デザイン】\n夏らしいサラっとしたタッチの楊柳素材のシャツです。\n刺繍は中花で、生地と同色にすることで大人っぽく着用できるように仕上げています。\n【スタイリング】\n・ジャストなサイズ感でワイドパンツ合わせはもちろん、ロングワンピースの上から羽織るスタイリングもバランスが良く◎",
+    "detail_source": "jsonld"
+  }
 }

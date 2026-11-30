@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/678446/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日差しも汗も怖くない高機能素材\n\n・素材/機能 UVプロテクト 吸水速乾 イージーケア さらっと羽織れるメッシュ素材のパーカーが新登場しました。\n小さなメッシュ穴なので、メッシュ感が強すぎず合わせやすい素材に仕上がっています。\n・デザイン 着回しやすいリラックスシルエットです。\nフードはスポーティになりすぎず、普段使いしやすいスタンドフードデザインに仕上がっています。\n\n・おすすめスタイリング アーバンスラックスなどのきれいめなボトムスやジャケットと合わせるとバランスが取りやすくおすすめです。\nデニムやチノパンツで合わせるのも素敵です。\nさらっとカーディガン代わりに使えるので、いつでも万能に活躍します。",
+    "detail_source": "jsonld"
+  }
 }

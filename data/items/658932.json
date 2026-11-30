@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/658932/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "襟や袖のフリルがポイントのデザインブラウス。\n透け感が涼しげで身幅にゆとりもあるのでリラックス感のある着心地の1枚です。\n襟元の紐は垂らしたり結んだり気分によって変化をつけることも。\n【素材】\nシボ調の柔らかく肌触りの良い素材感。\n\n【スタイリング】\nシンプルなデニム合わせもおすすめ。\nボタンを開ければ羽織としても活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

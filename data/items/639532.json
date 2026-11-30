@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639532/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ドライタッチでシボ感のある楊柳素材のブラウス\n\n【デザイン】\n程良いシアー感もあり夏らしい1枚に仕上げたブラウンです。\n贅沢に肩に入れたシャーリングデザインがポイントになっています。\n抜け感のあるVネックとチュニック丈にすることで、甘すぎない印象に仕上げています！\n【スタイリング】\n・カジュアルなデニムパンツと合わせる王道甘辛MIXスタイルがおすすめです。\n・キッズサイズもございますので、リンクコーデもお楽しみいただけます！\n【キッズサイズはこちら】\n☆813185\n【KIDS】たっぷりギャザーブラウス→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

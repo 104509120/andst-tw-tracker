@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/804494/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ショート丈のシャツとイレヘムのキャミチュニックがセットになったお得アイテム\n\n【デザイン】\n同素材の生地を使用しておりシャツの中にキャミソールを合わせたり、シャツの上からキャミソールを合わせたりと様々な着方ができるアイテムです。\nイレヘムのキャミチュニックは今季のトレンドとしても◎\n【スタイリング】\n・長すぎないキャミチュニックとショート丈のシャツなのでワイドパンツとの相性も良く、硬めから柔らかめのボトムスまで幅広く合わせることができます！",
+    "detail_source": "jsonld"
+  }
 }

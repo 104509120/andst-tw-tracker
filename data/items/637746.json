@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/637746/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルながら、ふんわりと立体感のあるワッフル生地が特徴のスリッパ。\nオールシーズン対応可能な素材で、普段使いはもちろん、来客用にもおすすめ。\n中材にはヘタリにくく履き心地のよい素材を使用し、着用感にもこだわったアイテムです。\n\n■対応サイズ：23～25cm ▼同アイテムのLサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

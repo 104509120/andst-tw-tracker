@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/641322/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン GIRLYな主役級ワンピース。\nトレンドのドット柄で、着るだけでカワイイ。\nウエスト切り替えが高いので低身長さんでも バランス良く着こなしていただけます。\n小さめのドット柄なので、子供っぽくならずお洒落見えします◎ 柔らかい素材で着心地バツグン！\n◆素材 柔らかいさらっとした素材。\n\n◆スタイリング ボタンを閉めて1枚でさらっと着ていただくのはもちろん、 上からカーディガンやニットを合わせて襟やお袖のフリルを 見せるあまめコーデもカワイイ。\n足元はニーハイやハイソックスにローファーやレースアップブーツ を合わせるのがオススメ。\nヘアアレンジや小物合わせでよりお洒落さん見えします！",
+    "detail_source": "jsonld"
+  }
 }

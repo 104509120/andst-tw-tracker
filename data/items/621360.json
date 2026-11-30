@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 19,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/621360/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持つだけで気分が上がる、スマホアクセサリー。\nキーリングハンガーをスマホケースに貼り付けることで、チャームを取り付けることができます。\nスマホチャームのほかにも、色々なアイテムにつけたくなる可愛いアイテム。\nふんわり揺れるファーがスマホをおしゃれに演出します。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/816964/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "着るだけで重ね着完成のカップ付きセット\nタンクトップとリブキャミソールの2点セット。\nキャミソールはカップ付きで、他アイテムのインナーとしても着まわせます。\nシアー感ある素材と鮮やかなカラーで、着るだけで簡単におしゃれな重ね着スタイルが完成します。\nデニムと合わせたカジュアルスタイルが特におすすめ。\n重ね着 パステル 着回し コスパ\n\n素材：(アウター) ポリエステル70％ レーヨン30％ (インナー) 本体：ポリエステル58％ 綿42％ メッシュ：ナイロン100％\n洗濯表示：イエロー×オフ60で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

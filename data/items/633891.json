@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 387,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633891/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "透け感のある幅広リボンがアクセントになったハット。\nワンピースにはもちろん、シンプルなTシャツコーデのポイントにもぴったりなアイテム。\n長めのリボンは、そのままラフに垂らして楽しむのはもちろん、あご下で軽く結んだり、後ろでリボン結びにしたりと、お好みに合わせてアレンジが可能。\nつばが広めなので、紫外線対策としても活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

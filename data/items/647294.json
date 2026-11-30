@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/647294/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "毛足が長くて心地いいフロアマット。\n玄関やベッドサイドに敷いたり、リビングのアクセント使いにもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

@@ -28,5 +28,15 @@
     "to": 145,
     "amount": 58,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/638105/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "腕時計やアクセサリー、ディフューザーを置いてインテリアのポイントになる、インテリアマット。\n植木鉢の下に敷いて、傷・水漏れを防止にもおすすめ。\n\n※こちらの商品ページはMサイズです。\n▼同アイテムのSサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

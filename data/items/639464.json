@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639464/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アームとバックのクロシェが目を惹く切り替え裏毛チュニック\n\n【デザイン】\nデザインが華やかなので1枚で映えるチュニックです。\n配色になっているところがポイントになっています。\n腰回りが隠れる丈なので、安心感も◎ キッズ展開もあるので、リンクコーデもお楽しみいただけます！\n【スタイリング】\n・すっきりシルエットのフレアパンツやナロースカートと合わせるのがおすすめです。\n・艶感のあるスカートと合わせてカジュアル×綺麗めのコーディネートも◎\n【キッズサイズはこちら】\n☆652787\n【KIDS】袖クロシェスウェットプルオーバー→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

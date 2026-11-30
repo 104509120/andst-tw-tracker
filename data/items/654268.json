@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/654268/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フレアシルエットのロング丈スカート。\n長めの着丈でも動くたびにふんわりと揺れるデザインで、軽やかさをプラスできる1枚です。\nウエストにはゴムを使用し着脱もしやすく、裏地もついているので透ける心配なく1枚でも着用頂けるアイテムです。\n【素材】\nややマットな微光沢感のあるソフトで滑らかな素材感。\n裏地も付いているので透けることなく着用いただけます。\n\n【スタイリング】\n長めの着丈なのでコンパクトなトップスとの相性〇 シャツやブラウスなどのきれい目と合わせれば上品なスタイリングが完成します。",
+    "detail_source": "jsonld"
+  }
 }

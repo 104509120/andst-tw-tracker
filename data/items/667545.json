@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/667545/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ 毎年人気のサイクルリブパンツ！\n今年はマルチボーダーに加えて、レギンスでも人気のフトボーダーピッチが仲間入り。\n伸縮性もある素材で、動きが激しい子どもでもストレスなく着用いただけます。\nゆったりオーバーサイズのTシャツやワンピースに合わせてもカワイイ。\nこの夏何枚持ってても困らないアイテムです！\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
+  }
 }

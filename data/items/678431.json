@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/678431/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "去年即完売アイテムがアップデート\n\n・デザイン 胸元のシャーリングが目を引くサロペット。\n楽ちんながら、Vネックや胸元の切り替えでスタイルUPできます。\n背中側のリボンもポイント。\nソフトオケージョンからタウンユースまで、様々なシーンで活躍します。\n一枚でスタイリングがきまる、優秀な着映えアイテムです。\n・おすすめスタイリング シンプルなインナーと合わせて、潔く一枚で着こなすのがおすすめです。\n本格的に暑くなるまでは、長袖インナーと重ねても。\nジャケットやブルゾンを羽織ってもバランス良くまとまります。\nリゾート 旅行 体型カバー リラックス チェック お出かけ 夏重ね着 レイヤード ゆったり 海 川 アウトドア",
+    "detail_source": "jsonld"
+  }
 }

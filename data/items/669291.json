@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/669291/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "配色襟がアクセントになったカーディガン。\nゆとりのある身幅に二の腕がしっかりと隠れる長めの袖丈で着やすさのある1枚です。\nボタンを開けて羽織としてはもちろん、ボタン留めのプルオーバー風の着こなしもおすすめです。\n【素材】\n綿混の柔らかく伸縮性のあるリブ仕様の素材。\n\n【スタイリング】\nボタンの開け閉めで着こなしが楽しめるアイテムです。\nカジュアルなボトムとの相性〇",
+    "detail_source": "jsonld"
+  }
 }

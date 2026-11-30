@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/806460/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚で安心のパンツ付きスカート\n\n・デザイン シボ感のある立体的な素材に、華やかなプリント柄をのせたドッキングタイプのスカパンです。\n伸縮性のある生地とウエストの総ゴム仕様で、お着替えもラクラク。\nふわっと広がるスカートが可愛らしく、内側はパンツ仕様のため、元気に動き回ってもインナーが見えずに安心です。\n右ポケット、ゴム替え口付き。\n\n・おすすめスタイリング ポコポコ柄チュニックとセットアップにするのがおすすめです。\n素材や柄が目を引くため、シンプルなＴシャツでもスタイリングが決まります。\nポコポコ柄チュニック アプリの方はこちら ポコポコ柄チュニック 100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
+  }
 }

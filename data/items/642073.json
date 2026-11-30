@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642073/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち歩きにも便利なミラー付きの小物ケース。\n型崩れしにくいハードタイプです。\nアクセサリーなどの小物を収納するのに便利なサイズ感。\n普段使いから、旅行などのアウトドアシーンまで幅広く活躍するアイテムです。\nユニセックスでお使いいただけるデザインで、ギフトにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

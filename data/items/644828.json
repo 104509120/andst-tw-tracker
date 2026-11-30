@@ -28,5 +28,15 @@
     "to": 245,
     "amount": 98,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644828/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "編み模様の配色デザインと、天然木を使用したビーズがアクセントになったマルチストラップ。\n透明のアタッチメント付きで、ストラップ穴の無いスマホケースにも装着可能です。\nカラビナが両端についており、ストラップも付属でついているので、携帯やハンディファンにつけて持ち運びができます。\n\n▼同シリーズのハンドストラップはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

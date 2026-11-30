@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647805/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚でサマになる透かし柄 初夏まで着用できるニットプルオーバー\n\n【素材】\nドライタッチなブークレ素材を使用。\nざらっとした表面感が特徴です。\n【デザイン】\n5ゲージで作成された透かし柄のニットプルオーバー。\nしっかりしつつも抜け感のある編地がポイントで、一枚でもサマになるデザインです。\nインナー次第で初夏までご着用いただけます。\nトップス ニット シアー\n\n【スタイリング】\nデニム合わせの大人カジュアルな着こなしや、サロペットのインにもおすすめな一着。\n綺麗めパンツと合わせた女性らしいスタイリングや、インにロンTなどを合わせても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/666487/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nすっきりとした印象のバイアスチェックが大人っぽい♪ 1着で着映えするロングキャミワンピース。\n軽やかなフレアシルエットにドレープや切り替えデザインを入れ、 女性らしいシルエットを演出しています。\nレースリボンが付属しているので、お好みでスタイリングの アレンジを楽しめるのも嬉しい◎\n\n【スタイリング】\n足元は抜け感のあるミュールやサンダル合わせが可愛い◎ デイリーコーデにはカジュアル小物を合わせて、 お出掛けには上品にカーデをプラスするのがおすすめ！",
+    "detail_source": "jsonld"
+  }
 }

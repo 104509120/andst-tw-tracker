@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/679829/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "パイル素材を使用したジョガーパンツ\n\n【デザイン】\nふんわりと触り心地が良い表面で、裏面は接触冷感の機能付きで暑い夏に嬉しいポイント◎ 脇部分にパイピングでラインが入っていて、少しスポーティ要素もプラスしています。\n【スタイリング】\n・布帛素材のシャツ×サンダルと合わせた抜け感のあるスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

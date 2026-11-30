@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/815911/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "高通気で夏も涼しい快適カットソー\n\n・素材/機能 高通気 吸水速乾 UVカット よれにくい首回り AIRY BREEZEシリーズにカットソー群が新登場。\n・デザイン 一枚でサマ見えするリラックスシルエット。\nカラーリングを含め大人上品カジュアルを楽しめるTシャツです。\n\n・お勧めスタイリング ワイドめなきれいめスラックスやチノがおすすめです。\nすっきりしたボトムでもバランスがとりやすく、上品な大人リラックススタイルをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

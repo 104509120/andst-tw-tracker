@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/612044/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "もちもちとした、弾力のある低反発ウレタンを使用したサークルクッション。\n\n腰やヒップをしっかりと守ってくれ、テレワークなどの慣れないイスで長時間の作業する際にもおすすめ。\nイスやベンチ、フローリングの上など、生活スタイルに合わせてお使いいただけます。\nカバーは、取り外してネットに入れれば、洗濯機で洗えるのもうれしいポイント。",
+    "detail_source": "jsonld"
+  }
 }

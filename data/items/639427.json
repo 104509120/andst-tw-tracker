@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639427/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "昨年大人気だったチュニックがアップデートして登場！\n\n【デザイン】\nご好評いただいたデザインはそのまま、吸水速乾の素材になりました！\n暑い夏でも快適に着用することができます。\n着丈は前後差があり、気になる部分のカバーも叶います！\n【スタイリング】\n・デニムパンツと合わせたカジュアルスタイルがおすすめです。\n・人気のプリーツパンツと合わせたラフなスタイリングも◎",
+    "detail_source": "jsonld"
+  }
 }

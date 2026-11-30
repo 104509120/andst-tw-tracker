@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639331/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIM人気のサラキレシリーズからレイヤードチュニックが登場！\n\n【デザイン】\nチュールをレイヤードした1枚でおしゃれなシャツチュニックです。\nボタンを閉じても羽織りでも可愛いアイテムで、特にピンク22は配色になっているところがポイント◎\n【スタイリング】\n・チュニック丈なので細身のパンツやナロースカートとの合わせがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

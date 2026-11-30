@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/600772/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■素材■ 透け感が特徴のチュール素材を使用したトレンド感ある素材です。\n■デザイン■ 程よい透け感が今季らしいアイテム。\nトレンドの柄を入れることで今までには無いシアープルオーバーに仕上げました。\n\n■スタイリング■ ワンピースやベストの下に合わせてお使いいただけます。\n.",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/647309/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ 長さ調節が可能なコードスライド仕様のチョーカー。\n首元にフィットさせたり、少し余裕を持たせたりと、 スタイリングに合わせてアレンジできます。\n華奢なコードがさりげなくポイントになり、 カジュアルから綺麗目まで幅広いコーデに合わせやすいデザインです。\n首元に抜け感をプラスしたい時におすすめのアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

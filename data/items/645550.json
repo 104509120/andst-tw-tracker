@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/645550/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかさもあり体にフィットする素材のショルダーバッグ\n\n・ほんのりシボ感のあるフェイクレザー素材\n・横長でミドルサイズの使いやすいバッグ\n・ショルダーが2種類あるので肩掛けにもショルダーにも対応◎\n・ダブルフラップで簡単に開閉でき、インナーポケットもついているので機能性も優れています！\n・カジュアルにも綺麗めのスタイルにも幅広く合わせやすいバッグです！",
+    "detail_source": "jsonld"
+  }
 }

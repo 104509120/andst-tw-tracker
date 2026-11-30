@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/656305/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マルチに使えるリバティ柄トレー リバティプリント生地に樹脂加工を施したトレー。\n水や汚れを拭き取りやすく、食事を運ぶのはもちろん ラキッチンやデスク周りの小物を並べたりと使い方はアイディア次第。\n小ぶりなサイズ感なので、場所を取らず置いておくことが出来ます。\nまた、電子レンジも対応可能。\nトレーに乗せたままお食事を温めて、ランチトレーとしてもお使いいただけます。\nリバティプリントが華やかで、テーブルコーディネートのアクセントにも◎ ■電子レンジ：可 ■原産国：日本\n※電子レンジをご使用の際は、食品を必ず乗せて行ってください。トレーのみの過熱は、破損の恐れがあります。\n\nリバティプリント トレー おぼん",
+    "detail_source": "jsonld"
+  }
 }

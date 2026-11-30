@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/745432/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "スマホもリップも、これ一つで\n身軽なお出かけを叶える、多機能ショルダー\nリップホルダーがドッキングした便利なスマホショルダー。\nお出かけ中、バッグの中で迷子になりがちなリップを専用のチャームにセットして、スマートに持ち運びが可能。\nショルダーストラップとしてはもちろん、パーツの付け替えでハンドストラップとしても使える2WAY仕様で、その日のスタイルに合わせてアレンジを楽しめます。\nスマホシートが付属しているので、お気に入りのスマホケースに挟むだけ◎\nアクセサリー感覚で身につけられる優秀ガジェットアイテムです。\nスマホショルダー スマホストラップ ハンドストラップ リップチャーム モバイルアクセサリー\n\n素材：合成皮革 ポリエステル 鉄 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

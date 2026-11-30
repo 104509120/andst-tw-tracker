@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/663946/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "男女問わず楽しめる★ ルームキーデザインの遊び心が効いたキーチャーム\n\nキーチャームとしてはもちろん、バッグやボトムに付けて幅広く楽しめるアイテム。\n軽い素材と、大きすぎないサイズ感が、荷物やスタイリングの邪魔にならず◎ シンプルなカラーリングなので、お手持ちのチャームとの重ね付けも楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

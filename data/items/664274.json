@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/664274/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い日に嬉しい接触冷感で快適な着心地\n\n・素材/機能 接触冷感 イージードライ イージーケア 春夏に快適な機能を搭載したライトクッションCOOLです。\n・デザイン トレンド感のあるゆったりしたシルエットで、上品なフォルムです。\n生地のふくらみ感もしっかりあるので、綺麗なシルエットが出るデザインとなっています。\n裾のレイヤードデザインとニット襟デザインもポイントです。\n\n・お勧めスタイリング 細身のボトムスと合わせて、きれいめにまとめたコーディネートがおすすめです。\nリラックス感のあるきれいめボトムスと合わせて、大人リラックススタイルとしてまとめるのも良いです。",
+    "detail_source": "jsonld"
+  }
 }

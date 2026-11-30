@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/638762/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "身体のラインを拾いにくい立体感のあるパンツ\n\n【デザイン】\n斜めに裁断した生地を使用したデザインパンツです。\nストレッチが効いていて、ウエストはゴム＋紐でゆったりと楽に着用することができます。\n脚のシルエットを拾わないのにスッキリ見えするのが嬉しいポイントです！\n【スタイリング】\n・チュニックトップスやBIGシャツなどと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

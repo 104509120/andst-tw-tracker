@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680412/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シアーフリルの袖が目を引く主役Ｔシャツ\n\n・素材/機能 吸水速乾 襟がよれにくい\n・デザイン シンプルなボトムと合わせるだけでコーディネートが決まる、袖のデザインがパッと目を引くシアーフリルスリーブのＴシャツです。\nフリルのデザインに対してフォトグラフィックのプリントを合わせることで、甘辛デザインに仕上げました。\n\n・お勧めスタイリング サッカー素材のイージーパンツやデニムワイドパンツなど、リラックス感のあるカジュアルパンツと合わせて甘辛ＭＩＸスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

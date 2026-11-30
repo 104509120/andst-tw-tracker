@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/639017/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン レピピで大人気のベーシックデザインのタンクトップ。\nしっかりフィットする浅めのパット入りで使いやすさも◎ パット部分は柔らかく、表に響きにくい仕様。\nバッドより下は1枚地なので、暑苦しくないのもポイントです。\nカラバリ豊富で1つは持っておきたい万能アイテム！\n◆素材 伸縮性のある動きやすいリブ素材。\n\n◆スタイリング シャツやZIPフーディのインナーに合わせたり、 シアー素材、メッシュ素材など透けるアイテムと合わせると コーデの差し色にもなってカワイイ。\nワンピースやサロペット合わせなどどんなアイテムとも相性バツグン◎ ロングシーズン着用いただけます。\n宿泊学習、修学旅行にも◎",
+    "detail_source": "jsonld"
+  }
 }

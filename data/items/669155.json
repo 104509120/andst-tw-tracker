@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/669155/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "今年らしいフェミニンなデザイン 一枚着でも羽織としても着用できるフリルブラウス\n\n【素材】\n特殊な染料を使うことで、ガーメントダイのような表情を表現。\n軽やかで着心地が良いのも特徴です。\n【デザイン】\nこれからの時期にぴったりな軽やかな着心地のシャツ。\nカジュアルな雰囲気にフリルディティールをプラスした、今年らしいフェミニンなデザインです。\n一枚着としてはもちろん、軽いアウター感覚でもご着用いただけます。\nトップス ブラウス シャツ チェック\n\n【スタイリング】\nデニムパンツやイージーパンツと合わせたカジュアルな着こなしが◎ タンクトップやキャミソールの上に羽織ったり、軽いアウター感覚で着用するのもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/643416/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "たっぷり入ったシャーリングとフリルがポイント\n\n・デザイン たっぷり入ったシャーリングとフリルがポイントのチュニック丈のブラウス。\n身頃のシャーリングに加え、後ろ襟や袖口にもゴムを使用しているため、着脱もラクチンです。\n\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
+  }
 }

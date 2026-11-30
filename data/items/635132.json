@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/635132/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "UNIVERSAL OVERALL×GLOBAL WORK\n\n・素材/機能 UNIVERSAL OVERALLとコラボレーションして開発した、機能的な水陸両用ショーツです。\nリップストップの生地を使い、カーゴポケットを配するなどワークウェアらしい特徴を取り入れました。\n春夏のアクティブシーンに活躍間違いなしの一着です。\n\n【 UNIVERSAL OVERALL / ユニバーサルオーバーオール 】\n1924年に創業したアメリカ、シカゴのワークウェアブランド、 ユニバーサルオーバーオール。\nハードでリーズナブルなアイテムを、 ほぼ1世紀近くに渡り拘って追求し続けている。\n現在でも、アメリカでは数少ないリアルワークウェアとして、 多くのワーカーたちに支持されているブランドです。",
+    "detail_source": "jsonld"
+  }
 }

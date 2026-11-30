@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/601573/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LAKOLEのガジェットシリーズ。\nやわらかく、絡みづらいTPE素材を採用した、USBケーブル。\nデスク周辺やベッドサイドなどで使いやすい1mタイプです。\niPhone、iPadなどのLightning端子の端末の充電やデータ転送にお使いいただけます。\nmicroUSB(充電のみ対応)との3way仕様です。\n\n※こちらの商品は急速充電対応ケーブルではありません。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/680424/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "背負う⇔肩掛けの2WAYで使える フェイクレザー素材のナップサック。\nフロントのレピピロゴプレートがカワイイ。\nカジュアルに見えがちなナップサックですが、素材、フォルム、 大人っぽいチェーンでお姉さん見えするデザインに。\nチェーン部分は長さ調節が可能なので、低身長さんもジャストな シルエットでお使いいただけます◎ 巾着タイプで間口が大きく開くので、荷物の出し入れが スムーズにできるのもポイント。\nコンパクトな見た目ですが、お財布やリップや小物、スマートフォン など必需品をしっかり収納できる優秀アイテムです！",
+    "detail_source": "jsonld"
+  }
 }

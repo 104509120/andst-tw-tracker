@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/645461/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "昨年大好評だったドッキングオールインワンが今年も登場！！\n\n【デザイン】\n1枚着るだけでスタイリングが完成するオールインワンです！\n暑い夏にぴったりの接触冷感・イージーケアの嬉しい機能付き◎ 腰やヒップ周りが隠れるデザインで、紐でウエストを調節できるようになっています！\n【スタイリング】\n・春や秋にはシアーインナーなど合わせたり、夏はノースリーブを合わせたりなど長い期間お楽しみいただけます！",
+    "detail_source": "jsonld"
+  }
 }

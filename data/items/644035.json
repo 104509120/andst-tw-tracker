@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644035/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "重たいものも楽に運べる、カート付きの保冷バッグ。\n使わないときは、コンパクトに折り畳んで収納可能。\nオープンファスナーで開口部が広く、荷物を出し入れしやすい仕様になっているのも嬉しいポイント。\n\n■耐荷重：8kg",
+    "detail_source": "jsonld"
+  }
 }

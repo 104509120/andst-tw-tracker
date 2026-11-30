@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639123/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さりげないレースが上品な一枚 きちんと感も出るレース付きVネックカーディガン\n\n【素材】\n落ち感がありさらっとした肌触りの素材を使用。\n着心地の良さも特徴です。\n【デザイン】\n12ゲージで作成されたレース付きVネックカーディガン。\nさり気ないレースがポイントで、ほんのり甘さをプラス◎ 控えめなレースなのでカジュアルなアイテムとも好相性です。\nトップス カーデ レース\n\n【スタイリング】\nデニムやチノパンなど、カジュアルなパンツと合わせた綺麗め＋カジュアルのMIXコーデがおすすめ。\n一枚できちんと感が出るので様々なシーンでお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

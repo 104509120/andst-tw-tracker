@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657825/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のドリンクカップ用ホルダーが、シリコン素材になって新登場！\n濡れても大丈夫なのが嬉しいポイント。\nうっすら透けている素材感も夏時期のレジャーシーンにぴったりです。\nコンビニのカップドリンクを入れる等、日常使いにもおすすめ。\n\n■対応サイズ：直径約8～9cm、高さ約10.5cm～\n※必ずフタより下に装着してください。\nカップが大きすぎたり、小さすぎると不安定になり、落下する恐れがあります。\nご使用前にカップの大きさを必ずご確認ください。\n※本品はテイクアウト用のフタ付きカップ飲料用ホルダーです。サイズ・形状によってはお使いいただけません。",
+    "detail_source": "jsonld"
+  }
 }

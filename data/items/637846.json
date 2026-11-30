@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/637846/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "羽織るだけで決まるフード付きシャツ\n\n・機能 イージーケア\n・デザイン Tシャツなどへの羽織りとしてはもちろん、ボタンを留めてトップスとしても着用いただけます。\nスウェットやニットとレイヤードして、フードをアクセントにする着こなしもおすすめ。\nしわになりにくい生地を使用しているため、お手入れがらくちんなのも嬉しいポイントです。\n\n・おすすめスタイリング カジュアルなカットソーとのレイヤードはもちろん、ボタンを閉じてスマートに着こなすのもおすすめです。\nアウターとの重ね着でフードを覗かせれば、コーディネートのアクセントに。\n合わせるアイテム次第で、季節をまたいで幅広いスタイリングをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

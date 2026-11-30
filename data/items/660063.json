@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/660063/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "太めのチェーンがスタイリングのアクセントに♪ 春夏のシンプルスタイルに馴染むネックレス\n\n首元がさみしくなりがちな春夏のスタイルに合わせやすいアイテム。\nキーモチーフと、少し太めのチェーンで、顔回りを一気に華やかな印象に♪ どんなスタイルにも合わせやすいベーシックなカラー展開で、色違いで手に入れたくなるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/655721/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "気温調整もスマートにこなす万能な羽織り\n\n・デザイン 滑らかな風合いと、程よい透け感が魅力のクロップド丈シアーシャツです。\nさらっと羽織れるので、気温調整にも重宝します。シンプルなデザインのため、合わせるアイテム次第で雰囲気を変えてスタイリングを楽しめます。\nクロップド丈でスタイルアップも叶う一着です。\n\n・おすすめスタイリング 今年らしいバレルパンツとの相性が抜群です。\nプリーツスカートなどのミニボトムを合わせれば、ガーリーでヤングカジュアルなスタイリングが完成します。",
+    "detail_source": "jsonld"
+  }
 }

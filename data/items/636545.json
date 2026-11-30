@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636545/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着脱が快適なスライドでも安定感のあるストラップありでも履ける2WAY仕様のサボ\n\n【素材】\n・メッシュとフェイクレザーのドッキング素材\n・軽量な厚底スニーカーソール\n【デザイン】\n・バックストラップの可動もワンタッチでスムーズに。\n・メッシュ使いで感もありつつ、フェイクレザーを使用しているのでモードな印象でも履くことができます。\n【スタイリング】\n・厚底でスタイルUPにもなり、程良いボリューム感があるのでパンツでもスカートでもコーディネートを選ばないのもポイント◎\n・靴下合わせでも素足でも履いても〇なので通年で履けるのが万能なサボ",
+    "detail_source": "jsonld"
+  }
 }

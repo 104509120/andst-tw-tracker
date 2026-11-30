@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/599056/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のサイドテーブルをリニューアル 無駄のないシンプルなデザインがが魅力的なサイドテーブル。\nstudio CLIPで人気のサイドテーブルを他の家具と揃えた色味にリニューアルしました。\n更に、アイアン部分を変更したことでより安定感が出るように。\nソファやベッドに差し込めて、スマートにお使いいただけます。\n■耐荷重：2kg ■原産国：中国 家具ご注文についてはこちら＞＞＞\n※天然木を使用しているため、木目や色には個体差がございます。\n\nサイドテーブル ナチュラル アイアン",
+    "detail_source": "jsonld"
+  }
 }

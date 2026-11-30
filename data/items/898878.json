@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/898878/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏らしさを引き立てるチェコビーズの輝き\n\n・デザイン 日本製の小ぶりサイズピアス。\nニュアンスカラーのチェコビーズが夏らしい印象です。\nメタルビーズとのコンビで、カジュアルにもキレイ目にも。\nゆらゆらと揺れて目を引きます。\nアクセサリー プレゼント ワンポイント デイリー使い お出かけ 旅行 プチプラ ジャパン カラー お出かけ",
+    "detail_source": "jsonld"
+  }
 }

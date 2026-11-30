@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/768215/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【遮熱・遮光・UVカット・晴雨兼用】持ち運びに便利なミニ日傘 小さなバッグにもすっぽり入る手のひらサイズのミニ日傘。\nカラビナ付きで、カバンなどに引っかけて持ち運びにもとっても便利。\nコンパクトな見た目ですが、遮熱・遮光・UVカットと機能はしっかりと充実。\n更に内側の黒コーティングが、太陽の照り返しを吸収し、体感温度を下げてくれるので熱中症対策にも◎ 優しいニュアンスカラーで、持ち歩くだけで気分が上がる日傘は、母の日などのギフトにもぴったり。\n荷物を最小限に抑えたいレジャーや旅行シーンなどにもおすすめです。\n■親骨の長さ：50cm ■原産国：中国\n\n日傘 折り畳み ミニ 遮熱 遮光 UVカット",
+    "detail_source": "jsonld"
+  }
 }

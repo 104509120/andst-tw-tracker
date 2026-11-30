@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/596248/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ちやすくて手に取りたくなる茶碗 波佐見焼勲山窯さんでお作りしていただいた野花柄のお茶碗。\nスタンプで絵付けした綺麗な濃淡が特徴的です。\nハマがあり持ちやすい形状なのも嬉しいポイント。\n優しいデザインで、毎日使いたくなるお茶碗です。\n■電子レンジ：不可 ■食洗機、オーブン：不可 ■原産国：日本\n※本製品は柄の出方等、一点ずつ仕上がりに個体差がございます。\n\n波佐見焼 勲山窯 お茶碗 食器",
+    "detail_source": "jsonld"
+  }
 }

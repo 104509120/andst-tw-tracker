@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/647385/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏に快適な多機能シリーズ\n\n・素材/機能 高通気 接触冷感 シワ防止 UVカット 吸水速乾\n・デザイン 薄く清涼感のある素材を使用したティアードデザインのワンピースです。\nティアードと胸元のピンタックがデザインポイントになっています。\nギャザーたっぷりでふんわり可愛く着られます。\n右側にのみポケットがあり、裏地も付いています。\n\n・おすすめスタイリング デニムシャツなどの羽織りを合わせれば、綺麗すぎずカジュアルに着こなすことができます。",
+    "detail_source": "jsonld"
+  }
 }

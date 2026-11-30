@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1017900/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "カラー毎にデザインを変えた、映えるキャップが登場\n■ポイント\nアクセントカラーからスタイリングに馴染むカラーも用意したデザインキャップ。\nポップなフラワー刺繍はTシャツスタイルにもおすすめ。\nスタイリングのアクセントになるレッドは、ミニロゴが可愛い今年らしいデザインに仕上がりました。\n落ち着いたブラウンはロゴをライトブルーで入れることで、今年らしい配色がおしゃれな印象に。\n被るだけで映える、着回しやすいアイテムです。\n\n素材：表地：綿100％ 裏地：ポリエステル100％ 刺しゅう部分：ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/658139/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マットな質感のターポリン素材のショルダーバッグ。\nフロント部分や内側にもポケットが豊富で、小物の整理もしやすくなっています。\nスタイリングに合わせやすい定番カラーのグレーとブラックをご用意しました。\n汚れも気にせず、タフにお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

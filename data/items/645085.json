@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/645085/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "厚すぎない生地で長く着用できる裏毛スウェット\n\n【デザイン】\n裾は切りっぱなしのデザインが可愛く、刺繍もたくさん入っているので1枚で可愛くスウェットです。\n安心できる着丈なのとサイドスリット入りなのでお腹が大きくなっても着用することができます！\n【スタイリング】\nすっきりとしたシルエットのナロースカートなどと合わせたスタイリングがおすすめです！",
+    "detail_source": "jsonld"
+  }
 }

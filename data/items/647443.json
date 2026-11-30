@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/647443/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "＼ 高橋愛さん着用アイテム ／\n\n毎年定番のカップ付きインナーが今年も登場！\n\n【デザイン】\nこれから暖かくなってくる季節に、インナーとして活躍するキャミソールです。\n今回はＷストラップのデザインで登場します！\n華奢紐でより女性らしい雰囲気が漂うおすすめのアイテムです。\n【スタイリング】\n・上にシアーシャツを羽織った透け感のあるヘルシーなスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

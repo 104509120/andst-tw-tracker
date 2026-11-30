@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/637697/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "機能性を備えた一枚で様になるカットソー\n\n【Design／Detail】\n前身頃にヌメラルズのファンクションナンバーを大きくプリントした、存在感のあるショートスリーブTシャツ。\n使用した度詰め生地は控えめな光沢が高級感を漂わせ、適度なハリのあるしっかりとした生地なので気兼ねなく着ていただけます。\n肩幅と身幅にゆとりを持たせたリラックスシルエット。\n着回しのしやすいスタンダードな着丈です。\n【Fabric】\n高機能なストレッチ素材である「T400」を用いて、生地の密度を高めて編立ました。\n伸縮性により、快適な着心地に。また度詰めにすることでハリのある質感が生まれ、綺麗なシルエットに仕上がります。\n吸湿速乾機能により、肌の表面から汗を素早く引き剥がし、不快なベタつきを抑えます。\n【Function】\n＞MOISTURE ABSORPTION & QUICK DRYING－No11 吸湿速乾加工が施されています。\n\n【Recommend Item】\n品名：[NUMERALS]PANEL WIDE SHORTS 品番：637813 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]BELTED CARGO PANT 品番：637823 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
+  }
 }

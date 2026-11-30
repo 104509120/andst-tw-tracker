@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/656328/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "リボンを2つ連ねたデザインのイヤーカフ。\nシェル風との組み合わせで、春夏シーズンにぴったりなアイテムです。\n\n素材：合金 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が小さくて可愛いデザインを気に入っており、特にリボン型のデザインが好評です。プチプラで購入しやすい点も評価されています。ぴったりなサイズ感で外れることがないとの意見が多く、着用時の窮屈さを感じない方が多数いらっしゃいます。軽やかで涼しげな素材感も好まれており、着心地の良さが際立っています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/642266/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "絵本の世界観を表現したオブジェ 『ねないこだれだ』の絵本の世界観がたっぷり詰まったオブジェ。\nフェルト部分がLEDライトで優しく光ります。\nベッドサイドに飾ったり、絵本と一緒に本棚に置いたり… 絵本から飛び出したようなファンにはたまらなアイテムです。\n■電池：単三電池×2本(別売) ■原産国：中国\n※本製品は一点ずつ仕上がり・光り方に個体差がございます。\n※フェルトおばけ部分は目などのパーツ位置に違いがございます。(詳細画像参照) 製品の特性としてご理解ください。\n〈全コラボアイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ 認定NPO法人 全国こども食堂支援センター・むすびえ 「ねないこだれだ」コラボ商品をご購入いただくと、1商品につき10円が「むすびえ」へ寄付されます。\nstudio CLIPは、絵本作家とのコラボを通して、全国のこども食堂の活動を支援いたします。\nこども食堂基金 (C)Kaoru Kuroda Licensed by Fukuinkan Shoten\n\nねないこだれだ オブジェ インテリア LED",
+    "detail_source": "jsonld"
+  }
 }

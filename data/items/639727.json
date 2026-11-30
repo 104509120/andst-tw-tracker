@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639727/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "細部までこだわった陶器のアニマルチャーム 陶器ならではの光沢と、素朴な風合いが魅力のアニマルキーチャームです。\nちょこんとした佇まいのシロクマ、鳥、クマをモチーフにし、表情や毛並みの質感まで丁寧に作り込みました。\n1点ごとに異なる微細な表情の違いを楽しめるのも、こだわりのポイント。\nプレゼントにもおすすめです。\n\nキーホルダー チャーム 陶器 アニマルモチーフ シロクマ 鳥 クマ ハンドメイド風 置物 ギフト",
+    "detail_source": "jsonld"
+  }
 }

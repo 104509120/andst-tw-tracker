@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/655854/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏も快適に過ごせる機能付き\n\n・機能 マシンウォッシャブル 接触冷感 UVプロテクト 速乾 アンチピリング 毛玉になりにくい\n・デザイン サラッとして軽い着心地のVネックカーディガン。\nゆとりのある身幅とシンプルなデザインで、着るだけでこなれ感を演出できます。\n夏に嬉しい機能付きで、冷房対策や日焼け防止にもおススメです。\n・お勧めスタイリング キレイ目の素材なので、オンにもオフにも着回し可能。\n深めのスリット入りで、ボタンを閉じて前だけインしても。\n半袖タイプ サラサラDRYVネックカーディガン半袖/655857 ブラウザ・PCの方はこちら サラサラDRYVネックカーディガン半袖/655857 羽織 ハオリ オフィス 仕事 通勤 冷え 寒暖差 持ち運び 日差し 旅行 体型カバー",
+    "detail_source": "jsonld"
+  }
 }

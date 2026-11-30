@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/308250/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "保温・保冷性が高い、真空二重構造のステンレスタンブラー。\n二重構造になっていることで熱が伝わりにくく、冷たいものは冷たく、結露が出ず氷も溶けにくいのが特徴。\nまた、温かいものを入れても、持つところが熱くなることなく、温かい状態を保ってくれます。\n別売りの蓋を使用すればほこりもカバーでき、保冷保温効果もUPします。\nなめらかな飲み口で口当たりが良いのも嬉しいポイント。\n\n■容量：430ml ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ▼サイズ違いの330mlはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼別売りのフタはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

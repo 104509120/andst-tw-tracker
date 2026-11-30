@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/656203/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "バタフライモチーフとドロップモチーフを組み合わせたピアス。\n小ぶりながらも顔回りを華やかにしてくれるアイテムです。\n\n素材：合金 ガラス 鉄 ポスト:チタン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

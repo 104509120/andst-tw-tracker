@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/625334/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハレの日を優しく彩るシアーコサージュ 透け感のあるシアー素材を重ね、ふんわりとボリュームを出したお花モチーフのコサージュです。\n中央にあしらった小粒のパールが上品なアクセントになり、お顔周りをパッと明るい印象に仕上げてくれます。\n卒入学式や結婚式などのオケージョンシーンはもちろん、ストール留めやバッグのポイント使いにもおすすめな華やかアイテムです。\n\nコサージュ フラワーモチーフ シアー素材 パール オケージョン アクセサリー 入学式 卒業式 セレモニー",
+    "detail_source": "jsonld"
+  }
 }

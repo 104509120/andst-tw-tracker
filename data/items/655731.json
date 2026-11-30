@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/655731/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "繊細なレースで魅せる華やかスタイル\n\n・機能 キャミワンピースは、肩紐の長さを調整することが可能です。\n・デザイン 全面に施した贅沢なレース刺繍が目を引く、Tシャツ付きのセットアップ。\n繊細なディテールが高級感を醸し出し、特別な日の装いを華やかにクラスアップさせます。\n\n・おすすめスタイリング セット使いはもちろん、単品でも着回せる優秀アイテム。\nデニムを重ねてカジュアルダウンしたり、インナーを変えて雰囲気を変えたりと、これ一着でコーディネートの幅がぐっと広がります。",
+    "detail_source": "jsonld"
+  }
 }

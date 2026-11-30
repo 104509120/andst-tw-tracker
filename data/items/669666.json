@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/669666/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "3段切替のティアードデザインが華やかな印象のスカート。\nウエストゴムで穿きやすく同系色の細やかなストライプ柄を施し、奥行きのあるデザインが特徴の1枚です。\n腰回りはスッキリと、裾に向かってボリュームが出るデザインなので、甘くなりすぎず上品に着用いただけます。\n【素材】\nお手入れしやすいポリエステル100%素材。\nシワになりにくくほどよいハリ感も特徴。\n\n【スタイリング】\nコンパクトなトップスと合わせれば、スカートのボリュームを主役にしたスタイリングが完成します。\nオーバーシャツともリラックス感のあるスタイリングになりおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

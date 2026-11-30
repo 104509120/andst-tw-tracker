@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660751/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "3WAYでお使いいただけるイヤリング。\n取り外し可能なサークルモチーフが2つ付いています。\nオンオフ問わずにお使いいただけるアイテムです。\n\n素材：真鍮 合金 ユリア樹脂 止め具:真鍮",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

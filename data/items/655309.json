@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655309/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのコクーンシルエットのスウェットパンツ。\nカジュアルに見えるカットパンツもコクーンシルエットで綺麗見えする1枚に。\nウエストにはゴムを使用しているので着脱のしやすさもポイント。\n【素材】\nレーヨン混の滑らかで軽量なダンボール素材を使用。\n滑らかな質感で肌触りが良くシワになりにくく日常使いにぴったり。\n内側もさらっとした肌当たりなので着やすさもあるアイテムです。\n\n【スタイリング】\nコンパクトトップスとの相性〇 シャツやカットソーなどとのスタイリングもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

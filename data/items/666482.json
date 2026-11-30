@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/666482/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふんだんに施したギャザーデザインがポイント 真夏の羽織としてもおすすめなギャザーブラウス\n\n【素材】\nふんわりと軽さのあるコットンボイル素材を使用。\n薄手なので真夏の羽織にもお使いいただける素材感です。\n【デザイン】\n肩周りにふんだんに施したギャザーデザインが女性らしい一枚。\nバンドカラーの前開きデザインなので、一枚着としてはもちろん羽織としてもお使いいただけます。\n爽やかな明るいカラーがスタイリングの主役に◎\n\n【スタイリング】\nデニム合わせの大人カジュアルな着こなしや、ワイドパンツやイージーパンツを合わせたリラックス感のある着こなしもおすすめ。\n釦を外してタンクトップやキャミソールに羽織るのも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

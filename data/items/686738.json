@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/686738/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "華奢なストラップとサイドスリットで女性らしいデザインのキャミソール\n\n【デザイン】\nテンセル混の落ち感のあるデニムを使用したキャミソールです！\n肩紐の長さも調節ができるので。お好みの長さで着用することができます。\n【スタイリング】\n・シンプルなTシャツ合わせはもちろん、真夏に向けてはタンクトップの上に、春や秋に向けてはシャツの上からレイヤードするなど着回しをお楽しみいただけます！",
+    "detail_source": "jsonld"
+  }
 }

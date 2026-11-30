@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/643730/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "センタープレスとスリットで脚長効果抜群のフレアパンツ。\nウエストゴム仕様で窮屈感がなく、美シルエットと快適な穿き心地を両立しました。\n【素材】\nしなやかな落ち感のある、シーズンレスな綺麗め素材。\nストレッチ性があり、ウエストゴムと共に体の動きに優しくフィットします。\n\n【スタイリング】\n短丈ニットで腰位置を高く見せたり、チュニックシャツを重ねて裾のスリットを際立たせたり。\nトップスの丈を選ばず、洗練された装いが完成します。\n足元はスニーカーからパンプスまで幅広く合い、ON/OFFどちらシーンにもマッチします。",
+    "detail_source": "jsonld"
+  }
 }

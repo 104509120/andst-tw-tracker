@@ -28,5 +28,15 @@
     "to": 294,
     "amount": 196,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/632319/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メタリック生地のタテ型パソコンケース。\n便利なファスナーポケット付き。\n13インチ以下のサイズまで対応可能です。\n\n▼同シリーズのラインナップはこちら\n・メタリックタブレットケース ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・メタリックスクエアポーチ(S) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・メタリックカラビナ付きポーチ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

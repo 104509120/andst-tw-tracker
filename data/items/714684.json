@@ -22,5 +22,16 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/714684/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "お手持ちの服とも合わせやすい万能セット\n・デザイン\n配色モチーフが目を惹く、かぎ針編み風ニットベストとインナーのセットです。\nセットでの着用はもちろん、お手持ちのアイテムを合わせるだけでガラリと雰囲気を変えたレイヤードを楽しめます。\nインナーはインでもアウトでも綺麗に決まる絶妙な丈感にこだわりました。\n・おすすめスタイリング\nデニムのロングパンツやショートパンツと合わせて、旬のボーホースタイルを楽しむのがおすすめです。\n\n素材：【ニット】綿63％ アクリル37% 【カットソー】 本体：ポリエステル65% 綿35％ 衿ぐり：ポリエステル64% 綿32％ ポリウレタン4％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

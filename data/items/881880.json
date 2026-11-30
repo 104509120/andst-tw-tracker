@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/881880/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着回し力抜群な夏の定番アイテム！\nカジュアルにも女性らしくも着こなせるロゴTシャツ\n\n【素材】\nベーシックな天竺を使用。\nさらりとした肌触りで、着心地の良さも特徴です。\n【デザイン】\nカジュアルなロゴをプリントしたベーシックTシャツ。\n幅広いスタイリングに使えるので、一枚持っておくと重宝するアイテムです。\n合わせるアイテム次第でカジュアルにも女性らしくも着こなせます◎ トップス カットソー ロゴ ロゴT\n\n【スタイリング】\nデニムやチノパン合わせの思いきりカジュアルな着こなしや、ベストやチュニックをプラスしたレイヤードコーデもおすすめ。\nフレアスカートやナロースカート合わせの女性らしい着こなしも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/656875/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人可愛い裾フリルデザイン 嬉しい前後2WAY仕様のニットベスト\n\n【素材】\n綿タッチで柔らかな肌触りが特徴の素材を使用。\n着心地の良さも特徴です。\n【デザイン】\n5ゲージで作成されたダブルフロント仕様のニットベスト。\nペプラムシルエットの裾フリルがアクセントの大人可愛いデザイン。\n甘くなりすぎないフリル丈や分量バランスにこだわっています。\n前後2WAY仕様なので、幅広いスタイリングが楽しめるのも嬉しいポイントです。\n\n【スタイリング】\nレースカットソーやシャツにレイヤードしていただくのがおすすめ。\nすっきりとした着丈感なので、ワイドパンツとも好相性です。",
+    "detail_source": "jsonld"
+  }
 }

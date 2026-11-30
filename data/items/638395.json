@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/638395/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■素材■ レーヨン素材で滑らかな肌触りが特徴の細ピッチテレコです。ポリウレタン入りで伸縮性に富んでいます。\n■デザイン■ レイヤード風のレースデザインがポイント。身体に沿うフィット感で女性らしく仕上げました。レイヤード部分を配色にすることでこなれた印象に。\n\n■スタイリング■ ジャケットやシャツ、カーディガン等のインナーとして活躍します。\nフロントレースで適度な甘さがプラスされ、デニムなどカジュアルなアイテムとも相性よく着ていただけます。",
+    "detail_source": "jsonld"
+  }
 }

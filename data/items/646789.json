@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/646789/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オンオフ問わず使える夏の定番アイテム\n\n・素材/機能 ポリエステルとレーヨンを混紡した糸で編み上げた天竺素材です。\nさらっとした肌触りと程よいハリ感が特徴。\n毛玉になりにくいアンチピリング機能と、家庭用洗濯機で洗えるマシンウォッシャブル仕様でお手入れも簡単です。\n・デザイン ジャケットのインナーとしての相性はもちろん、 オフィスカジュアルとして単品でも使いやすい仕様にしています。\n\n・おすすめスタイリング 汎用性の高さが特徴のアイテムです。\nオフィスでのスラックス合わせから、カジュアルなデニムやチノパンツとの組み合わせまで、 着こなしを問わずクリーンで上品な印象を演出できるため、自由なスタイリングを楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

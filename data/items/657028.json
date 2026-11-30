@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/657028/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "SUNAOKUWAHARAとstudio CLIPが初コラボレーション デザイナー桑原直氏がstudio CLIPのためにデザインした特別なシリーズ\n\n【素材】\nコットン100%のキャンパス地を使用。\n【デザイン】\nstudio CLIPのために描き起こしたパターンを使用。\nパーツごとに異なる柄を組み合わせており、角度によって見え方が変わる新鮮なデザインです。\n綺麗に収納できる内ポケット付き&マチがあるのでA4サイズがしっかり入るのも嬉しいポイント。\nまた、スナップ釦も付いているのでバッグの中身が見えずらいのも◎\n\n【スタイリング】\nシンプルなコーデのアクセントに。\nカジュアルなデニムスタイルや、女性らしいワンピースと好相性です。\n【SUNAOKUWAHARA】\n「SUNAOKUWAHARA(スナオクワハラ)」は、デザイナー桑原 直氏によるブランドです。\n「深化することによって生まれる新しい価値観」を表現する、強さと美しさを備えた「強く自由になれる服」を展開。知的で大人なムードが特徴です。\n桑原氏は、三宅デザイン事務所を経て、1993年に株式会社イッセイミヤケより「I.S.sunao kuwahara」を立ち上げ、2003年に株式会社エイ・ネットから「sunaokuwahara」をスタートさせました。2016年春夏コレクションより「SUNAOKUWAHARA」を設立し、現在は純度の高いオリジナリティを追求し続けています。",
+    "detail_source": "jsonld"
+  }
 }

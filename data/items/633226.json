@@ -28,5 +28,15 @@
     "to": 483,
     "amount": 207,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/633226/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "PUDDING BEFORE DINNER 色んなシーンで使えるレジャーバッグ ポリエステル素材で汚れてもすぐにふき取れる便利なバッグ。\nスーパーでの買い物はもちろん、レジャーシーン、旅行時のサブバッグ、ランドリー袋などマルチに使えて大活躍間違いなし！\nサイズ違いもご用意がございます。\nLサイズこちら＞＞ ■洗濯：不可 ■原産国：中国\n※濃色は色落ちすることがございます。\n※重すぎるものは入れないでください。\n\nPUDDING BEFORE DINNER レジャーバッグ サブバッグ エコバッグ",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/661513/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "綺麗な表面感でカジュアル過ぎないのベスト\n\n【デザイン】\nフロントとバックに施されたタックとリボンディティールがミリタリー感を演出したベストです。\n少しフレアなシルエットで女性らしさもあり、カジュアルから綺麗めスタイリングをお楽しみいただけます！\n薄手の素材なので合わせ方によって通年お使いいただけます◎\n【スタイリング】\n・レースカットソーなどの上から羽織ることで、今年のマストスタイリングが完成します！",
+    "detail_source": "jsonld"
+  }
 }

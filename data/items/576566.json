@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/576566/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マグネット対応の充電器やアクセサリーなどが磁力でくっつく、iPhoneケース。\nフレームとマグネット部分が同じカラーになっており、かわいいデザインです。\n\n記載サイズのiPhoneを装着してご使用ください。\nマグネット対応の充電器やアクセサリーなどをくっつけてご使用ください。\n全てのMagSafeのアクセサリのご使用を保証するものではありません。\nMagSafeのアクセサリをご使用になる場合は十分に確認、注意してください。\n▼サイズ違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

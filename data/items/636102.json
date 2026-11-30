@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636102/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ストレッチ性と吸水速乾性で暑い日も快適さをキープ\n\n・素材/機能 2WAYストレッチ 吸水速乾 マシンウォッシャブル イージーケア 繊細なメッシュ素材に、織り柄をプリントしたオリジナル素材。\n全方向に伸びるストレッチ性と吸水速乾性で暑い日も快適さをキープします。\n・デザイン ウエスト部分の1タックが、腰回りに適度なゆとりをプラス。裾にかけて自然に細くなるテーパードシルエット。\n後ろウエストの平ゴムで締め付け感のない快適な着用感を実現。ウエストのドローコードでベルトレスでの着用も可能。\n\n・おすすめスタイリング オンオフ使える汎用性の高いアイテムです。\n同素材のジャケットとのセットアップスタイルがお勧めです。",
+    "detail_source": "jsonld"
+  }
 }

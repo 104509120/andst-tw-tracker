@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/308252/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ステンレスタンブラー330ml/430ml専用のスライドフタ。\n開閉時に飲み物が飛び散りにくい構造になっております。\nほこりもカバーでき、保冷保温効果もUPします。\n※密閉構造ではありませんので、ご注意ください。\n※こちらのページではフタのみの販売となります。\n\n■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ▼一緒にお使いいただけるタンブラーはこちら\n・ステンレスタンブラー[330ml] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・ステンレスタンブラー[430ml] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

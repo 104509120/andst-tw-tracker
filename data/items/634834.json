@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/634834/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ちょこんと置くと可愛いオブジェ ガラスで作った動物たちのオブジェ。\n小さくてかわいいので、色んな所にちょこんと置けます。\n一点ずつ手作りなので、それぞれ表情などが違うのも愛嬌があって◎ 複数購入して、一緒に置くのもにぎやかになっておすすめです。\n■原産国：中国\n※本製品は手作りのため、色味や形状等、一点ずつ仕上がりに個体差があります。また、気泡が見られる場合がありますが、製品の特性としてご理解ください。\n※平らな安定した場所でご使用ください。\n※衝撃により破損する恐れがありますので、お取扱いにご注意ください。\n\nガラス オブジェ 動物",
+    "detail_source": "jsonld"
+  }
 }

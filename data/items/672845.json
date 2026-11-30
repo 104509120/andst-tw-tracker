@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/672845/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンド感のある新鮮なミモレ丈 ほんのりシアーで涼し気なスカート\n\n【素材】\nハリのあるシアーサッカーチェック素材を使用。\nさらっとした肌触りで涼し気な素材感です。\n【デザイン】\n生地を活かしたふんわりシルエットのスカート。\nウエストにタックを入れることで、ふんわり感がありならもスッキリ見え◎ 新鮮なミモレ丈で裾汚れを気にせずに着用できるのも嬉しいポイントです。\nボトムス スカート ミモレ フレア ギャザー\n\n【スタイリング】\n素材を活かしてトップスはシンプルなTシャツやカットソーを合わせていただくのがおすすめ。\nミモレ丈なので、足元はボリュームのあるシューズ合わせが◎",
+    "detail_source": "jsonld"
+  }
 }

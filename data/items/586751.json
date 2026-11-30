@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/586751/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ペーパー素材の収納ボックス。\n軽くて扱いやすく、通気性にも優れているため、小物や衣類の収納に最適です。\n仕切りがあるのでカテゴリー分けできるのが嬉しいポイント。\nどんなインテリアにもなじみやすいデザイン。\n同シリーズで揃えると統一感がでておすすめです。\n\n▼同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

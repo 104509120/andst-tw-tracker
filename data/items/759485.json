@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/759485/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "異なる素材をドッキングしたペプラムチュニック\n\n【デザイン】\nペプラム部分は軽くシアー感のある素材を使用し重くならないようにしたデザイントップスです。\nトレンドのペプラム要素はカジュアルなカットソーを綺麗めにもフェミニンさも演出してくれます。\n【スタイリング】\n・1枚で映えるアイテムなのでパンツやナロースカートを合わせるだけでコーディネートが完成します！\n・細身パンツやイージーパンツ・デニムとの相性が◎",
+    "detail_source": "jsonld"
+  }
 }

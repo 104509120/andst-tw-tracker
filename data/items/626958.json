@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/626958/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キャッチーな見た目のスライドミラー キャッチーなアニマル柄がかわいいスライド式のミラー。\nミラーとしてはもちろんボールチェーンが付いているので、 バッグやポーチに取り付けてチャーム感覚で持ち運ぶことが出来ます。\nちょっとしたプレゼントとしても喜ばれるアイテムです。\n■原産国：中国\n\nアニマル スライド キーホルダー ミラー プレゼント ギフト",
+    "detail_source": "jsonld"
   }
 }

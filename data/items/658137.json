@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/658137/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "セットで即完成する旬のメッシュスタイル\n\n・機能 マシンウォッシャブル\n・デザイン トレンド感のあるメッシュプルオーバーと、カットソーのタンクトップのセットアイテム。\n合わせて着るだけでスタイリングが完成します。\nニットは、透けすぎないメッシュ柄と上品なラメ感が大人な印象を与えます。\n安心感のあるタンクトップで、インナーに困らないのが嬉しいポイント。\n・おすすめスタイリング デニムなどでカジュアルに着こなすスタイリングがおすすめ。\nカジュアル過ぎず、きれいめにも着こなせるので、ボトムスを選びません。\nコスパ SET サマーニット インナー 透け シャイニー キラキラ 重ね着 レイヤード 着回し",
+    "detail_source": "jsonld"
+  }
 }

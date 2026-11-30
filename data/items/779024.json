@@ -28,5 +28,15 @@
     "to": 1145,
     "amount": 458,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/779024/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ヴィンテージライクな見た目でスタイリングのポイントに♪ お出かけにピッタリのミニショルダーバッグ\n\nヴィンテージライクな風合いのフェイクレザーを使用し、JEANASISらしいクールな印象のアイテムです。\nマチが付いているので、見た目以上に収納力が高いところが魅力です。\n内外にポケットが付いているところも◎ ベーシックなカラー展開で、スタイリングに取り入れやすいアイテムに仕上げました。",
+    "detail_source": "jsonld"
   }
 }

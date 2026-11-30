@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/661008/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ネック周りの立体レースがポイントのインナー長袖チュニック\n\n【デザイン】\n伸縮性のある素材を使用しているので伸ばしたままでも、ウエスト辺りで少しクシュっとさせる着用をお楽しみいただけます！\n裾にもレースを施しているので、裾レイヤードした着こなしもオシャレに決まります。\n【スタイリング】\n・シャツの下に合わせ、シャツのボタンを開けてレースをチラっと見せるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

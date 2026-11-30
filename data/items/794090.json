@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/794090/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スライドボールで長さ自由自在、マルチに使えるネックレス\n\nスライドボール付きで長さ調整可能のボールネックレスです。\nY字、一連ロングとして、さまざまに使える万能なアイテム。\nボールを前、後ろに変えるだけで、同じネックレスでも表情が変わるのが特徴です。\nシンプル デイリー使い アレンジ 通勤 プレゼント 高見え",
+    "detail_source": "jsonld"
+  }
 }

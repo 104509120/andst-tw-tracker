@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/634352/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インド生産の生地を使用したストライプ生地のブラウス\n\n【デザイン】\n大きく開いたVネックデザインなので首元が涼しげな雰囲気のブラウスです。\nまた胸の切り替え位置が高いので、ゆったりサイズでもすっきりとした着こなしも叶います！\n柄の切り替えや、細めのピンタックが入っていたりと細部のデザインこだわったおすすめアイテムです！\n【スタイリング】\n・同素材のぱんつと合わせたセットアップスタイルがおすすめです。\n・フレアスカートなどと合わせた女性らしいスタイリングも◎\n【セットアップ可能アイテムはこちら】\n☆634429 ストライプタックパンツ→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

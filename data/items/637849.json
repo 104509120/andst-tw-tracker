@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/637849/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏を快適に過ごせるシャツ\n\n・デザイン 表面感のあるサッカー素材で、肌離れが良く着心地が良い半袖シャツです。\nスナップボタンなのでお子様一人でも着用しやすいデザインです。\n同じ素材でのシャツもご用意していますのでセットアップとしても着用いただけます。\n\n・お勧めスタイリング 同素材のショートパンツとセットアップにするのがおススメです。\n羽織としても着ることができるので、夏のスタイリングの幅が広がります。\n同素材のショートパンツはこちら チェックサッカーショーツ アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

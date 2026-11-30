@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/798163/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "低身長さん、高身長さんにもおすすめ！\nWEB限定サイズが登場♪\n【デザイン】\n大人気の「スリットタイトデニムパンツ 654878」に きらきらのラインストーンを散りばめて遊び心をプラスした 旬顔デニムの新作が登場！\nリボンは取り外しが可能なうえ、スリットの空き具合も調整可能◎ 裾にかけて広がるフレアシルエットは足長効果抜群で、 カットアウトを入れたことで足元に抜け感が生まれ ロング丈でもすっきり着こなせます。\n\n【スタイリング】\nトップスには甘さのあるデザインを合わせるのがおすすめ！\nフェミニンなブラウスや裾フリルのディティール、 夏コーデにぴったりなキャミワンピースを合わせた スタイリングが可愛い♪",
+    "detail_source": "jsonld"
+  }
 }

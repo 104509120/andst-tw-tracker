@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/621891/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気COLORマイスターシリーズが今季も登場！\n■素材特性 柔らかくさらりとした肌触りのコットン100％素材を使用。\n通気性と吸湿性に優れているため、これから先のシーズンも快適な着心地をキープします。\n■デザイン niko and ...といったら！毎シーズン人気のCOLORマイスターTシャツが今年も登場！\nどんなボトムスとも相性の良いコンパクトなサイズ感◎ シンプルだからこその質の良さが際立つ、ワードローブに欠かせないアイテムです。\nベーシックな無地とボーダー柄の8カラーで、多色買いしたくなるラインナップです！\n今年の夏はNIKO TEE！！\n■おすすめスタイリング シンプルで使いやすいベーシックなTシャツは、メガネやアクセサリーなどの小物で遊びを効かせるとニコアンドらしくまとまります。\n一枚着としてはもちろん、ワンピースやベスト、サロペットなどのレイヤードとしても活躍すること間違いなし！\n\nTシャツ シンプル ボーダー ショート\n\n【撮影協力】LYURO 東京清澄by THE SHARE HOTELS",
+    "detail_source": "jsonld"
+  }
 }

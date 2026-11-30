@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/670537/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ゆったりとした穿き心地の良いイージーパンツ\n\n【デザイン】\nシンプルで着用しやすいイージーパンツです。\nトレンドのドローコードは綿見えのものを使用しており、かつ取り外し可能なのでスタイリングに合わせてお使いいただけます。\n【スタイリング】\n・抜け感のあるVネックのトップスなどと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

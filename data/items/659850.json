@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/659850/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのシアー感たっぷりの素材を使用した、軽やかなフーディートップス。\nほどよいシアー感がカジュアルなフーディースタイルをぐっと都会的で洗練された印象にしてくれる1枚です。\n裾と袖口に施されたボリュームのあるフリルが、歩くたびにエアリーに揺れ、女性らしさを引き立てます。\n【素材】\nキュプラ特有のシルキーな光沢と、ほんのり透ける素肌感が特徴。\n柔らかく滑らかな肌触りで着心地も〇\n\n【スタイリング】\n長めのチュニック丈とティアードデザインが、腰回りを優しくカバーしてくれるので細身のボトムとの相性〇 ナロースカートと合わせれば上品なスタイリングが完成します。",
+    "detail_source": "jsonld"
+  }
 }

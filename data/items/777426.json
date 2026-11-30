@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/777426/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのエッセンスを凝縮した、 主役級のミュールサンダルが登場。\nシャープなポインテッドトゥと、 アイレット（ハトメ）を効かせた ダブルベルトのコンビネーションが、 足元をスパイシーに引き締めます。\nレースやシアーのハイソックスを合わせて 甘辛スタイルを楽しんだり、 ワイドパンツからつま先を覗かせて 大人モードな雰囲気に仕上げるのもおすすめ。\nバックストラップ仕様でホールド感があり、 低めのブロックヒールなので歩きやすさも抜群。\nメタリックなシルバーでクールに決めるも良し、 マットなブラックで締めるも良し！\nソックスやボトムスの合わせで表情が変わる一足です。",
+    "detail_source": "jsonld"
+  }
 }

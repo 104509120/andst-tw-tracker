@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/684976/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■素材■ フロッキードットプリントを施したチュール素材と、繊細な柄のレースを素材を使用しています。\n■デザイン■ 春に人気だったフロッキードットチュールロングスリーブを 夏に向けてキャミソールにアップデート。\nよりインナーとして使いやすいデザインに仕上げました。\n裾はバルーンデザインで立体感のある仕上がりに。\n\n■スタイリング■ Tシャツやカーデなどのインナーに使用したり、 Tシャツの上に重ねたりと、いつものスタイルに足すだけで今年らしい印象に。\nカジュアルボトムとの相性も抜群です。",
+    "detail_source": "jsonld"
+  }
 }

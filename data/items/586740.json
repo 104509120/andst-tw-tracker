@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/586740/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ざっくり編まれたロープが可愛らしい、吊り下げ収納。\nナチュラル・北欧・韓国風インテリアにマッチします。\n小物、果物、コスメ、トイレタリーなど、さまざまなアイテムをすっきり収納できます。\n上下段で分類もできるので、実用性も高いアイテムです。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

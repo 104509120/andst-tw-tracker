@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/654882/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "低身長さん、高身長さんにもおすすめ！\nWEB限定サイズが登場♪\n【デザイン】\n相性抜群のレースをデニムの裾にON！\nすっきりとした腰周りに、裾にかけて緩やかに広がる フレアシルエットが足長効果を叶えてくれるフレアデニムパンツです。\n裾のレースに視線が集まるので、全体のバランスが良く見えるのも 嬉しいポイント◎ 普通のデニムじゃ物足りない！オシャレ女子にはいて欲しい1着♪\n\n【スタイリング】\nコンパクトなトップス合わせでデニムを主役にスタイリングするのが ヘザー流！\nジャケットを羽織った大人っぽいスタイリングもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

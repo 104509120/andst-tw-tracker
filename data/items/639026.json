@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/639026/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン GIRLYさんにぴったりなタンクトップ。\nくしゅっとしたシャーリングデザインがおしゃれな印象に。\n取り外し可能なパット入りで使いやすさもバッチリです。\n胸元は空きすぎず、1枚でも着用しやすい◎ 定番の使いやすいカラーと、トレンドのドット柄デザインで イロチ買いもオススメ♪♪ ◆素材 柔らかい生地感、伸縮性バツグン。\n\n◆スタイリング シャツやZIPフーディのインナーに合わせたり、 シアー素材、メッシュ素材など透けるアイテムと合わせると コーデの差し色にもなってカワイイ。\nワンピースやサロペット合わせなどどんなアイテムとも相性バツグン◎ ロングシーズン着用いただけます。",
+    "detail_source": "jsonld"
+  }
 }

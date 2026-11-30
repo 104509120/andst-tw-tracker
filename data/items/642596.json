@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/642596/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "簡単にレイヤードが楽しめるセットアイテム ナチュラルな印象のニットプルオーバー×インナーセット\n\n【素材】\nニットは微配色の2色がミックスされた糸を使用。\nインナーは裾に布帛生地を切り替えており、ニットから見える仕様です。\n【デザイン】\nトレンドのレイヤードスタイルが楽しめるニットプルオーバー×インナーのセットアイテム。\nニットは着映えする透かし編み柄で、ゆるっとしたシルエットがポイントです。\nインナーはシンプルなデザインなのでお持ちのトップスとのレイヤードもお楽しみいただけます。\n\n【スタイリング】\n綺麗めパンツやナロースカートに合わせた大人な着こなしがおすすめ。\nデニムやチノパン合わせのカジュアルな着こなしも◎",
+    "detail_source": "jsonld"
+  }
 }

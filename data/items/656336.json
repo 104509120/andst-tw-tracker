@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/656336/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "UPF50+で、紫外線からお肌を守ってくれるアームカバー。\n二の腕までカバーできる、45cm丈。\n親指を通せるフィンガーホールがついており、手の甲もカバーできます。\nさらっとした肌触りで接触冷感付きなのも嬉しいポイント。\nシンプルなデザインで、どんなスタリングにも合わせやすいアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

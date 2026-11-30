@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/643924/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "レピピのロゴがアクセントの巾着ポーチ。\n程よいサイズ感で使いやすく、1つあると さまざまなシーンに重宝します。\n間口が大きく開く巾着タイプなのでスムーズに出し入れ可能で、 紐をきゅっと絞れば中身が飛び出す心配もゼロ。\nコスメやお菓子、小物やエチケット用品などをしまうのにぴったり。\nギフトにもオススメのアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

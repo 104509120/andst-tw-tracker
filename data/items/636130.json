@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636130/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然素材の風合いが際立つワイドリブカーディガン\n\n・機能 マシンウォッシャブル\n・デザイン 綿とリネンを使用し、天然素材のみで仕上げたローゲージニットカーディガン。\n綿にリネンを巻きつけたワイドリブ編みを採用し、テクスチャー感のある豊かな風合いに仕上げています。\nVネックですっきり着られるのも嬉しいポイント。\n夏場まで着られるカーディガンです。\n麻 綿 サマーカーディガン 羽織 ハオリ 透け メッシュ",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/638110/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お花や観葉植物を置いて植物スタンドに使ったり、植物以外を置いてディスプレイスタンドとしてもお楽しみいただける、メッシュテーブル。\nメッシュなので、通気性や排水性もよいです。\n組み立て式なので、使わない時は場所を取らずに収納できるのも嬉しいポイント。\n\n■耐荷重：5kg\n【組み立て方】\n1.脚の真ん中の凹凸を合わせ、合わせた所に付属品のネジを差し込む。\n差し込んだネジの反対側に付属品のナットを取り付け、回し止め、最後にナットを指で押さえ、ドライバーでネジを回し締める。\n2.脚を天板にある穴の位置に合わせるように広げる。\n3.天板を差し込む。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/134223/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "昨年即完売した裏毛仕様のUネックオールインワンが今年も登場！\n\n【デザイン】\nゆったりとしたシルエットながら筒の太さは太すぎないのですっきり見えるのオールインワンです。\n伸縮性がある素材なのでファスナーなどはなくそのまま着脱できるのが嬉しいポイント！\nまたフロントとバックのポケットのデザインもポイントになっているのでシンプルすぎないスタイリングが叶います。\n【スタイリング】\n・インナーは長袖→タンクトップなど、季節によって変化させることで長い期間着用することができます！",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/665447/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...で人気のニコロゴアイテムから 毎日持ちたくなるハンドル付きボトルが登場！\nニコロゴが映えるシンプルなデザインのステンレスボトル。\n持ち運びしやすいハンドル付きで、デイリーユースはもちろん、旅行やスポーツ・レジャーシーンでも活躍します。\nバッグに収まりやすいサイズ感で、外出時の水分補給にもぴったり。\n保温・保冷機能付きで、季節を問わずオールシーズンお使いいただけます。\n■耐熱：64 ℃ ■耐冷：6 ℃\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル ニコロゴ 水筒 ボトル アウトドア ステンレスボトル マイボトル 通勤 通学 アウトドア レジャー スポーツ",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 294,
     "amount": 196,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657248/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "Nintendo Switch2が収納できるケース。\nゲームだけでなく、ガジェット類の整理にも使いやすいアイテム。\n小物を収納できるポケットと、ゲームカードを10枚収納できるホルダー付きです。",
+    "detail_source": "jsonld"
   }
 }

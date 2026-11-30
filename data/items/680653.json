@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680653/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "上品に決まる大人のワイドデニムショーツ\n\n・素材/機能 マシンウォッシャブル イージーケア ストレッチ 軽量 GLOBAL WORK定番のURBAN DENIM AIRを使用しています。\n色落ちしないキレイなデニム素材を夏用に軽く仕上げました。\n自宅の洗濯機で洗えて、洗濯後のシワが付きにくい素材です。\n・デザイン トレンドのカタチをGLOBAL WORKらしく解釈するCLEAN DENIMシリーズです。\n迫力あるシルエットが特徴的なタック入りのワイドショーツになります。\nトラディショナルスタイリングの定番、バミューダパンツは絶妙なレングスだからこそ、スタイリング次第で様々な表情を見せる、今季のキーアイテムです。\nエレガンスとカジュアルをまたぐこの一本はシーンを問わず活躍します。\n\n・おすすめスタイリング 同素材のCLEAN DENIMスキッパーポロと合わせるか、白いTシャツにハオリシャツなどで爽やかに合わせるのがおすすめです。\nクリーンデニムシリーズ一覧はこちら クリーンデニムシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

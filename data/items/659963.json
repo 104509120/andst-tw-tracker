@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/659963/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "気軽に楽しめるデコアイテム ポップなカラーのバルーンとクマさんモチーフが可愛いチャーム。\nバッグ、パスケース、ポーチ、鍵など、いつもの持ち物に付けるだけで雰囲気を変えて楽しめます。\n単品ではもちろん、他のチャームと組み合わせてデコレーションするのもおすすめです！\n\nチャーム ストラップ キーホルダー カスタム デコレーション バルーン 風船 ベア クマ",
+    "detail_source": "jsonld"
+  }
 }

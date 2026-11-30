@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/593009/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "使いやすいデザインとサイズの美濃焼中鉢 美濃焼の窯元さんでお作りした十角のお皿。\n使いやすい16cmは、取り皿としてちょうど良い出番の多いサイズ感。\n少し深さがあるので、汁気がある煮物などにも◎ サイズ違いもございます。\nこちら＞＞ ■電子レンジ、食洗機、オーブン：不可 ■原産国：日本\n※本製品は、一点ずつ仕上がりに個体差がございます。\n※「目止め」をしていただくと陶磁器を長持ちさせるのに効果的です。\n\n皿 取り皿 美濃焼",
+    "detail_source": "jsonld"
+  }
 }

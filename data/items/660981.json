@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/660981/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ラフィアの風合いがナチュラルな印象に デイリーにもリゾートにも活躍するラフィアハット 天然のラフィア草を丁寧に編み上げた、軽やかで涼しげな表情のハットです。\n付け替えやアレンジが自由自在な太めのサイドリボンがポイント。\nそのままフェイスラインに垂らしてニュアンスを出したり、後ろで大きく結んでレディな印象にしたりと、その日のコーディネートに合わせて表情を変えられます。リボンを外してミニマルな中折れハット風に楽しむのも◎。\nデイリーから、リゾート地まで、夏のシーンを品よくクラスアップしてくれる一品です。\n\n帽子 ハット ラフィアハット 天然素材 つば広ハット リボンハット UV対策 リゾートスタイル",
+    "detail_source": "jsonld"
+  }
 }

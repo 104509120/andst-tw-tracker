@@ -28,5 +28,15 @@
     "to": 645,
     "amount": 258,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/660070/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "単体でも重ねても付けられる★ オールシーズン付けやすいネックレス\n\nシンプルなボールチェーンのネックレスと、様々なモチーフがポイントのネックレスがセットになったアイテム。\n長すぎず、幅広いスタイルに馴染みます。\n単体でもセットでも付けられるので、スタイリングやシーンに合わせて雰囲気を変えて楽しめます。",
+    "detail_source": "jsonld"
   }
 }

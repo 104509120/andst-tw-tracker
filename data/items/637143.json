@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/637143/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "洗練されたデザインのジップパーカー\n\n【Design／Detail】\n左胸にヌメラルズのファンクションナンバーをプリントしたジップパーカー。\n柔らかく伸縮性のある生地が軽やかでストレスフリーな着心地を提供します。\n肩幅と身幅にゆとりを持たせたリラックスシルエット。\nデイリーユースはもちろん、スポーツやアウトドアなどのアクティブシーンにもおすすめです。\n【Fabric】\n夏に程よい厚さのダンボール素材を使用した、上品な落ち感とツヤが特徴。\nさらに抗菌防臭機能も兼ね備えており、臭いが気になりにくいです。\n【Function】\n＞ANTIBACTERIAL & DEODORIZING－No5 抗菌・防臭加工が施されています。\n\n【Recommend Item】\n品名：[NUMERALS]BELTED CARGO PANT 品番：637823 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]PANEL WIDE SHORTS 品番：637813 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
+  }
 }

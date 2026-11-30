@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639368/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キャミソールとロンTがドッキングしたプルオーバー\n\n【デザイン】\n柔らかいリブ素材を使用し、着心地も良く1枚でトレンドの重ね着が完結する様見えトップス！\nバイカラーの配色ラインがアクセントになり、身体のラインを拾い過ぎない程良いサイズ感となっています。\n【スタイリング】\n・ワイドシルエットのパンツにはインしてコンパクトに合わせたり、Iラインシルエットのスカートにはそのままインせずに合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

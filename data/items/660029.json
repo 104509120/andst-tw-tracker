@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 345,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660029/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "合わせるだけでスタイリングを旬にしてくれるチビTEE。\n着丈が短く身幅がタイトなコンパクトサイズのTシャツは、スタイリングのしやすさもポイントの1枚。\n体のラインにフィットするシルエットでバランス良くスタイリングできるアイテムです。\n【素材】\nしっかりとした生地感の綿100%素材。\n[クールフィーリング] 肌に触れた瞬間にひんやりとした感覚を得られ、爽やかに着用いただけます [UVケア] 生地を透過する紫外線を遮蔽する機能があります\n\n【スタイリング】\nコクーンパンツやフレアスカートなどボリュームのあるボトムとの相性〇 サロペットなどのインナーとしても活躍します。",
+    "detail_source": "jsonld"
+  }
 }

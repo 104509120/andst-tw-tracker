@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636477/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い日も快適さが続く吸水速乾ジャケット\n\n・素材/機能 2WAYストレッチ 吸水速乾 マシンウォッシャブル イージーケア 全方向に伸びるストレッチ性と吸水速乾性により、暑い日も快適さをキープできます。\n・デザイン ノッチドラペル、２ボタン、表地の伸縮性に合わせて袖裏をメッシュ素材にしたジャケットです。\nスッキリ見えのフィット感と、シームポケットでシャープな印象に仕上げました。\n背面にはセンターベント、左身頃の裏側には内ポケットがあります。\n\n・おすすめスタイリング ボトムスは同素材のスマらくイージーパンツ/メッシュ/636100との合わせがオススメです。\nスマらくシリーズ一覧はこちら スマらくシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

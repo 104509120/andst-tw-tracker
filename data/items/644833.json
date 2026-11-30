@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644833/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "真空二層で飲みごろをキープ出来るタンブラー。\n持ちやすく飲みやすいハンドル付き。\n内側はセラミック加工されており、温度をキープしつつ匂いや汚れが残りにくい嬉しい仕様。\nフタ無しでの使用はもちろん、スライド部分を開ければストローを差して使え好みやシーンによって使い分けられます。\nフタは分解して洗いやすいのも嬉しいポイント。\n\n■食洗機、電子レンジ、オーブン、IH、直火：不可 ■保冷・保温：保冷 7℃以下(6時間)／保温 49℃以上(6時間)\n※タンブラーへ飲み物を入れ、ストローやふたを正しく取り付けてご使用ください。",
+    "detail_source": "jsonld"
+  }
 }

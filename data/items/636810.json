@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636810/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "身体のラインを拾わない安心のシルエット\n\n・機能 マシンウォッシャブル 家庭洗濯可能 アンチピリング 毛玉になりにくい\n・デザイン 暑い季節もさらっと着られる素材を使用したベスト。\nVネックでシャープな印象にしてくれます。\n身体のラインを拾わない、程よく抜け感のあるシルエットなのも嬉しいポイントです。\n・おすすめスタイリング インナー次第で様々なスタイリングが楽しめます。\n夏場はキャミソールなど、肌寒い時期はシアーカットソーやシャツ合わせで、フレンチスリーブトップスのように着るのがおすすめです。\nサマーニット 羽織 ハオリ 通勤 オフィス 二の腕カバー 体型カバー",
+    "detail_source": "jsonld"
+  }
 }

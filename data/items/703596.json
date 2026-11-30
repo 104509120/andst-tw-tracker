@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/703596/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "＼ 高橋愛さん着用アイテム ／\n\nシアー感のある生地にトレンドの刺繍を施したキャミソール\n\n【デザイン】\n刺繍は同色にすることで、主張はしつつスタイリングに取り入れやすいキャミソールです。\nフロントリボン仕様のキャミソールデザインで、Tシャツスタイルに物足りない時などにプラスすることでおしゃれ度がUP◎\n【スタイリング】\n・軽さのある素材の為、暑い季節のレイヤードスタイルにおすすめです。\n・同素材のパンツと合わせたセットアップスタイルも◎\n【セットアップ可能アイテムはこちら】\n☆740395 シアー刺繍イージーパンツ→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

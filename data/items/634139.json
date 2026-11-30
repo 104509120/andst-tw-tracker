@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/634139/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "変形パールがポイントのイヤリング。\n重ねたリングモチーフが大人っぽい印象のアイテム。\n上品にもカジュアルにも合わせやすく、おすすめ。",
+    "detail_source": "jsonld"
+  }
 }

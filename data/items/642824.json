@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/642824/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "簡単にイマドキレイヤード\n\n・素材 繊細なテープヤーンをミックスした糸 カジュアル過ぎない上品な印象のビスチェです。\n・デザイン テープヤーンをミックスした糸で仕上げたビスチェ。\n繊細な素材で、カジュアル過ぎず上品な印象になります。\n前後2WAY仕様。\nプルオーバー風、リボンデザイン、ジレ風と異なる印象を楽しめます。\n手持ちのアイテムに足すだけで、いつものスタイルに変化をつけられます。\n・おすすめスタイリング 華やかなアイテムなので、カジュアルなロンTやシャツとレイヤードし、ワイドパンツを合わせたスタイリングがおススメです。\nマルチWAY マルチウェイ ベスト お出かけ 着回し 重ね着 レイヤード",
+    "detail_source": "jsonld"
+  }
 }

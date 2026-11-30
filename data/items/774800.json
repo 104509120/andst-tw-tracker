@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/774800/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nいつものトップスに重ねるだけでガラリと印象が変わる！\nレイヤードコーデに欠かせないフリルヘムのキャミソール。\n身頃は程よいフィット感のあるリブ素材。\nウエストから切り替えたふんわり広がる2段フリルで 華やかに仕上げています。\n高めのウエスト位置から広がるペプラムシルエットは 腰回りをカバーしつつ脚長効果も◎\n\n【スタイリング】\nカジュアルトップスにMIXしたり、 シンプルコーデのアクセントにプラスしたりと 変幻自在なスタイリングを楽しめる最強のレイヤードアイテムです！",
+    "detail_source": "jsonld"
+  }
 }

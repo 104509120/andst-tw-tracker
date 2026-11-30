@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1032163/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロント部分のレースがポイント★ 女性らしい印象をプラスするニットタンク\n\n■Design 身体に程よくフィットするサイズ感で、スッキリと着用できるインナー。\nシャツやジャケットのインナーにもピッタリ♪ シンプルになり過ぎず、女性らしさをプラスしてくれます。\n■Material サラッとした肌触りの生地で、暑い季節も快適です。\n伸縮性もあるので、着脱しやすいところも◎ ブラック系その他(18)はヴィンテージライクな加工感でスタイリングにこなれ感をプラス♪ ■Styling メンズライクなシャツやジャケットと合わせたスタイリングがオススメです。\n胸元が広めのブラウスのインナーとしても◎\n※本製品は生産の過程で、加工の風合い・色味に個体差が生じます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638303/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日でも気分が明るくなるビニール傘 フロストのビニール生地にペタルのような抽象的なデザインをプリントした長傘。\n大人っぽいデザインに仕上げ、春を意識したカラー展開にしました。\n雨の日も明い気分になり、お出かけしたくなる傘です。\n■親骨の長さ：60cm ■原産国：中国\n※生地が貼り付き、プリントが剥がれる恐れがありますでの、長時間濡れたままでの放置や湿気の多い場所での保管は避けてください。\n\nルペタル 傘 長傘 ビニール傘 フラワー 花柄",
+    "detail_source": "jsonld"
+  }
 }

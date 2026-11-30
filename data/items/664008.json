@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/664008/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン キレイめカワイイ、お姉さん見えTシャツ。\nフロントの高見えする「Dewily」刺繍ロゴと 囲むように配置されたラインストーンが動くたびきらきらカワイイ。\nTシャツの着やすさはそのままに、華やかさと特別感をプラス。\n絶妙なコンパクト丈と、すっきりとした首元のデザインで 着るだけで体のラインを綺麗に見せてくれるシルエット。\n◆素材 さらっと着心地の良い素材。\n接触冷感素材で夏でも快適！\n◆サイズ感 ジャスト\n\n◆スタイリング ミニ丈のプリーツスカートやショートパンツと合わせてコンパクトに、 お姉さんっぽさも合わさったGIRLYコーデや、 ワイドなデニムパンツやスウェットパンツと合わせて、 ラフに決めてもカワイイ。\n特別な日のお出かけや、推し活にもピッタリのアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

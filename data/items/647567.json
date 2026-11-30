@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/647567/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "表面感のある素材にクラシカルなチェックをプリントしたブラウス\n\n【デザイン】\nウエストにタックが入ってシェイプされたブラウスです。\nタイト過ぎないシルエットとチェック柄効果で可愛くなり過ぎず、カジュアルスタイリングにも取り入れやすいです！\n【スタイリング】\n・デニムパンツとの王道甘辛MIXスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/654110/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クロス編みがポイントのサンダル。\nワイドなストラップが存在感のあるアイテムです。\nボリューム感のある厚底ソールはスタイルアップはもちろん、歩きやすさも◎ ソックス合わせもお楽しみいただけ、春から夏までロングシーズン活躍します。",
+    "detail_source": "jsonld"
+  }
 }

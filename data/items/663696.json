@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663696/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "丈夫なダック生地を使用したワークパンツ。\n足のラインがカーブした独特のシルエットでレギュラーシルエットとは差をつけます。\n【素材】\nハリがありしっかりとした生地感。\n程よい厚みで季節を問わずに穿けます。\n\n【スタイリング】\nカジュアルスタイルに。\nトップスはシンプルにするとパンツのシルエットが際立ちます。\nシンプルデザインで着回し抜群です。",
+    "detail_source": "jsonld"
+  }
 }

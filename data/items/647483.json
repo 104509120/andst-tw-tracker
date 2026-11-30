@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647483/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キッチンまわりをスッキリ見せ パンやお菓子など、生活感が出やすいキッチン周りをスッキリと片づけられるブレッドケース。\nブリキの本体にバンブーの天板と引手を付けて、ナチュラルな雰囲気に。\n天板の上にマグカップなどを並べて、中にコーヒーや紅茶を収納しておうちカフェスペースにしたり 文房具や小物を収納してリビングに置いても◎ キズ・ガタツキ・すべり防止のフェルトシール付きです。\n■原産国：中国\n\nブレッドケース ボックス 収納 キッチン",
+    "detail_source": "jsonld"
+  }
 }

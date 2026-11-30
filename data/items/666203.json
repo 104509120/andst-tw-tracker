@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/666203/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やわらかいフェイクレザーを使用した、ショルダーバッグ。\n丸みのあるデザインが上品な印象のアイテムです。\n開閉口はスムーズなダブルファスナー仕様で、どちらからでもサッと荷物を取り出せるのが嬉しいポイント。\nストラップは長さ調整が可能。\n大容量なので、デイリーにはもちろん、旅行など幅広いシーンで活躍します。",
+    "detail_source": "jsonld"
+  }
 }

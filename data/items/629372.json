@@ -28,5 +28,15 @@
     "to": 903,
     "amount": 387,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/629372/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "made in JAPANのエプロン 日本製のミモザ生地を使用したエプロン。\n縫製も日本で行った「日本製」なのも嬉しいポイント。\n肩が凝りにくい＆肩紐が落ちにくいデザインで家事のしやすさも◎ 贈り物にもおすすめです。\n■原産国：日本\n※生地の特性上、初めのうちは色落ちするので他のものと分けて洗うなどお取り扱いにはご注意ください。\n※アイロンの際は、当て布を使用してください。\n\nエプロン 日本製 ミモザ",
+    "detail_source": "jsonld"
   }
 }

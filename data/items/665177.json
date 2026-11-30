@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/665177/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人なシアーチェックデザイン 裾のシルエットをアレンジできるスキッパーブラウス\n\n【素材】\n合成繊維の軽い糸を使用。\n織りでシアーチェックを表現しています。\n【デザイン】\nコーデの主役になるカジュアルブラウス。\n大人なシアーチェックがコーデの主役になり、春のスタイリングの雰囲気UP◎ 裾のドロストでシルエットをアレンジできるので、気分やお好みに合わせてお楽しみください。\n\n【スタイリング】\n襟元に抜け感があるので、ニットタンクやキャミソールを合わせていただくのがおすすめ。\nパンツ合わせのカジュアルな着こなしや、フレアスカートやナロースカート合わせの甘辛な着こなしも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

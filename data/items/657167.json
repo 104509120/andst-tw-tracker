@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/657167/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏でも羽織れるドライタッチな5分袖ジャケット\n\n【デザイン】\n軽く羽織れる、かっちり見えし過ぎない5分袖ジャケットです。\nポリエステルとレーヨン2種の糸を使うことにより、独特のミックス感を表現し、またカラミ織りよりも甘く織ることでメッシュのような透け感が出ます！\n袖にはリターン部分もあるのでアレンジもお楽しみいただけます◎\n【スタイリング】\n・軽いイージーパンツや柄パンツなどを合わせるとぐっと夏らしいスタイリングになります！",
+    "detail_source": "jsonld"
+  }
 }

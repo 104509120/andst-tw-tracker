@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/631254/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "サテン素材で程よい光沢感がポイントのボストンバッグ。\nハンドル部分等にフェイクレザーを使用し、上品な印象に仕上げました。\n大容量の収納力とポケットも豊富で機能性も◎ ショルダー紐付きなので、2WAYでお使いいただけます。\n通勤通学等のデイリー使いはもちろん、旅行などのシーンでも活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

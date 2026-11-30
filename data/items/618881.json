@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/618881/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "この軽さ想像以上。エアかるシリーズ\n\n・素材/機能 ストレッチ 接触冷感 イージードライ イージーケア（洗濯ジワ軽減）\n・デザイン ストレッチと接触冷感機能付きで、長時間穿いてもとにかく楽なパンツです。\n夏場のショートパンツはこの一着で決まり。\nほどよいハリ感がありながら、驚くほど軽くて薄いエアリーな素材が特徴です。\n\n・お勧めスタイリング ヘビロッTEEやプリント半袖でシンプルにスタイリングするのも定番ですが、 同素材のエアかるシャツとセットアップにするのもおすすめです。\nエアかるシリーズ一覧はこちら アプリの方はこちら エアかるシリーズ 100-120cm展開の同商品はこちら ヘビロッTEEシリーズ一覧はこちら アプリの方はこちら ヘビロッTEEシリーズ",
+    "detail_source": "jsonld"
+  }
 }

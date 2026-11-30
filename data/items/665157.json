@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/665157/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "女性らしいふんわり感が魅力 どのボトムとも相性の良いジップブラウス\n\n【素材】\n柔らかい風合いのシアー素材を使用。\nほんのり透け感のある春らしい素材感です。\n【デザイン】\n女性らしい印象のジップブラウス。\n襟ぐりと裾、袖口にボリュームのあるギャザーを入れた甘めなデザインながら、ファスナーでカジュアルダウン。\nブルゾンのようなデザインの新鮮なブラウスです。\n\n【スタイリング】\n腰上くらいの着丈なのでどんなボトムとも好相性◎ パンツスタイルのカジュアルな着こなしはもちろん、スカートやワンピースに合わせた女性らしい着こなしも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

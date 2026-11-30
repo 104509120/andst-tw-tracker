@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639806/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "購入してすぐにお花を楽しめるセット 天然素材で作ったミニブーケと花瓶のセット。\nそれぞれのカラーで上品にまとめたミニブーケを飾ったり、 別途購入した生花やグリーンを活けて楽しめます。\nちょっとしたプレゼントにもおすすめです。\n■原産国：中国\n※本製品は天然素材を使用した手作りの為、サイズや配置など一点ずつ仕上がりに個体差がございます。\n※汚れのように見える箇所がありますが、製品の特性としてご理解ください。\n※やイヤーを使用しておりますので、お取り扱いにはご注意ください。\n※カビの原因になりますので、高温多湿の場所を避けて保管して下さい。\n\n花瓶 フラワーベース セット お花 天然",
+    "detail_source": "jsonld"
+  }
 }

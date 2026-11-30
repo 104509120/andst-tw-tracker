@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/637055/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■素材■ ソフトな風合いと吸収性に優れた綿のフライスを使用しています。\n適度な肉感なので１枚でも着用しやすいアイテムになっています。\n■デザイン■ コンパクトなサイズ感がポイント。ベーシックなデザインでデイリーに着用していただけます。\n1枚でももちろん、インナーとしても使いやすいサイズ感です。\n\n■スタイリング■ ワイドパンツやボリュームのあるボトムと合わせてもバランスよく着ていただけるアイテムです。\nキャミワンピやサロペなどのインナーとしても活躍します。\n同じ柄のタンクトップも展開しているので、 Tシャツの上にタンクを重ねて着るのも今年らしくオススメです。",
+    "detail_source": "jsonld"
+  }
 }

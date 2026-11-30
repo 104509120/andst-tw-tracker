@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638470/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【UVカット・遮熱・遮光】オリジナルデザインミニ日傘 studio CLIPオリジナルデザインの遮熱遮光長日傘。\n表側は、シャンブレー生地にワンポイントですみれの刺繍を施し 裏面は、PU素材にギンガムチェックをプリントしました。\n一見シンプル見えしますが、傘をさして歩くとチェック柄がちらりと見えてデザイン性があります。\nこれからの紫外線対策に、毎日持ち歩きたくなる傘です。\n同じデザインの折り畳み傘もご用意しております。\nこちら＞＞ ■親骨の長さ：55cm ■原産国：中国\n\n傘 長傘 日傘 晴雨兼用 UVカット遮熱 遮光 ギンガムチェック",
+    "detail_source": "jsonld"
+  }
 }

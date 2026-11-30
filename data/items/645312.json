@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/645312/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのレトロポップなアクリルチャーム イラストが立体的に見えるようにこだわったキーチャームです。\nヴィンテージのポスターや食品パッケージを彷彿とさせる、レトロで彩り豊かなグラフィックがポイント。\nバッグや鍵、ポーチなどに付けてスタイリングのアクセントとして楽しめるアイテムです。\n\nキーホルダー チャーム アクリルチャーム レトロポップ 立体デザイン 猫",
+    "detail_source": "jsonld"
+  }
 }

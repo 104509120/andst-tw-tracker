@@ -18,5 +18,15 @@
   "first_seen": "2026-11-27",
   "min_price": 1590,
   "max_price": 2690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639384/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インド綿を使用したレース切り替えのロングワンピース\n\n【デザイン】\n細かなレースの切り替えが高見えするワンピースです。\n裾がイレヘムになっているのもポイント◎ ロング丈なのでこれからの時期のサマードレスとしておすすめです！\n【スタイリング】\n・ボトムスとのレイヤードスタイルもおしゃれに決まります。\n・鉄板のデニムからイージーパンツまで幅広く合わせていただけます。",
+    "detail_source": "jsonld"
+  }
 }

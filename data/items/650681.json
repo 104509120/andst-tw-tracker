@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/650681/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "毎年好評♪ 前後2WAYで着用可能のデザインタンクトップ\n\n■Design JEANASISの定番アイテムが今年も登場。\n前後で異なる首元のデザインで、その日の気分に合わせて着こなしを楽しめます。\n太めのショルダーなので、インナーのストラップが出ないところも◎ バリエーション豊富なカラー展開も魅力。\n■Material 着心地◎のソウバリニットを使用。\nニット特有のチクチク感をほとんど感じない、さらっとした着心地が魅力です。\n透け感が気になりにくい厚みなので、安心して着用いただけます。\n■Styling ジャケットやシャツ・カーディガンなど、羽織りアイテムとの相性◎ ▼同型別品番のアイテムはこちら 2WAYネックソウバリタンク",
+    "detail_source": "jsonld"
+  }
 }

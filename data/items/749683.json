@@ -28,5 +28,15 @@
     "to": 645,
     "amount": 258,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/749683/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "レジャーシーンでもオススメ★ 日除け対策バッチリなスカーフキャップ\n\nキャップとスカーフが一体化したデザインのキャップ。\n日差しが気になるこれからの季節に最適ながら、トレンド感も◎ レジャーシーンはもちろん、普段使いもしやすいところが嬉しいポイントです。",
+    "detail_source": "jsonld"
   }
 }

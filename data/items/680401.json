@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/680401/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのシャーリング仕様を施したデザインTシャツ\n\n【デザイン】\nすっきりとした着丈ですが身幅はそこまでタイトではないので、ワイドシルエットなボトムスと合わせてスタイリングをお楽しみ頂けるTシャツです！\nシャーリングデザインが目を惹くので、1枚でもサマ見えします◎\n【スタイリング】\n・柔らかい素材の柄パンツと合わせたリゾート感あるスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

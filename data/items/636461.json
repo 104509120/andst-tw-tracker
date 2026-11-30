@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636461/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "イージーケア付きリネンシャツ\n\n・素材/機能 イージーケアが付きながらもリネン見えを叶えたシャツです。\n・デザイン カジュアルな素材感なので、デザインはトラッドながらも綺麗に着れるようにしています。\n大人が着るリネンシャツで、柄展開もマドラスチェックとトレンド感をスタイルに取り入れていただけます。\n\n・おすすめスタイリング 綺麗な夏素材のパンツから、カジュアルにデニムなどと合わせて清涼感を演出していただくのがおすすめ。\n掲載スタッフ：マヒロ 着用スタッフはこちら 着用スタッフはこちら アプリの方はこちら 掲載スタッフ：canon 着用スタッフはこちら 着用スタッフはこちら アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/670756/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "幅広い着こなしが楽しめるジレデザイン 涼し気な印象のカシュクールワンピース\n\n【素材】\nバスト部分は少しハリのある綿ポリ素材を使用。\nスカート部分はシアー感のあるストライプ上に施されたからみドビーレースを使用。\n【デザイン】\nジレ感覚で着用できるカシュクールワンピース。\nスカート部分のみレースを使用ている為、甘くなりすぎず大人も着用しやすい一着です。\n一着で様々な着こなしが楽しめるのでこの春夏重宝します◎ ワンピ カシュクール\n\n【スタイリング 】\nカジュアルにTシャツやノースリーブトップス、デニム合わせがおすすめ。\nトップスの下に着用したレイヤードスカート風の着こなしも素敵に決まります。",
+    "detail_source": "jsonld"
+  }
 }

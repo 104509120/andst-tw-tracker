@@ -28,5 +28,15 @@
     "to": 1043,
     "amount": 447,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/586730/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ざっくり編まれたロープが可愛らしいプフ。\nナチュラル・北欧・韓国風インテリアにマッチします。\nスツールとしてだけでなく、ソファに座った時のオットマンとしても大活躍するアイテム。",
+    "detail_source": "jsonld"
   }
 }

@@ -28,5 +28,15 @@
     "to": 413,
     "amount": 177,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/631845/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "花柄の刺繍が春らしいランチョン ラベンダーなどの小花を刺繍で施したランチョンマット。\n刺繍することでぽこぽこと立体感が出ているのもデザインポイントに。\n優しいデザインでテーブルコーディネートを華やかにしてくれます。\n■洗濯：可 ■原産国：インド\n※他の物との分けて洗濯してください。\n※洗濯で若干縮むことがあります。\n※本製品は、手作りの多少品によって仕上がりに個体差がございます。\n\nランチョン マット 花柄",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655301/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "くるっと丸めてジップで留めるだけ！持ち運びが簡単な、ショルダー付きレジャーシート。\n3～4人でお使いいただけるサイズ感。\n飲み物をこぼしてもサッと拭き取れます。\nまた、キルティング素材で長く座ってもおしりが痛くなりにくいのも嬉しいポイント。\n持ち運び時に便利なショルダー紐は、長さ調節可能。\n\n【使用方法】\nショルダー紐を取り外し、広げてご使用ください。",
+    "detail_source": "jsonld"
+  }
 }

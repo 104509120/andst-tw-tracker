@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/681310/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "落ち感のある女性らしい雰囲気のサマーニット\n\n【デザイン】\n清涼感のあるペーパーをヴィスコースと編んだニットです。\nゆったりとした身幅と長めの丈感でリラックス感があり、これからの暑い季節に向け快適に着用することができます。\n後ろネック部分に金属プレートが付き上品さもプラスしてくれます！\n【スタイリング】\n・オーバーサイズなので、細身のボトムスとの相性抜群です！",
+    "detail_source": "jsonld"
+  }
 }

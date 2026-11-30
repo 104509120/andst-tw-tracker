@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/642275/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ちょっとした小物収納に 陶器でお作りした立体の蓋付きキャニスター。\n蓋が密閉ではないので、飴などのお菓子を入れるのがおすすめ。\nキッチンに置いておけば、お部屋のアクセントにもなります。\nオブジェ感覚でお飾りください♪ ■電子レンジ、食洗機、オーブン：不可 ■原産国：中国\n※本製品は一点ずつ仕上がりに個体差がございます。\n※ハンドメイドで模様をつけているため、多少のカスレやズレ、色飛びが見られる場合がございます。\n※黒点やピンホール、釉薬のむらが見られる場合がございます。\n〈全コラボアイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ 認定NPO法人 全国こども食堂支援センター・むすびえ 「ねないこだれだ」コラボ商品をご購入いただくと、1商品につき10円が「むすびえ」へ寄付されます。\nstudio CLIPは、絵本作家とのコラボを通して、全国のこども食堂の活動を支援いたします。\nこども食堂基金 (C)Kaoru Kuroda Licensed by Fukuinkan Shoten\n\nねないこだれだ キャニスター 小物入れ オブジェ",
+    "detail_source": "jsonld"
+  }
 }

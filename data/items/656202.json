@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/656202/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シンプルなクロスモチーフのピアス。\nハードになりすぎず、カジュアルにもきれいめにも合わせやすいアイテムです。\n\n素材：合金 ガラス ポスト:チタン",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\nシンプルで可愛いデザインが多くの方に支持されており、どんな服装にも合わせやすいとの意見が多数あります。仕事にも使えるため、幅広いシーンで活躍することができる点が評価されています。また、メンズでも使いやすいデザインがあり、大学生の息子用に購入した方も満足されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/666157/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ころんとしたシルエットがかわいらしい、ミニボストンバッグ。\n取り外し可能なショルダー紐付きで、ハンドバッグとしても、ショルダーバッグとしてもお使いいただけます。\nフロント部分と内側にポケット付きで、小物を整理しやすくなっています。\nトレンドのスポーティー要素を取り入れ、上品にもカジュアルにも合わせやすいアイテムです。\n軽量なので、デイリー使いはもちろん、旅行などのレジャーシーンにもぴったり。",
+    "detail_source": "jsonld"
+  }
 }

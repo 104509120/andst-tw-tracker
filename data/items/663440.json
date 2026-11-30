@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/663440/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "思わず誰かに使いたくなる クスッと笑顔になるオリジナルステーショナリーアイテム 駅名看板や表彰状、領収書、新聞などをモチーフにしたユニークなデザインで、メッセージを書くのが楽しくなるアイテムです。\nミニチュアのような見た目ながら、しっかり書き込めます。\nちょっとした伝言メモやお礼メッセージ、プレゼントに添えるひとことなど、さまざまなシーンで活躍。\nデスク周りや手帳に忍ばせて、毎日のコミュニケーションに遊び心をプラスしてくれる付箋です。\n■50sheets\n\nメモ ペン レター ステーショナリー おもしろ ギャグ 手紙 付箋 文具",
+    "detail_source": "jsonld"
+  }
 }

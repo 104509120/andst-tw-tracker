@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/817068/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ウエストにギャザーをたくさん寄せたデザインパンツ\n\n【デザイン】\n裾が絞れる仕様になっているので、バルーンのシルエットもお楽しみいただけるパンツです。\nウエストのギャザーでお腹やヒップ周りも気にならず体型カバーが叶います◎ 暑い夏でもさらっと着用できるので、これからの季節にぴったりです！\n【スタイリング】\n・プリントTシャツやロゴTシャツを合わせたカジュアルスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

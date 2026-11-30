@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/655806/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ペットボトルも縦に入る抜群の収納力\n\n・機能/素材 軽量 撥水 ナイロン ポリエステル\n・デザイン ミニマルなデザインの機能的な巾着バッグ。\n500ミリリットルのペットボトルが立てて収納できる収納力。\n必要なものをスマートに持ち運べるサイズ感で、旅行やフェスなどの、荷物を増やしたくないイベントシーンにもおすすめです。\nショルダーは、紐をずらして簡単に長さ調節可能。\nカラーに合わせて紐やポケット部分の素材が異なり、選ぶ楽しさもあります。\nユニセックスで使えるデザインで、スタイルを選ばず活躍します。\n巾着 デイリー お出かけ 旅行 ゴールデンウィーク ママ 公園 サコッシュ 斜め掛け 500ml コンパクト 必需品 手ぶら",
+    "detail_source": "jsonld"
+  }
 }

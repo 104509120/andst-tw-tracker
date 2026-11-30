@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/602641/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "中身が見えて使いやすい保存容器 シリコンの色がアクセントになったガラスキャニスター。\nコーヒー豆などの保存などに優れています。\nサイズ違いの商品もございますので、 サイズや色を複数組み合わせて使うのもおすすめです。\nこちら＞＞ ■電子レンジ、オーブン、食洗機：不可 ■原産国：中国\n※つまみ部分を持って開けると破損する場合があります。お取り扱いにはご注意ください。\n※本製品は、一点ずつ仕上がりに個体差がございます。\n※完全密封ではありませんので、液体状のものを保存しないでください。\n※ガラスは急激な温度変化で割れる場合がございます。\n\nキャニスター 保存容器 ガラス 父の日",
+    "detail_source": "jsonld"
+  }
 }

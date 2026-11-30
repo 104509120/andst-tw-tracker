@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/572252/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "通勤から出張まで、ビジネスシーンに欠かせないアイテム\n\n・素材/機能 撥水 多機能\n・容量 約21L\n・デザイン ビジネスシーンで使いやすい機能を盛り込んだ、スクエア型のリュックサックです。\n取り外し可能なPCスリーブや、リュックを前にした際にも取り出しやすいポケットなど、 通勤からお仕事中まで活躍する機能がたくさん付いています。\nキャリーバッグにも取り付け可能なベルト付きです。\n\n・お勧めスタイリング ビジネスシーンでの使用におすすめです。",
+    "detail_source": "jsonld"
+  }
 }

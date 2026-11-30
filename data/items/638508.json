@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638508/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "母の日などのギフトにもおすすめ インド製の綿麻エプロンでナチュラルな風合いに花柄がアクセントになったエプロン。\nアイボリーに赤やライトブルー・ピンクのお花を中心とした複数の色がプリントされており、着用するだけでぱっと華やかな印象に。\n明るい気持ちにさせてくれるエプロンは、家事などのモチベーションを自然と上げてくれます。\nたっぷりとした着丈で、着用しているお洋服をしっかりと守ってくれるのも嬉しいポイント。\n母の日や大切な方へのギフトとしてもおすすめです。\n■原産国：インド\n\nエプロン 母の日 プレゼント ギフト 花柄 フラワー",
+    "detail_source": "jsonld"
+  }
 }

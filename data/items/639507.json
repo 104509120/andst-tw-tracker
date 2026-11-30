@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639507/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかい素材が特徴のインド製ブラウス\n\n【デザイン】\nストライプの織りにモール糸を使うことで、凹凸感が出る生地を使用しています。\n首元はリボン付きのスキッパー仕様で、結んだり垂らしたりすることでスタイリングに合わせて雰囲気を変えることができます！\nインドらしいナチュラルな表情を感じて頂ける1枚です。\n【スタイリング】\n・ヒップが隠れる丈感なので、細身のパンツやナロースカートとの相性が抜群です◎",
+    "detail_source": "jsonld"
+  }
 }

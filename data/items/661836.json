@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/661836/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン レピピで大人気の加工感あるAcid washデザインからフーディが登場。\n幼く見えがちなフーディを、ノースリーブ×Acid加工で 海外ガール風にアップデート。\nスポーツMIXコーデにも、お出かけコーデのアクセントにもなる ノンスリーブのフーディです。\n胸元のハートモチーフは大きめですがトップスと同色なので さり気ないアクセントに。\nレイヤードアイテムとしても着回し力バツグンです。\n◆素材 しっかりめの素材で着心地もよいスウェット素材。\n\n◆スタイリング 同素材のボトムスと合わせるSETUPスタイルがオススメ。\nプリーツスカートやフリルスカートなどのミニスカートと合わせて 韓国っぽく着こなすのはもちろん、ホックデニムやカーゴパンツ、 ハーフパンツなどルーズなボトムスで重心を下げたメンズライクな 着こなしもトレンド感たっぷりです。",
+    "detail_source": "jsonld"
+  }
 }

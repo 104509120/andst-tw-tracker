@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/639819/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "その名の通り一枚で重ね着したようなデザインのTシャツ。\nプリントなどどこか懐かしい平成レトロ感もあります。\nややゆったりとしたシルエットでリラックス感も。\n\n【素材】\n柔らかく肌触りの良い素材。\n【スタイリング】\n一枚着はもちろん、羽織のインナーにも。\nカーゴパンツやチノパンなどカジュアルなアイテムと相性抜群。\n女性が大きめに着てもかわいくきまります。",
+    "detail_source": "jsonld"
+  }
 }

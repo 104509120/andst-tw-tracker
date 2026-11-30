@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/320167/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2025 Spring/Summer スポーツミックスにぴったりなショーツ\n【POINT】\n◆とても軽量で薄手のナイロン素材を使用したワイドショーツ。\n◆サイドに曲線のカッティングを入れることでスポーティで未来的な要素をプラスしています。\n◆ウエストゴムと内ひもで腰回りにしっかりフィット。\n◆速乾性にも優れ、タウンユースでもアクティブシーンでも着用できます。\n◆同時期に発売のプルオーバーとセットアップ対応。\n▽併せてチェック▽ 品名：ライトシェルプルオーバー 品番：320176 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ ショーツ ショートパンツ",
+    "detail_source": "jsonld"
+  }
 }

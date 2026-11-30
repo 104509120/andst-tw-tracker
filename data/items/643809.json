@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/643809/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "使い方は無限大！マルチに使えるペイズリーバンダナ niko and ...オリジナル柄のバンダナ。\nファッションのアクセントに欠かせない定番アイテムです。\n頭や首元、腰に巻いたり、肩に掛けたり、バッグチャームやポケットチーフとして飾ったりと、様々なアレンジでスタイリングの幅を広げてくれます。\nホップで鮮やかなクレイジーパターンのマルチカラーと、コーディネートしやすい定番カラーの2種類をご用意しました。\nしっかりとしたコットン素材で季節問わず楽しめるため、柄違いで揃えるのもおすすめです！\n\nバンダナ 大判 ペイズリー柄 マルチカラー レイヤード ウエストマーク ヘアアレンジ ポケットチーフ",
+    "detail_source": "jsonld"
+  }
 }

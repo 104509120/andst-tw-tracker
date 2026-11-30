@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/859177/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふんわりとした袖のボリュームがポイント★ 形の違うネックが楽しめる前後2WAY仕様のブラウス\n\n■Design 程よくボリュームのある袖と、アシンメトリーな裾のデザインがポイントのアイテム。\n首元はVネックとクルーネックの前後2WAY仕様で、スタイルや気分に合わせて着方を変えて楽しめます。\nさりげない同色のドット刺繍で、甘くなりすぎず、トレンド感をプラス♪ 甘い印象のアイテムなので、裾や切り替え部分はカットオフデザインで仕上げています。\n1枚でサマになる、この夏大活躍の1着です。\n■Material 程よいハリ感のある生地で、着用時もシルエットを綺麗に保ちます。\n肌離れがよく、暑い時期にも快適に着用いただけます。\n■Styling デニムやワイドパンツと合わせたスタイルがオススメです ナロースカートのようなスッキリとしたシルエットのボトムと合わせたスタイルも◎",
+    "detail_source": "jsonld"
+  }
 }

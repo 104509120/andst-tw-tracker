@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/664769/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 即コーデが完成する！プリントがカワイイSETUP。\n大きめバックデザインとフロントのワンポイントは スプレーロゴで着るだけでこなれた印象に。\nホワイト×カモフラ・ブラックロゴ ブラック・ピンクロゴ グレー・ネオンイエローロゴ の3色展開になっています。\n◆素材 さらっと着られる楽ちんな素材。\n◆サイズ感 ゆったり\n\n◆スタイリング SETで着ていただくだけで即コーデが完成。\nキャップやビーニーなどの小物を合わせたり、 足元はルーズソックスに厚底スニーカーがオススメ。\nTシャツはデニムパンツやスウェットと合わせて、 ショートパンツはBIGシルエットのトップスや ミニワンピースのインナーとして合わせても かわいく着ていただけるので着回し力も抜群です。\nお泊り会や宿泊学習、修学旅行にも◎",
+    "detail_source": "jsonld"
+  }
 }

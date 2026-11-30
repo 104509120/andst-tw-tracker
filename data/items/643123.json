@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/643123/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "動きやすさ抜群のスゴラクストレッチシリーズ\n\n・素材/機能 吸水速乾 イージーケア(洗濯ジワ軽減) 2WAYストレッチ アンチピリング UVプロテクト\n・デザイン 着心地を追求した、機能的なカーディガンです。\n生地が薄手ながら丈夫で、肌離れの良いさらりとした質感が快適さをキープ。\n優れたストレッチ性で動きを妨げず、ストレスフリーに着用いただけます。\n裾のドローコードでシルエットの変化を楽しめるほか、着脱がスムーズなプランサーボタン(パッチンと合わせてできるボタン)仕様など、お子様の使い勝手にもこだわった一着です。",
+    "detail_source": "jsonld"
+  }
 }

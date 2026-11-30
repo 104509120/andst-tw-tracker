@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636538/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ロングシーズン活躍できるサボ\n\n【素材】\n・シボ感のあるフェイクレザーを使用\n・表面感のあるフェイクレザーなので着用時の細かな傷も気になりにくい◎\n【デザイン】\n・ボリュームのある爪先の丸みやソールの厚みで、ワイドパンツのボリュームにもスカートの抜け感を締めてくれるフォルムに仕上げました\n・ブーツよりも手軽に履けて3シーズン活躍してくれます\n・甲にかかる部分が大きいので安定感もありつつ、履き口には隠しゴムで足の返しもしやすいのも嬉しいポイント！",
+    "detail_source": "jsonld"
+  }
 }

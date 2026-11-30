@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/646688/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "チクチクしにくいナチュラルカーデ\n\n・機能 マシンウォッシャブル アンチピリング 毛玉になりにくい\n・デザイン 軽量でさらっとした手触りが特徴のペーパーヤーン素材のカーディガン。\nチクチク感が気にならない生地にこだわりました。\n凹凸感のある天竺編みでナチュラルな風合いで、アンティークな雰囲気が格上げされます。\nVネックですっきり。\n・おすすめスタイリング 落ち感のあるイージーパンツやデニムと好相性。\nストールのように巻いたり、肩掛けして小物のようにアクセントをつける着こなしもおすすめです。\n羽織 ハオリ 夏 冷房 日焼け メッシュ 透け 体型カバー 旅行 お出かけ サマーニット 天然",
+    "detail_source": "jsonld"
+  }
 }

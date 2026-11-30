@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/660214/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デイリーにもお出かけにも便利なミニショルダー\n\n・機能 撥水\n・デザイン スマホの収納に便利なコンパクトなミニショルダー スマホ以外にも小銭やカード、リップなどの小物の収納もできるポケットが３ヶ所付いています。\n\n・おすすめスタイリング コンパクトながら実用性のあるアイテムですが、アクセ感覚でカジュアルなスタイリングのアクセントに使うのもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

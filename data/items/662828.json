@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/662828/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "様々なスタイリングが楽しめる2WAY仕様 メッシュ柄が新鮮なジップ付きプルオーバー\n\n【素材】\n表情のあるブークレヤーンを使用。\nメッシュ柄にすることで、より生地に表面感が出ています。\n【デザイン】\n5ゲージで作成されたメッシュ柄ジップ付きプルオーバー。\n前後2WAY仕様なので、一枚で様々なスタイリングをお楽しみいただけます。\nぽわんとしたボリューム袖もポイント◎ トップス ニット メッシュ\n\n【スタイリング】\nインにタンクトップやキャミソール、シアートップスを合わせたスタイリングがおすすめ。\n後ろジップのプルオーバーとして着用する際は、ジップを途中まで開けてボリュームインナーを覗かせたレイヤードコーデも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

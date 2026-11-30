@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642717/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "裾の切りっぱなしデザインが特徴のデニム。\n膝まではすっきり、裾に向かってフレアなシルエットは縦のラインを綺麗に見せてくれスタイルアップ効果も〇 後ろポケットの位置も高めなので視覚的なヒップアップも叶うアイテムです。\n【素材】\n綿混のオールシーズン活躍する素材感。\n\n【スタイリング】\n合わせるトップスを選ばずスタイリングできるアイテムです。\nスッキリとしたシルエットなのでコンパクトなトップスと合わせればバランス良く、 オーバーサイズのトップスと合わせればメリハリのあるスタイリングが楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 445,
     "amount": 178,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/571088/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ごくごく飲める直飲みタイプのステンレスボトル。\n折りたたみハンドル付き&軽量で、持ち運びに便利です。\n1Lと大容量なのも嬉しいポイント。\nボトルの底にはシリコンのカバーが付いており、キズ防止や滑り止めにもなります。\n保冷専用・スポーツドリンク対応で、アクティブなシーンで大活躍するアイテムです。\n\n■容量：1000ml ■保冷効力：9℃以下(6時間) >>>取り扱い説明書はコチラ",
+    "detail_source": "jsonld"
   }
 }

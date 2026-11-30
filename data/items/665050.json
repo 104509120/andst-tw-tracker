@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/665050/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "鮮やかな色合いが目を惹くスツール ノンタンが遊んでいる色々な姿をプリントした丸型の折り畳み収納スツール。\nおもちゃを入れたり、使わない季節の物を閉まったり、スツールなので、ちょっと腰掛けたりと色々な用途でお使いいただけます。\n■原産国：中国 ■耐荷重：80kg ■取扱説明書あり\n〈ノンタン全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)SACHIKO KIYONO/MIKA KIYONO/KAISEI-SHA\n\nノンタン スツール 収納",
+    "detail_source": "jsonld"
+  }
 }

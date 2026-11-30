@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633371/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トートバッグとポーチがセットになったマルチWAYアイテム。\nショルダー紐付きで、バッグにもポーチにもつけてお使いいただけます。\nやわらかい素材で、マチが広いので収納力も◎ トートバッグのシルエットも変えられ、スタイリングに合わせてお楽しみいただけます。\n\n【マルチWAY】\n・バッグ：トート/ショルダーの2WAY仕様\n・ポーチ：単体でポーチとして 付属のショルダーを付けてショルダーバッグとして バッグの中に入れて仕切りにもなるインナーポーチとして",
+    "detail_source": "jsonld"
+  }
 }

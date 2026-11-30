@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/622557/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手持ちの鍋にセットして、簡単にせいろが使えるステンレス製蒸し板。\nお手入れが簡単なのが嬉しいポイント。\n\n■対応するフライパン・鍋のサイズ：直径24cm ■使用できるせいろのサイズ：直径20cm ■食洗機：可 ■電子レンジ、オーブン、IH、直火：不可 ▼一緒にお使いいただけるアイテムはこちら\n・せいろ[20cm] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・せいろ用シリコンシート[20cm×5枚] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 343,
     "amount": 147,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/626931/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "《PUDDING BEFORE DINNER》琺瑯シリーズ 持ち手の部分の赤い文字がアクセントになったティーフォーク。\nPUDDING BEFORE DINNERの琺瑯シリーズで揃えていただくのもおすすめです。\n■電子レンジ、食洗機、オーブン：不可 ■原産国：日本\n※手作業でホーロー加工をしているため色ムラや傷が生じます。\n\nPUDDING BEFORE DINNER フォーク ほうろう 琺瑯",
+    "detail_source": "jsonld"
   }
 }

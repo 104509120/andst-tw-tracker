@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/678438/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "羽織りでも使える便利な2WAYカーデ\n\n・機能 イージーケア 洗濯後シワになりにくい イージードライ 洗濯後乾きやすい 高通気\n・デザイン 透け過ぎない、程よいメッシュ感のあるリネン混素材のトップス。\nプルオーバーとしても、前ボタンを留めてカーディガンとしても着られる、前後2WAY仕様です。\n肌離れするややオーバーなシルエットで、ゆるっとしたリラックス感のある着こなしが叶います。\n・おすすめスタイリング インナーにキャミソールやタンクトップを合わせ、イージーパンツと組み合わせたリラックススタイルが素敵です。\n前ボタンを開けて、カーディガン代わりに羽織る着こなしもおすすめです。\n夏 通勤 通学 ナチュラル お出かけ 旅行 着回し 体型カバー 羽織 ハオリ 麻 冷房 日焼け",
+    "detail_source": "jsonld"
+  }
 }

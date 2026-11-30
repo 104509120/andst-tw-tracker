@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/667220/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "都会的なルックス\n機能性と汎用性を兼ね備えた一本\n【Design／Detail】\n軽さとタフさを兼ね備えたリップストップ生地を使用した一本。\n格子状に織り込むことで、ほつれ、破れ、劣化に強い生地に仕立て、アクティブシーンにも気兼ねなく着用いただけます。\n腰まわりにゆとりを持たせたワイド設計で軽やかな生地と相まって快適な穿き心地に。\nウエストはゴム＋ベルト仕様なので、ラクに着脱いただけます。\n裾にドローコードが備わっているので、シルエット変化も可能です。\n【Fabric】\n軽量且つストレッチ性のある素材を使用し、ストレスフリーに穿いていただけます。\n【Function】\n＞WATER-REPELLENT－No6\n撥水機能が備わっています。\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら\n公式Instagramはこちら\n→\n@numerals_official\n\n素材：ポリエステル100%\n洗濯表示：オリーブ75で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

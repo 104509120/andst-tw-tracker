@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/646953/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スクエアシルエットとワンハンドルデザインがポイントのトートバッグ。\n取り外し可能なショルダー紐付きで、トートバッグとしてもショルダーバッグとしてもお使いいただけます。\nシボ感のあるフェイクレザーで上品な印象に。\nコンパクトながら、内側が3ポケットに分かれており、荷物の整理もしやすくなっています。\n通勤・通学などのオンスタイルから、休日のお出かけまで、幅広いシーンで活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636562/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ラインを拾わない美シルエットパンツ\n\n・機能 イージードライ 洗濯後乾きやすい イージーウェア ウエストゴム\n・デザイン しっかりワイドでラインを拾わない、肌離れの良いシルエットのイージーパンツ。\n腰回りはぐるりとゴム仕様でリラックスした着心地です。\nドロスト入りでサイズ調整も可能。\nポケット付きで実用性もあります。\nグレージュ柄03のみ、股下15cm程度の裏地付き。\n・お勧めスタイリング シアーやリネン混の羽織シャツとのカジュアルスタイリングがおすすめ。\nブラックやホワイトのシンプルなカラーと合わせたスタイルのアクセントになります。\n速乾 総ゴム 総柄 リラックス 旅行 リゾート 楽ちん ゆる お出かけ ボリューム",
+    "detail_source": "jsonld"
+  }
 }

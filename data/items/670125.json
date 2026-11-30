@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/670125/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "便利なポケット付きで使いやすさが魅力 ノンタンが表紙のリングノート。\nB6サイズで、中には便利なビニール製のポケットページが付いています。\n■原産国：日本 ■仕様：B6 100ページ／ポケットページ(袋状)付き\n〈ノンタン全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)SACHIKO KIYONO/MIKA KIYONO/KAISEI-SHA\n\nノンタン ノート リングノート 日本製",
+    "detail_source": "jsonld"
+  }
 }

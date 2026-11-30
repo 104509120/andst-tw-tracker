@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/629928/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "気軽に可愛くカスタマイズ ぷっくりとしたハートモチーフが連なった大人可愛いアップルウォッチ専用ベルト。\nシンプルながらも程よい存在感で、ブレスレットのように着用していただけます。\n普段使いにはもちろん、オケージョンシーンにもおすすめです。\n■対応サイズ Series 1 / 2 / 3：38mmサイズ Series 4 / 5 / 6 / SE：40mmサイズ Series 7：41mmサイズ ▼新作＆おすすめアイテムを紹介しています！▼ >>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand スタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う セルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが 毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\n\ntiny tiny ティニーティニー モバイルアクセサリー アップルウォッチ Apple Watch 腕時計 替えベルト バンド ハート",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/641339/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "サンダル感覚で履けるスニーカー クッション性の高いソールで履き心地も快適に\n\n■ポイント テープベルトデザインに、ボリュームのスニーカーソールをドッキングした今季らしい一足。\n気温が上がって足元を軽くしたい、サンダルを履きたいけどまだ早い、そんな時期にぴったりな仕上がりです。\nクッション性の高いスニーカーソールをドッキングしているので、履き心地は快適です。\nワイドスラックスやショーツなどの半端丈のボトムスに、ソックスを合わせたコーディネートがおすすめです。\n高さのあるソールを使用しているので、スタイルアップ効果も。",
+    "detail_source": "jsonld"
+  }
 }

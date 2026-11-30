@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/582278/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "食卓に冬らしさが出るお箸 ツイード生地のようなデザインのお箸。\n六角で滑り止め付きなので持ちやすく転がりにくい形状です。\n冬に向けてお箸も冬支度にしてみてはいかがでしょうか。\n■食洗器、乾燥機：可 ■サイズ：23cm ■原産国：日本\n\n箸 六角 ツイード",
+    "detail_source": "jsonld"
+  }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/647256/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "機能性に優れたタンクトップが登場！\n\n【デザイン】\n女性らしいスクエアネックで、程良くデコルテが見えるタンクトップです。\n伸縮性のあるリブ編みで着心地◎ アンチピリング・マシーンウォッシャブル・UVカットの機能付きでお手入れも楽な1枚！\n【スタイリング】\n・シャツのインナーに合わせて着用するのがおすすめです。\n・伸縮性に優れているので、タンクトップの下にTシャツを合わせる着こなしも◎",
+    "detail_source": "jsonld"
+  }
 }

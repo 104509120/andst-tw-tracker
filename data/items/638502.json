@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638502/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "汗染みを防いで夏でも清潔感をキープ\n\n・素材/機能 接触冷感\n・デザイン ややゆったりしたリラックスシルエットで、一枚で着てもちょうどいいサイズ感に仕上がっています。\nコーディネートに取り入れやすいシンプルなデザインです。\n\n・おすすめスタイリング アーバンスラックスなどの綺麗めなボトムスやジャケット合わせはもちろん、カジュアルなコーディネートを引き立てる一枚としてもおすすめです。\n合わせるアイテムを選びません。\n綺麗め素材で汗染みも軽減してくれるので、大人クリーンスタイルにぴったりです。",
+    "detail_source": "jsonld"
+  }
 }

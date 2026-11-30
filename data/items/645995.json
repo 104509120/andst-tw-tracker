@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/645995/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and...のトラベルシリーズから旅気分が高まるステッカーが登場！\nキャリーケースにぴったりなオリジナルアートデザインが魅力のステッカーです。\nスマホケースに挟んだり、手帳などのデコレーションや、キャリーケースに貼って目印にしたりと、使い方次第で自分らしいアレンジが楽しめます。\nデザイン違いで揃えたり、旅好きな方へのちょっとしたギフトにもおすすめ◎ niko and ...オリジナルトラベルシリーズをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル トラベル 旅行 ニコロゴ ステッカー キャリーケース スーツケース シール デコレーション",
+    "detail_source": "jsonld"
+  }
 }

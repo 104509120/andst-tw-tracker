@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/661432/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人に似合う絶妙丈のショートパンツ\n\n・機能 シワ防止 着用時シワになりにくい 吸水速乾 接触冷感 マシンウォッシャブル\n・デザイン 膝がぎりぎり隠れる絶妙な丈感が脚をきれいに見せ、大人の方も使いやすいバランスのショートパンツ。\n左右のインタックとベルトループのデザインがアクセントになります。\nセンタープレス入りで見た目はすっきり、カジュアルにもなりすぎません。\n後ろベルトはゴム仕様で、着心地楽ちんです。\n・おすすめスタイリング ジャケット合わせで辛めのスタイルや、ラッフルやレース使いの甘めのブラウス、ゆるっとしたニットなどと合わせたMIXスタイル。\nショーツ ハーフパンツ ハーパン キレイ目 夏 ひざ丈 体型カバー 美脚 ウエストゴム",
+    "detail_source": "jsonld"
+  }
 }

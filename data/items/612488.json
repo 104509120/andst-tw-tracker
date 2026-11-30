@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/612488/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "SOLOTEX(R)を使用した多機能イージーパンツ\n\n・素材/機能 シワ防止 マシンウォッシャブル 2WAYストレッチ 吸水速乾 「伸びる」「柔らかい」「形態回復」など様々な特長がある高機能な繊維SOLOTEX(R)を一部使用しています。\nご自宅で簡単にお手入れができ、ソフトな肌触りで動きやすく、快適な着心地です。\n・デザイン ウエストのワンタックと適度なゆとりで、大人がきれいにはけるワイドテーパードシルエット。\nウエストのゴムと、ドローコードでストレスフリーなはき心地。\nリラックス感がありながら、品の良さも併せ持ったイージーパンツです。\n\n・お勧めスタイリング 同素材のSOLOTEX(R)お手入れらくらく/シャツジャケット/636412との合わせがオススメです。\nアプリの方はこちらSOLOTEX(R)お手入れらくらく/シャツジャケット/636412",
+    "detail_source": "jsonld"
+  }
 }

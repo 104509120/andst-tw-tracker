@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 436,
   "max_price": 1090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647904/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のアイテムがアップデートして今年も登場！\n薄着になるこれからの時期に大活躍なレースタンク\n\n【素材】\n肌触りの良いコットン100%の素材を使用。\n今回は生地を柔らかくして若干伸縮性をアップしました。\n【デザイン】\n毎年大人気のレースタンクが今年も登場！\n今回は生地をアップデートし、レースの柄も少し変えています。\nまた、新たなカラー展開で新鮮な気分で手に取っていただける一枚。\nダブルフロント仕様なので、コーデやお好みに合わせてお使いください。\nトップス インナー レース 2WAY\n\n【スタイリング】\n透け感のあるブラウスやシャツ、V開きのワンピースのインナーにおすすめ。\nシャツやブラウスを羽織った大人なヘルシースタイルも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

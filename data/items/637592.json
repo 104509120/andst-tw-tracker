@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/637592/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い時期の羽織にもおすすめ 控えめなチェックが大人可愛いシアーシャツ\n\n【素材】\nぽこぽことした見え感のガーゼ織物。\n製品洗いでアイロンのいらないシワ感も特徴です。\n【デザイン】\nシンプルなオーバーサイズシャツ。\n程よいシアー感がポイントで、透けすぎないので大人も使いやすいのがポイントです。\n胸ポケットがカジュアルなアクセントに◎ トップス シャツ ブラウス チェック\n\n【スタイリング】\nシアー感のある軽い羽織として長く着回しの効くアイテム。\nインにタンクトップを合わせたシンプルな着こなしから、レース系のアイテムなど幅広いコーデをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

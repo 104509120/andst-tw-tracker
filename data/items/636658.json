@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636658/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "春夏にぴったりの綿素材のニットを使用したビーニー\n\n【デザイン】\n・ざっくりとかぶれるルーズビーニー\n・リブを細くせずに編むことでシルエットを調整しやすくしました。\n・ピグメント加工をしたカジュアルな2色とソリッドでメリハリを出せる3色のアソート展開",
+    "detail_source": "jsonld"
+  }
 }

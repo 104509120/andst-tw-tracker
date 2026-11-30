@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642805/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オーバーシルエットのシャツは羽織アイテムとして活躍する1枚。\nゆったりとした着心地で締め付けもなく、体型カバーにもおすすめ。\nさっと羽織れるので春夏の寒暖調整に活躍するアイテムです。\n【素材】\nリネン混のややハリのある素材感。\n[クールフィーリング] 肌に触れた瞬間にひんやりとした感覚を得られ、爽やかに着用いただけます [UVケア] 生地を透過する紫外線を遮蔽する機能があります\n\n【スタイリング】\nカジュアルなボトムとの相性〇",
+    "detail_source": "jsonld"
+  }
 }

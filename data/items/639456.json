@@ -28,5 +28,15 @@
     "to": 1290,
     "amount": 700,
     "pct": 35.2
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639456/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "細かなフリルが特徴的な裏毛チュニック\n\n【デザイン】\nフリル幅を狭くして甘くなりすぎないようにしたチュニックアイテムです。\n左右非対称なフリル位置もポイント！\n柔らかく落ち感のある裏毛素材を使用してるので、張りすぎずリラックスして着用できます。\n【スタイリング】\n・ボトムスはすっきり見えするパンツと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

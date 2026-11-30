@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/666500/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nフロントのレースアップディテールと 360度着映えするフリルデザインがポイントの ヘザーらしいフェミニンブラウス。\nギャザーやシャーリングを贅沢に施し、 シルエットにメリハリのある動きをプラス◎ 上品なのにヘルシーな肌見せも叶えてくれる おすすめのアイテムです！\n\n【スタイリング】\n今シーズンは甘辛MIXにスタイリングするのが気分♪ デニムやラインパンツなど、カジュアルボトムとの相性が◎",
+    "detail_source": "jsonld"
+  }
 }

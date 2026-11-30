@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/232494/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ぽてっとしたシルエットと凹凸のある十草模様が特徴の、日本製美濃焼きの蕎麦どんぶり。\nラーメンやそばなどの麺類をはじめ、ご飯やスープ入れとしても重宝します。\n\n■容量：1000ml ■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※生産工程上、釉薬のムラなど多少の個体差があります。\nご使用に際しては問題ございませんので、予めご了承ください。",
+    "detail_source": "jsonld"
+  }
 }

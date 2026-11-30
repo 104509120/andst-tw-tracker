@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/636912/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "がま口が可愛いミニ財布 柔らかな手触りと大きな金具がポイントのがま口財布。\n小さめのバッグに入るサイズ感ながらも、中身が見やすいがま口ポケットやお札入れ、カードポケットなど機能面も充実！\n持つだけで気分が上がりそうなカラー展開も可愛く、ご自身用にはもちろんプレゼントにもおすすめです。\n普段使いから荷物を増やしたくない旅行など、幅広いシーンで活躍します。\n\n財布 ウォレット がま口 ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

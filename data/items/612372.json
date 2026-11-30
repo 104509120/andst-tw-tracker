@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/612372/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のふわふわウールダスターがリニューアルして新登場！\nお掃除気分も上がるナチュラル素材のHOUSEHOLD GOODSお掃除グッズシリーズから ウールダスターがリニューアルして新登場。\n収納せずにお部屋に置いておいてもおしゃれな、バンブー素材でお作りしました。\nモップ部分には繊細でもこもこなウール素材を使用し、細かなほこりも綺麗に絡め取ります。\n[HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nアクセントカラーを使ったカジュアルなシリーズを展開します。\n■原産国：中国\n※本製品は、天然素材を使用しているため色や形に若干のばらつきがございます。\n\nお掃除ブラシ ウールダスター モップ HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
+  }
 }

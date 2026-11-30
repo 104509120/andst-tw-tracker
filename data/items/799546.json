@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/799546/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ひんやり、さらり 夏のサマ見えTシャツ\n・機能/素材 接触冷感 遮熱 吸水速乾 抗菌防臭 アンチピリング イージーケア(洗濯ジワ軽減) 柔らかい肌触りの素材を使用しています。\n・デザイン シンプルなロゴやモノトーンフォトなど、ユニセックスで着用できるグラフィックＴシャツです。\nワイドシルエットながら着丈は長すぎず短すぎず、丁度いい丈感に仕上げています。\n\n・おすすめスタイリング エアカルショーツやデニムショートパンツなど、ボトムスを選ばずスタイリングが可能です。\nリッチクールシリーズ リッチクールシリーズ 一覧はこちら アプリの方はこちら↓ リッチクールシリーズ 一覧",
+    "detail_source": "jsonld"
+  }
 }

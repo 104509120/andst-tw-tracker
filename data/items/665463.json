@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/665463/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シボ感のある素材を使用した二つ折り財布。\nコンパクトながら、中身を整理しやすい仕様になっています。\n仕切り付きのお札入れや豊富なカード入れ、出し入れしやすいフラップ式の小銭入れを採用。\nベルトデザインがアクセントにもなり、バッグの中で口が開かず機能性も◎",
+    "detail_source": "jsonld"
+  }
 }

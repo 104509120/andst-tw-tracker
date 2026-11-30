@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/675918/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ クロスコードと配色デザインがポイントのナップサックです。\n正面に開閉ファスナーが付いているので、紐で開閉せずに中身を簡単に取り出せます。\nカジュアルなコーデにぴったりのアイテムです。\n通学や、荷物が多くなりがちなアウトドア・スポーツのシーンなどにもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

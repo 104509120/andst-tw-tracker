@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/581656/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ツヤ感のある釉薬で仕上げた、日本製のミニボウル。\nヨーグルトやちょっとした副菜の盛り付けにおすすめです。\n\n■容量：200ml ■食洗機：可 ■電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。ご使用にあたり問題はございません。",
+    "detail_source": "jsonld"
+  }
 }

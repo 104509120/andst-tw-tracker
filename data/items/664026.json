@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/664026/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\n肌見せコーデが可愛く仕上がる♪ これからのシーズンにマストで手に入れたい カップ付きのキャミソール。\nフロントにレースのトリミングを施して ランジェリーライクな雰囲気に◎ カラーはもちろん、柄のバリエーションも豊富なので スタイリングに合わせたお好みのデザインを選べるのも嬉しい！\n\n【スタイリング】\nカーデのインナーとして、シアートップスとレイヤードして、 さり気ない肌見せコーデに役立つ万能アイテムです。",
+    "detail_source": "jsonld"
+  }
 }

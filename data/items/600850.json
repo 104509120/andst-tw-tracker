@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/600850/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "古伊万里風の文様をプリントした、ラコレオリジナル柄のうつわ。\n日本製の美濃焼き小鉢です。\n品のあるゴールドの装飾がアクセントになり、食卓を華やかにしてくれるアイテム。\n和食以外の盛り付けにも合わせやすく、ハレの日の食卓はもちろん、デイリーにもお使いいただけます。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※生産工程上、窯の微妙な温度変化により若干の色合いに個体差が生じます。\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

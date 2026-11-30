@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638153/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さらりとした肌離れで夏に最適な一着\n\n・素材/機能/ 軽量 2WAYストレッチ マシンウォッシャブル イージーケア シワ防止 吸水速乾 サッカーの一部がメッシュ状になった非常に通気性が良く、軽い素材です。\n・デザイン ノーカラーのシャツジャケットデザインです。\nシャツのように軽く羽織れることと、デザイン的にもジャケットのような綺麗な見た目とシャツの程よくカジュアルな部分を兼ね備えているため、シーンを選ばず着用いただけます。\n\n・おすすめスタイリング 同素材のボトムとの組み合わせがおすすめです。\n同素材のアイテムはこちら 同素材のアイテム アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

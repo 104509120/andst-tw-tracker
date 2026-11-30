@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/814970/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nフリルデザインが目を引く、 着映えする2WAYブラウス。\n首まわりのフリルが華やかな印象を与えつつ、 肩に垂れるリボン紐がコーデのアクセントに。\nリボンは腕の位置でも肩の位置でも結べる仕様で、 気分やスタイリングに合わせてアレンジが楽しめるのが魅力です◎ そのまま着るのはもちろん、 オフショルダー風に着こなして抜け感をプラスするのもおすすめ。\nドットとチェックの2色展開で、 フェミニンにもカジュアルにも着こなせます。\n\n【スタイリング】\n「レースワイドイージーパンツ 814372」 同素材のパンツと合わせてセットアップとしても着用でき、 コーデの幅が広がる1枚です。",
+    "detail_source": "jsonld"
+  }
 }

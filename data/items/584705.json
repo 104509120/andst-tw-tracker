@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/584705/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトに収納できる折り畳みテーブル。\nしっかりとした脚部で、ノートPC作業や食事にも対応可能です。\n脚先には滑り止めゴム付きで、床を傷つけにくい仕様になっています。\n室内ではもちろん、スポーツやアウトドアシーンでも活躍するアイテム。\n\n■耐荷重：10kg",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/663227/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドの着こなしが楽しめるレイヤードアイテム 裾フリンジがポイントのニットビスチェ\n\n【素材】\nツブツブとした表面感が特徴的な玉スラブヤーンを使用。\nドライタッチな素材感で、暑い夏にもご着用いただける素材感です。\n【デザイン】\n3ゲージで作成された裾フリンジがポイントのニットビスチェ。\nミニマルにまとめたシルエットに裾フリンジがつくことでトレンド感を演出。\nインナーを変えることで今から秋まで長くお楽しみいただけます。\nビスチェ ジレ ベスト\n\n【スタイリング】\n春はシャツやロンTにレイヤードしたり、ワンピースに合わせていただくのもおすすめ。\n暑い時期はＴシャツやシアートップスに重ねても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

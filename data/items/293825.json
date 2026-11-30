@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/293825/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お箸とスプーンがケースに入ったセット。\n持ち歩いてもカチャカチャと音がしないのが嬉しいポイント。\n\n■耐冷耐熱温度：-10℃～80℃ ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可",
+    "detail_source": "jsonld"
+  }
 }

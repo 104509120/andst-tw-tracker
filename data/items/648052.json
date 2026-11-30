@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/648052/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "表面感のある素材を使用したオーバーサイズのTシャツ。\nTシャツでありながらラフすぎずキレイ目な印象も持ち合わせています。\nゆったりとした袖などリラックス感のある着こなしができます。\n\n【素材】\n透け感のある素材で見た目にも涼し気、肌あたりも良く着心地の良い素材。\n【スタイリング】\nモノトーンで着合わせしやすく、 カジュアルなアイテムはもちろん、キレイ目なアイテムと合わせてもまとまります。",
+    "detail_source": "jsonld"
+  }
 }

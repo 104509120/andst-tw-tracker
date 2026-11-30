@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/632321/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メタリック生地のスクエアポーチ。\n小物の整理に便利なサイズ感です。\n内側にはファスナー付きのポケットがあるのも嬉しいポイント。\n\n▼同シリーズのラインナップはこちら\n・メタリックPCケース[タテ] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・メタリックタブレットケース ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・メタリックカラビナ付きポーチ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

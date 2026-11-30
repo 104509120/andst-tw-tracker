@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/650255/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "韓国おでんを再現したリアルなミニチュアチャーム 韓国の屋台でお馴染みの「おでん」や串料理をモチーフにした、ユニークなキーホルダーです。\n透明なパックに詰められたリアルな具材に、ハングル文字のラベルを添えて本物そっくりなパッケージ風に仕上げました。\n存在感のあるサイズ感で、バッグや鍵に取り付けるだけで目を引くアクセントに。\n韓国がお好きな方へのギフトにもぴったりな遊び心あふれるアイテムです。\n\nキーホルダー チャーム ミニチュアフード 韓国雑貨",
+    "detail_source": "jsonld"
+  }
 }

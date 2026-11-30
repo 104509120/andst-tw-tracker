@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/668865/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アクセ感覚で楽しめる個性派ストラップ アソートデザインを施したショルダーストラップ。\nスマホケースやミニバッグ、パスケース、ポーチなど、いつもの持ち物に付け替えられるアイテムです。\n間のカラビナを外せば、ハンドストラップとしても使える2WAY仕様なのも便利なポイント！\nコーディネートのアクセントに取り入れやすく、気分を変えてお出かけを楽しんでいただけます。\n\nストラップ モバイルショルダー ショルダーストラップ ハンドストラップ ペイズリー柄 バンダナ柄 パラコード 2WAY",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/625336/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "毎年人気のデザインマグ 毎年お馴染みのデザインマグが今年も登場！\nポコッとしたプリントも可愛くて、手に取った時の質感が良さもポイント。\n飲み口のラインもアクセントになってます。\n日常使いにおすすめのマグカップです。\n■電子レンジ、食洗機：可 ■オーブン：不可 ■容量：320ml ■原産国：中国\n※本製品は一点ずつ仕上がりに個体差がございます。多少のカスレやズレ、色飛びが見られる場合がございます。\n\nマグカップ コップ",
+    "detail_source": "jsonld"
+  }
 }

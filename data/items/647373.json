@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/647373/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏に快適な多機能シリーズ\n\n・素材/機能 高通気 接触冷感 シワ防止 UVカット 吸水速乾 さらりとした薄手の裏地付きで、暑い日でも肌離れが良く、快適な着心地をキープします。\n・デザイン 薄手で清涼感のある素材を使用したキュロット。\nウエストのギャザーが、さりげない可愛らしさをプラスします。\n飾りリボン仕様で着脱もスムーズ。\n安全規定に基づき、ウエスト紐は引っかかっても抜けやすいよう、縫い付けられていません。\n裏地、ポケット、ゴム替え口付きで、機能性も抜群です。\nブラックドット10とブルー84は、同素材のブラウスとセットアップでの着用も可能です。\n\n・おすすめスタイリング 同素材のブラウスと合わせるのがおすすめです。\nAiry Breezeブラウス/キッズ/647383 アプリの方はこちら Airy Breezeブラウス/キッズ/647383",
+    "detail_source": "jsonld"
+  }
 }

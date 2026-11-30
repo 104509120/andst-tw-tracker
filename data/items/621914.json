@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/621914/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドの韓国雑貨ブランド 韓国の人気雑貨ブランドからA5クリアファイルが登場！\n仕切りが3分割になっているので、書類の整理もしやすいです。\nメモ帳などシリーズでご使用いただくのもおすすめです。\n【BALLOON FRIENDS】\n作家・KIMNEW が手がける、登場キャラクターの冒険を描いたストーリーベースのキャラクターブランド。\n仲間との物語を描くキャラクターラインと、アートを楽しめるスタジオラインの2つのコンセプトを持つ。\nポップでユニークな世界観を基に、物語に登場する犬の「ウィンディ」にスポットを当てたアイテムを揃えました。\n【susstore】\nソスストアは、韓国で誕生した雑貨ブランド。偶然と小さな好奇心で描かれ、一瞬一瞬を込めた親近感ある デザインがくすっと笑顔にさせる。シンプルなモノクロの線画アートなのでジェンダーレスで楽しめて、 全ネコ好きに刺さるアイテムがステーショナリーになりました。\n■原産国：日本\n\n韓国 BALLOON FRIENDS susstore クリアファイル",
+    "detail_source": "jsonld"
+  }
 }

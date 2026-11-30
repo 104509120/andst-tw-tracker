@@ -28,5 +28,15 @@
     "to": 483,
     "amount": 207,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644565/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メッシュ素材の保冷ビッグトートバッグ。\n内側にはメッシュポケット付きなので、保冷剤を入れて飲み物の持ち運びに便利です。\nシンプルなデザインで、お買い物などのデイリー使いやレジャーに最適なアイテム。",
+    "detail_source": "jsonld"
   }
 }

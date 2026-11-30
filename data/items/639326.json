@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639326/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIM定番のリネンライクドライを使用した5分袖ブラウス\n\n【デザイン】\n緩さのあるTシャツデザインで、肌離れの良いブラウスです。\nリネンのような素材なので、暑い夏場でも快適着用することができます。\n【スタイリング】\n・同素材のボトムスやアウターのご用意があるので、セットアップでの着用やレイヤードスタイルがおすすめです。\n【セットアップ可能アイテムはこちら】\n☆639020 《リネンライクドライシリーズ》切り替えポケベスト→【アプリ】\n【ブラウザ】\n☆639000 《リネンライクドライシリーズ》ルーズW長袖ジャケット→【アプリ】\n【ブラウザ】\n☆639012 《リネンライクドライシリーズ》フリルW長袖ジャケット→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

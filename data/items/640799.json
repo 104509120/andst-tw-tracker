@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/640799/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マイメロディ＆クロミとコラボ！可愛さ満点のキッズコレクション♪\n\n前はロゴ刺しゅう、後ろにはマイメロディとクロミの後ろ姿を刺繍で表現しました。\n後ろ姿のポーズがとてもかわいいアイテムです。\n生地は程よい薄さのミニ裏毛で春まで長く着ていただけます。\n袖口はふんわりとギャザーがよせてあり、着丈はお尻が半分隠れるくらいのデザインです。\n\nコラボアイテム一覧はこちら アプリの方はこちら コラボアイテム一覧 ◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第7弾はand STで人気の10ブランド『GLOBAL WORK』『studio CLIP』『LOWRYS FARM』『JEANASIS』『BAYFLOW』『Heather』『repipi armario』『Elura』『ALAND』『10C REPIPI』のオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642111/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "存在感あるマットなボトルに、シンプルなデザインが映えるナチュラルなリードディフューザー。\n大容量タイプで、上質な香りをたっぷりと、長時間お楽しみいただけます。\n\n■容量：150ml\n【香りイメージ】\n春を思い出させる香りがそっと肌に触れるように広がる。\n青香とバニラが花々を優しく包み込み、ムスクとウッドが静かな余韻をつくる。\n軽やかでありながら奥行きがあるフローラルな香り。\n▼同シリーズの他の香り、詰め替え用はこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

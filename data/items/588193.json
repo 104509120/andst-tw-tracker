@@ -28,5 +28,15 @@
     "to": 345,
     "amount": 138,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/588193/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カラー毎に異なるプリントを施したトートバッグ。\n乗り物や動物、お花、恐竜、海の生き物たちが可愛らしいアイテムです。\n着替え入れ等、様々なシーンで活躍します。\n\n▼その他、ベビー・キッズ向けアイテム ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

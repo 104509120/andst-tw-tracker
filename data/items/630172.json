@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/630172/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふわっと広がるシルエットがポイントのスカート\n\n【デザイン】\nウエスト部分にギャザーをしっかり入れたデザインスカートです。\n長さもしっかりとあり、女性らしいラインで様々なトップスとのバランスがとりやすい1枚。\n【スタイリング】\n・カジュアルにスウェットとの合わせがおすすめです。\n・抜け感のあるブラウスなどとの相性も◎",
+    "detail_source": "jsonld"
+  }
 }

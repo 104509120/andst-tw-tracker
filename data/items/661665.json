@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/661665/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気のイージーコクーンパンツからデニムバージョンが登場！\n\n【デザイン】\nフロント部分に接ぎを入れることで、加工感がしっかり出るデザインのパンツです。\n柔らかいデニムを使用しているので、穿き心地抜群◎ ゆったりしていますが野暮ったさを感じさせないバランスの取れたアイテムとなっております！\n【スタイリング】\n・プリントTシャツとスニーカーと合わせたカジュアルスタイルがおすすめです。\n・タンクトップ×シャツと合わせたヘルシーな着こなしも◎",
+    "detail_source": "jsonld"
+  }
 }

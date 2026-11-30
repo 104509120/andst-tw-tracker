@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/654097/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "JEANASISらしいモードなカラー展開が魅力♪ シーズンムードを盛り上げるメルカドバッグ\n\nコンパクトでシンプルなスクエアシルエットのメルカドバッグです。\nモードなカラー展開で、スタイリングに取り入れやすいアイテムに仕上げました。\n取り外し可能の内袋付きで、バッグの中身が見えないところが嬉しいポイント♪ 内袋は巾着ポーチとしても使用ができます。\n見た目以上に軽やかな使用感なので、長時間の使用でも疲れにくいです。\nマチがあるのでコンパクトながら、収納力が高いアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

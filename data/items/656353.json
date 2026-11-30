@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/656353/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ 柔らかなパイル素材に、さりげない大き目花柄をあしらったシュシュ。\nセンスのある配色が目を惹き、ヘアスタイルに程よい存在感をプラスします。\nまとめ髪のアクセントとして取り入れたいアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

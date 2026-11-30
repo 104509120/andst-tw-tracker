@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/646998/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "こなれ感溢れる、トレンドミニショルダーバッグ。\n\n■ポイント 一つは持っておきたい、万能こなれバック。\nトレンドのカーブバッグなので、身に着けるだけでお洒落見え◎ ベルトは長さ調節可能なので、お好みの長さでご使用いただけます。\nベーシックカラーに加えて、スタイリングのアクセントになるカウ柄もご用意しました。\n幅広いスタイルと相性の良い優秀アイテムです。",
+    "detail_source": "jsonld"
+  }
 }

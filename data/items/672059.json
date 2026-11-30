@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/672059/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "立体的に広がるペプラムシルエットが印象的なニットベスト\n\n■Design ウエストまわりはすっきりと、裾にかけてふわっと広がるシルエットで、メリハリのあるバランスに仕上げました。\n腰回りをさりげなくカバーしてくれるところも◎ 深めのVネックとフロントボタンが縦ラインを強調し、甘さを抑えたシャープな印象に。\n一枚でもレイヤードでも着映えする、主役級アイテムです。\n■Material 綿のナチュラルな風合いに、ポリエステルをブレンドすることで程よいハリ感と軽さをプラス。\nペプラムの立体的なシルエットをきれいにキープしてくれる素材感。\n■Styling Tシャツやシアートップスとのレイヤードもおすすめ。\nきれいめからカジュアルまで幅広いテイストにマッチします。",
+    "detail_source": "jsonld"
+  }
 }

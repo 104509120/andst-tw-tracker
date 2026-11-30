@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/669902/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ ビーズで作ったセットリングです。\nゴム仕様なので伸縮タイプで着脱も簡単。\nメタルリングとの重ね付けはもちろん、お手持ちのリングとの組み合わせも楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

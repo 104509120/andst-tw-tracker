@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/645067/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏に嬉しい機能が詰まった万能カーデ\n\n・機能 UVプロテクト イージーケア 洗濯後シワになりにくい\n・デザイン 夏に嬉しい機能素材を使用したカーディガン。\n袖口は薄手のリブを使用しており、たくし上げてお好みの位置で留められます。\nゆったりとしたシルエットと柔らかい素材感で、着心地も抜群です。\n・おすすめスタイリング Tシャツの上から羽織って、UVや冷房対策に。\nボタンを閉じてタンクトップと合わせ、ブラウス感覚で着るのもおすすめです。\n羽織 ハオリ Vネック 日焼け 夏 日よけ 運動会 体育祭 公園 日差し オフィス 仕事",
+    "detail_source": "jsonld"
+  }
 }

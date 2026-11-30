@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/586896/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大きめ刺繍がポイント 全周ゴム仕様で楽な履き心地のイージーパンツ\n\n【素材】\nしぼ感のある布帛生地を使用しており、大きめの刺繍をあしらっています。\n膝辺りまで裏地をつけているので、安心してご着用いただけます。\n【デザイン】\n大人な印象の大きめ刺繍が特徴的なイージーパンツ。\nワイドストレートなシルエット&ウエスト全周ゴム仕様なので、とても楽な履き心地◎ 今から秋口まで長くお使いいただけます。\nボトム パンツ イージーパンツ 刺繍 バルーン\n\n【スタイリング】\nカットソーやニットなどと好相性。\nシャツを合わせた大人な着こなしもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

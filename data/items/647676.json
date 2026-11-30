@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/647676/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い季節の羽織に最適★ 色違いで手に入れたいセミシアージャケット\n\n■Design 程よい透け感とシャリ感が魅力のテーラードジャケット。\nあえて肩パッドを付けないことで、暑い季節にサッと羽織れるアイテムに仕上げました。\nシワになりにくく、持ち運びにも◎ ボタンに施したさりげないJEANASISロゴもポイントです。\n■Material サラッとした肌触りの生地で肌離れが良く、暑い季節にも◎ 程よい透け感で、大人な抜け感のあるスタイルを演出します。\n■Styling ワンピースやロングスカートのような甘めのアイテムと相性抜群♪ 半袖やノースリーブなどインナー次第で長い季節着用可能です。",
+    "detail_source": "jsonld"
+  }
 }

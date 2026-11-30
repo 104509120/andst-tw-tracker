@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647482/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "《PUDDING BEFORE DINNER》ジップバッグセット Sサイズ6枚・Mサイズ5枚・Lサイズ5枚合計16枚のジップバッグセット。\nシリーズでお馴染みの赤と青のカラーがアクセントになっています。\nいつも持ち歩く小さな小物や、食品の保存、ちょっとしたお裾分けなどの贈り物用に…など使い方は様々。\nスライド式なので、開け閉めも簡単です。\n■セット内容 計16枚\n・Ｓサイズ：6枚\n・Ｍサイズ：5枚\n・Ｌサイズ：5枚 ■電子レンジ：不可 ■原産国：中国\n※液体は漏れる可能性がありますので、入れないでください。\n※使用中にプリントが剥がれる場合がございます。\n\nPUDDING BEFORE DINNER 保存袋 ジップバッグ ジップ袋",
+    "detail_source": "jsonld"
   }
 }

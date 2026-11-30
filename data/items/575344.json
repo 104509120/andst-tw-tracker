@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/575344/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "重厚感のある落ち着いたカラーと、窯変と呼ばれる変化のある釉薬仕上げのマグカップ。\nたっぷりサイズでコーヒーやスープまでデイリーに使いやすいサイズ感となっています。\n箱入りなのでギフトにもピッタリの商品です。\n\n■容量：360ml ■食洗機：可 ■電子レンジ：可 ■オーブン、IH、直火：不可\n※製品の特性上、個々にデザインの見え方が異なります。寸法・色のばらつき、色・釉薬のムラ、細かな擦れやキズ、穴・突起・ 黒点、多少のがたつきや歪みが見られます。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/578681/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "透明感があるガラス箸置き 集めるのが楽しくなる毎回人気の箸置き。\n今回は、ガラス素材で涼し気なフラワーデザインでお作りしました。\n置くだけで、テーブルがぱっと明るくなります。\n他のお花箸置きもご用意しておりますので、お気に入りのデザインを見つけてください♪ こちら＞＞ ■原産国：中国\n\n箸置き ガラス フラワー 花",
+    "detail_source": "jsonld"
+  }
 }

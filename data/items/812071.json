@@ -28,5 +28,15 @@
     "to": 645,
     "amount": 258,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/812071/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハートモチーフのチェーンがさりげないアクセントに★ 夏のシンプルスタイルにプラスしたい2連ネックレス\n\nハートモチーフのチェーンと、細いチェーンがセットになったアイテム。\n大きすぎず、立体的すぎないハートモチーフチェーンは、存在感はありつつも、スタイリングに馴染むところが◎ 細めのチェーンはシンプルで、お手持ちのネックレスとの重ね付けもオススメ♪ それぞれ単体でも付けられるので、幅広いシーンで活躍します。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/451950/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "足にフィットする履き心地が良いウォーターシューズ。\n水はけがよく、水に濡れても重くなりにくいので、水回りでのレジャーにぴったりな1足です。\nメッシュバッグ付きなので持ち運びにも便利。\n\n※使用後は真水でよく手洗いした後、日陰で保管してください。\n汚れたまま放置しますと、カビや変色の原因になります。\n■対応サイズ：M(23.5～24cm)、L(26.5～27cm)",
+    "detail_source": "jsonld"
+  }
 }

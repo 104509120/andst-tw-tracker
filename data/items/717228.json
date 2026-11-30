@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/717228/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "気分に合わせて使い分けられる万能2WAY\n\n・素材 細かい凹凸の表面感が上品な微光沢サテン\n・デザイン キャミチュニックとしてもスカートとしても使える2WAYアイテム。\n前のレース部分がスリット開きになっているので、パンツを下に重ねて今年らしいレイヤードスタイルを楽しめます。\nキャミの肩紐は調整可能。\nウエストゴムの内側には紐入りで、ウエストのサイズ調整も可能です。\n・おすすめスタイリング シンプルなカットソーやTシャツの上にキャミとして重ねたり、パンツの上にレイヤードしたりと、様々なスタイルにマッチします。\nいつものスタイリングの格上げが簡単に叶うアイテムです。\nレイヤード 重ね着 レース トレンド 体型カバー キャミソール お出かけ チラ見せ 着回し 旅行",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/572649/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "臼は丸洗いできるセラミック製の手回しコーヒーミル。\n長いハンドルで軽い力で挽けます。\n広口のホッパーはコーヒー豆が入れやすく、挽いた粉が見やすい透明なふたと粉受けを採用。\n粗さ調節つまみ付きで、お好みの挽き目に調整できます。\nパーツは分解して隅々まで洗えます。\n\n■容量：30g ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 >>>取り扱い説明書はコチラ",
+    "detail_source": "jsonld"
+  }
 }

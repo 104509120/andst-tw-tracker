@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/674791/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "すとんと落ちるワイドシルエットが◎ ウエストゴムで夏でも快適に過ごせるイージーパンツ\n\n■Design 程よいツヤ感で幅広いスタイリングを楽しめる万能アイテムが登場♪ ベーシックカラーの無地と、JEANASISらしいニュアンス柄の4色展開です。\nウエストゴムのイージー仕様で、脱ぎ穿きしやすく快適に過ごせるところが◎ すとんと落ちるワイドシルエットで、見た目よりも涼しく着用できます。\n■Material 軽く、さらっとした肌当たりのポリエステル生地を使用。\n程よいツヤが、イージーパンツでもラフになりすぎずスタイリングを楽しめます。\n■Styling コンパクトトップスと合わせた、今年らしいスタイリングがオススメです。\nオーバーサイズのウラケと合わせた、ルーズなスタイリングも◎",
+    "detail_source": "jsonld"
+  }
 }

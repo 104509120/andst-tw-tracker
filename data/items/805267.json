@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/805267/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気トートバッグにミニサイズが登場☆\n\n・撥水加工を施した軽量素材と薄いパフ入りの素材のトートバッグ\n・アウトポケット、インナーポケット合計11個のポケットがあり機能性抜群◎\n・上部の開口には天ファスナーで安心感もあり、内側は仕切り付きで整理のしやすさにもこだわりました\n・取り外し可能なチャーム付きで無骨にならない表情のあるデザイン\n・薄いパフ入りなので優しい印象で少し丸みの感じられるフォルムの仕上がり\n・ショルダーもついているので斜め掛けもできる万能アイテム！",
+    "detail_source": "jsonld"
+  }
 }

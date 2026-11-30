@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/656601/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "風合いを楽しめる天然石で、デコルテラインを華やかに演出 ニュアンスのある天然石がキラキラとした華やかなネックレス。\n細身のシルエットながらも程良い存在感を放ち、デコルテラインのアクセントにぴったりです。\nカジュアルからキレイめまで、幅広いコーディネートに合わせていただけます。\n\nアクセサリー ネックレス ビーズ 天然石",
+    "detail_source": "jsonld"
+  }
 }

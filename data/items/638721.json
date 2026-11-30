@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/638721/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "簡単に着脱できるイヤカフが2つセットになったお得アイテム！\n\n【デザイン】\n・パールとメタルの2色展開\n・お持ちのピアスとセットにしたり、2つ一緒に片側につけても幅広く使用可能\n・存在感を出しつつもミニパーツでボリュームを抑えています。",
+    "detail_source": "jsonld"
+  }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660840/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロントとバックにロゴが配置されたパーカー。\n主張しすぎないロゴデザインで程よいアクセントに。\nゆったりとしたシルエットでリラックス感のある着こなしができます。\n【素材】\n柔らかく肌触りも良い質感。\n中肉の厚みなので、一枚着でも長袖とレイヤードしても使え活躍の場が広いです。\n\n【スタイリング】\nカジュアルなスタイルはもちろん、キレイ目スタイルのハズしとしても。\n女性が大きめに着るのもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/667167/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "春らしい軽やかな一枚 前後2WAYで着用可能なブラウス\n\n【素材】\nほんのり透け感のあるシアー素材を使用。\n暖かくなるこれからの時期にぴったりな軽やかな素材感です。\n【デザイン】\nふんわり感が野菜い印象のブラウス。\n嬉しい前後2WAY仕様なので、着こなしの幅が広がります。\n袖口はゴム仕様になっており、たくしあげてニュアンスを作るのも素敵です。\n\n【スタイリング】\nデニムパンツやチノパン合わせで大人カジュアルに、ナロースカートやIラインスカート合わせで綺麗めに。\n前後で印象が異なるので、様々な着こなしをお楽しみください。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/645401/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "イージーケア機能付きのストレートスラックス\n\n・素材/機能 キレイな色落ちしにくいデニム見えの素材を使用。\nご自宅の洗濯機で洗えるマシンウォッシャブルで、洗濯後のシワが残りにくいイージーケアに対応。\n風通しの良い軽い素材で暑い季節にも最適な着心地です。\n・デザイン ゆったりしたワイドストレートスラックスで、タック入りのデザインになっています。\nナローで大人っぽい共布ベルト付きです。\n\n・おすすめスタイリング 同じ時期に展開されるクリーンデニムシリーズのオーバーサイズシャツやブレザーと合わせるのがオススメです。\nインナーの合わせは白Tシャツなどでさらっと着るのが◎",
+    "detail_source": "jsonld"
+  }
 }

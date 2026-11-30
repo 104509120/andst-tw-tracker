@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655920/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "切替デザインがポイントのサファリハット。\n紫外線防止機能付きなのも嬉しいポイント。\nあご紐は取りはずし可能なので、シーンに合わせてお使いいただけます。\n切替部分にはメッシュを使用し、通気性も◎ 暑い夏に活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

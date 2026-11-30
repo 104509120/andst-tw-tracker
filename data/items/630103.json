@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/630103/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デッドスペースを有効に活用できるシェルフラック。\n取り外し・移動が楽にできます。\nワイヤー構造なのでホコリがたまりにくく、通気性も良好。\nスチール素材でしっかりとした耐久性があり、キッチンやクローゼットなど様々な場所で活躍するアイテムです。\n\n■耐荷重：1kg ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

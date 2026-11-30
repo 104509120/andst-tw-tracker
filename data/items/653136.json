@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/653136/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バラモチーフのデザインピアスの登場\n\nPOINT □立体的で精巧に作られたバラのモチーフが特徴。小さいながらも花びらの重なりまで丁寧に表現されており、耳元に上品な華やかさをプラスします。\n□選べる2カラー 洗練された輝きの「シルバー」と、光沢がありクールな印象の「ブラック」の2色展開。\n□主張しすぎない小ぶりなスタッドタイプなので、メインのピアスとしてはもちろん、他のピアスとの重ね付けにも最適です。\n□甘くなりすぎないスタイリッシュなデザインのため、性別を問わずジェンダーレスにご着用いただけます。ペアアクセサリーやプレゼントとしてもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

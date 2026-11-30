@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/671738/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手軽に、キブンは町中華 レトロ可愛いニコアンドの中華食器シリーズ niko and …からオリジナルの中華食器シリーズが登場！\n中華料理はもちろん、日常使いにも取り入れやすいオリジナル箸。\n持ち手は手になじみやすい形状で、箸先には滑りにくい特殊な筆先加工を施し、使いやすさにもこだわりました。\n鮮やかなカラーと「niko and …」のロゴがアクセントに。\nおうちで中国料理店のようなテーブルコーディネートが楽しめます。\nぜひシリーズの食器と揃えてお使いください。\n■サイズ：23cm ■電子レンジ・オーブン：不可 ■食器洗浄機：可 オリジナル中華食器シリーズはこちらをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル ノンスリップ箸 中華食器シリーズ お箸 滑りにくい箸 町中華 カトラリー",
+    "detail_source": "jsonld"
+  }
 }

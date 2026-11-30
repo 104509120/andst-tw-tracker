@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639434/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リボンのディティールが可愛らしいカーディガン\n\n【デザイン】\n柔らかいテレコリブ素材で、前身頃のリボンがポイントのカットカーディガンです。\nまだまだ肌寒い今の季節に、春コーデのプラス1点としておすすめで、活躍すること間違いなし！\n【スタイリング】\n・デニムアイテムと合わせてカジュアルフェミニンなスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

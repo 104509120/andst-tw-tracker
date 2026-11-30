@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/650257/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ポップなトイパーツが揺れる、大人可愛いキーチャーム コロンとした透明なミニカプセルの中に、カラフルなボタンやブロックなどのトイパーツを閉じ込めた、キャッチーで遊び心満載のキーホルダーです。\nバッグやポーチに付けるだけで、パッと目を引くポップなアクセントに。\nご自身の目印として鍵やトートバッグに付けるのはもちろん、お友達とお揃いにしたり、ちょっとしたプチギフトにもオススメです。\n\nキーホルダー キーチャーム バッグチャーム プチギフト",
+    "detail_source": "jsonld"
+  }
 }

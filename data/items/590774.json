@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/590774/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "木の蓋が特徴的なガラスキャニスター。\n密閉度が高いため、コーヒー豆が傷みにくく、長期保存にもおすすめです。\nパスタやドライフルーツなど様々なものの保存に最適です。\nガラス製なので、中身を見せて飾るインテリアにも◎\n\n■容量：約700ml(満量時) ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可\n※天然木を使用していますので、サイズや木目の色・濃淡・節目や自然にできた穴など、個体差がございます。\n▼サイズ違い(1000ml)はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

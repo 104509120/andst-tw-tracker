@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639411/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のレイヤードアイテムがキャミソールタイプになり登場！\n\n【デザイン】\nベーシックで合わせやすい抜群の布帛、トレンドのレース仕様の2タイプでご用意しました！\nお好みの長さで選べるFREE・FREE TALLサイズ展開です。\n身頃は伸縮性のあるテレコ素材を使用し、着心地も抜群◎\n【スタイリング】\n・スウェットのインナーにプラスするだけで、トレンドのレイヤードスタイリングが完成します。",
+    "detail_source": "jsonld"
+  }
 }

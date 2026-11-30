@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639319/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "前後2WAYで着用できるオールインワン\n\n【デザイン】\nカットジョーゼット素材を使用した伸縮性に優れたオールインワンです。\n着脱もしやすく、お腹が大きくなっても着やすいアイテム◎ 肩紐にもボタンがついているので長さも調整でき、産前産後着用できます！\n【スタイリング】\n・ブラウスと合わせてセレモニーシーンでも着用できます。\n・Tシャツと合わせて大人カジュアルスタイルも◎",
+    "detail_source": "jsonld"
+  }
 }

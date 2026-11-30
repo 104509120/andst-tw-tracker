@@ -28,5 +28,15 @@
     "to": 495,
     "amount": 198,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/812398/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "単体でもセットでも付けられる♪ シンプルで、幅広いスタイルに馴染むネックレス\n\n細めのチェーンネックレスと、ボールチェーンのセットアイテム。\nそれぞれ単体でも付けられるので、スタイリングやシーンに合わせて幅広く活躍します。\n首元が空いた服や、シンプルなカットソーと相性◎ 甘めのスタイリングの外しアイテムとしてもオススメです。",
+    "detail_source": "jsonld"
   }
 }

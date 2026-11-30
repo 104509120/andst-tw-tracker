@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636590/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "涼しく快適な高機能フレアパンツ\n\n・素材/機能 通気性 UVプロテクト 吸水速乾 マシンウォッシャブル\n・デザイン 肌離れが良く、涼しく着られるフレアワイドシルエットです。\nウエストはほんのりフリルアクセントを施した仕様になっています。\nぐるりとゴムギャザーを入れているため、着脱も着心地もイージーです。\n全色裏地付き、ポケット付きで実用性も備えています。\n・おすすめスタイリング 同素材のシャツジャケットとのコーディネートが一押しです。\nトップスをインしてオールインワン風に着こなすのもおすすめです。\nウエスト端のフリルデザインを生かし、コンパクトなトップス合わせやインスタイルでアクセントにしてください。\nAiry Breezeシリーズはこちら Airy Breezeカーデブラウス/636699 Airy Breezeブラウス/636702 Airy Breezeティアード/684041 Airy Breezeシャツジャケット/645120 Airy Breezeフレアスカート/636606 Airy Breezeワンピース/636251 Airy Breezeサロペット/645015 夏 楽ちん ワイドパンツ 大人カジュアル 体型カバー UVケア デイリー使い 旅行 お出かけ 紫帆 shihochannel",
+    "detail_source": "jsonld"
+  }
 }

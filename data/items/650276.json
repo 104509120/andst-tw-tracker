@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/650276/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなシルエットと淡い色合いが魅力的 丸みのあるゆったりとした形状の美濃焼マグカップ。\n表面の流れるような釉薬はマグの個性を表し、同じものは一つとありません。\n淡く優しい色合と形は、使うたびに手に馴染む温もりを与え、心を和ませてくれます。\nリラックスタイムのお供にピッタリなマグカップです。\n■電子レンジ・食洗機:可 ■オーブン：不可 ■容量：320ml ■原産国：日本\n※こちらの製品は、色合いやサイズに多少個体差がございます。製品の特性としてお楽しみください。\n\nマグカップ 美濃焼 母の日 ギフト",
+    "detail_source": "jsonld"
+  }
 }

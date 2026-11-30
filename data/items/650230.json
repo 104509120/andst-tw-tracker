@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/650230/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "装飾編みであるマクラメ編みを用いた、プランツハンガー。\nお好みのプランターポットを吊るしてお使いいただけます。\nお部屋のイメージに合わせてお選びいただけるデザインをご用意いたしました。\n\n■対応サイズ：4号鉢～5号鉢(※高さや形状により異なります)",
+    "detail_source": "jsonld"
+  }
 }

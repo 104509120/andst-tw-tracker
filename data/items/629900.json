@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/629900/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アウターライクにも羽織れる、ノーカラーデザインのデニムシャツ\n\n【デザイン】\nVネックなので首元がすっきり見えし、抜け感を演出できます！\n腰回りもカバーしてくれる丈感なので、ゆったりと着用できます。\n加工感のあるデニムと、胸の部分の切り替えのフリンジカットデザインでカジュアルな印象に仕上げてくれます。\n【スタイリング】\n・デニムパンツと合わせてセットアップ風に着用するのがおすすめです。\n・落ち感のあるスカートと合わせて大人カジュアルな印象に。",
+    "detail_source": "jsonld"
+  }
 }

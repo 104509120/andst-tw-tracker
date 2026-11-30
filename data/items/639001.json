@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/639001/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン レピピ大人気の細部までこだわり抜いた、 着回し力抜群のフード付きシャツ。\n袖口にタック入りで立体的なシルエットに。\n胸元の大きめポケットがコーデのアクセントに♪ 裾部分はドローコード付きなので、ワイドパンツやスカートなど ボトムスに合わせたシルエット調整が可能です◎ 大きめのフードなので小顔見えも叶います。\n◆素材 さらっと着やすいフハク素材。UVカット機能つき。\n\n◆スタイリング ボタンを閉じてシャツとして着るのはもちろん、 前を開けてTシャツの上に羽織るだけで、一気にお洒落見えします。\nデニムパンツや、プリーツスカートなど どんなボトムスとも相性抜群な超万能アイテムです！\nインナー次第でロングシーズン着用いただけます。",
+    "detail_source": "jsonld"
+  }
 }

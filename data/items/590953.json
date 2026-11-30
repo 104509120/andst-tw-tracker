@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/590953/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\nハンドメイドの風合いがポイントのコインケース。\nコインケースとしてはもちろん、小物入れとしてもお使いいただけます。\n\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ\n※ハンドペイントの為、多少の色ムラが出る場合がございます。風合いをお楽しみください。",
+    "detail_source": "jsonld"
   }
 }

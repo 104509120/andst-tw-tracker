@@ -28,5 +28,15 @@
     "to": 903,
     "amount": 387,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/577398/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シルエットがきれい見え 正面の少し横から入ったタックとサイドにギャザーが入ったエプロン。\n着丈も長めに設定し、着用時のシルエットが綺麗に見えます。\nかぶりタイプなので着脱も楽なエプロンです。\n■洗濯：可(洗濯ネット推奨) ■原産国：インド\n※摩擦により色落ちする場合がございます。お取り扱いにはご注意ください。\n※本製品は、色味等の仕上がりに個体差がございます。\n\nエプロン プレゼント ギフト",
+    "detail_source": "jsonld"
   }
 }

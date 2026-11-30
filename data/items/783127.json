@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/783127/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン シカゴロゴのデザインが効いたメッシュキャップ。\nコーデの小物として取り入れるだけで、ストリートスタイルの完成度を上げてくれます。\n後部はメッシュ地なので、暑い時期には蒸れにくく使いやすいです。",
+    "detail_source": "jsonld"
+  }
 }

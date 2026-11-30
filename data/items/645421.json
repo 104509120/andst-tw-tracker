@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/645421/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ナチュラルなシボ感のある楊柳素材を使用したブラウス\n\n【デザイン】\nシャーリングとフリルの切り替えがフェミニンなデザインのブラウスです。\nVネックでスッキリとした印象なので、甘くなり過ぎず取り入れやすいデザインになっています。\n【スタイリング】\n・定番のデニムパンツとの相性が良く、腰回りにかかるくらいの着丈のなので、細身からワイドまでシルエット問わず合わせることができます！",
+    "detail_source": "jsonld"
+  }
 }

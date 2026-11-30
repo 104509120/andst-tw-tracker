@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/667152/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "『CLIP BY STAFF』MINAKO企画！\nトレンド感のあるレース切り替えのデザインTシャツ\n\n【素材】\nクリーンな表面感のポリエステルコットン天竺素材を使用。\n少しハリがあるのも特徴です。\n【デザイン】\nトレンドのレース切り替えのTシャツにロゴを施したデザイン。\n甘すぎないレースとシンプルなロゴで、大人もデイリーに使いやすい綺麗めな印象に。\n広がりすぎないシルエットで、お洒落を楽しみながらさりげなく体型カバーが叶うのも嬉しいポイントです。\n\n【スタイリング】\nサイドスリットを施しているのでボトムスを選ばず着回し力抜群！\nベーシックにパンツ合わせはもちろん、スカート合わせもお楽しみいただけます。\n■MINAKOさんプロデュースアイテム一覧はこちら ブラウザ版＞＞＞ アプリ版＞＞＞ MINAKO キレイめカジュアル・シンプルコーデを中心に、細見えスタイリングが得意なママさんスタッフです♪ MINAKOのstaff boardはこちら MINAKOのinstagramはこちら",
+    "detail_source": "jsonld"
+  }
 }

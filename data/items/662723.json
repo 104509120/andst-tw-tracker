@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/662723/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロントのフリルが可愛いポイント シルエットの変化も楽しめるノーカラーフリルベスト\n\n【素材】\nコットン100%のドビー生地を使用。\n適度な張り感があるのも特徴です。\n【デザイン】\nフロントのフリルが目をひくノーカラーベスト。\nホック開きですっきり見えて、首元はクルーネックなので色々なアイテムと合わせやすいのもポイントです。\n裾はドロストができるのでゴムを絞ってシルエットの変化を楽しめるのも◎ ベスト ジレ フリル\n\n【スタイリング】\nデザイン性があり一枚で着映えするデザインなので、シンプルにロンTに合わせてもしっかり決まります。\nシアーカットソーを合わせたり、ワンピースに重ねても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

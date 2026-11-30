@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/630109/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ラウンドタイプのワイヤーバスケット。\nハンドルを内側にすると、スタッキングもできます。\n中身が見やすく、使うたびに取り出しやすいのが嬉しいポイント。\nシンプルなデザインでどんな空間にもマッチします。\nハンドル付きなので、持ち運びにも便利です。\nサイズ違いもご用意しており、ご自宅の収納に合わせてお選びいただけます。\n\n■耐荷重：7.5kg ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/685518/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタイルアップが叶うデザインブラウス\n\n【デザイン】\nシアー素材の盛夏まで着用できるブラウスです。\n気になる二の腕がカバーでき、ウエストの切り替え位置が上になっているのでスタイルも良く見えます！\n【スタイリング】\n・フレアパンツと合わせた柔らかい雰囲気のスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

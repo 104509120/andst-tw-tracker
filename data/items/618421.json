@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/618421/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "果物や焼き菓子などを盛り付けられるガラスコンポート。\n来客時の食器として使ったり、シンプルで空きの来ないデザインなので、インテリアとしてお部屋に飾るのもおすすめです。\n\n■食洗機、電子レンジ、オーブン、IH、直火：不可",
+    "detail_source": "jsonld"
+  }
 }

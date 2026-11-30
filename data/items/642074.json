@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642074/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅行やお出かけにも使いやすい、ミラー付きのケース。\n内側に仕切り付きなので、中のものが整理しやすくなっています。\nアクセサリーやヘアピン、お薬の収納にも。\n普段使いから、旅行などのアウトドアシーンまで幅広く活躍するアイテムです。\nユニセックスでお使いいただけるデザインで、ギフトにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

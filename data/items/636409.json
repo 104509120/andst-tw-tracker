@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/636409/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽量！かぶるだけ簡単エプロン 『軽い・簡単装着・肩紐が落ちにくい』と使いやすさにこだわったエプロン。\nバッククロス型で紐を結ぶ手間もないので、使いたいときにさっと着用が可能。\n柔らかくて軽いコットンリネン素材で着心地も◎ 肩の疲れも感じにくいので毎日使いたくなるエプロンです。\n■洗濯：可(洗濯ネット推奨) ■原産国：インド\n※この製品は、洗濯で若干縮むことがあります。\n※アイロンは当て布を使用してください。\n※汗や摩擦(特に湿った状態)により色が移る場合がございます。他の衣類との組み合わせにご注意ください。\n※本製品は、色味や柄の出方に個体差がございます。\n\nエプロン チェック コットン バッククロス",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633428/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワンタッチで開閉ができる自動開閉傘。\n片手で傘を開くことができるので、荷物を持ちながらでも楽ちんです。\nまた、親骨58cmと大判なので、女性はもちろん男性も使いやすいサイズ感。\n定番のアイボリーとブラックに加えて、大人気のメタリック生地もご用意しました。\n\n■耐水 ■その他機能・効能：紫外線遮蔽率100％ 遮光率100% 遮熱効果あり",
+    "detail_source": "jsonld"
+  }
 }

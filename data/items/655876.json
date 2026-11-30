@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655876/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトに持ち運べるパッカブル仕様のハット。\n天の裏側に保冷剤を入れられるポケット付きで、暑さ対策に便利です。\n紫外線防止で、ご自宅で手洗いが可能なのも嬉しいポイント。\nコードは取り外し可能で、シーンによってお楽しみいただけます。\n\n※ご自宅の保冷剤（10×10cm）を収められるポケットがついています。\n※結露した水分が気になる場合は保冷剤をハンカチなどに包んでから収めていただくと軽減されます。\n※保冷剤を体の同じ部位に長時間当てないでください。",
+    "detail_source": "jsonld"
+  }
 }

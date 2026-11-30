@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/580598/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ルペタル フラワーエンボスシリーズ CLIPで毎回人気のフラワーエンボス加工シリーズから小皿が登場。\nデザインは全部で4種類で、ポピー・ミモザ・ラベンダー・マーガレットをご用意しました。\n小皿としてはもちろん、アクセサリートレーとしてお使いいただくのも◎ 一緒に展開しているルペタルシリーズで揃えて使うと、より食卓が華やぎます。\n■電子レンジ、食洗機：可 ■オーブン：不可 ■原産国：中国\n※一点ずつ仕上がりに個体差がございます。\n\nプレート 小皿 アクセサリートレー エンボス ルペタル フラワー",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 343,
     "amount": 147,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652792/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トラバーチン素材のおしゃれなプレート。\nアクセサリーや、ディーフューザーなどに敷いて、インテリアのポイントにおすすめです。\n\n▼Mサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

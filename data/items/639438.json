@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639438/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIMで大人気の袖配色がポイントのニットプルオーバー\n\n【デザイン】\n肌触りの良いレーヨン素材をベースに、ストレッチ性のある糸を加えることで着心地が良い1枚です。\n細いラインのみ少しシアー感のある素材に変えており、程よい軽さを演出しています。\n【スタイリング】\n・1枚ではもちろん、シャツやベストとのレイヤードスタイルにも活躍！\n・明るい色のデニムパンツと合わせて春らしいスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

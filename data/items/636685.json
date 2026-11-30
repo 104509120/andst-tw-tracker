@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636685/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "微光沢なナイロン生地とフェイクレザーを使用したショルダーバッグ\n\n【デザイン】\n・異素材をドッキングした綺麗めカジュアルに最適なバッグ\n・カジュアルでスポーティーな印象のショルダーバッグもレザー使いで綺麗めな印象に\n・ショルダー部分は長さ調整が可能で肩掛けでもショルダーでも使用可能\n・インナーポケット付きで実用性も◎\n・大容量の収納力もありますが、荷物が少ない時はくたっと感も出るので幅広く活躍してくれます！",
+    "detail_source": "jsonld"
+  }
 }

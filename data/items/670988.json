@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/670988/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■ポイント ストリート界隈ではトレンドになりつつある、ハチングキャップ。\nベースボールキャップのスタイリングは飽きたというお客様におすすめなアイテムです。\nサイズを小さくする調整も付けていますので、女性のお客様も被って頂けるように仕上げています。",
+    "detail_source": "jsonld"
+  }
 }

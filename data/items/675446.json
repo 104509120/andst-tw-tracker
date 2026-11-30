@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/675446/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ザックリ感がポイントのリラックスした一着 オーバーサイズな深Vネックプルオーバー\n\n【素材】\n表面感のあるTTヤーンを使用。\nメッシュ編みにしたザックリ感がポイントです。\n【デザイン】\n3ゲージで作成されたカブトピン付き深Vネックプルオーバー。\n抜け感のあるオーバーサイズで、リラックスした女性らしさを感じる一着。\n付属のカブトピンでVネックの深さをご調節いただけます。\n大人なカジュアルコーデにおすすめです。\nトップス ニット Vネック\n\n【スタイリング】\nキャミソールやタンクトップをインナーに、程よいシアー感を楽しむ大人カジュアルコーデが◎ 綺麗めなストレートパンツ合わせでワンランク上の上品な印象に、デニム合わせでデイリーカジュアルにもお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

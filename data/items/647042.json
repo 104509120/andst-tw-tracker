@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647042/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ビーズのきらめきがかわいい フラワー総柄刺繍×プリントトートバッグ。\n柔らかい綿生地のトートバッグに色鮮やかなプリントｘ立体感がある全面刺繍で仕上げたとても贅沢な一品。\nA4サイズ収納可能でサブバッグとしても重宝します。\nシンプルなコーディネートのアクセントとして持つのもおすすめ◎ プレゼントにも喜ばれること間違いなしのアイテムです。\n■洗濯：不可 ■原産国：中国\n※濃色は色落ちすることがありますので、組み合わせにご注意ください。\n※他の物との引っ掛かりにもご注意ください。\n\nトートバッグ 花柄 刺繍 A4",
+    "detail_source": "jsonld"
+  }
 }

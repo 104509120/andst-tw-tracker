@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/680390/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "＼ 高橋愛さん着用アイテム ／\n\nアソートのモノクロフォトがプリントされたTシャツ\n\n【デザイン】\nモノクロフォトなので、大人カジュアルなスタイリングに取り入れやすい1枚◎ 着丈も長めなので体型カバーも叶います！\n【スタイリング】\n・スカートや細身のボトムスと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

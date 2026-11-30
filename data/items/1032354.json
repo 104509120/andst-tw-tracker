@@ -28,5 +28,16 @@
     "to": 390,
     "amount": 400,
     "pct": 50.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1032354/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\nヴィンテージ感のあるコットン＆コットンレースのエプロン。\n普段のコーデにさらっと巻けば今年らしいスタイリングを演出できます。\n\n素材：基布：綿100% 刺繍糸：上糸：綿100% 下糸：綿100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
   }
 }

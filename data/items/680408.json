@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/680408/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デイリー使いからお仕事コーデまで これ1つでこなれ感の出る大人ピアス 有機的でニュアンスのある変形フォルムに仕上げた、シンプルなメタルプレートピアス。\nよく見ると表面に緩やかな凸凹感を施しており、ヴィンテージメタルのような奥行きのあるきらめきがポイント。\n耳元にすっきりと収まるサイズ感ながらも、絶妙な凹凸がスタイリングの程よいアクセントに。",
+    "detail_source": "jsonld"
+  }
 }

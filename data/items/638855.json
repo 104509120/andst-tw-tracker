@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/638855/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち歩きにピッタリ★ チャームとしても付けられるミラー&クシ\n\nポーチに入れたり、バッグに付けたり、普段の持ち歩きにピッタリなアイテム。\n上品な柄とJEANASISロゴがポイント♪ ちょっとしたお直しにサッと取り出しやすい便利なアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

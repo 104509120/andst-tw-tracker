@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/646557/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタイルアップが叶うストレートパンツ\n\n【デザイン】\nシンプルながらもウエストがゴムシャーリングになっているデザインパンツです。\nすっきりとしたシルエットなのでトップスの丈を選ばずスタイリングしやすいおすすめのアイテムです！\n【スタイリング】\n・タンクトップ×シャツと合わせた抜け感のあるスタイリングがおすすめです。\n・キャミチュニックやワンピースと合わせたレイヤードコーデも◎",
+    "detail_source": "jsonld"
+  }
 }

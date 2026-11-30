@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/616748/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2連の日本製、美濃焼き小皿。\n仕切りがあるので醤油を入れて、もう一方に薬味を入れたり、二種類の調味料を入れたりと使い勝手のよい形状です。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可 ▼その他、美濃焼きシリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/630166/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかいカツラギを使用したワイドパンツ\n\n【デザイン】\nバレルのような絶妙なシルエットが特徴的なワイドパンツです。\n製品洗いをしているので1つ1つの商品の表情の違いをお楽しみいただけます！\n【スタイリング】\n・ショート丈からチュニック丈のトップスと合わせやすいので、様々な着こなしをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/664820/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シアー素材のフード付きシャツ。\nカジュアルに見えるフードデザインもシアーにすることで大人っぽさとトレンド感をプラスしました。\n程よい透け感が軽い印象で、スタイリングに繊細なニュアンスと抜け感をくわえてくれるアイテムです。\n【素材】\n軽やかな透け感のあるシアー素材。\n薄手の生地感なのでシーズン長くお使いいただけます。\n\n【スタイリング】\nTシャツやデニムなどシンプルなアイテムとのスタイリングがおすすめ。\nインナーとの組み合わせ次第で色々な表情が楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

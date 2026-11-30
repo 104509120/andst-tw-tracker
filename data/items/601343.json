@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/601343/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "穿き心地ストレスフリーなワイドパンツ\n\n・素材/機能/アップデート 伸縮性に優れたストレッチ素材で、ストレスフリーなはき心地です。\n26SSからイージーケアの機能が付きました。(アイボリーデニム07・濃色デニム89のデニム素材ではイージーケアは付きません。)\n・デザイン ウエストにワンタックを入れたリラックス感のあるワイドシルエット。\nウエスト部分は開きのないイージー仕様で、ドローコード付きでベルトレスで着用可能です。\n\n・おすすめスタイリング スウェットなどと合わせたカジュアルスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

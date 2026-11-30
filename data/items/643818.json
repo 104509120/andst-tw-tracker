@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 676,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/643818/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カジュアルながらも綺麗見え ベーシックで使いやすいミニ裏毛プルオーバー\n\n【素材】\nカジュアル過ぎない綺麗見えのミニ裏毛素材を使用。\nWバイオ加工を施しています。\n【デザイン】\nベーシックでスタイリングに取り入れやすいミニ裏毛素材のプルオーバー。\nシンプルながらもゆったりとしたドルマンスリーブがデザインポイントです。\n袖口はリブ仕様なので、お袖をたくし上げてニュアンスを持たせるのも◎ 襟ぐりも広めですっきりとさせ、大人っぽく仕上げました。\n\n【スタイリング】\n綺麗めパンツと合わせた大人カジュアルな着こなしがおすすめ。\nフレアスカートやナロースカートと合わせた女性らしい着こなしも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

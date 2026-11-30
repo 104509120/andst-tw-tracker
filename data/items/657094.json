@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/657094/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い時期も涼し気に着用可能 立体的なシルエットがポイントのドルマンスリーブプルオーバー\n\n【素材】\nややパリッとしたペーパータッチな薄手天竺を使用。\nほんのりシアーな軽い素材感です。\n【デザイン】\nシアー感が涼し気なドルマンスリーブプルオーバー。\n七分袖ですが、シアー感のある軽い雰囲気なので暑い時期でも涼し気にご着用いただけます。\nお袖から身頃にかけてのゆったりとした立体的なシルエットがポイントです。\nトップス シアー ドルマン\n\n【スタイリング】\nパンツにもスカートにも合う一着。\nパンツ合わせのカジュアルなスタイリングはもちろん、フレアスカート合わせの女性らしい着こなしもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

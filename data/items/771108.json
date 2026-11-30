@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/771108/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "今期トレンドのレースドッキングタイプのハーフZIPプルオーバー\n\n【デザイン】\n裾にレースがドッキングされている、1枚でおしゃれに着こなせる1枚です！\n襟元はZIP遣いで高見えが叶います◎\n【スタイリング】\n・ZIPを開けて抜け感のあるスタイリングをお楽しみいただけます◎",
+    "detail_source": "jsonld"
+  }
 }

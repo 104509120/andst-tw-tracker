@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/740478/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "こなれ感漂うピグメント染めの風合いトップス\n\n印象の異なるアソートプリントがかわいいTシャツ。\n洗いがかかったようなピグメントの生地感が、こなれた絶妙なユーズド感を漂わせます。\nゆったりめのパンツと好相性。\nロゴ アニマル 馬 犬 パステル 海外",
+    "detail_source": "jsonld"
+  }
 }

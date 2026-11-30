@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636862/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "毎年大人気のレースプルオーバーが今年も登場！\n\n【デザイン】\n今回は着丈を少し長めに設定しゆったりとした着心地に仕上げました。\n袖もゆったりしているので手首がすっきり見えして着用できます。\n総レース仕様なので1枚でも様見えするおすすめアイテムです！\n【スタイリング】\n・デニムパンツと合わせた大人カジュアルコーデがおすすめです。\n・落ち感のある素材のスカートと合わせて女性らしいスタイリングも◎",
+    "detail_source": "jsonld"
+  }
 }

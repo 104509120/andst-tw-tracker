@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/666201/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトでスタイリッシュな印象のフェイクレザーバッグ\n\nどんなスタイリングにも合わせやすい万能バッグが登場★ シンプルなスクエアシルエットが、シャープな印象のアイテムです。\n調整可能のストラップには、カードケースがついているのでカード類の収納が可能です。\n柔らかいフェイクレザーを使用しているので、見た目よりも軽く、高級感のある風合いが◎ 内外にポケットがついているので、細かいものを収納できます。\n大きめのマチで見た目以上に収納力があるところもうれしいポイントです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/646765/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ボリュームのあるソールに、メッシュ素材がポイントの厚底スニーカー。\n靴下とのコーディネートもお楽しみいただけ、ロングシーズン活躍するアイテムです。\n足元にポイントを置いてくれるので、スタイリング全体がバランスよく見え、スタイルアップ効果も。\nカジュアルにもスポーティーにも合わせやすく、デイリーにお使いいただけます。\nベーシックにお使いいただける定番カラーをご用意しました。",
+    "detail_source": "jsonld"
+  }
 }

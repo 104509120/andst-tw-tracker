@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636702/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ムレにくく、暑い日でも涼感キープ\n\n・機能 高通気 マシンウォッシャブル UVプロテクト 吸水速乾\n・デザイン 多機能素材を使用したカーデブラウス。\nムレにくく、暑い日でもサラッとした肌ざわりをキープします。\n風通しが良いように袖幅を広めにしているのも、より清涼感を感じられるポイント。\n羽織りとしてはもちろん、前を閉じた際もブラウスとして美しく見えるよう、比翼のデザインにこだわりました。\nウエストを絞ることでペプラムシルエットも楽しめるのも嬉しいポイント。\nドローコードにあしらったゴールドチップで、一枚で着映えし上品に見えます。\n・おすすめスタイリング 着丈が比較的短めでデザイン性に優れているため、ワイドパンツやナロースカート、きれいめパンツからデニムまで、ボトムスを選ばず合わせていただけます。\nAiry Breezeシリーズはこちら Airy Breezeカーデブラウス/636699 Airy Breezeティアード/684041 Airy Breezeシャツジャケット/645120 Airy Breezeワイドパンツ/636590 Airy Breezeフレアスカート/636606 Airy Breezeワンピース/636251 Airy Breezeサロペット/645015 高機能 猛暑 夏 涼しい オフィス 通勤 仕事 2WAY ハオリ 日焼け 紫外線 冷房 水玉 ドット 梅雨",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/643829/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "体にフィットしながらも楽な着心地 レイヤードアイテムとしても楽しめるカットソーブラウス\n\n【素材】\n繊細なストレッチレース生地を使用。\n着用しやすいシンプルなメッシュ柄もポイント。\n【デザイン】\nウエストに切り替えギャザーをたっぷり入れた女性らしいカットソーブラウス。\nストレッチ素材を活かした体にフィットするサイズ感でありながら、良く伸びるので着心地もラクラク◎ インナーとしても着用しやすいお袖のデザインもポイントです。\nトップス レース ギャザー レイヤード\n\n【スタイリング】\nさらっと一枚で、デニムパンツと合わせたカジュアルな着こなしがおすすめ。\nブラウスやニットのインナーとしてもお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

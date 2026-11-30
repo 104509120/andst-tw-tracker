@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1017703/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ポイントになる切り替えデザインが魅力★ 幅広いスタイルに合わせやすいスウェッナロースカート\n\n■Design 身体のラインを拾いにくい程よくゆとりがあるナローシルエットで、スッキリ見せてくれるアイテム。\n切り替えデザインを施すことで、スウェット生地でもラフに見えすぎないところが◎ ウエストゴムでストレス無く着用できるところも嬉しいポイントです。\n■Material 暑い季節も快適に過ごせるサラッとした肌触りの生地を使用。\n薄手で柔らかく、伸縮性もあるので、歩きやすいところも案る ■Styling オーバーサイズのTシャツや、シャツと合わせたスタイリングがオススメです。\nジャケットや甘めブラウスの外しアイテムとしても◎\n※本製品は生産の過程で加工の風合い・色味に個体差が生じます。",
+    "detail_source": "jsonld"
+  }
 }

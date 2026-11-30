@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639469/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コットンタッチ素材の春らしいポロシャツ\n\n【デザイン】\n一番上の釦を少し下に配置することで開襟のような形状になり抜け感が出る1枚！\nベーシックなブラック・グレーに加え、トレンドのラガーシャツ風カラーボーダーが春らしさを演出します。\nシルエットは程良いゆるさで、オーバーサイズになりすぎない為、バランスがとりやすいです。\n【スタイリング】\n・レーススカートやパンツと合わせて女性らしさをプラスしたスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

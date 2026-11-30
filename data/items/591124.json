@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 38,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/591124/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キラキラスパンコールのカラビナ付きポーチ。\n中にはカギをつけるチェーン付き。\n仕切りもあるのでカードや小銭なども収納可能。\nリングカラビナで好きなところに付けてお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

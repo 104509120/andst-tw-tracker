@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636614/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スマートなフォルムながら着脱もストレスフリーなスニーカー\n\n【素材】\n・異素材をミックスしたアッパー素材\n【デザイン】\n・安定感のあるランニングシューズ風のソール\n・履き口にはギャザーデザインでおしゃれさもありながら履き心地もポイント\n・靴紐がゴム仕様なので着脱の際にもワンタッチで履ける快適さ\n・飽きのこないベーシックなデザインでコーディネートにも合わせやすいアイテム\n・今年らしいレトロ感があり、軽量で毎日履きたくなる1足♪",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/637570/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "滑らかな肌触りで快適な着心地 上品に決まるシアーTブラウス\n\n【素材】\nシアー感のある滑らかな肌触りの素材を使用。\n襟や袖口に華奢な編立リブを使用しています。\n【デザイン】\n襟や袖口の編立リブによってTシャツ感覚で着用できるブラウス。\n体のラインを拾わないゆったりとしたシルエットと快適な着心地が特徴です。\n控えめなランダムドットと無地のアソート展開で、ジャケットのインナーとしても上品に決まります。\nトップス ブラウス シャツ シアー\n\n【スタイリング】\n一枚ではもちろん、ジャケットのインナーにもおすすめな一着。\n合わせうアイテム次第でカジュアルにも綺麗めにも着こなせます。",
+    "detail_source": "jsonld"
+  }
 }

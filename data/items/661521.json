@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 916,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/661521/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハイゲージニットとエアリーな布帛素材をドッキングしたWZIPベスト\n\n【デザイン】\nデザイン性に優れたベストなので合わせるだけでスタイリングが決まるベストです！\nショート丈ですが、バックは少し長くしているので腰回りをカバーしてくれる仕様にしています。\n同色と配色で雰囲気が違ってくるのもポイント◎\n【スタイリング】\n・ワイドパンツとの相性が良く、インナー次第で春～夏まで長く着用することができます！",
+    "detail_source": "jsonld"
+  }
 }

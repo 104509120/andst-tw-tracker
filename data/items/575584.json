@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/575584/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "羽織って着用することもできる、可愛らしいバイカラーのキッズレインコート。\n背面にはスナップボタンが付いており、ランドセルやリュックを背負いながらも着用が可能です。\n\n※こちらの商品は、はっ水加工を施した生地を縫製加工しています。\n激しい雨でのご使用の際、縫製部分から雨水がしみ込む場合もありますので雨傘との併用をおすすめします。\n▼その他、ベビー・キッズ向けアイテム ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

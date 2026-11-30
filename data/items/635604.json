@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/635604/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "サイドのベルトデザインがポイントのショルダーバッグ。\n軽量で大容量なのでデイリー使いに便利なアイテムです。\nサイド下のベルトでシルエットの微調整ができ、スタイリングや荷物の量に合わせてお使いいただけます。\n内側にはポケット付きで、小物の整理も◎ カジュアルはもちろん、きれいめなスタイリングにもぴったりです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/645180/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "JEANASISでしか手に入らない特別なアイテム★ ミニバッグとしても使えるスクエアポーチ\n\nフロントにハローキティのワンポイントがかわいらしいミニポーチです。\nリップやイヤホンの小物類やカードを収納できます。\nチェーンショルダー付きなので、ミニバッグとしても楽しめるところがうれしいポイント★ カラビナ付きで、キーホルダーやチャームで自分好みのカスタマイズもオススメです。\n▼コラボアイテム一覧はこちら\n・アプリの方はこちら\n・ブラウザの方はこちら ◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第7弾はand STで人気の10ブランド『GLOBAL WORK』『studio CLIP』『LOWRYS FARM』『JEANASIS』『BAYFLOW』『Heather』『repipi armario』『Elura』『ALAND』『10C REPIPI』のオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
+  }
 }

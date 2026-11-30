@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/634557/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デザイン性をプラスしたジャンパースカート\n\n【デザイン】\nトップとボトムの素材を変えたジャンスカです。\n肩紐を長く前に垂らせる仕様にしているところがポイント◎ アーム部分を広く取っているので、厚手のインナーも合わせることができ、寒い時期から着用することができます。\n【スタイリング】\n・お手持ちの同色のパンツとレイヤードして着用するのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

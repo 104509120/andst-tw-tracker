@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/657187/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "通年使えるアクセサリー小物\n\n■デザイン 3つのリングはそれぞれ取り外しも可能なので、チャームや鍵など、様々な小物を取り付けられるキーホルダー。\nオリジナルのチャームも付いているので、そのままでもアクセサリー感覚でお楽しみ頂けます。\n腰回りのアクセサリーは通年使えるアイテムなので、ちょっとしたギフトやプレゼントにもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/639007/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 脚長効果バツグン！履くだけでスタイルアップが叶うパンツ。\n膝上はすっきり、膝下から広がるフレアシルエットで、 脚を長く、細く見せてくれるデザイン。\n長時間履いても疲れにくく、動きやすさもバッチリなので デイリー使いはもちろん、ダンスなどの習い事やお出かけコーデにも ぴったりなアイテムです◎\n・シンプルで使いやすいブラック\n・サイドスリット×リボンであまめなブラック ◆素材 柔らかくて動きやすい素材。\n\n◆スタイリング そのままでもかわいく着用いただけますが、 レーススカートやワンピース、ルーズシルエットのトップス、 シャツなどとレイヤードするコーデがオススメ！\nトップスもぴったり目のものを合わせると スラっとすっきり見えします◎",
+    "detail_source": "jsonld"
+  }
 }

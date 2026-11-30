@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/672929/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "襟に挟んで着けるクリップ仕様のアクセサリーからロングタイプが登場。\n\nPOINT シャツやジャケットなどの襟に挟んで装飾でき、ネックレスとは違った存在感のあるアクセサリー。\n挟むだけで簡単に着脱ができるクリップ仕様。\nシンプルながら、太さに差をつけた２種類のチェーンを使用。\nシャツやジャケットなどの襟に着けるのはもちろん、バッグや腰回りにワンポイントとしてつけるのもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

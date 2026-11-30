@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638152/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シワになりにくくお手入れ簡単なイージーケア機能が嬉しい一着\n\n・素材/機能 イージーケア 吸水速乾 2wayストレッチ サッカー素材の特徴である凹凸感を柄に合わせて表現した素材です。\n凹凸が肌離れの良さに繋がっているため、夏場でも快適に過ごせるカジュアルな生地になっています。\n・デザイン 夏のカジュアルシャツとして定番のオープンカラーシャツです。\nリラックスフィットなシルエットで、Ｔシャツの上に軽やかに羽織れるデザインにしています。\n\n・おすすめスタイリング カジュアルなボトムスと合わせた、夏のカジュアルスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

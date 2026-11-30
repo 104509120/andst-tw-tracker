@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1043114/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "1枚でレイヤード風のデザインTシャツ\n【デザイン】\nシアー素材でこれからの季節でも涼しく着用できるTシャツです。\n加えてレイヤード風のデザインなので、重ね着も不要で妊婦さんでも簡単にトレンドスタイルが叶います！\n【スタイリング】\n・フレアパンツと合わせるスタイリングがおすすめです！\n\n素材：本体:綿78% :ナイロン22% リブ:綿71% :ナイロン22% ポリウレタン7%\n洗濯表示：チャコール×グレー18で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

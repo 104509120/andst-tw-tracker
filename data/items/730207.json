@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/730207/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏定番のメッシュ編みニットにデニム素材の襟を取り付けたニットポロプルオーバー\n\n【デザイン】\n身頃はメッシュ編みニットなので、暑い夏でも涼しく着用できるサマーニットです。\nデニム襟もケミカル加工を施すことで、より夏らしい雰囲気を出し、メッシュニットとの相性が良いデザインに仕上げています！\nどんなボトムスとも相性が良い少し緩めのサイズ感です！\n【スタイリング】\n・ワイドパンツと合わせた、ゆったりとしたリラックススタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/637748/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふっくらと肉厚なパイル素材で、足を入れた瞬間まるでタオルに包まれたような極上の肌触りが特徴のスリッパ。\nどんなインテリアにも馴染むシンプルで飽きのこないデザイン。\n中材にはヘタリにくく履き心地のよい素材を使用し、着用感にもこだわったアイテムです。\n\n■対応サイズ：23～25cm",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 763,
     "amount": 327,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/625565/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "毎日手に取りたくなるエプロン H形で使いやすい花柄のエプロン。\nかぶるように着用出来て、毎回リボンを結ぶ手間もありません。\nショルダー部分を太めに設定したので、肩に負担がかからないのも◎ 家事をするときに動きやすいエプロンです。\n■洗濯：可 ■原産国：インド\n※手作りしているため、一つ一つ多少の織ムラ・縮みがあります。\n※染色の性質上、多少色落ちすることがあります。他の物との組み合わせにご注意ください。\n\nエプロン 花柄 ジャガード H型",
+    "detail_source": "jsonld"
   }
 }

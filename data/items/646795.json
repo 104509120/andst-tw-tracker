@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/646795/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン リボンのアップリケがGIRLYなZIPパーカー。\nベロア素材のアップリケで、 着るだけで即きゅるあまな印象に♪♪ WZIP仕様でコーデやシーンに合わせて、 シルエットを変えて着用いただけます◎ 一枚でもアウターからちらっと見えてもCUTEなデザイン。\nリボンはギンガムチェックとドットのデザインで トレンド感たっぷりです。\n◆素材 着心地の良いスウェット素材。\n\n◆スタイリング キュロットスカートやフリルスカートと合わせる ガーリースタイルがカワイイ！\nデニムパンツ合わせのお姉さん見えスタイルも◎ コーデをシンプルにまとめるとリボンデザインが引き立つスタイルに！\nヘアアクセや小物で、リボンと同じギンガムチェックやドットの アイテムを取り入れるとコーデに統一感が出てカワイイ♪",
+    "detail_source": "jsonld"
+  }
 }

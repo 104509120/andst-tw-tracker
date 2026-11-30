@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/638479/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■素材■ ポリエステルで綿の風合いを表現したコットンライクファブリックになります。\n柔らかな風合いでシワにもなりづらく快適に着こなせて、お手入れも簡単な素材です。\n■デザイン■ 身頃にトレンドのシャーリングを施した着映えするシャツ。\n春らしい色合いのストライプがムードを高めてくれます。\n短すぎず、長すぎない着丈も様々なボトムスと相性良くお使いいただけるポイントです。\nレギュラーカラーなので、甘くなり過ぎないイメージでお使いいただけます。\n\n■スタイリング■ タイトスカートや、ワイドパンツ合わせでも使いやすいアイテムです。\nデニムなどカジュアルアイテムとの相性も〇。",
+    "detail_source": "jsonld"
+  }
 }

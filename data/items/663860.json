@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/663860/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "イヤホンやリップの小物収納に◎ コロンとした丸いフォルムがかわいいガマグチポーチ付きネックレス\n\nネックレスとミニバッグの良いとこ取り★ スタイリングに合わせて、首から下げたり、ベルトのように巻いてウエストマークしたりと、アクセサリー感覚で取り入れられます。\n付属のストラップはカラビナで取り外しが可能なので、バッグチャームとしても使用可能。\nJEANASISのロゴ入りプレートもポイントです。",
+    "detail_source": "jsonld"
+  }
 }

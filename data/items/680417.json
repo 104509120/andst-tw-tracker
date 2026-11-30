@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680417/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フリル袖が可愛さを引き立てるデザイン\n\n・デザイン 肩のシャーリングが目を引く、一枚で着映えするチュニック。\n袖口のフリル使いも、大人可愛く着こなせるポイントです。\n\n・お勧めスタイリング デニムショートパンツと合わせて、カジュアルなスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

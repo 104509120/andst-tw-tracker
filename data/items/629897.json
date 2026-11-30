@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/629897/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "便利さUPで生活を応援、CHEER ONシリーズ\n\n・デザイン アクティブに動いてもインナーが見えにくい、安心感抜群のプリーツキュロット。\n後ろはプリーツを省いたスッキリ設計で、座ったときのヨレやシワも気になりません。\n脚を綺麗に見せる絶妙な丈感と、サイズ調整が簡単なウエストアジャスター付きでサイズ調節が簡単です。\n\n・おすすめスタイリング いつもより大きめサイズのスウェットやロンTを合わせて、トップスにボリュームを持たせるのがオススメ。\nカラーソックスで足元から春カラーを入れるものオススメです。\n100-120cm展開の同商品はこちら",
+    "detail_source": "jsonld"
+  }
 }

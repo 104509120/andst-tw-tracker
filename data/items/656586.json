@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/656586/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いつもの食卓がちょっと旅気分に！\nシリーズで揃えて使いたくなるテーブルウェア 存在感抜群のデザインが目を引く、カトラリーレスト。\nスプーンや箸を置くカトラリーレストとしてはもちろん、インテリアとして飾っても楽しめるアイテムです。\nカラーは、ロゴが印象的なイエローと、ブタ・ウシ・ニワトリをモチーフにしたアニマルの2種類。\nちょっとしたギフトにもおすすめです。\n■オリジナルカレー食器シリーズはこちらをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル カトラリーレスト カレー 箸置き カトラリー",
+    "detail_source": "jsonld"
+  }
 }

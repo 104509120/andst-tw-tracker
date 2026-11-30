@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633427/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "約150gとかなり軽量な晴雨兼用傘。\n一般的なスマホより軽く、バッグに入れても重くなりにくいのが嬉しいポイント。\nかつ、「紫外線遮蔽率100％・遮光率100％」と機能も備わっている万能アイテム。\n生地とロゴの配色もアクセントになっています。\n\n■耐水 ■その他機能・効能：紫外線遮蔽率100％ 遮光率100% 遮熱効果あり",
+    "detail_source": "jsonld"
+  }
 }

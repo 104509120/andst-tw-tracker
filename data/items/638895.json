@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/638895/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "とろみのあるサテン素材のイージーパンツ\n\n【デザイン】\nウエストは総ゴム仕様で伸縮性のあるドロストコードなので、お腹が大きくなってもお腹に合わせて結ぶことができます。\n艶感のある素材なので女性らしいスタイリングが完成します！\n【スタイリング】\n・スウェットと合わせてカジュアルスタイルに、またブラウスと合わせると綺麗めスタイルをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

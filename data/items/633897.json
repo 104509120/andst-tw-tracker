@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633897/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やわらかな質感がポイントのヌバック風ショルダーバッグ。\nメインポケットがドロスト仕様になっており、横長のころんとしたシルエットがかわいらしいアイテムです。\nハンドルは長めに設定されており、スムーズに肩掛けができるのも嬉しいポイント。\nチャック付きの内ポケットがあり、小物の整理も便利です。\n上品にもカジュアルにも合わせやすいデザイン。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/656432/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ベーシックな合わせやすいスラックスパンツ\n\n【デザイン】\n太すぎないシルエットでトップスを選ばずスタイリングしやすいパンツです。\nシーズンレスで着用できる素材なので1枚持っておくと大活躍すること間違いなし◎\n【スタイリング】\n・シャツ×スウェットとのレイヤードスタイリングがおすすめです。\n・BIGシャツなどゆったりとしたサイズのトップスと合わせるのも◎",
+    "detail_source": "jsonld"
+  }
 }

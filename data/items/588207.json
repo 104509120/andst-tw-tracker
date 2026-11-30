@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 38,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/588207/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リボンモチーフや編み込みデザインのヘアゴム3点セット。\n単体ではもちろん、重ね付けして結ぶだけで可愛らしいヘアアレンジが完成します。\n\n▼その他、ベビー・キッズ向けアイテム ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ 対象年齢:6歳以上\n・玩具ではありません。乳幼児の手の届かない場所で使用・保管してください。\n・舐めたり、口にいれたりしないでください。\n・本来の用途以外に使用しないでください。",
+    "detail_source": "jsonld"
   }
 }

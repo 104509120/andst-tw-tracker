@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/637955/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワイド幅のベルトがポイントのサンダル。\nスポーティながらも大人っぽいデザインで、カジュアルにはもちろん、スカートにも合わせやすいアイテム。\nトレンド感のある厚底ソールで、スタイルアップが叶い、歩きやすいのも嬉しいポイント。\nソックス合わせもお楽しみいただけ、春からロングシーズン活躍します。",
+    "detail_source": "jsonld"
+  }
 }

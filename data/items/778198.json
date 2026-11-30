@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/778198/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大容量のハンドルバッグ。\nフロント部分にはさり気なくレピピロゴ入りでカワイイ。\nフロント、サイド、内側にポケット付きで、 リップや櫛、ハンカチなどの小物を収納するのにピッタリ。\nペットボトルや折り畳み傘も余裕で入るので、",
+    "detail_source": "jsonld"
+  }
 }

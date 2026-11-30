@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/638353/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "JEANASISロゴがポイント★ バッグやスマホに付けて楽しめるストラップ\n\nJEANASISロゴ入りバンドが魅力のアイテム。\n取り外し可能なスマホタブ付きで、スマホチャームとしても◎ シンプルなカラーリングで、お手持ちのバッグに合わせやすいところが嬉しいポイントです。\n※ブラック(ベロア)(10)、ブラウン(ベロア)(58)はやや光沢感のあるベロア素材です。",
+    "detail_source": "jsonld"
+  }
 }

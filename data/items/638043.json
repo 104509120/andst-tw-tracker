@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638043/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽やかデニムで初夏を爽やかに\n\n・デザイン/アップデート 初夏から夏にかけて心地よく穿ける、軽やかな素材感のデニムショートパンツです。\n今シーズンから後ろウエストにアジャスターを搭載し、ボタンひとつで簡単にサイズ調整ができるようになりました。\nベーシックな形をベースに、レースや小花柄など主役級のデザインを揃えた、着回し力抜群のアイテムです。\n\n・おすすめスタイリング シンプルなカットソーを合わせるのはもちろん、デザイン性の高いブラウスをインして主役のデザインを引き立てるスタイリングもおすすめです。\n100-120cm展開の同商品はこちら",
+    "detail_source": "jsonld"
+  }
 }

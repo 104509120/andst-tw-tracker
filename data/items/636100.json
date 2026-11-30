@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636100/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ストレッチ性と吸水速乾性で暑い日も快適さをキープ\n\n・素材/機能 2WAYストレッチ、吸水速乾、マシンウォッシャブル、イージーケア 繊細なメッシュ素材に、織り柄をプリントしたオリジナル素材。\n全方向に伸びるストレッチ性と吸水速乾性で暑い日も快適さをキープします。\n・デザイン スマートに見えて楽にはけるをコンセプトにしたボトム。\n前開きのスラックスデザインで、キレイでスマートに見えるフィットになっています。\nウエスト部分にゴムとドローコードが入ったイージー仕様で、ラクで快適なはき心地になっています。\n・XS/XXL/3XL/丈長め(TALL)サイズは一部店舗,WEB限定販売となります。\n\n・お勧めスタイリング オンオフ使える汎用性の高いアイテムです。\n同素材のジャケットとセットアップスタイルがお勧めです。",
+    "detail_source": "jsonld"
+  }
 }

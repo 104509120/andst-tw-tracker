@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/840724/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏らしいスタイリングが叶うリネン混キャミソール\n\n【デザイン】\n生地に麻をブレンドすることによって、麻の節が生地から覗き、合繊生地でありながらナチュラル過ぎない粗野感を演出してくれる1枚です。\nバックのクロスストラップと裾に施した縄テープがポイントで、少しボヘミアンな雰囲気を演出します。\n【スタイリング】\n・同素材のパンツの展開があるので、セットアップで着用しリゾート感のあるスタイリングがおすすめ◎\n【セットアップ可能アイテムはこちら】\n☆839443 リネンブレンドワイドパンツ→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

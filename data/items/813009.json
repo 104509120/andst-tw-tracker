@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/813009/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "スタイリングのアクセントになるネックレス\n少しボリュームのあるネックレスです。\nさりげなくパールが入っているところがポイントになっています◎\n\n素材：真鍮 樹脂 鉄",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n軽さと存在感があり、デザインが可愛いと多くの方が感じています。シンプルなコーディネートにアクセントを加えるのに適しており、長さも丁度良いと評価されています。特に、パールとゴールドの組み合わせがシンプルでありながら存在感を持ち、どんな服装にも合わせやすいとの意見が多く見受けられます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

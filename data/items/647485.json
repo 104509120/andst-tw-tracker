@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/647485/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ボヘミアンな印象のテープヤーンニット\n\n【デザイン】\n表面感に特徴のあるハシゴテープ糸をローゲージの針抜き柄で編んだニットです。\n着丈長めのルーズシルエットで気になる部分のカバーが叶います！\n【スタイリング】\n・カジュアルなデニム合わせはもちろん、光沢のあるサテン素材のボトムスと合わせた大人ヘルシースタイリングもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

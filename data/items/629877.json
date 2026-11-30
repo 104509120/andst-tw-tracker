@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/629877/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "便利さUPで生活を応援、CHEER ONシリーズ\n\n・デザイン デイリーからフォーマルまで幅広く回せる万能プリーツスカート。\nインナーパンツ付きで、元気に動いても安心です。\nウエストアジャスター仕様のため、成長に合わせて長く着られるのも嬉しいポイント。\n\n・おすすめスタイリング オーバーサイズのスウェットやロンTを合わせて、ゆるっと着こなすのが今っぽくておすすめ。\n足元にカラーソックスを差し込めば、春を先取りしたトレンドコーデの完成です。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧 130-160cm展開の同商品はこちら",
+    "detail_source": "jsonld"
+  }
 }

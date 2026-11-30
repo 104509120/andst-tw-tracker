@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636180/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "Cat's ISSUE×GLOBAL WORK 2月22日は、年に一度 猫のためのハッピーな一日。\nそんな特別な日に、GLOBAL WORK よりスペシャルコラボ をお届け！\n先がけてコラボアイテムをご紹介♪\n\n・素材/機能 撥水\n・デザイン Cat's ISSUEオリジナルのイラストをエンボス加工した生地を使用した大人可愛いポーチ。\nメイク道具や文房具がすっきり収まるサイズ感で、バッグの中を可愛く整理整頓できます。\n内側には、迷子になりがちな小物を仕分けられる便利な内ポケット付き。\n同シリーズのトートバッグに入れて、お揃いで持ち歩くのも統一感が出ておすすめです！\n\n※こちらのアイテムはandSTと一部店舗のみでのお取り扱いとなります。\n展開店舗一覧 Cat's ISSUEコラボアイテム一覧はこちら ブラウザ・PCの方はこちら↓ コラボアイテム一覧\n・Cat's ISSUE 「Cat's ISSUE」は、猫好きクリエイターと共に猫への 「偏愛」を発信するプロジェクト。2025年には12周年を迎え 「猫」だけでなく「猫と共に幸せに暮らす人」を軸に、 暮らしにまつわる様々なコトを企画中。\nInstagram：＠catsissue",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642577/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "丸みのあるころんとしたシルエットがかわいらしいサボ。\nストラップを前後に動かすことができ、2WAYでお使いいただけます。\nベルトを後ろにすると、ホールド感があり歩きやすさも◎ 前にするとミュールタイプになり、着脱のしやすさや雰囲気の変化をお楽しみいただけます。\nヒールは程よい高さで、スタイルアップと歩きやすさを両立したデザインに。\n素足で履くのはもちろん、靴下とのスタイリングをお楽しみいただけ、長いシーズン活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

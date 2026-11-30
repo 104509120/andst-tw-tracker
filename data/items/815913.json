@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/815913/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "抗菌防臭機能付き ウォッシュ加工ならではのこなれ感をプラス ヴィンテージ感のあるウォッシュ加工を施したロゴキャップ。\n使い込んだような柔らかい風合いで頭の形に馴染みやすく、ラフにかぶるだけでこなれたシルエットが完成します。\nカジュアルなTシャツスタイルにはもちろん、きれいめなシャツやワンピースのハズしとして合わせるのもおすすめです。\n■DEODORANT（抗菌防臭） 汗帯に細菌の増殖を抑え、臭いの発生を抑制する加工をしています。\n\n帽子 キャップ ロゴキャップ 抗菌防臭 デオドラント",
+    "detail_source": "jsonld"
+  }
 }

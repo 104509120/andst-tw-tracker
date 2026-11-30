@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/667598/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日常に馴染む上品なバテンレース\n\n・素材 サンドウォッシュ加工を入れて柔らかさと表面感を出した素材\n・デザイン バテンレースが印象的な、一枚で主役になるジャケット。\nバテンレースは、一つ一つ手作業で作ったこだわり素材。\nジャケット程かっちりし過ぎず、シャツの感覚で使え、これから暑くなる季節にぴったり。\n大きめの貝調ボタンがポイントです。\n・おすすめスタイリング シンプルなボトム合わせでもサマになり、ワンピやサロペットの羽織にもおすすめです。\n羽織り ハオリ レース 冷房 日焼け 猛暑 キレイ目 お出かけ 通勤 オフィス 仕事",
+    "detail_source": "jsonld"
+  }
 }

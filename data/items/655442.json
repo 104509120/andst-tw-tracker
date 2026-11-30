@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655442/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ややフレアになったワイドシルエットできれいなラインがでるパンツ。\nウエストゴム仕様でラフな穿き心地の1本です。\nデニムならではの加工感で程よい存在感があります。\n【素材】\nカットで柔らかく肌触りの良い素材感。\n\n【スタイリング】\nカジュアルなアイテムと相性〇 キレイ目アイテムとの合わせもハマります。",
+    "detail_source": "jsonld"
+  }
 }

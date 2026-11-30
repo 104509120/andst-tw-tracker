@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/713292/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "チュールとレースのフリルが華やかな一枚\n\n・デザイン 胸元にチュールとレースをあしらったフリルで、一枚で華やかに決まるTシャツ。\nゆったりとしたサイジングに仕上げ、着丈に前後差をつけることでシルエットにアクセントを加えています。\n甘すぎずデイリーにも使いやすく、簡単に流行りのレイヤード風スタイルが完成します。\n・おすすめスタイリング ワイドデニムやカーキのカーゴパンツ、ベージュ系のワイドチノパンとの相性が非常に良いです。\n足元にはサンダルを合わせることで、程よい抜け感を演出するのがポイントです。\n重ね着 フェイクレイヤー レース ドッキング 着映え お出かけ デザインT カット",
+    "detail_source": "jsonld"
+  }
 }

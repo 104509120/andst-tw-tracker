@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/764503/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "産前から産後まで長く着用できる2WAYワンピース\n\n【デザイン】\n今季トレンドのヘンリーネックデザインのワンピースです。\n前後2WAY仕様なのでその日の気分やスタイリングに応じて着用することができます！\n【スタイリング】\n・イージーパンツを合わせたレイヤードスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

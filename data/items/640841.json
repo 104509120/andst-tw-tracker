@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/640841/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ザックリ感が可愛い一枚 ボリューム×ショート丈のバランスの取れたニットカーディガン\n\n【素材】\nロービング糸を使用。\nもちっとした着心地の良さも特徴です。\n【デザイン】\nザックリ感が可愛いニットカーディガン。\nジャケットのような感覚で着用できるローゲージのタイプです。\nニットでボリューム感がありながらも、ショート丈なのですっきりと着用できるバランスの取れた一着。\n肩部分のアイレットデザインや、後ろV開きなどもポイント◎\n\n【スタイリング】\nショート丈なのでワイドパンツやフレアスカートなど、ボリュームのあるボトムスとも好相性。\nワンピースに羽織ったり、カジュアルにデニムに合わせた着こなしもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

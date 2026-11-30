@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/587752/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ショルダーストラップの柄がアクセントになったバッグ。\nカラー毎に柄が異なり、スタイリングのポイントになるアイテムです。\nパデットのふっくらしたシルエットが可愛らしく、体に沿うので持ちやすいのも嬉しいポイント。\n内ポケット付きで小物の整理にも便利です。",
+    "detail_source": "jsonld"
+  }
 }

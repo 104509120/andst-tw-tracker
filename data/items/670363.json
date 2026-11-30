@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/670363/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "洗濯機で洗える上品なリネン混ニット\n\n・素材/機能 マシンウォッシャブル\n・デザイン リラックス感のあるシルエットで抜け感のあるスキッパーデザインです。\nランダムなボーダー２種で、それぞれの柄に合わせた配色で展開します。\n杢グレーボーダーは女性向けにもおすすめの配色です。\n\n・お勧めスタイリング カジュアルボトムに少しきれいめ感をプラス、またはきれいめボトムに少しカジュアル感をプラスできるアイテム。\n一枚でサマになる、夏に向けても活躍する推しアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

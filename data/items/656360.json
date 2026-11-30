@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/656360/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ ツヤ感のあるメッキ素材で仕上げた、大きめフラワーモチーフのバンスクリップ。\n立体感のある花デザインが、まとめ髪を一気に華やかな印象に仕上げます。\nしっかりとしたサイズ感で、さっと留めるだけでも存在感のあるスタイルに。\nデイリーからお出かけまで活躍するヘアアクセサリーです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/661368/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタイリングのポイントになるレイヤードスカート\n\n【デザイン】\nニット素材で着脱が楽なレイヤードスカートです。\n長すぎない丈なので、脚が長く見えスタイルアップが叶います◎\n【スタイリング】\n・表面感がある編地なので、上下ともにさらっとしたアイテムとの相性抜群です。\n・チュニックトップスからフリンジがちらっと見えるように調節するのもおすすめです！",
+    "detail_source": "jsonld"
+  }
 }

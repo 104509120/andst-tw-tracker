@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639429/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い夏に嬉しい吸水速乾の素材のワイドTシャツ\n\n【デザイン】\nショート丈で、ワイドシルエットがポイントの機能Tシャツです。\nシンプルなデザイン、またショート丈なのでどんなボトムスとの相性が良くスタイルアップ効果◎ これからの季節に大活躍する1枚です！\n【スタイリング】\n・ワイドシルエットのボトムスやフレアスカートなどボリュームのあるボトムスと合わせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

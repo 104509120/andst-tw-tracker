@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/665259/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インナー次第で長い期間楽しめる ボリューム感が可愛いティアードキャミベスト\n\n【素材】\nクルクルとした表面感が特徴のブークレ素材を使用。\nふんわりとした柔らかい素材感です。\n【デザイン】\n7ゲージで作成されたティアードキャミベスト。\n華奢な肩紐とティアードによる裾のボリュームのシルエットがポイントです。\nインナーを変えることで長期でお楽しみいただけます。\nベスト ジレ フリル\n\n【スタイリング】\nシャツやブラウス、ロンTなど、幅広いトップスと好相性◎ パンツに合わせていただくとバランスの良い着こなしに。",
+    "detail_source": "jsonld"
+  }
 }

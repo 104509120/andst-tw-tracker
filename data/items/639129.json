@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/639129/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人のカジュアルスタイリングにぴったりな一枚 シンプルで着回しのきくドルマンニット\n\n【素材】\nコットン素材のダブルジャガード編みで作成。\n綺麗見えする表面感が特徴です。\n【デザイン】\nスウェットライクな印象の大人なドルマンニット。\nすっきりとしたボートネックが大人っぽく、コンパクトな着丈にゆったりとした程よい身幅と袖口のリブでカジュアル過ぎない印象です。\n着丈と対照的なたっぷりとした袖下のデザインでニュアンスをプラス◎ トップス ニット ドルマン\n\n【スタイリング】\n綺麗めパンツと合わせた大人カジュアルな着こなしがおすすめ。\n一枚ではもちろん、インにシャツを合わせた着こなしも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

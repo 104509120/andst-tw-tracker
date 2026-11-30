@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/638720/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "細いネックレスを3連にツイストしたデザイン\n\n【デザイン】\n・上品な雰囲気のミニパーツを使用\n・程良いボリュームでON/OFF使用できるアイテム\n・ジャケットなどかっちりとした印象でも、カジュアルにスウェット合わせもおすすめ",
+    "detail_source": "jsonld"
+  }
 }

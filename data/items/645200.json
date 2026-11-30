@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/645200/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キメの細かな品のあるフェイクレザーを使用したバケツバッグ\n\n【デザイン】\n・安心感のある厚みがありながらもソフトで掛けやすい素材\n・ワンショルダーのバケツタイプのトートバッグ\n・シャープな印象のメタルパーツを使用\n・柔らかな使い心地で肩掛けしやすさも〇\n・OFFスタイルはもちろん、きちんと感もあるのでセレモニーにもおすすめ！",
+    "detail_source": "jsonld"
+  }
 }

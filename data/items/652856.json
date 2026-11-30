@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/652856/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドのレイヤードスタイルが叶う★ 夏まで使えるクロシェニットベルト\n\nシンプルスタイルのアクセントになる巻きベルト。\nクロシェ編みで仕上げることで、スタイリングに抜け感をプラス♪ 暖かい季節にも付けやすい、さらりとした肌触りで、長い季節楽しめます。\nカジュアルスタイルにはもちろん、モードなスタイルの外しアイテムとしても◎",
+    "detail_source": "jsonld"
+  }
 }

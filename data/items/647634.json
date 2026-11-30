@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647634/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルで着回しのきく大人カジュアルデザイン ボトムスを選ばずコーデを楽しめるVネックニットプルオーバー\n\n【素材】\nツブツブとした補油免官が特徴的なスラブヤーンを使用。\nドライタッチな風合いが特徴です。\n【デザイン】\n5ゲージで作成されたVネックニットプルオーバー。\n素材ならではの表面感を活かし、シルエットはミニマルに仕上げた大人カジュアルデザイン。\nベーシックな大人カラー展開で、ボトムスを選ばず着回し力抜群な一着です。\nトップス ニット Vネック\n\n【スタイリング】\nさらりと一枚で、パンツやナロースカートに合わせたワンツーコーデがおすすめ。\nシャツやシアーカットソーなどをイン院合わせても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

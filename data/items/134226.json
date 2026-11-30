@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/134226/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フリルが目をひく華やかな一枚羽織としても使えるワイドスリーブシャツ\n\n【素材】\n柔らかい綿素材を使用。\nさらりとした肌触りで軽い着心地です。\n【デザイン】\n襟ぐりから前端にあしらわれた共布フリルが目をひく一枚。\nゆったりとしたサイズ感で、一枚着としてはもちろん、さっと軽く羽織るのも◎ 腰上くらいの丈感なのでボリュームのあるボトムスともバランスよく着こなせます。\n\n【スタイリング】\nパンツ合わせのカジュアルなスタイリングや、フレアスカート合わせの女性らしい着こなしもおすすめ。\nTシャツやキャミワンピースに羽織っても素敵です。\n■ハーフスリーブverはこちら ブラウザ版＞＞＞ アプリ版＞＞＞",
+    "detail_source": "jsonld"
+  }
 }

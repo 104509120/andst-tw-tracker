@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/637567/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さらりとした春らしい一枚 涼し気な印象の楊柳ワンピース\n\n【素材】\nさらりとした質感が心地よい楊柳生地を使用。\n楊柳特有の表面感が特徴です。\n【デザイン】\n暖かくなるこれからの時期にぴったりな涼し気なワンピース。\nシンプルながらも切り替えデザインがアクセントに◎ シワが目立ちにくいので、お出かけや旅行にもおすすめな一着です。\nワンピ ワンピース シャツワンピ\n\n【スタイリング】\nデニムパンツやレースパンツなど、ボトムをレイヤードした着こなしがおすすめ。\nインにボーダートップスやロンTを合わせても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

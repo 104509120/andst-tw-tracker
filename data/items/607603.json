@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 39,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/607603/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "温かみのある木製ハンドルが特徴のマグカップ。\nどんなテイストにも合わせやすく、ギフトにもおすすめです。\n\n■容量：350ml ■食洗機、電子レンジ、オーブン、直火、IH：不可",
+    "detail_source": "jsonld"
   }
 }

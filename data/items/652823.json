@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/652823/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ユニセックスで着用できるプリントTシャツ\n\n110cm～150cmまでの展開で、兄弟などでお揃いで着用することができます◎ 綿100%の素材なので洗濯にも強く、へたりにくいので長くお使いいただけます！\nショーツやスカートと合わせられる丈なのでどんなボトムスでも合わせやすいです。",
+    "detail_source": "jsonld"
+  }
 }

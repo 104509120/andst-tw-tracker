@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636648/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふわりと軽い、うごくたびに華やか。\nエアリーリラックスシリーズ\n\n・機能 イージードライ 洗濯後乾きやすい マシンウォッシャブル\n・デザイン 肩のドロストがポイントのブラウス。\n半袖から肩にかかるノースリーブまで、袖丈の調整が可能で、その日のコーディネートや気分によって楽しめます。\nステッチが効いたVネックで、顔周りはすっきりと。\nふわっとしたシルエットなので身体のラインを拾わず、涼しく着られます。\n・おすすめスタイリング チノやデニムのカジュアルパンツ合わせや、Iラインスカートがおススメ。\n涼しい 夏 透け シアー リゾート 旅行 海 プール 二の腕カバー 体型カバー カラー",
+    "detail_source": "jsonld"
+  }
 }

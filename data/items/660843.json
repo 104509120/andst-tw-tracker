@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/660843/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "肩掛け、手持ちの2WAYでお使いいただけるBAG。\nミニサイズで丸みのあるボクシーなシルエット。\nフロント部分のRepipi Armarioロゴがさり気なくカワイイ。\nコンパクトな見た目ながら、マチがあるので お財布やスマホ、メイクポーチなどしっかり収納出来ます。\nチャームやキーホルダーが付けられる便利なDカン付きです。\n合わせやすいブラック、差し色にもピッタリなサックスブルー、 トレンド継続中で遊び心のあるドットの3COLOR。",
+    "detail_source": "jsonld"
+  }
 }

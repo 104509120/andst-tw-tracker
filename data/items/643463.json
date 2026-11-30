@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/643463/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気ヘビロッTEEシリーズ\n\n・素材/機能 アンチピリング ネックがへたりにくい\n・デザイン ユニセックスで選べる、カラーバリエーション豊富なプリントTシャツ。\n綿素材を使用しているため、丈夫で毛玉になりにくいのが特徴です。\n袖口はリブ仕様なので、袖が長くても手首でしっかり留まる安心の設計です。\nオフ(レターロゴ)04カラー： WOMEN連動グラフィックで、ママとお揃いで着られます。\nリッチクリーンプリントロンT/636710\n\n・おすすめスタイリング カーゴパンツやベイカーパンツなど、カジュアルなパンツとの相性バッチリ。\nWOMEN連動の大人っぽいロゴや、キッズが大好きな恐竜など、幅広いアートがあり複数枚買いたくなるロンTです。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
+  }
 }

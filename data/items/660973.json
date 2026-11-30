@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/660973/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロント部分にスリットを入れたデザインパンツ\n\n【デザイン】\nスタイルアップが叶うスリットパンツです。\n春夏らしいアースカラーが今年らしいスタイリングが叶います！\n柔らかいコットン、レーヨンの素材なので穿きやすさ・動きやすさも◎\n【スタイリング】\n・抜け感が出せるアイテムなのでサンダルはもちろん、スニーカー合わせでもすっきり着用することができます。",
+    "detail_source": "jsonld"
+  }
 }

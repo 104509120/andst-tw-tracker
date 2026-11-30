@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/640854/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなコーデに鮮度をプラス マルチに使えるレースビスチェワンピース\n\n【素材】\n2種類のストレッチレースを使用。\n華やかな印象でトレンド感のある一着です。\n【デザイン】\n2種類のストレッチレースを切り替えたビスチェ風ワンピース。\nイレギュラーに切り替えたアシンメトリーなヘムラインがポイントで、よりお洒落な印象に。\n胸元でビスチェ風に着用したり、パンツに重ねたりと幅広い着こなしをお楽しみいただけます。\nレース ビスチェ ワンピ\n\n【スタイリング】\nカットソーやシャツに重ねてビスチェ風に着用するのがおすすめ。\n胸元は総ゴムなので、ウエストまで落としてパンツレイヤードのアクセントとしてもお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

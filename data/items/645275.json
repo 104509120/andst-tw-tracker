@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/645275/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "立体的なネコのモチーフがかわいらしいチャーム。\nお手持ちのバッグやポーチ、キーケースなどにもつけやすいデザインの1点です。\nフェイクレザー素材を使用した、大人っぽい印象のアイテム。",
+    "detail_source": "jsonld"
+  }
 }

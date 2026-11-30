@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/611295/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルで使いやすいどんぶり かもしか道具店さんでお作りしていただいたどんぶり。\n海鮮丼や親子丼、麺類なども食べやすいご家庭用に丁度良いサイズ感です。\n同じデザインの豆皿もご用意しております。\nセットでのお使いもおすすめです。\n豆皿はこちら＞＞ ■電子レンジ、食洗機：可 ■オーブン：不可 ■原産国：日本\n※本製品は仕上がりに個体差がございます。また、釉薬の流れた跡やピンホールが見られる場合がございますが、商品の特性としてご理解ください。\n\n皿 丼 どんぶり かもしか道具店",
+    "detail_source": "jsonld"
+  }
 }

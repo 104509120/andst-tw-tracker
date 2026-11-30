@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/659137/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気ヘビロッTEEシリーズ\n\n・デザイン フリルの袖にオーガンジーを重ねた、レイヤードスリーブが目を惹くチュニックです。\n袖口からさりげなく覗く透け感が、スタイリングに上品な印象をプラス。\n可愛らしいデザインに対して、あえてカレッジロゴや綺麗めのロゴを合わせることで、絶妙な甘さのバランスに仕上げています。\nオーガンジー素材はツルッとした質感で、肌当たりが良いのも嬉しいポイントです。\n\n・おすすめスタイリング レギンスやレースイージーショートパンツと合わせるのがおすすめです。\nヘビロッTEEシリーズ一覧はこちら アプリの方はこちら ヘビロッTEEシリーズ 100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
+  }
 }

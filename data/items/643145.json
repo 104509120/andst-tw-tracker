@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/643145/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルな無地のカットソー。胸のポケットがワンポイントに。\nゆったりとしたシルエットでリラックス感のある一枚です。\nトーンの明るいカラー展開で着合わせもしやすくなっています。\n【素材】\nしっかりとしたやや肉厚のダンボール素材で肌触り抜群。\nレーヨン、ポリエステルのカット生地で着心地も良く、綺麗な印象に。\n\n【スタイリング】\nシンプルでワントーンのデザインなので合わせるアイテムを選びません。\nカジュアルスタイルでもすっきりとしたキレイ目にまとまります。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/640895/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ポケットと背中に刺繍を施したストライプシャツ\n\n【デザイン】\n丈が長めで身幅もゆったりしているのでお腹が大きくなっても着用できるシャツです。\n前開きのボタンなので産後の授乳時にも活用しやすく◎\n【スタイリング】\n・フレアパンツやカットスカートと合わせても可愛く着られる長さで、暖かくなると羽織りとして着用するのもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

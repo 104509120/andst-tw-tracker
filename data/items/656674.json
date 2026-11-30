@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/656674/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "かさっとしたペーパー素材を使用したZIPベスト\n\n【デザイン】\nWZIP仕様にしているので閉じてプルオーバーとして、また下だけ開けて抜け感を出したり様々な着こなしをお楽しみいただけます。\nサイドが重なったようなデザインもポイント◎ 丈の長さを2サイズご用意しているので、お好みの長さでお選びいただけます！\n【スタイリング】\n・春先はシアー系のインナーを合わせて、気温が高くなったらTシャツやタンクトップを合わせたりなど、長い期間着用することができます！",
+    "detail_source": "jsonld"
+  }
 }

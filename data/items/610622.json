@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/610622/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【晴雨兼用】個性的なデザイン傘 製造元の無地の在庫生地を合わせてデザインしたオリジナル晴雨兼用傘。\n個性的でありながらも、同調色でまとめているので使いやすさも◎ 生地にUVカットを施しているので紫外線遮蔽率も90％としっかり日差しから守ってくれます。\nこれからの季節にピッタリな、イチオシの傘です。\n持ち運びに便利な折り畳みタイプもございます。\nこちら＞＞ ■晴雨兼用 ■紫外線遮蔽率90％以上 ■骨の長さ：60cm ■原産国：中国\n※製品の劣化を防ぐため、使用顔は風通しの良い場所で影干ししてください。\n\n傘 長傘 晴雨兼用",
+    "detail_source": "jsonld"
+  }
 }

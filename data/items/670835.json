@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/670835/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "清涼感のあるシアー生地を使用 透け感が魅せるチェックシャツ\n\n■ポイント 上品な透け感が軽やかさと、高級感を創り上げるレギュラーカラーシャツ。\nチェック柄を配すことで、程よくラフさをプラスし、シンプルなボトムス合わせでも小慣れた印象に。\n裾をラウンドカットで仕立てているので、普段使いからビジネスシーンまで幅広く活躍します。\n程よくゆったりとした現代的リラックスシルエットに仕立てています。\n■素材 ポリエステル100%素材で仕立てた、シアー生地を使用。\n細糸で丁寧に織ることにより、薄手で軽く、上品な光沢を持たせた仕上がりに。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/648096/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "春夏らしいメッシュ素材を使用したワンハンドルバッグ\n\n・しっかりとした裏地付きなので安心設計！\n・ワンハンドルで大容量のメッシュトート\n・取り外し可能なショルダー付きで斜め掛けも可能◎\n・ハンドル部分とショルダーはフェイクレザーでカジュアルになり過ぎないのもポイント\n・インナーポケットもついているので大容量でも小物収納が可能",
+    "detail_source": "jsonld"
+  }
 }

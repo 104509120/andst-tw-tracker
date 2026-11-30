@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1023342/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気アイテムが半袖になって登場★ 柔らかい生地感がクセになるヘンリーT\n\n■Design シンプルながら、首元のボタンデザインを施すことで、1枚着としても活躍するアイテムに仕上げました。\n程よい透け感が、清涼感をプラス★ ややコンパクトなサイズ感で、インナーとしても活躍します。\n■Material 柔らかく伸縮性のある生地で着心地◎ 透けすぎない絶妙な透け感で、大人な印象をプラスします。\n■Styling ボリュームボトムと合わせたスタイリングがオススメです。\n違うカラーを重ねて着ても、今年らしく仕上がります。\nワンピースやオーバーオールなどのインナーとしても◎",
+    "detail_source": "jsonld"
+  }
 }

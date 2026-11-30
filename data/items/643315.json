@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/643315/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インテリアとしても素敵な砂時計 ガラス製でバイカラーでお作りした約3分間の砂時計。\nオブジェとしてはもちろん、お茶の時間を計ったりするのにも何かと便利。\n落ちていく砂に癒されるアイテムです。\n■原産国：中国\n※本製品は3分時計ですが、手作りの為多少の誤差が生じます。計測時間は目安としてご使用ください。\n※外吹付のため、使用していくうちに表面の色が剥がれることがあります。\n\n砂時計 3分 ガラス インテリア",
+    "detail_source": "jsonld"
+  }
 }

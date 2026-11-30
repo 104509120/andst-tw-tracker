@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/493704/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "内ポケットがたくさんあるショルダー付きのパスポートケース。\nポケットが多いので、パスポートのほか、カードや鍵、硬貨、スマホも収納可能。\n首にかけたり、肩から掛けられるので、肌身離さず持ち歩けます。\n海外旅行はもちろん、アウトドアやスポーツにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

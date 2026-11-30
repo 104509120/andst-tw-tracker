@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/637725/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アクティブでありながらクリーンな雰囲気も兼ね備える\n\n【Design／Detail】\n胸元にNUMERALSのトレードマークを配した、さりげないアクセントの半袖ポロ。\nトレンド感のあるワイド設計で、リラックスした印象のシルエットに仕上げました。\n裾にスピンドルを配し、シルエットのアレンジが可能に。\nそのまま着ても様になり、裾を絞ることでスタイリングに変化をつけられるのも魅力です。\n機能性とデザイン性を両立した一着です。\n【Fabric】\nストレッチ性のあるポリエステル糸を使用し、快適な着心地に。\n柔軟加工を施し、風合いを最大限柔らかく仕上げました。\n防しわ加工でしわになりにくく、また夏に嬉しい接触冷感機能付きの高機能素材です。\n【Fabric】\n＞ANTI-WRINKLE－No3 防ジワ機能が備わっています。\n＞COOL TOUCH－No10 接触冷感機能が備わっています。\n\n【Recommend Item】\n品名：[NUMERALS]BELTED CARGO SHORTS 品番：637825 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]MINIRIP PANTS 品番：637678 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
+  }
 }

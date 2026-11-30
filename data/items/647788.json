@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647788/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚着としても羽織のインナーとしても◎ 華やかな3Dレース刺繍がポイントのノースリーブトップス\n\n【素材】\nコットン100%の生地を使用。\n裏目側に3D刺繍を施して表面感が出る素材に仕上げています。\n【デザイン】\nほんのりフレンチスリーブにデザインされたノースリーブトップス。\nしっかりと肩先まで隠れるデザインで、安心感があるのもポイント◎ 前面に施した3D刺繍がコーデに華やかさをプラスします。\nトップス ノースリ 刺繍\n\n【スタイリング】\n暑い時期は一枚でも透け感が無いので、安心してノースリーブトップスとしてご着用いただけます。\n羽織のインナーとしても綺麗めカジュアルな仕上がりなので大人の着こなしもポイントにも◎",
+    "detail_source": "jsonld"
+  }
 }

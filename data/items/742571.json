@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/742571/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バックデザインがポイントになっているチュニック\n\n【デザイン】\n肌離れが良いBIGサイズで暑くなる時期にピッタリのアイテムです。\n暑い夏に向けて首元は涼しげな印象にするため少し開いたデザインにしています。\nバックは腰の高い位置にギャザーを入れて、スタイルアップ効果も◎\n【スタイリング】\n・イージーパンツや細身のパンツからナロースカートまで合わせやすいです！",
+    "detail_source": "jsonld"
+  }
 }

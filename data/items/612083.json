@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 195,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/612083/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふっくら気持ちいいシートクッション。\nフロアクッションや座布団としてはもちろん、ソファークッションとしてもお使いいただけます。\n様々なシーンで活躍し、インテリアに馴染みやすいアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

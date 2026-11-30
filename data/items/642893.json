@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 78,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/642893/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クリアグラスとカラーグラスを組み合わせた、フラワーベース。\n透き通った浮遊感があり、お部屋が明るい雰囲気になります。",
+    "detail_source": "jsonld"
   }
 }

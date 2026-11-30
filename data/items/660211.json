@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/660211/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メッシュポケットつきの巾着ショルダー\n\n・機能 撥水/軽量\n・デザイン 軽量なワッシャーリップストップを使用した巾着ショルダーバッグ。\nフロントのメッシュポケットはサッと出したい小物の収納に最適なサイズ感です。\n本体内側には２ヶ所のポケット付きです。\n\n・おすすめスタイリング 軽量な素材感と豊富なカラバリがあるのでお好みのスタイリングに合わせてお使い頂けます。",
+    "detail_source": "jsonld"
+  }
 }

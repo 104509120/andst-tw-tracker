@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/666733/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "studio CLIPオリジナルキャラクターのアイテムが登場！\nキャッチーで可愛らしい半袖Tシャツ\n\n【素材】\n柔らかくサラリとした質感が特徴の素材を使用。\n着心地の良さも特徴です。\n【デザイン】\nstudio CLIPオリジナルキャラクターの『Creepu』とロゴをヴィンテージ風にプリントしたキャッチーな一枚。\nフロントのプリントがコーデのアクセントに◎ FREEサイズとBIGサイズの2サイズ展開で、サイズ感を選べるのも嬉しいポイントです。\n\n【スタイリング】\nデニムパンツやカーゴパンツ合わせのカジュアルな着こなしや、フレアスカートやナロースカート合わせの女性らしい着こなしもおすすめ。\nベストやインナーをレイヤードしたトレンド感のあるスタイリングも素敵です。\n【BIGサイズについて】\nゆったり着たい方に向けたオーバーなサイズ感です。",
+    "detail_source": "jsonld"
+  }
 }

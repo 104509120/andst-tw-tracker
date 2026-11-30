@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/647834/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "春から夏場まで長く使える さらりと着心地の良いストライプジャケット\n\n【素材】\n落ち感があるリネンレーヨン素材を使用。\n『品番：590174 RLアソートギャザースカート』と同素材・同柄です。\n【デザイン】\n春らしい素材感のストライプ柄ジャケット。\nノーカラーのV開きですっきりと見えるデザインが特徴。\n脇には便利なポケットがついているので、利便性が良いのも嬉しいポイントです◎\n\n【スタイリング】\nパンツスタイルにさらっと羽織っていただくのがおすすめ。\n合わせるインナーはTシャツやシアートップス、ヘルシーにタンクトップやキャミソール合わせも素敵です。\nシンプルなキャミワンピースに羽織り、コーデのアクセントとしても◎",
+    "detail_source": "jsonld"
+  }
 }

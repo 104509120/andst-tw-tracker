@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/636876/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カラー違いで揃えても◎ ノルディック柄風デザインのお箸。\n天然木でお作りし、滑りにくくて使いやすさにもこだわりました。\n柄部分に表情があり、テーブルを華やかにしてくれます。\nカラー違いで揃えて家族間でお揃いで使うのもおすすめです。\n■サイズ：23cm ■原産国：日本\n※天然木でおつくりしているため、木目や色に個体差がございます。\n\n箸 ノルディック 天然木",
+    "detail_source": "jsonld"
+  }
 }

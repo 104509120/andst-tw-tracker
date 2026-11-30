@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1045819/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\nビジューをあしらったニットボディに\n異素材のフリルをドッキングさせたトレンド感たっぷりの\nサマーニット。\nさらっとした軽さのあるニット素材は\nこれからの季節でも着用しやすく\n夏のスタイリングを上品に仕上げてくれるアイテムです◎\nトレンドのフリルヘムは着ぶくれ感が出ないようシルエットにこだわりました！\n【スタイリング】\nシンプルにデニムあわせはもちろん、\nミニボトムあわせも今年らしいスタイリングに◎\nキラキラのビジューの輝きが味方になった華やかコーデが\n完成します。\n\n素材：ニット：レーヨン73% ポリエステル27% 布帛：ポリエステル89% 綿11%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

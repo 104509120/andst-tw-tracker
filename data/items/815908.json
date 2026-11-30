@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/815908/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nレーストリムとヘンリーネックをかけあわせたヘザーらしいフェミニンなキャミソール。\n繊細なレースをストラップから胸元にあしらった、見せるインナーとして大活躍する1枚です。\nフロントには上品なヘンリーネックデザインとギャザーを施し、 インナー感を抑えてクリーンな印象に仕上げました。\nヘルシーな肌見せの中に、大人の品をプラスしてくれる洗練された一着です。\nカップ付き仕様なのでインナーいらずで着られ、ラクな着心地なのも嬉しいポイント◎\n\n【スタイリング】\nシャツやカーディガンなど羽織りのインナーとしてはもちろん、 1枚でヘルシーに着こなすスタイリングもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

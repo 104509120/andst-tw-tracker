@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/666694/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "studio CLIPオリジナルキャラクターのアイテムが登場！\n裾のシルエットのアレンジも楽しめるスウェットパンツ\n\n【素材】\n柔らかく軽い裏毛素材を使用。\n着心地の良さも特徴です。\n【デザイン】\nstudio CLIPオリジナルキャラクターの『Creepu』のロゴをプリントしたデザイン。\nシンプルながらも左脇ののロゴがアクセントに◎ ワイドストレートシルエットですが、裾のドロストで絞れるのでシルエットのアレンジもお楽しみいただけます。\n\n【スタイリング】\nシャツやポロシャツ合わせのカジュアルな着こなしがおすすめ。\n裾を絞ってソックスやシューズで足元のお洒落を楽しむのも◎",
+    "detail_source": "jsonld"
+  }
 }

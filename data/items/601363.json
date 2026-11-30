@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/601363/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スッキリ着られるZIPパーカー\n\n・素材/機能 スエットライクの25FWより継続素材を天竺で使用。\n綿混の光沢感のあるきれいな素材。\n毛玉になりにくく、家庭洗濯可（マシーンウォッシャブル）で取り扱いがしやすい素材です。\n・デザイン シンプルなZIPパーカーです。フード回りやポケットをできる限りすっきりさせキレイ目な印象。\nファスナーは杢グレーにはシルバー、黒にはアンティークシルバーを使用しています。\n\n・おすすめスタイリング シンプルなデザインのため何にでも合わせやすいです。\nコートの中にも着られ、季節が進んでもハオリとして長く活用できる便利アイテムです。",
+    "detail_source": "jsonld"
+  }
 }

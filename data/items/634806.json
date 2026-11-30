@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/634806/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "飽きの来ないタイムレスなデザイン 3分間の砂時計。\n木のナチュラルな素材感で飽きの来ないデザインでお作りしました。\nお茶の時間を計ったりするのに何かと便利です。\n落ちていく砂に癒されるアイテムです。\n■原産国：中国\n※本製品は3分間計ですが、手作りのため多少誤差があります。計測時間は目安としてご使用ください。\n\n砂時計 木製 キッチン",
+    "detail_source": "jsonld"
+  }
 }

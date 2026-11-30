@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/634298/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マルチに使える収納ポーチ バッグのように取っ手が付いているポーチ。\nペイズリー柄をドットに配した生地を使用し、 可愛くなりすぎないようシンプルなデザインになっています。\n口元が大きく開くので中身が良く見えて取り出しやすく、 文房具やモバイルバッテリー、コスメなどの収納にとっても便利。\n持ち手がついているので、持ち運びにも◎ 好きなチャームを付けてアレンジするのもおすすめです。\n形違いの商品もございます。\nこちら＞＞ ■原産国：中国\n※濃色は水濡れや摩擦等により色落ちすることがございます。お取り扱いには十分ご注意ください。\n※洗濯はお避け下さい。\n\nポーチ 収納 マルチ",
+    "detail_source": "jsonld"
+  }
 }

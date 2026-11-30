@@ -18,5 +18,15 @@
   "first_seen": "2026-11-25",
   "min_price": 2890,
   "max_price": 2890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/599054/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のコンソールテーブルをリニューアル 無駄のないシンプルなデザインがが魅力的なコンソールテーブル。\nstudio CLIPで人気のアイテムを他の家具と揃えた色味にリニューアルしました。\n奥行きがコンパクトなため場所を取らず、圧迫感もないので お好みの場所でグリーンやオブジェ置き場にお使いいただけます。\n■組み立て品 ■耐荷重：各棚3kg ■原産国：中国 組み立て説明書はこちら＞＞＞ 家具ご注文についてはこちら＞＞＞\n※天然木を使用しているため、木目や色には個体差がございます。\n\nコンソール テーブル ナチュラル アイアン",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/670942/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気の商品が半袖になって再登場！\n\n【デザイン】\n大人気のレース要素を取り入れたチュニックトップスです。\nさらっとしている素材なので夏でも軽く楽に着用することができます！\nZIPがついているので抜け感を出すことも可能です！\n【スタイリング】\n・ワイドパンツや細身のパンツとの相性が良く様々なスタイリングをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660754/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "メタル素材のバーモチーフがポイントのピアス。\nスウィングデザインで、顔回りを華やかにしてくれるアイテムです。\n\n素材：真鍮 合金 ユリア樹脂 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、変わったデザインや可愛さに一目惚れしたと感じており、軽量で使いやすい点が好評です。揺れるタイプのデザインが希望通りで、存在感があることも評価されています。お洒落で高見えする印象を持つ方が多く、様々なシーンで使えるとの声もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

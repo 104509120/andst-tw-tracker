@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/787037/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人可愛い裾フリルデザイン 着心地の良いニットタンクトップ\n\n【素材】\nハリ感とドライタッチな肌触りが特徴の素材を使用。\nさらりとした肌触りで心地よい着用感です。\n【デザイン】\n14ゲージで作成された裾フリルがポイントのニットタンクトップ。\nタイトなシルエットながら体のラインを拾わず、もたつくことなく綺麗にご着用いただけます。\n裾フリルのシアー感が大人な女性らしく、控えめながらもコーデのポイントに。\nトップス インナー フリル ニット タンク\n\n【スタイリング】\n上にシャツを羽織るだけで上品な綺麗めコーデが完成。\n前開きのブラウス合わせもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

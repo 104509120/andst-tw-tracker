@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/670497/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アシンメトリーなクロスデザインのフラットサンダル\n\n・薄すぎない返りの良いフラットソールを使用しています。\n・柔らかなフェイクレザーのアッパー素材\n・踵のストラップで着脱がスムーズで、さらにゴムストラップでフィット感も◎\n・アッパーの素材がソフトなので窮屈なストレス感も軽減\n・フラットソールでも硬くなく歩きやすさが魅力のソール",
+    "detail_source": "jsonld"
+  }
 }

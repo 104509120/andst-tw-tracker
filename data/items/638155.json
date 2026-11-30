@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638155/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "驚きの軽さと通気性で夏を快適にする一本\n\n・素材/機能 軽量 2WAYストレッチ マシンウォッシャブル イージーケア シワ防止 吸水速乾\n・デザイン ウエスト部分の１タックが、腰回りに適度なゆとりをプラスします。\n裾にかけて自然に細くなるテーパードシルエットです。\n後ろウエストの平ゴムで締め付け感のない快適な着用感を実現しました。\nウエストのドローコードでベルトレスでの着用も可能です。\n\n・おすすめスタイリング オンオフ使える汎用性の高いアイテムです。\n同素材のジャケットと合わせたセットアップスタイルがおすすめです。\n同素材のアイテムはこちら 同素材のアイテム アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

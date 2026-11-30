@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/654108/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅行や洗面所での使用に活躍 かわいい小花刺繍のバニティポーチ。\n透け感がある生地感ですが、中身が見えすぎないのも使いやすいポイント。\n水に強い生地なので、洗面化粧台で気兼ねなく置いて使えます。\n旅行中のメイク用品やスキンケア用品入れとしてもおすすめです。\n形違いのポーチもご用意しております。\n小花刺繍ダブルポーチ はこちら＞＞ ■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)によって色が移る場合がございます。他の商品との組み合わせにご注意ください。\n\nバニティポーチ メイクポーチ フラワー 刺繍 小花",
+    "detail_source": "jsonld"
+  }
 }

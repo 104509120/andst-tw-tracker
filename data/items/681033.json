@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/681033/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "普段使いからお出かけにも便利なマルチポーチ ノンタンの姿をプリントしたマルチポーチ。\nPVC製なので、濡れにくく、ステーショナリーポーチとしてもおすすめ。\nポケットは本体部分を入れて3か所あるので、整理のしやすさも魅力です。\n■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n〈ノンタン全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)SACHIKO KIYONO/MIKA KIYONO/KAISEI-SHA\n\nノンタン ポーチ",
+    "detail_source": "jsonld"
+  }
 }

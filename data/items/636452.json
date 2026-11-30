@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636452/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "イージーケア機能付きで快適な着心地\n\n・素材/機能/アップデート トロみのある素材感でシワになりにくくお手入れが簡単なイージーケア。\n仕上げ加工を変えたことで、よりハリ感と肌離れの良さを演出しています。\n・デザイン/アップデートポイント 袖カフスにアジャスターボタンをつけて、袖まくりが楽にできる仕様にしています。\n着丈を若干短くしています。\nタックアウト時の見栄え、羽織としての汎用性が上がりました。\n\n・おすすめスタイリング ミニマムな羽織りシャツですので、カジュアルなボトムからきれいめなボトムまで選びません。\n自在にスタイリングいただくのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

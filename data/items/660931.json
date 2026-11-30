@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/660931/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "個性的なデザインと使いやすさを兼ね備えたPCケース カラフルな配色が目を引く、ポケット付きPCケース。\n軽やかなナイロン素材に中わた入りで、PCやタブレットをやさしく保護します。\nフロントには立体感のあるポケット付きで、マウスやケーブルなどのガジェット類を分けて収納可能。\n小物もすっきり整理できます。\n持ち手付きでそのまま持ち運びしやすく、通勤・通学はもちろん、ちょっとした移動やワークシーンにもおすすめ。\n13インチのノートPCやタブレットに対応した、デイリー使いにぴったりのアイテムです。\n\nオリジナル ガジェット カラフル タブレット パソコンケース モバイルグッズ 学校 仕事 13インチ",
+    "detail_source": "jsonld"
+  }
 }

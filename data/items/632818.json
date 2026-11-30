@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/632818/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カラフルに楽しむミニベース 透明感のあるカラーガラスが印象的なミニサイズのフラワーベース。\nぽってりとしたフォルムや、どこかレトロなデザインが空間にアクセントをプラスしてくれます。\n一輪挿しとしてはもちろん、デスクや棚にちょこんと置くだけでも絵になる存在感。\nピンク・イエロー・ブルー・パープルの豊富なカラーバリエーションで、気分やお部屋のテイストに合わせて楽しめます。\nコンパクトなサイズ感で場所を選ばず、複数並べて飾るのもおすすめ◎ お花と一緒にちょっとしたギフトにもぴったりなアイテムです。\n\nオリジナル インテリア 花瓶 フラワーベース 一輪挿し カラフル ギフト",
+    "detail_source": "jsonld"
+  }
 }

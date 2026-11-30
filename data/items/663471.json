@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/663471/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "穿き心地抜群のイージーバルーンパンツ\n\n■Design 今季トレンドのバルーンシルエットパンツです。\n落ち感のあるカットソー素材で仕上げ、カジュアルにもキレイめにも楽しめるアイテムに仕上げました。\nウエストゴムのイージー仕様で脱ぎ穿きしやすく、過ごしやすいところが◎ 裾の紐でシルエットに変化がつけられます。\n■Material 柔らかく落ち感のあるフラットなカットソーを使用。\nポリウレタンが入っているので、伸縮性があり、着用時のストレスが少ないところがポイントです。\nサラッと肌当たりが良い生地なので、暑い時期でも快適に過ごせます。\n■Styling キレイめのブラウスやコンパクトなカーディガンとのスタイリングが今年らしく◎ パンプスやローファーのようなキレイめシューズとのスタイリングがオススメです。",
+    "detail_source": "jsonld"
+  }
 }

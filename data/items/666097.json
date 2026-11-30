@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 3090,
   "max_price": 3090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/666097/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドの巾着フォルムを、上質なリアルレザーでクラスアップ。\n\nPOINT 表地には柔らかく馴染みの良い牛革を使用。巾着特有の「絞り」によるドレープ感が美しく、本革ならではの高級感漂う光沢が楽しめます。\n付属のロングストラップでショルダー・斜め掛け、ハンドルに付け替えて手持ちスタイル、ストラップを外して、絞り紐を持てばクラッチ風などその日の気分で使い分けができる高い汎用性が魅力。\nストラップやハンドルの裏面には、シックなブラウンを配色。動きに合わせてチラリと見えるカラーが、スタイリングに深みを与えます。",
+    "detail_source": "jsonld"
+  }
 }

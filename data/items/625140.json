@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/625140/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ファッション性と機能性が調和したフィット感 身に着ける喜びを追求するインナー\n\n・機能 抗菌防臭 接触冷感\n・デザイン しなやかなストレッチ性のあるリブ素材を使用したカップ付きキャミソール。\nバスト全体を優しく包み込む、ほどよく楽な付け心地が特徴です。\n脇に縫い目がなくフィット感抜群。\n胸元のラインがストレートなので、シアーなトップスに重ねても下着感がなく、着やすいです。\n・おすすめスタイリング 深いVネックやカーディガンのインナーとして。\nシアートップスに重ねるスタイリングもおすすめです。\nエフィットアイテム一覧 Fffit ブラウザ・PCの方はこちら Fffit 透け対策 夏 インナー プチプラ 涼しい 重ね着 レイヤード",
+    "detail_source": "jsonld"
+  }
 }

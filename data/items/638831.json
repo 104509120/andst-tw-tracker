@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638831/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "イニシャルシリーズ2026年が新登場！\nstudio CLIPで毎回人気のイニシャルシリーズが今年も登場！\n自分用にはもちろん、贈り物にもピッタリなアイテムを揃えました。\nキャンバス生地にイニシャルを刺繍したトートバッグ。\nアルファベットによって持ち手の柄が異なるのがデザインポイント。\nマチがあるので、お弁当やボトルなどたっぷり入ります。\n一緒に展開しているチャームを合わせてお使いするのもおすすめです。\n■原産国：中国\n\nイニシャル チャーム トートバッグ プレゼント ギフト",
+    "detail_source": "jsonld"
   }
 }

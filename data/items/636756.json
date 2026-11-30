@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/636756/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ムレにくく快適が続く吸放湿インナー\n\n・機能 吸放湿 吸水速乾\n・デザイン 珪藻土を練り込んだポリエステル繊維を使用したタンクトップ。\n吸放湿性と吸水速乾でムレにくく、衣服内を快適に保つ機能を兼ね備えた、快適さにこだわったアイテムです。\nストレッチ性のあるテレコ素材で着心地抜群。\nトレンドのマルチボーダーと使いやすいオフホワイト、ブラックの無地で展開しています。\n・おすすめスタイリング マルチボーダーのカラーと同色系のシャツを合わせたり、カーディガンのインナー使いなど用途は様々。\nチノパンツやデニムとも相性抜群です。\nインナー 夏 機能性 配色 バイカラー",
+    "detail_source": "jsonld"
+  }
 }

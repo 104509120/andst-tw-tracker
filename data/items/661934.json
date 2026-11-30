@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/661934/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ラフに着られる上品なカットポロ\n\n■ポイント Tシャツ感覚でラフに着られ、上品に決まるポロシャツが登場。\n裾にドローコードを配し、スタイリングに合わせてシルエットの調整も可能。\n身幅は現代的なリラックスシルエットで仕立てながら、着丈は短めにすることでスタイルアップも叶います。\n■素材 天竺編みで丁寧に仕立て上げたコットン100%生地を使用。\n通常の綿生地と比べ、肌触りが良く、通気性、吸湿性が高いのが特徴です。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
+  }
 }

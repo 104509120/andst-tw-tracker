@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/627244/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "温かみのあるナツメ木製の汁椀。\n毎日の食卓を彩る食器として、長くお使いいただけます。\nやさしい手触りの天然木特有の素朴な質感で、しっくりと手になじむ形状。\n和食の汁物はもちろん、ごはんやヨーグルト、サラダなどを入れるのもオススメです。\n\n■容量：約295ml ■食洗機、電子レンジ、オーブン、IH、直火：不可\n※天然木を使用しておりますので、木目の色や濃淡、自然にできた穴など個体差がございます。\n▼カラー違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

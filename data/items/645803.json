@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/645803/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シアーの透け感と総柄で存在感のある一枚。\nゆるい落ち感があるので見た目にもリラックス感があります。\n総柄でありながらもカラートーンを抑えているので着こなしやすいです。\n【素材】\n軽さとさらっとした肌触り。\nシワになりにくくお手入れが楽なのも特徴です。\n\n【スタイリング】\nコーディネートの主役にしてインナーやパンツは無地でシンプルなものを合わせるとまとまりが良いです。\n女性が着てもきまります。",
+    "detail_source": "jsonld"
+  }
 }

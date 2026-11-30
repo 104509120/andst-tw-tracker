@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/654119/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "もっちりしたカバー付きの楽しい付箋 もっちりしたパンカバーがおいしそうな付箋。\nパン屋さんをモチーフにしたかわいいパッケージに入っています。\nパンは全部で5種類。\nどれもおいしそうで、つい集めたくなる楽しい付箋です。\n■内容量：40枚 ■原産国：中国\n※カバーを印刷面・塗装面やビニル製品、その他の製品と長時間重ねたり密着すると色移りやくっつくことがありますのでご注意ください。\n\nパン 文房具 付箋",
+    "detail_source": "jsonld"
+  }
 }

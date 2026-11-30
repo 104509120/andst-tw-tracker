@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/654190/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "幅広い着こなしが楽しめるレイヤードアイテム 華やかで女性らしいキャミチュニックワンピース\n\n【素材】\n布帛はレーヨンの落ち感ある素材を使用。\nオリジナル柄で作成したコットンのバテンレースがポイントです。\n【デザイン】\nバテンレースが主役のキャミチュニックワンピース。\n肩紐をあえて細くして華奢に仕上げることで、より女性らしい印象に◎ ボリュームのあるAラインシルエットもポイントです。\nワンピ キャミワンピ レース\n\n【スタイリング】\n寒い時期はニットやスウェットのインに合わせて、裾からちらっと見せる着こなしがおすすめ。\n季節が進んだらブラウスやカットソーに重ねると◎ 合わせるボトムはデニムやチノパン、綺麗め素材のパンツがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

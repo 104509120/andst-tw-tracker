@@ -28,5 +28,15 @@
     "to": 483,
     "amount": 207,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/599489/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "使いやすいタオル3枚セット 34×35cmのちょっと大きめのサイズ感が嬉しいタオル3枚セット。\n厚みがしっかりあるコットンパイルを使用しているので、たっぷり水を吸収してくれます。\n3枚とも柄違いなのも嬉しいポイントです。\n同じデザインのフェイスタオルもございます。お得なのでまとめ買いにも◎ フェイスタオルはこちら＞＞ ■セット枚数：3枚 ■原産国：中国\n\nハンドタオル セット",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/571943/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リニューアルして登場！\nレザーの風合いがなんともお洒落なサインボード 味わいのあるヤギ革に、ほっこり癒されるイラストをあしらったオリジナルのベアサインボード。\n「WELCOME」「PRIVATE」「TOILET」それぞれのメッセージを、ゆるい表情のくまがやさしく伝えてくれます。\n紐付きなので、ドアノブやフックにさっと掛けるだけ。\n玄関やトイレ、洗面所など、お部屋の入り口を楽しく飾ります。\n素材には、使うほどに風合いが増す天然の山羊革を使用。\n裏面は無地から総柄デザインにリニューアルしました。\nインテリアのアクセントとして、各部屋の扉に吊り下げて使ってみてはいかがでしょうか？\n\nオリジナル インテリア リビング 玄関 装飾 看板 壁掛け 紐付き レザー ドアサイン",
+    "detail_source": "jsonld"
+  }
 }

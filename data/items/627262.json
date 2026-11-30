@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/627262/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "そぎ模様が特徴の日本製、美濃焼きスープカップ。\nスープはもちろん、シリアルやフルーツ、お鍋のとんすい代わりなどマルチに使えます。\n容量も大きめでシチューなどにもおすすめ。\n\n■容量：350ml ■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。ご使用にあたり問題はございません。\n▼同シリーズのツヤなしはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼その他、美濃焼きシリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

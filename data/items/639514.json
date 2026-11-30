@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/639514/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽い印象のブラウス見えするカーディガン\n\n【デザイン】\n光沢と程良い透け感があり、滑らかな風合いが特徴的な素材のカーディガンです！\n後身頃にギャザーを入れることで少しAラインシルエットとなりカジュアル過ぎない印象で着用することができます。\n軽量かつコンパクトにしまえるので、冷房対策用の持ち運びアウターとしても活躍します！\n【スタイリング】\n・インナーにキャミソールやタンクトップと合わせてヘルシーなスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

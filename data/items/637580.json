@@ -18,5 +18,15 @@
   "first_seen": "2026-11-27",
   "min_price": 1196,
   "max_price": 2990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/637580/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふんわりと女性らしい一枚 一枚で決まるピンタックワンピース\n\n【素材】\n薄くて柔らかい肌触りの良いコットン生地を使用。\nピンタックの分量が揺れる薄手の素材感も素敵な印象です。\n【デザイン】\nフロントに沢山入れた細巾のピンタックがデザインポイントのピンタックワンピース。\n前開きなので一枚ではもちろん、開けて羽織としてもご着用いただけます。\n一枚で決まるので春のワードローブに欲しい一着◎\n\n【スタイリング】\n春には一枚でさらっと着用したり、ボタンを外してパンツコーデに羽織ったスタイリングもおすすめ。\n寒い時期はスウェットやニットを重ねたりVネックを羽織ることで長く活躍します。",
+    "detail_source": "jsonld"
+  }
 }

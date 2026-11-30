@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/663961/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ボタン使いがアクセントの羽織れるトップス\n\n・デザイン 表面の凹凸感が可愛らしい、ふくれジャガード素材を使用したカーディガン。\n小さなボタンを贅沢にあしらった多ボタン使いがデザインポイント。\nコンパクトなサイジングで、ボタンを閉じてプルオーバーとしても綺麗に着られます。\n・おすすめスタイリング ボトムには、ふんわりとしたロングフレアスカートやデニムバギーパンツがおススメ。\n足元はミュールやサンダルを合わせることで、抜け感のある着こなしを楽しめます。\nノースリーブワンピースの上にさらりと羽織っても。\n羽織 ハオリ ぽこぽこ 表面感 フィット 着回し お出かけ 旅行",
+    "detail_source": "jsonld"
+  }
 }

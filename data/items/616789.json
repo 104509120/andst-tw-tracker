@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 38,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/616789/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "縁起物をモチーフにした日本製の箸置き。\n立体的な梅の花モチーフです。\n\n■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。ご使用にあたり問題はございません。\n▼その他、美濃焼きシリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

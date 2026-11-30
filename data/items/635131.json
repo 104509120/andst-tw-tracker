@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/635131/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "UNIVERSAL OVERALL × GLOBALWORK\n\n・素材/機能 UNIVERSAL OVERALLが設立した当時の雰囲気を表すような、古き良きアメリカの雰囲気抜群のグラフィックＴシャツです。\n同時期展開のペインターパンツやショーツとの合わせはもちろん、キレイ目なアイテムとのバランスを取ったコーディネートもおすすめです。\nキッズ展開もあるので、親子でお揃いの着用もいただけます。\n\nキッズ用同デザイン UNIVERSAL OVERALL/グラフィックTシャツキッズ/635366/\n【 UNIVERSAL OVERALL / ユニバーサルオーバーオール 】\n1924年に創業したアメリカ、シカゴのワークウェアブランド、 ユニバーサルオーバーオール。\nハードでリーズナブルなアイテムを、 ほぼ1世紀近くに渡り拘って追求し続けている。\n現在でも、アメリカでは数少ないリアルワークウェアとして、 多くのワーカーたちに支持されているブランドです。",
+    "detail_source": "jsonld"
+  }
 }

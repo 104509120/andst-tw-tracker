@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/645438/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "今季人気のハンティングブルゾン。\nすっきりとした丈感で着やすい一着です。\n切替になった襟と大きめのフロントポケットがアクセントになります。\n【素材】\nきれい目な素材感。\nカジュアルなデザインでも上品な雰囲気でスタイリングできます。\n\n【スタイリング】\n上品な雰囲気のデザインなのでクリーンなアイテムとの相性〇",
+    "detail_source": "jsonld"
+  }
 }

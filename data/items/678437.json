@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/678437/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "上品に決まる大人のためのリラックスT\n\n・素材/機能 GLOBALWORKから加工感あるフェードTeeが新登場。\nやりすぎない加工感で、大人カジュアルを楽しめる素材感に仕上げています。\n程よい肉感の天竺を使用し、着心地のいいソフトな肌触りが特徴です。\n・デザイン 素材の雰囲気に合ったリラックスシルエット。\n程よいUSED加工感を施しているので、一枚で着用していてもまとまる一枚です。\n\n・おすすめスタイリング クリーンデニムやクリーンチノで綺麗なカジュアルアイテムで合わせるのがおすすめです。\nボトムをあえてワイドスラックスにして、クリーンとカジュアルを大人っぽくミックスする合わせもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

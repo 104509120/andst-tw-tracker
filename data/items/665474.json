@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/665474/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏の定番の柄パンツが登場！\n\n【デザイン】\nサテン素材を使用したつるっとした素材感のイージーパンツです。\nこれからの季節に欠かせない1枚で、スタイリングの幅を広げること間違いなし◎\n【スタイリング】\n・キャミソール×シャツと合わせた涼しげな着こなしがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

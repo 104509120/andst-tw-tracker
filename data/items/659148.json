@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/659148/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気ヘビロッTEEシリーズ\n\n・素材/機能 吸水速乾 遮熱 アンチピリング イージーケア\n・デザイン ゆるい豹（ひょう）のワンポイント刺繍や、ウィメンズと連動したカレッジロゴ、リンガー配色Tシャツなど、バリエーション豊かなグラフィックを展開しています。\n選ぶのが楽しくなるような、個性豊かなラインナップが魅力です。\n\n・お勧めスタイリング エアカルパンツを合わせてカラーコーディネートを楽しむのがお勧めです。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧 ヘビロッTEEシリーズ一覧はこちら アプリの方はこちら ヘビロッTEEシリーズ",
+    "detail_source": "jsonld"
+  }
 }

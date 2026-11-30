@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/607637/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "塗箸の一大産地、福井県小浜市(若狭塗箸)で作られたお箸。\n紗綾形文様を模したデザインはより食卓を高級に演出します。\n八角形で持ち心地もよく、様々なシーンに対応できます。\n箸先はすべり止め加工を施し、掴みやすいのも嬉しいポイント。\n食洗機対応なのでお手入れも簡単です。\n\n■食洗機：可 ■電子レンジ、オーブン、IH、直火：不可\n※天然素材を使用した商品ですので、色や形に多少の個体差が出るございます。手造りの風合いとしてお楽しみください。",
+    "detail_source": "jsonld"
+  }
 }

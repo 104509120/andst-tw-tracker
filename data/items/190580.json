@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/190580/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リラックスできるお部屋に◎ 芝生をモチーフにした、光沢のある毛並みが個性的なミックスシャギーラグ。\n2種類のカラーと太さの違うパイルが作り出す美しい毛並みとサラッとしていてふかふかの肌ざわりです◎ しわになりにくくなめらかな肌ざわりのポリエステル。\n丈夫で湿気を取り込みにくく、汚れが付きにくい、遊び毛も少ないのでお手入れも簡単◎ オールシーズン使用可能で、冬はホットカーペットも一緒にも使えるのが嬉しい。\n■ホットカーペット使用可能 撮影協力：niko and ... EDIT HOUSE（リブワーク幕張ハウジングパーク店）\n\nシャギー ラグマット カーペット ラグ インテリア リビング",
+    "detail_source": "jsonld"
+  }
 }

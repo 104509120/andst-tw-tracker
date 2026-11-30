@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/613224/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "あの「標識」が、暮らしのワンポイントに◎ 街で見かける標識デザインを、そのままマグネットに落とし込んだ遊び心たっぷりのアイテム。\n「EXIT」「CAUTION」「SLIPPERY」など、目を惹くユニークなモチーフは、デスクや冷蔵庫まわりのアクセントに◎ ちょっとしたギフトや、デスク周りの気分転換にもおすすめです。\n\nステーショナリー インテリア モチーフ PVC 半立体 エンボス 磁石 マグネット",
+    "detail_source": "jsonld"
+  }
 }

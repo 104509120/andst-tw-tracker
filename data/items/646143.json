@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/646143/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マシーンウォッシャブル対応 スリッパ クロスデザインのナイロン素材のスリッパ。\nつま先が出るデザインなので、夏は涼しく快適に過ごすことが出来ます。\nマシンウォッシャブル対応で汚れが気になったら洗えて清潔感も◎ ■対応サイズ：22.5cm～24.5cm ■洗濯：可(洗濯ネット推奨) ■原産国：中国\n※濃色は色落ちすることがあります。組み合わせにご注意ください。\n\nスリッパ ルームシューズ ナイロン マシーンウォッシャブル",
+    "detail_source": "jsonld"
   }
 }

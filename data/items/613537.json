@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/613537/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ユニークなキーホルダーをお探しの方にピッタリ◎ 麻雀牌をモチーフにしたキーホルダー。\n裏面にはニコロゴ入り◎ バッグや鍵、ポーチにつけるだけで、遊び心のあるワンポイントとして存在感をプラスしてくれます。\nお友達やご家族でお揃いやプレゼントにもオススメです。\n\n麻雀牌 ストラップ イーソー 麻雀モチーフ キーリング キーチャーム ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

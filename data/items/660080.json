@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/660080/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カラーのガラスビーズがスタイリングに抜け感をプラス♪ 長すぎず、幅広いトップスに合わせやすいネックレス\n\n涼しげなガラスビーズがスタイリングに抜け感をプラスするアイテム。\n大きすぎないビーズで、馴染が良く、どんなスタイルにも合わせやすいところが嬉しいポイント♪ 軽く、付け心地が良いところも◎",
+    "detail_source": "jsonld"
+  }
 }

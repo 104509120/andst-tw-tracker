@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1045154/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトなサイズでスッキリ着られる★ 夏に着たいニットカーディガン\n\n■Design アゼ編みで仕上げた、通気性抜群のサマーニットカーディガン。\nコンパクトなサイズ感で、上半身をスッキリと華奢に見せてくれます。\nボタンを開けて着用できるので、羽織りとしても着用可能♪ 首元をややVシルエットに仕上げることで、顔回りがスッキリ見えるところが嬉しいポイントです。\n■Material サラッとした肌離れの良いニットで着心地◎ やや伸縮性があるので。窮屈感が少なく着用いただけます。\n■Styling ワイドボトムと合わせたスタイリングがオススメです。\nサロペットのインナーとしての着用も◎ ナロースカートのような女性らしいアイテムとも好相性です。",
+    "detail_source": "jsonld"
+  }
 }

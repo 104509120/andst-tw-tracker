@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/739789/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ヴィンテージの風合いを楽しむセットアップ\n\n・素材/機能 綿100%の素材にピグメント加工を施しました。\nヴィンテージライクな風合いを表現しています。\n・デザイン ゆったりとしたシルエットで着心地が良く、これ一つですぐにコーディネートが完成する頼れるセットアップです。\nもちろん、それぞれ単品でも抜群の着回し力を発揮してくれます。\n\n・おすすめスタイリング セットアップで着るだけでこなれ感が出ますが、お手持ちのデニムやスラックスと合わせた単品使いもおすすめです。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
+  }
 }

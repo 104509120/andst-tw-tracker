@@ -28,5 +28,15 @@
     "to": 273,
     "amount": 117,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/633376/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "音が鳴りにくいお箸ケースセット ナチュラルなお花柄のお箸ケース＆お箸。\n持ち運ぶ時にカシャカシャと音がならないようにケース内にシリコンパーツが付いています。\nお箸は優しいイエローにCLIPのロゴを入れてワンポイントにしました。\n一緒に展開しているお弁当箱やタッパーと合わせて揃えるのもおすすめです。\nおにぎり弁当箱はこちら＞＞ タッパーはこちら＞＞ ■食洗器：可 ■原産国：日本\n※煮沸消毒は変形の恐れがありますのでしないでください。\n\nお箸 お箸ケース ランチ お花 フラワー",
+    "detail_source": "jsonld"
   }
 }

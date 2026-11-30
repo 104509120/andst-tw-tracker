@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/659784/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "甘すぎない大人な印象に フリルの取り外しが出来るチュニックワンピース\n\n【素材】\n少しハリ感のあるシアーな素材を使用。\n透け感があるので暖かくなるこれからの時期にぴったりな素材感です。\n【デザイン】\nマルチウェイなチュニックワンピース。\n襟とお袖のフリルは釦で取り外し可能なので、お好みや気分でアレンジを楽しめます。\n一枚着としてはもちろん、羽織としても活躍する一枚です。\nワンピース ワンピ チュニック シアー\n\n【スタイリング】\nインにタンクトップやキャミソール、Tシャツを合わせてさらっとパンツに合わせていただくのがおすすめ。\nお袖のフリルはお手持ちのロンTやニットなどに、シュシュ感覚でプラスしていただくのも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

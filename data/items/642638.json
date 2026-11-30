@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/642638/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "Uカットとベルトのバランスにこだわったデザインパンプス\n\n【デザイン】\n・スムース素材のブラックとマットなシルバーの2色展開\n・返りのよい軽量ソール\n・フラットパンプスなのでデイリー使いもしやすくベーシックに活躍する1足\n・セレモニースタイルにもオフィスシーンにも幅広いシーンで活躍◎\n・アッパーも柔らかくかっちりし過ぎないのでデニム合わせでＯFFスタイルにもおすすめ！",
+    "detail_source": "jsonld"
+  }
 }

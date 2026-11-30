@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/740483/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "接触冷感で涼しく華奢見えする上品トップス\n\n・機能 接触冷感\n・デザイン さらっとした機能性素材を使用したTシャツ。\n身幅や着丈をコンパクトにまとめ、上品で華奢見えするシルエットに仕上げました。\nタックイン・タックアウトどちらでもきれいにきまります。\nゆったりめのパンツと好相性。",
+    "detail_source": "jsonld"
+  }
 }

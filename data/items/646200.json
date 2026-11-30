@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/646200/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "袖のレースで甘さをプラス どのボトムにも合わせやすいカットプルオーバー\n\n【素材】\n柔らかい裏毛素材を使用。\nお袖には同色のパネル柄レースを重ねています。\n【デザイン】\nお袖のレースがポイントのカットプルオーバー。\nレースで甘さがプラスされるので、カジュアルになり過ぎず幅広い着こなしを楽しめる一枚。\n腰回りが隠れるゆったりとしたサイズ感です。\nトップス レース\n\n【スタイリング】\nパンツにもスカートにも合わせやすい一着。\n定番のデニム合わせやフレアスカート合わせはもちろん、綺麗めパンツとも好相性です。",
+    "detail_source": "jsonld"
+  }
 }

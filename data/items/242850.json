@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/242850/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "吸水冷感機能が付いたベーシックＴシャツ\n\n【デザイン】\nシンプルながらも背中部分にはロゴパッチが付いており、1枚でもサマになるTシャツです。\n暑い夏でも快適に着用できるので、これからの季節に大活躍すること間違いなし◎\n【スタイリング】\n程良いサイズ感なので、パンツ・スカートどちらでも合わせやすく着用することができます。\n《レプクル》 触れてひんやり、汗や水分を吸ってさらに涼しく、洗濯しても続く機能性で暑い日も、ずっと涼しさが味方する。",
+    "detail_source": "jsonld"
+  }
 }

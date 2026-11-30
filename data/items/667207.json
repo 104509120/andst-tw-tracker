@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/667207/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワッフルの柔らかな生地感 デイリーからアクティブシーンまで軽やかな足取りに\n\n【Design／Detail】\n凹凸感のある表情が特徴のワッフル生地を使用したショートパンツ。\n左サイドにブランドロゴをあしらいワンポイントをプラス。\n程よくゆとりのあるシルエットと伸縮性のある生地が、リラックス感のある快適な着心地を実現。\nウエストは、ゴムとコード付きのイージーパンツ仕様。\n同時期に発売のトップスとセットアップで着用可能です。\n【Fabric】\nポリエステルベースの軽やかな素材に、ポリウレタンを配合することで伸縮性をプラス。\n柔軟加工を施し、肌に優しい着心地に仕上げました。\n【Function】\n＞MOISTURE ABSORPTION & QUICK DRYING－No11 吸湿速乾機能が備わっています。\n\n【More Waffle Items】\n品名：[NUMERALS]WAFFLE CREWNECK T-SHIRT 品番：667203 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]WAFFLE DRAWSTRING PANT 品番：667208 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]WAFFLE DRAWSTRING PANT 品番：667208 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
+  }
 }

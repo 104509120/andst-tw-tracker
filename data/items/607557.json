@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/607557/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "《PUDDING BEFORE DINNER》揃えて使いたい琺瑯シリーズ 琺瑯のキレイな白色と口元の赤のラインがアクセントになる保存容器。\n冷蔵庫に保管する時スクエア形状なので省スペースで活用できるのがポイント。\nPUDDING BEFORE DINNERの琺瑯シリーズで揃えていただくのもおすすめです。\n■容量：870ml ■電子レンジ、食洗機、オーブン：不可 ■原産国：中国\n※本製品は一点ずつ仕上がりに個体差がございます。\n※手作業でホーロー加工をしているため色ムラや傷が生じます。\n\nPUDDING BEFORE DINNER 保存容器 ほうろう 琺瑯",
+    "detail_source": "jsonld"
   }
 }

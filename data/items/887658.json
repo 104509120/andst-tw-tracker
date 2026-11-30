@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/887658/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "裾と袖にドッキングされたデザインTシャツ\n\n【デザイン】\n薄手の綿100%の生地に、涼しげなシアーレースをドッキングしたトップスです。\n長袖ですが、袖の幅も広めなので暑い季節も涼しく着用することができます！\nカラーによって雰囲気の違うアソートのグラフィックは、1枚でスタイリングの主役になること間違いなし◎\n【スタイリング】\n・生地が薄手なのでボトムスをインしたスタイリングもしやすく、パンツ・スカート問わず相性抜群です！",
+    "detail_source": "jsonld"
+  }
 }

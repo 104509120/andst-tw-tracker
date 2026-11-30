@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/671861/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "華やかな裾レースデザインがポイントのカットトップス。\nカジュアルさとエレガントさが絶妙にミックスされた、1枚で様になるアイテムです。\nシンメトリーな裾ラインが腰まわりをスッキリと見せ、動きのある軽やかなニュアンスをプラスしたのもポイント。\n【素材】\n綿の柔らかさとポリエステルの扱いやすさを兼ね備えた、さらりと心地よい素材感。\nデイリー使いに最適な質感です。\n\n【スタイリング】\n定番のデニムパンツと合わせるだけで、レースの甘さが際立つ洗練されたカジュアルコーデに。\nワイドパンツと合わせればオフィスシーンのカジュアルダウンアイテムとしても活躍します。",
+    "detail_source": "jsonld"
+  }
 }
