@@ -41,101 +41,6 @@
     </div>
   </header>
 
-  <!-- 商品詳情與歷史價格主區塊 -->
-  <section id="detailSection" class="hidden border-b border-gray-200 bg-white">
-    <div class="border-b border-gray-200">
-      <div class="max-w-7xl mx-auto px-4 flex items-center justify-between overflow-x-auto">
-        <div class="flex items-center gap-6 text-sm whitespace-nowrap">
-          <span class="py-3 font-bold text-gray-900 border-b-2 border-red-600">歷史價格</span>
-          <a id="tabTwLink" href="#" target="_blank" rel="noopener" class="py-3 text-gray-600 hover:text-gray-900">台灣官網商品頁 &nearr;</a>
-          <a id="tabJpLink" href="#" target="_blank" rel="noopener" class="py-3 text-gray-600 hover:text-red-600 font-medium">日本官網商品頁 &nearr;</a>
-        </div>
-        <button id="closeDetailBtn" class="text-xs text-gray-500 hover:text-gray-900 py-1.5 px-3 border border-gray-200 rounded shrink-0">
-          返回 &times;
-        </button>
-      </div>
-    </div>
-
-    <div class="max-w-7xl mx-auto px-4 py-6">
-      <h2 class="text-lg font-bold text-gray-800 pb-3 border-b border-gray-200 mb-6">歷史價格</h2>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        <!-- 左側：歷史高價 / 歷史低價 雙卡片 -->
-        <div class="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-4">
-          <div class="relative overflow-hidden bg-white border border-gray-200 rounded-lg p-6 text-center shadow-2xs">
-            <div class="relative z-10">
-              <div id="cardMaxPrice" class="text-4xl sm:text-5xl font-normal text-gray-600 tracking-tight">-</div>
-              <div class="text-sm text-gray-600 mt-2">歷史高價</div>
-              <div class="text-[11px] text-gray-400 mt-0.5">含官方定價</div>
-            </div>
-            <svg class="w-28 h-28 text-gray-100 absolute -right-2 -bottom-3 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 3l8 8h-5v10H9V11H4l8-8z"/>
-            </svg>
-          </div>
-
-          <div class="relative overflow-hidden bg-white border border-gray-200 rounded-lg p-6 text-center shadow-2xs">
-            <div class="relative z-10">
-              <div id="cardMinPrice" class="text-4xl sm:text-5xl font-normal text-gray-600 tracking-tight">-</div>
-              <div class="text-sm text-gray-600 mt-2">歷史低價</div>
-              <div class="text-[11px] text-gray-400 mt-0.5">本站追蹤期間</div>
-            </div>
-            <svg class="w-28 h-28 text-gray-100 absolute -right-2 -bottom-3 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 21l-8-8h5V3h6v10h5l-8 8z"/>
-            </svg>
-          </div>
-        </div>
-
-        <!-- 右側：商品標題 + 階梯折線圖 + 價格變動歷程表 + 商品說明 -->
-        <div class="lg:col-span-8">
-          <div class="flex flex-wrap items-center gap-3 mb-4">
-            <img id="detailImg" src="" alt="" class="w-12 h-12 object-cover rounded border border-gray-200 bg-gray-50 shrink-0" />
-            <div class="min-w-0 flex-1">
-              <div class="flex flex-wrap items-center gap-2">
-                <span id="detailBrandBadge" class="text-xs px-2 py-0.5 bg-gray-900 text-white rounded font-medium"></span>
-                <h3 id="detailTitle" class="text-base sm:text-lg font-bold text-gray-900"></h3>
-              </div>
-              <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 mt-1">
-                <span id="detailMeta" class="text-xs sm:text-sm text-gray-500"></span>
-                <button id="copySkuBtn" type="button" class="text-xs px-2 py-0.5 bg-gray-100 hover:bg-gray-200 text-gray-600 rounded">
-                  複製貨號
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div class="border border-gray-200 rounded-lg p-4 bg-white">
-            <div id="chartHint" class="text-xs text-gray-500 mb-2 leading-relaxed"></div>
-            <div class="h-72 sm:h-80 w-full">
-              <canvas id="priceChart"></canvas>
-            </div>
-          </div>
-
-          <!-- 價格變動歷程表 -->
-          <div class="mt-4 border border-gray-200 rounded-lg overflow-hidden bg-white">
-            <div class="px-4 py-2.5 bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-700 flex items-center justify-between">
-              <span>價格變動紀錄明細</span>
-              <span id="changeCountBadge" class="text-gray-400 font-normal"></span>
-            </div>
-            <div id="historyTableWrap" class="divide-y divide-gray-100 text-xs sm:text-sm"></div>
-          </div>
-
-          <!-- 商品說明與使用心得（取自日本官網，翻成繁體中文） -->
-          <div id="jpInfo" class="mt-4 space-y-4">
-            <section id="jpDetailBox" class="hidden border border-gray-200 rounded-lg bg-white">
-              <h4 class="px-4 py-2.5 bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-700">商品說明</h4>
-              <div id="jpDetailText" class="px-4 py-3 text-sm leading-relaxed text-gray-700 whitespace-pre-line"></div>
-            </section>
-            <section id="jpReviewBox" class="hidden border border-gray-200 rounded-lg bg-white">
-              <h4 class="px-4 py-2.5 bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-700">使用心得摘要</h4>
-              <div id="jpReviewText" class="px-4 py-3 text-sm leading-relaxed text-gray-700"></div>
-            </section>
-            <p id="jpInfoNote" class="text-[11px] text-gray-400 leading-relaxed"></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- 瀏覽區：左側固定篩選欄（商品種類、品牌）＋ 右側內容；首頁與搜尋結果都顯示 -->
   <div id="browseLayout" class="max-w-7xl mx-auto px-4 py-6 lg:flex lg:gap-6 lg:items-start">
     <aside
@@ -164,6 +69,102 @@
     </aside>
 
     <div class="flex-1 min-w-0">
+    <!-- 商品詳情與歷史價格主區塊 -->
+    <section id="detailSection" class="hidden border border-gray-200 rounded-lg bg-white mb-6">
+      <div class="border-b border-gray-200">
+        <div class="px-4 flex items-center justify-between overflow-x-auto">
+          <div class="flex items-center gap-6 text-sm whitespace-nowrap">
+            <span class="py-3 font-bold text-gray-900 border-b-2 border-red-600">歷史價格</span>
+            <a id="tabTwLink" href="#" target="_blank" rel="noopener" class="py-3 text-gray-600 hover:text-gray-900">台灣官網商品頁 &nearr;</a>
+            <a id="tabJpLink" href="#" target="_blank" rel="noopener" class="py-3 text-gray-600 hover:text-red-600 font-medium">日本官網商品頁 &nearr;</a>
+          </div>
+          <button id="closeDetailBtn" class="text-xs text-gray-500 hover:text-gray-900 py-1.5 px-3 border border-gray-200 rounded shrink-0">
+            返回 &times;
+          </button>
+        </div>
+      </div>
+
+      <div class="px-4 py-6">
+        <h2 class="text-lg font-bold text-gray-800 pb-3 border-b border-gray-200 mb-6">歷史價格</h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- 左側：歷史高價 / 歷史低價 雙卡片 -->
+          <div class="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-4">
+            <div class="relative overflow-hidden bg-white border border-gray-200 rounded-lg p-6 text-center shadow-2xs">
+              <div class="relative z-10">
+                <div id="cardMaxPrice" class="text-4xl sm:text-5xl font-normal text-gray-600 tracking-tight">-</div>
+                <div class="text-sm text-gray-600 mt-2">歷史高價</div>
+                <div class="text-[11px] text-gray-400 mt-0.5">含官方定價</div>
+              </div>
+              <svg class="w-28 h-28 text-gray-100 absolute -right-2 -bottom-3 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3l8 8h-5v10H9V11H4l8-8z"/>
+              </svg>
+            </div>
+
+            <div class="relative overflow-hidden bg-white border border-gray-200 rounded-lg p-6 text-center shadow-2xs">
+              <div class="relative z-10">
+                <div id="cardMinPrice" class="text-4xl sm:text-5xl font-normal text-gray-600 tracking-tight">-</div>
+                <div class="text-sm text-gray-600 mt-2">歷史低價</div>
+                <div class="text-[11px] text-gray-400 mt-0.5">本站追蹤期間</div>
+              </div>
+              <svg class="w-28 h-28 text-gray-100 absolute -right-2 -bottom-3 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 21l-8-8h5V3h6v10h5l-8 8z"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- 右側：商品標題 + 階梯折線圖 + 價格變動歷程表 + 商品說明 -->
+          <div class="lg:col-span-8">
+            <div class="flex flex-wrap items-center gap-3 mb-4">
+              <img id="detailImg" src="" alt="" class="w-12 h-12 object-cover rounded border border-gray-200 bg-gray-50 shrink-0" />
+              <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span id="detailBrandBadge" class="text-xs px-2 py-0.5 bg-gray-900 text-white rounded font-medium"></span>
+                  <h3 id="detailTitle" class="text-base sm:text-lg font-bold text-gray-900"></h3>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 mt-1">
+                  <span id="detailMeta" class="text-xs sm:text-sm text-gray-500"></span>
+                  <button id="copySkuBtn" type="button" class="text-xs px-2 py-0.5 bg-gray-100 hover:bg-gray-200 text-gray-600 rounded">
+                    複製貨號
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-lg p-4 bg-white">
+              <div id="chartHint" class="text-xs text-gray-500 mb-2 leading-relaxed"></div>
+              <div class="h-72 sm:h-80 w-full">
+                <canvas id="priceChart"></canvas>
+              </div>
+            </div>
+
+            <!-- 價格變動歷程表 -->
+            <div class="mt-4 border border-gray-200 rounded-lg overflow-hidden bg-white">
+              <div class="px-4 py-2.5 bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-700 flex items-center justify-between">
+                <span>價格變動紀錄明細</span>
+                <span id="changeCountBadge" class="text-gray-400 font-normal"></span>
+              </div>
+              <div id="historyTableWrap" class="divide-y divide-gray-100 text-xs sm:text-sm"></div>
+            </div>
+
+            <!-- 商品說明與使用心得（取自日本官網，翻成繁體中文） -->
+            <div id="jpInfo" class="mt-4 space-y-4">
+              <section id="jpDetailBox" class="hidden border border-gray-200 rounded-lg bg-white">
+                <h4 class="px-4 py-2.5 bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-700">商品說明</h4>
+                <div id="jpDetailText" class="px-4 py-3 text-sm leading-relaxed text-gray-700 whitespace-pre-line"></div>
+              </section>
+              <section id="jpReviewBox" class="hidden border border-gray-200 rounded-lg bg-white">
+                <h4 class="px-4 py-2.5 bg-gray-50 border-b border-gray-200 text-xs font-semibold text-gray-700">使用心得摘要</h4>
+                <div id="jpReviewText" class="px-4 py-3 text-sm leading-relaxed text-gray-700"></div>
+              </section>
+              <p id="jpInfoNote" class="text-[11px] text-gray-400 leading-relaxed"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
       <div class="lg:hidden mb-4">
         <button id="filterToggleBtn" type="button" class="w-full flex items-center justify-between px-3 py-2 text-sm border border-gray-300 rounded bg-white text-gray-700">
           <span>篩選：品牌／商品種類</span>
@@ -924,8 +925,74 @@
       wrap.innerHTML = rows.join('');
     }
 
-    function renderJpInfo(item) {
+    // ---------- 瀏覽器即時翻譯（伺服器端翻譯被限流、尚未補上譯文時的備援） ----------
+    const JA_HEADS = { '良い点': '優點', '気になる点': '待留意的地方', '悪い点': '缺點', '改善点': '待改善的地方' };
+    const JA_FIXED = [
+      ['お客さまの投稿に基づきAIで生成されたものです', '本摘要由 AI 根據顧客的投稿生成。'],
+      ['見解を示すものではありません', '商品評論為顧客本人的感想與意見，不代表 and ST 的立場。'],
+    ];
+    let _translator = null;
+    async function getTranslator() {
+      if (_translator !== null) return _translator;
+      _translator = false;
+      try {
+        if ('Translator' in self) {
+          const av = await self.Translator.availability({ sourceLanguage: 'ja', targetLanguage: 'zh-Hant' });
+          if (av !== 'unavailable') {
+            _translator = await self.Translator.create({ sourceLanguage: 'ja', targetLanguage: 'zh-Hant' });
+          }
+        }
+      } catch (e) { _translator = false; }
+      return _translator;
+    }
+    async function translateJaLine(ln) {
+      if (JA_HEADS[ln]) return JA_HEADS[ln];
+      const fx = JA_FIXED.find(([k]) => ln.includes(k));
+      if (fx) return fx[1];
+      const tr = await getTranslator();
+      if (tr) { try { return await tr.translate(ln); } catch (e) { /* 改用備援 */ } }
+      const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=ja&tl=zh-TW&dt=t&q=' + encodeURIComponent(ln);
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('translate ' + res.status);
+      const data = await res.json();
+      return data[0].map((x) => x[0]).join('');
+    }
+    async function translateJaText(text) {
+      const out = [];
+      for (const raw of text.split('\n')) {
+        const ln = raw.trim();
+        out.push(ln ? await translateJaLine(ln) : '');
+      }
+      return out.join('\n');
+    }
+    async function clientTranslate(item) {
       const jp = item.jp || {};
+      const key = 'jpzh:' + item.sku;
+      let cache = {};
+      try { cache = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) { cache = {}; }
+      let changed = false;
+      for (const f of ['detail', 'review']) {
+        if (jp[f + '_ja'] && !jp[f + '_zh']) {
+          if (!cache[f] || cache[f + '_src'] !== jp[f + '_ja']) {
+            try {
+              cache[f] = await translateJaText(jp[f + '_ja']);
+              cache[f + '_src'] = jp[f + '_ja'];
+              changed = true;
+            } catch (e) { continue; }
+          }
+          jp[f + '_zh'] = cache[f];
+          jp[f + '_client'] = true;
+        }
+      }
+      if (changed) { try { localStorage.setItem(key, JSON.stringify(cache)); } catch (e) { /* ignore */ } }
+      if (currentSku === item.sku && (jp.detail_client || jp.review_client)) renderJpInfo(item, true);
+    }
+
+    function renderJpInfo(item, noClient) {
+      const jp = item.jp || {};
+      if (!noClient && ((jp.detail_ja && !jp.detail_zh) || (jp.review_ja && !jp.review_zh))) {
+        setTimeout(() => clientTranslate(item), 0);
+      }
       // 舊版解析器曾抓到頁面範本殘字（{{ }}）；遇到這種資料一律不顯示，等重新同步
       const clean = (t) => (t && !/\{\{|\}\}|PAGE TOP/.test(t) ? t : '');
       const detail = clean(jp.detail_zh) || clean(jp.detail_ja);
@@ -963,7 +1030,7 @@
       const untranslated = (detail && !jp.detail_zh) || (review && !jp.review_zh);
       note.textContent =
         '內容取自日本 and ST 官網「商品詳細」與「レビューの要約」，已自動翻譯為繁體中文，僅供參考，請以官網為準。' +
-        (untranslated ? '（部分內容尚未翻譯，暫以日文原文顯示。）' : '');
+        (untranslated ? '（翻譯中，暫以日文原文顯示。）' : '');
     }
 
     async function openDetail(sku, opts = {}) {
@@ -1197,6 +1264,7 @@
     });
 
     $('categoryList').addEventListener('click', (e) => {
+      $('detailSection').classList.add('hidden'); // 篩選時收起商品詳情，回到列表
       const btn = e.target.closest('.side-btn');
       if (!btn) return;
       currentCategory = btn.dataset.cat;
@@ -1206,6 +1274,7 @@
     });
 
     $('brandList').addEventListener('click', (e) => {
+      $('detailSection').classList.add('hidden'); // 篩選時收起商品詳情，回到列表
       const btn = e.target.closest('.side-btn');
       if (!btn) return;
       currentBrand = btn.dataset.brand;
@@ -1214,6 +1283,7 @@
     });
 
     $('clearFiltersBtn').addEventListener('click', () => {
+      $('detailSection').classList.add('hidden'); // 篩選時收起商品詳情，回到列表
       currentBrand = 'ALL';
       currentCategory = 'ALL';
       currentSub = 'ALL';

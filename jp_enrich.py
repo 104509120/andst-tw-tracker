@@ -491,7 +491,7 @@ def translate_claude(text: str, system: str) -> str | None:
 # --- Google 翻譯（免金鑰備援）：全域節流、端點輪替、退避重試 ----------------------
 TR_VERSION = 1  # 翻譯後處理規則版本；改了對照表或轉換邏輯時提高，舊快取會作廢
 TR_CACHE_PATH = "data/jp_tr_cache.json"
-TR_MIN_INTERVAL = float(os.environ.get("JP_TR_INTERVAL", "0.45"))  # 兩次請求最短間隔（秒）
+TR_MIN_INTERVAL = float(os.environ.get("JP_TR_INTERVAL", "1.0"))  # 兩次請求最短間隔（秒）
 _tr_lock = threading.Lock()
 _tr_next = 0.0
 _tr_cache: dict[str, str] = {}
@@ -543,25 +543,55 @@ def _gtx_once(text: str, endpoint: int):
     return None, "unexpected response"
 
 
+TR_DISABLED = False          # 斷路器：連續失敗過多就停用翻譯，避免空等數小時
+_tr_consec_fail = 0
+TR_FAIL_LIMIT = 6            # 連續幾次整組端點都失敗就停用
+
+
+def _lingva_once(text: str, host: str):
+    from curl_cffi import requests
+    from urllib.parse import quote
+
+    resp = requests.get(f"https://{host}/api/v1/ja/zh-TW/{quote(text, safe='')}", timeout=30)
+    if resp.status_code != 200:
+        return None, f"{host} HTTP {resp.status_code}"
+    t = (resp.json() or {}).get("translation")
+    return (t, "ok") if t else (None, f"{host} empty")
+
+
 def gtx_translate(text: str) -> str | None:
-    """翻譯一段文字（可含換行）；失敗時換端點並退避重試，最後仍失敗回傳 None"""
-    global _tr_fail_logged
-    for attempt in range(5):
-        endpoint = attempt % 2
-        _throttle(extra=0 if attempt == 0 else 2.0 * attempt)
+    """翻譯一段文字；依序嘗試 Google 兩個端點與 Lingva 公開鏡像，全部失敗回傳 None。
+    GitHub 的機房 IP 常被 Google 限流（HTTP 429/500），所以失敗不長時間重試，改由斷路器停用。"""
+    global _tr_fail_logged, TR_DISABLED, _tr_consec_fail
+    if TR_DISABLED:
+        return None
+    tries = [("g0", lambda t: _gtx_once(t, 0)), ("g1", lambda t: _gtx_once(t, 1))]
+    if len(text) <= 1200:  # Lingva 把文字放在網址裡，只用於短文字
+        tries += [("lingva", lambda t, h=h: _lingva_once(t, h)) for h in LINGVA_HOSTS]
+    for name, fn in tries:
+        _throttle()
         TR_STATS["requests"] += 1
         try:
-            zh, why = _gtx_once(text, endpoint)
+            zh, why = fn(text)
         except Exception as exc:
             zh, why = None, f"exception {str(exc)[:80]}"
         if zh and zh.strip():
+            _tr_consec_fail = 0
             return zh
         TR_STATS["fail"] += 1
         if _tr_fail_logged < 8:
             _tr_fail_logged += 1
-            print(f"[翻譯] 失敗（端點 {endpoint}，第 {attempt + 1} 次）：{why}", flush=True)
-        time.sleep(min(30, 4 * (attempt + 1)))
+            print(f"[翻譯] 失敗（{name}）：{why}", flush=True)
+        if "429" in str(why):
+            time.sleep(5)
+    _tr_consec_fail += 1
+    if _tr_consec_fail >= TR_FAIL_LIMIT:
+        TR_DISABLED = True
+        print("[翻譯] 連續失敗，本次停用伺服器端翻譯（頁面會改由瀏覽器即時翻譯，下次排程再補）", flush=True)
     return None
+
+
+LINGVA_HOSTS = ["lingva.ml", "lingva.lunar.icu"]
 
 
 def load_tr_cache():
