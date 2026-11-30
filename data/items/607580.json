@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 290
+    },
+    {
+      "date": "2026-11-30",
+      "price": 174
     }
   ],
   "salepage_id": "11526103",
   "url": "https://www.dot-st.tw/SalePage/Index/11526103",
   "title": "LAKOLE吉祥風藍染花朵小皿盤-一色-607580",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11526103/0/639053680474130000?v=1",
-  "current_price": 290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11526103/0/639316296438370000?v=1",
+  "current_price": 174,
   "original_price": 290,
-  "min_price": 290,
+  "min_price": 174,
   "max_price": 290,
   "listed_date": "2026-01-30",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 290,
+    "to": 174,
+    "amount": 116,
+    "pct": 40.0
+  }
 }

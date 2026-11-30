@@ -12,18 +12,22 @@
     {
       "date": "2026-11-26",
       "price": 755
+    },
+    {
+      "date": "2026-11-30",
+      "price": 790
     }
   ],
   "salepage_id": "11626524",
   "url": "https://www.dot-st.tw/SalePage/Index/11626524",
-  "title": "LEPSIM【網路限定55價】【長度可選系列】彈性針織柔軟垂感修身長褲-六色-987509",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11626524/0/639313102196830000?v=1",
-  "current_price": 755,
+  "title": "LEPSIM【長度可選系列】彈性針織柔軟垂感修身長褲-六色-987509",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11626524/0/639316296349200000?v=1",
+  "current_price": 790,
   "original_price": 1690,
   "min_price": 755,
   "max_price": 1690,
   "listed_date": "2026-03-18",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {

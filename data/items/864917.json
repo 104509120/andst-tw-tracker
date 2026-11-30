@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-11-30",
+      "price": 343
     }
   ],
   "salepage_id": "12184316",
   "url": "https://www.dot-st.tw/SalePage/Index/12184316",
   "title": "LAKOLE輕便摺疊環保袋【HOTEL系列】-一色-864917",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184316/0/639258640405830000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184316/0/639316296447300000?v=1",
+  "current_price": 343,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 343,
   "max_price": 490,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 490,
+    "to": 343,
+    "amount": 147,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "status": "not_found"

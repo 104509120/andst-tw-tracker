@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1455
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1690
     }
   ],
   "salepage_id": "12244535",
   "url": "https://www.dot-st.tw/SalePage/Index/12244535",
-  "title": "RAGEBLUE【網路限定55價】女細條紋半排釦V領長袖上衣-二色-1089396",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244535/0/639312242845100000?v=1",
-  "current_price": 1455,
+  "title": "RAGEBLUE女細條紋半排釦V領長袖上衣-二色-1089396",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244535/0/639316288650970000?v=1",
+  "current_price": 1690,
   "original_price": 1690,
   "min_price": 1455,
   "max_price": 1690,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {

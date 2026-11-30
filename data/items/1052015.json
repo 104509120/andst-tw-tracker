@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 290
+    },
+    {
+      "date": "2026-11-30",
+      "price": 232
     }
   ],
   "salepage_id": "12318658",
   "url": "https://www.dot-st.tw/SalePage/Index/12318658",
   "title": "LAKOLE聖誕灰色陶瓷聖誕樹擺飾【LIVING WITH X’MAS】-一色-1052015",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318658/0/639307061961930000?v=1",
-  "current_price": 290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318658/0/639316296447300000?v=1",
+  "current_price": 232,
   "original_price": 290,
-  "min_price": 290,
+  "min_price": 232,
   "max_price": 290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 290,
+    "to": 232,
+    "amount": 58,
+    "pct": 20.0
+  }
 }

@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 273
+    },
+    {
+      "date": "2026-11-30",
+      "price": 195
     }
   ],
   "salepage_id": "10186907",
   "url": "https://www.dot-st.tw/SalePage/Index/10186907",
   "title": "LAKOLE前側口袋抽繩保特瓶套-三色-102378",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10186907/0/639191016421370000?v=1",
-  "current_price": 273,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10186907/0/639316296438370000?v=1",
+  "current_price": 195,
   "original_price": 390,
-  "min_price": 273,
+  "min_price": 195,
   "max_price": 390,
   "listed_date": "2024-10-14",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 273,
+    "to": 195,
+    "amount": 78,
+    "pct": 28.6
+  }
 }

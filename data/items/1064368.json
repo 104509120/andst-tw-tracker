@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 555
+    },
+    {
+      "date": "2026-11-30",
+      "price": 693
     }
   ],
   "salepage_id": "12166513",
   "url": "https://www.dot-st.tw/SalePage/Index/12166513",
-  "title": "LAKOLE【網路限定55價】女網紗拼接層次設計上衣-五色-1064368",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166513/0/639313769423630000?v=1",
-  "current_price": 555,
+  "title": "LAKOLE女網紗拼接層次設計上衣-五色-1064368",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166513/0/639316513454170000?v=1",
+  "current_price": 693,
   "original_price": 990,
   "min_price": 555,
   "max_price": 990,
   "listed_date": "2026-09-18",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

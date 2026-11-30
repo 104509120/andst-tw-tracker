@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 455
+    },
+    {
+      "date": "2026-11-30",
+      "price": 590
     }
   ],
   "salepage_id": "11559905",
   "url": "https://www.dot-st.tw/SalePage/Index/11559905",
-  "title": "LOWRYS FARM【網路限定55價】女多隔層收納腰包-三色-637742",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11559905/0/639312242634300000?v=1",
-  "current_price": 455,
+  "title": "LOWRYS FARM女多隔層收納腰包-三色-637742",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11559905/0/639316296288400000?v=1",
+  "current_price": 590,
   "original_price": 1490,
   "min_price": 455,
   "max_price": 1490,
   "listed_date": "2026-02-11",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": null

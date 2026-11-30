@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 855
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1014
     }
   ],
   "salepage_id": "12124916",
   "url": "https://www.dot-st.tw/SalePage/Index/12124916",
-  "title": "LAKOLE【網路限定55價】女修長視覺微喇叭牛仔丹寧長褲-二色-1017697",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124916/0/639312242765570000?v=1",
-  "current_price": 855,
+  "title": "LAKOLE女修長視覺微喇叭牛仔丹寧長褲-二色-1017697",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124916/0/639316296447300000?v=1",
+  "current_price": 1014,
   "original_price": 1690,
   "min_price": 855,
   "max_price": 1690,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

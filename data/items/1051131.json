@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 355
+    },
+    {
+      "date": "2026-11-30",
+      "price": 476
     }
   ],
   "salepage_id": "12041322",
   "url": "https://www.dot-st.tw/SalePage/Index/12041322",
-  "title": "repipi armario【網路限定55價】童接觸涼感豹紋愛心圖樣T恤上衣-四色-1051131",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041322/0/639313690688400000?v=1",
-  "current_price": 355,
+  "title": "repipi armario童接觸涼感豹紋愛心圖樣T恤上衣-四色-1051131",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041322/0/639316296272830000?v=1",
+  "current_price": 476,
   "original_price": 1190,
   "min_price": 355,
   "max_price": 1190,
   "listed_date": "2026-08-05",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": null,

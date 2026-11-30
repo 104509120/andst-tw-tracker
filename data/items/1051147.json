@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 995
     }
   ],
   "salepage_id": "12128492",
   "url": "https://www.dot-st.tw/SalePage/Index/12128492",
-  "title": "RAGEBLUE【網路限定55價】女撞色針織POLO領排釦上衣-三色-1051147",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128492/0/639312002786600000?v=1",
-  "current_price": 955,
+  "title": "RAGEBLUE女撞色針織POLO領排釦上衣-三色-1051147",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128492/0/639316288562800000?v=1",
+  "current_price": 995,
   "original_price": 1990,
   "min_price": 955,
   "max_price": 1990,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": null,

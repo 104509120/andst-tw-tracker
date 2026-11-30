@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1155
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1190
     }
   ],
   "salepage_id": "9640187",
   "url": "https://www.dot-st.tw/SalePage/Index/9640187",
-  "title": "HARE【網路限定55價】男日本製金屬釦環短手鍊-四色-100625",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9640187/0/639307653236200000?v=1",
-  "current_price": 1155,
+  "title": "HARE男日本製金屬釦環短手鍊-四色-100625",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9640187/0/639316296596200000?v=1",
+  "current_price": 1190,
   "original_price": 1490,
   "min_price": 1155,
   "max_price": 1490,
   "listed_date": "2024-03-21",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": null

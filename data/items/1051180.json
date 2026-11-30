@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2255
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2490
     }
   ],
   "salepage_id": "12128494",
   "url": "https://www.dot-st.tw/SalePage/Index/12128494",
-  "title": "RAGEBLUE【網路限定55價】【品牌好友｜曾敬驊 江齊著用款】男女LUXEASY系列光澤感垂墜附領帶寬版長袖襯衫上衣-五色-1051180",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128494/0/639312242782500000?v=1",
-  "current_price": 2255,
+  "title": "RAGEBLUE【品牌好友｜曾敬驊 江齊著用款】男女LUXEASY系列光澤感垂墜附領帶寬版長袖襯衫上衣-五色-1051180",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128494/0/639316288132070000?v=1",
+  "current_price": 2490,
   "original_price": 2490,
   "min_price": 2255,
   "max_price": 2490,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": null,

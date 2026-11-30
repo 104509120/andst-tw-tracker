@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3855
+    },
+    {
+      "date": "2026-11-30",
+      "price": 3890
     }
   ],
   "salepage_id": "12179138",
   "url": "https://www.dot-st.tw/SalePage/Index/12179138",
-  "title": "HARE【網路限定55價】男鉚釘設計打褶直筒長褲-二色-1069729",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179138/0/639307653233470000?v=1",
-  "current_price": 3855,
+  "title": "HARE男鉚釘設計打褶直筒長褲-二色-1069729",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179138/0/639316296607900000?v=1",
+  "current_price": 3890,
   "original_price": 4890,
   "min_price": 3855,
   "max_price": 4890,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": null,

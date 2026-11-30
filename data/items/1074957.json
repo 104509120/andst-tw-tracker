@@ -12,18 +12,22 @@
     {
       "date": "2026-11-26",
       "price": 955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 990
     }
   ],
   "salepage_id": "12265451",
   "url": "https://www.dot-st.tw/SalePage/Index/12265451",
-  "title": "LEPSIM【網路限定55價】照片英文LOGO印花長袖T恤上衣-四色-1074957",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265451/0/639313850432870000?v=1",
-  "current_price": 955,
+  "title": "LEPSIM照片英文LOGO印花長袖T恤上衣-四色-1074957",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265451/0/639316296349200000?v=1",
+  "current_price": 990,
   "original_price": 1690,
   "min_price": 955,
   "max_price": 1690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {

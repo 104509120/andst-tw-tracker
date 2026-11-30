@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 655
+    },
+    {
+      "date": "2026-11-30",
+      "price": 745
     }
   ],
   "salepage_id": "12124554",
   "url": "https://www.dot-st.tw/SalePage/Index/12124554",
-  "title": "GLOBAL WORK【網路限定55價】女清透寬鬆襯衫上衣-四色-1060694",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124554/0/639313775387530000?v=1",
-  "current_price": 655,
+  "title": "GLOBAL WORK女清透寬鬆襯衫上衣-四色-1060694",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124554/0/639316296549000000?v=1",
+  "current_price": 745,
   "original_price": 1490,
   "min_price": 655,
   "max_price": 1490,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null,

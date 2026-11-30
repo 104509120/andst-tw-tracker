@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3655
+    },
+    {
+      "date": "2026-11-30",
+      "price": 3690
     }
   ],
   "salepage_id": "12169921",
   "url": "https://www.dot-st.tw/SalePage/Index/12169921",
-  "title": "HARE【網路限定55價】男光澤感霧光塗層寬版直筒丹寧褲-二色-1050580",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169921/0/639307801125800000?v=1",
-  "current_price": 3655,
+  "title": "HARE男光澤感霧光塗層寬版直筒丹寧褲-二色-1050580",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169921/0/639316296596200000?v=1",
+  "current_price": 3690,
   "original_price": 6190,
   "min_price": 3655,
   "max_price": 6190,
   "listed_date": "2026-09-18",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": null,

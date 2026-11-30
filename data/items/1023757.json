@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 655
+    },
+    {
+      "date": "2026-11-30",
+      "price": 693
     }
   ],
   "salepage_id": "12120450",
   "url": "https://www.dot-st.tw/SalePage/Index/12120450",
-  "title": "GLOBAL WORK【網路限定55價】童可愛圖案印花長袖上衣(100cm-160cm)-五色-1023757",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12120450/0/639312832156730000?v=1",
-  "current_price": 655,
+  "title": "GLOBAL WORK童可愛圖案印花長袖上衣(100cm-160cm)-五色-1023757",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12120450/0/639316296554070000?v=1",
+  "current_price": 693,
   "original_price": 990,
   "min_price": 655,
   "max_price": 990,
   "listed_date": "2026-09-01",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1555
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1690
     }
   ],
   "salepage_id": "12244256",
   "url": "https://www.dot-st.tw/SalePage/Index/12244256",
-  "title": "PAGEBOY【網路限定55價】寬版褲管抽繩長褲-三色-1069256",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244256/0/639310518345770000?v=1",
-  "current_price": 1555,
+  "title": "PAGEBOY寬版褲管抽繩長褲-三色-1069256",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244256/0/639316296272830000?v=1",
+  "current_price": 1690,
   "original_price": 2490,
   "min_price": 1555,
   "max_price": 2490,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {

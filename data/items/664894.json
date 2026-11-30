@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 655
+    },
+    {
+      "date": "2026-11-30",
+      "price": 756
     }
   ],
   "salepage_id": "11696295",
   "url": "https://www.dot-st.tw/SalePage/Index/11696295",
-  "title": "repipi armario【網路限定55價】經典休閒刷破丹寧短褲-四色-664894",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11696295/0/639310387280370000?v=1",
-  "current_price": 655,
+  "title": "repipi armario經典休閒刷破丹寧短褲-四色-664894",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11696295/0/639316296272830000?v=1",
+  "current_price": 756,
   "original_price": 1890,
   "min_price": 655,
   "max_price": 1890,
   "listed_date": "2026-04-14",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": null

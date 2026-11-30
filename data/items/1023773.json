@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 855
+    },
+    {
+      "date": "2026-11-30",
+      "price": 903
     }
   ],
   "salepage_id": "12120452",
   "url": "https://www.dot-st.tw/SalePage/Index/12120452",
-  "title": "GLOBAL WORK【網路限定55價】童休閒太空棉拉鍊連帽外套(100cm-160cm)-三色-1023773",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12120452/0/639307656304170000?v=1",
-  "current_price": 855,
+  "title": "GLOBAL WORK童休閒太空棉拉鍊連帽外套(100cm-160cm)-三色-1023773",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12120452/0/639316335611570000?v=1",
+  "current_price": 903,
   "original_price": 1290,
   "min_price": 855,
   "max_price": 1290,
   "listed_date": "2026-09-01",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null,

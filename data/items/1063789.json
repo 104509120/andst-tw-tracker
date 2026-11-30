@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1155
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1345
     }
   ],
   "salepage_id": "12181283",
   "url": "https://www.dot-st.tw/SalePage/Index/12181283",
-  "title": "LAKOLE【網路限定55價】女時髦輕盈抽繩軍裝大衣尼龍外套-二色-1063789",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181283/0/639312242815030000?v=1",
-  "current_price": 1155,
+  "title": "LAKOLE女時髦輕盈抽繩軍裝大衣尼龍外套-二色-1063789",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181283/0/639316296453000000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
   "min_price": 1155,
   "max_price": 2690,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

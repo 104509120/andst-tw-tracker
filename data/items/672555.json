@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2045
     }
   ],
   "salepage_id": "11730125",
   "url": "https://www.dot-st.tw/SalePage/Index/11730125",
-  "title": "HARE【網路限定55價】男側邊水墨暈染圖樣寬版長褲-五色-672555",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11730125/0/639311240166670000?v=1",
-  "current_price": 1955,
+  "title": "HARE男側邊水墨暈染圖樣寬版長褲-五色-672555",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11730125/0/639316296596200000?v=1",
+  "current_price": 2045,
   "original_price": 4090,
   "min_price": 1955,
   "max_price": 4090,
   "listed_date": "2026-04-22",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": null

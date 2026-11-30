@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-11-30",
+      "price": 343
     }
   ],
   "salepage_id": "11947410",
   "url": "https://www.dot-st.tw/SalePage/Index/11947410",
   "title": "LAKOLE鐵絲網格黑色收納籃(矮款)-一色-630108",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11947410/0/639186936581200000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11947410/0/639316296447300000?v=1",
+  "current_price": 343,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 343,
   "max_price": 490,
   "listed_date": "2026-07-03",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 490,
+    "to": 343,
+    "amount": 147,
+    "pct": 30.0
+  }
 }

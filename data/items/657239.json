@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 555
+    },
+    {
+      "date": "2026-11-30",
+      "price": 590
     }
   ],
   "salepage_id": "11706747",
   "url": "https://www.dot-st.tw/SalePage/Index/11706747",
-  "title": "LAKOLE【網路限定55價】女混紡紗感半袖西裝外套-四色-657239",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11706747/0/639307650302070000?v=1",
-  "current_price": 555,
+  "title": "LAKOLE女混紡紗感半袖西裝外套-四色-657239",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11706747/0/639316296453000000?v=1",
+  "current_price": 590,
   "original_price": 1690,
   "min_price": 555,
   "max_price": 1690,
   "listed_date": "2026-04-14",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null

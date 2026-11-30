@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 355
+    },
+    {
+      "date": "2026-11-30",
+      "price": 476
     }
   ],
   "salepage_id": "11953065",
   "url": "https://www.dot-st.tw/SalePage/Index/11953065",
-  "title": "repipi armario【網路限定55價】童手寫風Logo愛心刺繍T恤上衣-三色-1042317",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11953065/0/639313690669170000?v=1",
-  "current_price": 355,
+  "title": "repipi armario童手寫風Logo愛心刺繍T恤上衣-三色-1042317",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11953065/0/639316296269870000?v=1",
+  "current_price": 476,
   "original_price": 1190,
   "min_price": 355,
   "max_price": 1190,
   "listed_date": "2026-07-07",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": null

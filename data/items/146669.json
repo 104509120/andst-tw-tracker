@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 114
+    },
+    {
+      "date": "2026-11-30",
+      "price": 95
     }
   ],
   "salepage_id": "10557128",
   "url": "https://www.dot-st.tw/SalePage/Index/10557128",
   "title": "LAKOLE簡約配件USB與TYPE C雙頭充電線-二色-146669",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10557128/0/639292252610730000?v=1",
-  "current_price": 114,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10557128/0/639316296438370000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 114,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2025-02-27",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 114,
+    "to": 95,
+    "amount": 19,
+    "pct": 16.7
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1755
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1995
     }
   ],
   "salepage_id": "12190523",
   "url": "https://www.dot-st.tw/SalePage/Index/12190523",
-  "title": "PAGEBOY【網路限定55價】抗菌防臭方頭厚底短靴-二色-1049639",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190523/0/639312242815030000?v=1",
-  "current_price": 1755,
+  "title": "PAGEBOY抗菌防臭方頭厚底短靴-二色-1049639",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190523/0/639316296272830000?v=1",
+  "current_price": 1995,
   "original_price": 3990,
   "min_price": 1755,
   "max_price": 3990,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": null,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 390
+    },
+    {
+      "date": "2026-11-30",
+      "price": 195
     }
   ],
   "salepage_id": "12151223",
   "url": "https://www.dot-st.tw/SalePage/Index/12151223",
   "title": "LAKOLE防水托特包L《KIDS系列》-二色-669703",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151223/0/639247424131700000?v=1",
-  "current_price": 390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151223/0/639316296447300000?v=1",
+  "current_price": 195,
   "original_price": 390,
-  "min_price": 390,
+  "min_price": 195,
   "max_price": 390,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 390,
+    "to": 195,
+    "amount": 195,
+    "pct": 50.0
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "status": "not_found"

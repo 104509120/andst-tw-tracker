@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-11-30",
+      "price": 553
     }
   ],
   "salepage_id": "12184348",
   "url": "https://www.dot-st.tw/SalePage/Index/12184348",
   "title": "LAKOLE手把式保冷吸管水壺500ml【HOTEL系列】-二色-1017493",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184348/0/639258648558330000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184348/0/639316296438370000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "status": "not_found"

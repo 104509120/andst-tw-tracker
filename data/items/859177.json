@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1076
     }
   ],
   "salepage_id": "11883396",
   "url": "https://www.dot-st.tw/SalePage/Index/11883396",
-  "title": "JEANASIS【網路限定55價】點點提花2WAY傘擺上衣-三色-859177",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11883396/0/639312242718330000?v=1",
-  "current_price": 955,
+  "title": "JEANASIS點點提花2WAY傘擺上衣-三色-859177",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11883396/0/639316296288400000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
   "min_price": 955,
   "max_price": 2690,
   "listed_date": "2026-06-10",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": null

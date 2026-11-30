@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 755
+    },
+    {
+      "date": "2026-11-30",
+      "price": 790
     }
   ],
   "salepage_id": "11635189",
   "url": "https://www.dot-st.tw/SalePage/Index/11635189",
-  "title": "RAGEBLUE【網路限定55價】女2WAY前後兩穿羅紋針織背心上衣-五色-661607",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11635189/0/639310372901300000?v=1",
-  "current_price": 755,
+  "title": "RAGEBLUE女2WAY前後兩穿羅紋針織背心上衣-五色-661607",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11635189/0/639316288154700000?v=1",
+  "current_price": 790,
   "original_price": 1290,
   "min_price": 755,
   "max_price": 1290,
   "listed_date": "2026-03-20",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": null

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 555
+    },
+    {
+      "date": "2026-11-30",
+      "price": 676
     }
   ],
   "salepage_id": "12040863",
   "url": "https://www.dot-st.tw/SalePage/Index/12040863",
-  "title": "RAGEBLUE【網路限定55價】男立體字母噴漆短袖T恤上衣-三色-1017908",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12040863/0/639310372950900000?v=1",
-  "current_price": 555,
+  "title": "RAGEBLUE男立體字母噴漆短袖T恤上衣-三色-1017908",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12040863/0/639316289658000000?v=1",
+  "current_price": 676,
   "original_price": 1690,
   "min_price": 555,
   "max_price": 1690,
   "listed_date": "2026-08-04",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": null,

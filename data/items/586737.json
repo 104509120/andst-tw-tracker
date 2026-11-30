@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 390
+    },
+    {
+      "date": "2026-11-30",
+      "price": 273
     }
   ],
   "salepage_id": "12030034",
   "url": "https://www.dot-st.tw/SalePage/Index/12030034",
   "title": "LAKOLE編織繩紋餐具收納盒(方形)-二色-586737",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12030034/0/639210291719230000?v=1",
-  "current_price": 390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12030034/0/639316296447300000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 390,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2026-07-30",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 390,
+    "to": 273,
+    "amount": 117,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "status": "not_found"

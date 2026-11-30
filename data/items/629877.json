@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 255
+    },
+    {
+      "date": "2026-11-30",
+      "price": 295
     }
   ],
   "salepage_id": "11569768",
   "url": "https://www.dot-st.tw/SalePage/Index/11569768",
-  "title": "GLOBAL WORK【網路限定55價】童百褶短裙造型短褲(100cm-120cm)-五色-629877",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11569768/0/639312242652100000?v=1",
-  "current_price": 255,
+  "title": "GLOBAL WORK童百褶短裙造型短褲(100cm-120cm)-五色-629877",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11569768/0/639316296551130000?v=1",
+  "current_price": 295,
   "original_price": 590,
   "min_price": 255,
   "max_price": 590,
   "listed_date": "2026-02-23",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null

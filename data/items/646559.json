@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 755
+    },
+    {
+      "date": "2026-11-30",
+      "price": 990
     }
   ],
   "salepage_id": "11794078",
   "url": "https://www.dot-st.tw/SalePage/Index/11794078",
-  "title": "LEPSIM【網路限定55價】【長度可選系列】彈性側開衩休閒長褲-四色-646559",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11794078/0/639312242701200000?v=1",
-  "current_price": 755,
+  "title": "LEPSIM【長度可選系列】彈性側開衩休閒長褲-四色-646559",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11794078/0/639316296349200000?v=1",
+  "current_price": 990,
   "original_price": 1890,
   "min_price": 755,
   "max_price": 1890,
   "listed_date": "2026-05-14",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": null

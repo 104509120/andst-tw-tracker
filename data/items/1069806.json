@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3255
+    },
+    {
+      "date": "2026-11-30",
+      "price": 3290
     }
   ],
   "salepage_id": "12224825",
   "url": "https://www.dot-st.tw/SalePage/Index/12224825",
-  "title": "JEANASIS【網路限定55價】復古手工感車線皮革外套-二色-1069806",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224825/0/639313769953100000?v=1",
-  "current_price": 3255,
+  "title": "JEANASIS復古手工感車線皮革外套-二色-1069806",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224825/0/639316296288400000?v=1",
+  "current_price": 3290,
   "original_price": 4990,
   "min_price": 3255,
   "max_price": 4990,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": null,

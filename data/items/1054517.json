@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2190
     }
   ],
   "salepage_id": "12177388",
   "url": "https://www.dot-st.tw/SalePage/Index/12177388",
-  "title": "PAGEBOY【網路限定55價】接觸涼感雙排扣打褶西裝外套-三色-1054517",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177388/0/639312242799600000?v=1",
-  "current_price": 1955,
+  "title": "PAGEBOY接觸涼感雙排扣打褶西裝外套-三色-1054517",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177388/0/639316296272830000?v=1",
+  "current_price": 2190,
   "original_price": 3990,
   "min_price": 1955,
   "max_price": 3990,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": null,

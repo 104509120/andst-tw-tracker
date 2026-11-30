@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1192
     }
   ],
   "salepage_id": "12274090",
   "url": "https://www.dot-st.tw/SalePage/Index/12274090",
-  "title": "LAKOLE【網路限定55價】女柔感鑰匙領連帽針織上衣-四色-1092975",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12274090/0/639313769924130000?v=1",
-  "current_price": 955,
+  "title": "LAKOLE女柔感鑰匙領連帽針織上衣-四色-1092975",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12274090/0/639316296453000000?v=1",
+  "current_price": 1192,
   "original_price": 1490,
   "min_price": 955,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {

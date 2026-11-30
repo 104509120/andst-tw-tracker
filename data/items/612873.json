@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 455
+    },
+    {
+      "date": "2026-11-30",
+      "price": 645
     }
   ],
   "salepage_id": "11393490",
   "url": "https://www.dot-st.tw/SalePage/Index/11393490",
-  "title": "GLOBAL WORK【網路限定55價】女荷葉邊下擺裙造型長袖上衣-四色-612873",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11393490/0/639312831786770000?v=1",
-  "current_price": 455,
+  "title": "GLOBAL WORK女荷葉邊下擺裙造型長袖上衣-四色-612873",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11393490/0/639316296547670000?v=1",
+  "current_price": 645,
   "original_price": 1290,
   "min_price": 455,
   "max_price": 1290,
   "listed_date": "2025-12-10",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null

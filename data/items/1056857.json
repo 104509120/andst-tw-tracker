@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1155
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1390
     }
   ],
   "salepage_id": "12131036",
   "url": "https://www.dot-st.tw/SalePage/Index/12131036",
-  "title": "PAGEBOY【網路限定55價】男女PBLIM系列復古條紋亨利領下襬抽繩上衣-二色-1056857",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12131036/0/639312242782500000?v=1",
-  "current_price": 1155,
+  "title": "PAGEBOY男女PBLIM系列復古條紋亨利領下襬抽繩上衣-二色-1056857",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12131036/0/639316296272830000?v=1",
+  "current_price": 1390,
   "original_price": 2290,
   "min_price": 1155,
   "max_price": 2290,
   "listed_date": "2026-09-04",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": null,

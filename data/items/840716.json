@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1255
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1316
     }
   ],
   "salepage_id": "12156763",
   "url": "https://www.dot-st.tw/SalePage/Index/12156763",
-  "title": "JEANASIS【網路限定55價】寬鬆薄款修身短袖西裝外套-四色-840716",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12156763/0/639312242782500000?v=1",
-  "current_price": 1255,
+  "title": "JEANASIS寬鬆薄款修身短袖西裝外套-四色-840716",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12156763/0/639316296288400000?v=1",
+  "current_price": 1316,
   "original_price": 3290,
   "min_price": 1255,
   "max_price": 3290,
   "listed_date": "2026-09-15",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": null,

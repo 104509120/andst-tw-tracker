@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 990
     }
   ],
   "salepage_id": "11730676",
   "url": "https://www.dot-st.tw/SalePage/Index/11730676",
-  "title": "RAGEBLUE【網路限定55價】女雙層荷葉下襬背心上衣-二色-668662",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11730676/0/639307647606430000?v=1",
-  "current_price": 955,
+  "title": "RAGEBLUE女雙層荷葉下襬背心上衣-二色-668662",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11730676/0/639316288783530000?v=1",
+  "current_price": 990,
   "original_price": 1290,
   "min_price": 955,
   "max_price": 1290,
   "listed_date": "2026-04-23",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": null

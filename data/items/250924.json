@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 174
+    },
+    {
+      "date": "2026-11-30",
+      "price": 145
     }
   ],
   "salepage_id": "11076055",
   "url": "https://www.dot-st.tw/SalePage/Index/11076055",
   "title": "LAKOLE罐裝水滴形線香(30入)-四色-250924",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11076055/0/639313087698230000?v=1",
-  "current_price": 174,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11076055/0/639316296447300000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 174,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2025-09-03",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 174,
+    "to": 145,
+    "amount": 29,
+    "pct": 16.7
+  }
 }

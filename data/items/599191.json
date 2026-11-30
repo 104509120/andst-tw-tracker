@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 133
+    },
+    {
+      "date": "2026-11-30",
+      "price": 95
     }
   ],
   "salepage_id": "11881212",
   "url": "https://www.dot-st.tw/SalePage/Index/11881212",
   "title": "LAKOLE線材集線器(附黏貼膠帶)-一色-599191",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11881212/0/639292251833370000?v=1",
-  "current_price": 133,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11881212/0/639316296447300000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 133,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2026-06-10",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 133,
+    "to": 95,
+    "amount": 38,
+    "pct": 28.6
+  }
 }

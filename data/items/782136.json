@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1255
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1290
     }
   ],
   "salepage_id": "12149948",
   "url": "https://www.dot-st.tw/SalePage/Index/12149948",
-  "title": "niko and【網路限定55價】女JEANS丹寧牛仔抽鬚拼接長袖襯衫-三色-782136",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12149948/0/639312242782500000?v=1",
-  "current_price": 1255,
+  "title": "niko and女JEANS丹寧牛仔抽鬚拼接長袖襯衫-三色-782136",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12149948/0/639316296188430000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 1255,
   "max_price": 2290,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": null,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 855
+    },
+    {
+      "date": "2026-11-30",
+      "price": 903
     }
   ],
   "salepage_id": "12179387",
   "url": "https://www.dot-st.tw/SalePage/Index/12179387",
-  "title": "GLOBAL WORK【網路限定55價】女休閒字母T恤長袖上衣-五色-1051985",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179387/0/639313775469670000?v=1",
-  "current_price": 855,
+  "title": "GLOBAL WORK女休閒字母T恤長袖上衣-五色-1051985",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179387/0/639316335815730000?v=1",
+  "current_price": 903,
   "original_price": 1290,
   "min_price": 855,
   "max_price": 1290,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null,

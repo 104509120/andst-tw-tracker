@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 4990
     }
   ],
   "salepage_id": "12220848",
   "url": "https://www.dot-st.tw/SalePage/Index/12220848",
-  "title": "HARE【網路限定55價】男異材質拼接皮革短版風衣外套-三色-1052529",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220848/0/639307653236200000?v=1",
-  "current_price": 4955,
+  "title": "HARE男異材質拼接皮革短版風衣外套-三色-1052529",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220848/0/639316296596200000?v=1",
+  "current_price": 4990,
   "original_price": 5590,
   "min_price": 4955,
   "max_price": 5590,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": null,

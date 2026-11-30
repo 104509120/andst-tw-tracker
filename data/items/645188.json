@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2555
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2645
     }
   ],
   "salepage_id": "11589914",
   "url": "https://www.dot-st.tw/SalePage/Index/11589914",
-  "title": "HARE【網路限定55價】女花朵圖樣丹寧短版夾克外套-二色-645188",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11589914/0/639307653236200000?v=1",
-  "current_price": 2555,
+  "title": "HARE女花朵圖樣丹寧短版夾克外套-二色-645188",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11589914/0/639316296596200000?v=1",
+  "current_price": 2645,
   "original_price": 5290,
   "min_price": 2555,
   "max_price": 5290,
   "listed_date": "2026-03-04",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": null

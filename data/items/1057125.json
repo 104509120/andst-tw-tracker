@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 855
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1145
     }
   ],
   "salepage_id": "12124921",
   "url": "https://www.dot-st.tw/SalePage/Index/12124921",
-  "title": "LAKOLE【網路限定55價】男洗鍊極簡防風釦夾克外套-三色-1057125",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124921/0/639313769342000000?v=1",
-  "current_price": 855,
+  "title": "LAKOLE男洗鍊極簡防風釦夾克外套-三色-1057125",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124921/0/639316296447230000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
   "min_price": 855,
   "max_price": 2290,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

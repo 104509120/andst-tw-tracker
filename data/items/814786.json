@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1155
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1323
     }
   ],
   "salepage_id": "12256567",
   "url": "https://www.dot-st.tw/SalePage/Index/12256567",
-  "title": "LAKOLE【網路限定55價】男復古寬鬆牛仔丹寧長褲-三色-814786",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256567/0/639312134692200000?v=1",
-  "current_price": 1155,
+  "title": "LAKOLE男復古寬鬆牛仔丹寧長褲-三色-814786",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256567/0/639316296447230000?v=1",
+  "current_price": 1323,
   "original_price": 1890,
   "min_price": 1155,
   "max_price": 1890,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {

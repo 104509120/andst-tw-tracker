@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 483
+    },
+    {
+      "date": "2026-11-30",
+      "price": 345
     }
   ],
   "salepage_id": "11592103",
   "url": "https://www.dot-st.tw/SalePage/Index/11592103",
   "title": "LAKOLE童可收納雙色背反光條雨衣《KIDS系列》-三色-575582",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11592103/0/639292252299500000?v=1",
-  "current_price": 483,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11592103/0/639316296438370000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 483,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-03-06",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 483,
+    "to": 345,
+    "amount": 138,
+    "pct": 28.6
+  }
 }

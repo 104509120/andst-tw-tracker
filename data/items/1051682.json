@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1055
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1145
     }
   ],
   "salepage_id": "12063677",
   "url": "https://www.dot-st.tw/SalePage/Index/12063677",
-  "title": "PAGEBOY【網路限定55價】鏤空排釦滾邊開襟針織衫-二色-1051682",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12063677/0/639312242749830000?v=1",
-  "current_price": 1055,
+  "title": "PAGEBOY鏤空排釦滾邊開襟針織衫-二色-1051682",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12063677/0/639316296275100000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
   "min_price": 1055,
   "max_price": 2290,
   "listed_date": "2026-08-12",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": null,

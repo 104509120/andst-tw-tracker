@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 655
+    },
+    {
+      "date": "2026-11-30",
+      "price": 756
     }
   ],
   "salepage_id": "12041301",
   "url": "https://www.dot-st.tw/SalePage/Index/12041301",
-  "title": "repipi armario【網路限定55價】皮革字母壓紋拉鍊肩背包-三色-910852",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041301/0/639313864903670000?v=1",
-  "current_price": 655,
+  "title": "repipi armario皮革字母壓紋拉鍊肩背包-三色-910852",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041301/0/639316296269870000?v=1",
+  "current_price": 756,
   "original_price": 1890,
   "min_price": 655,
   "max_price": 1890,
   "listed_date": "2026-08-05",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": null,

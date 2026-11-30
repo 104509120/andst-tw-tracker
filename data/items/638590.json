@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1555
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1990
     }
   ],
   "salepage_id": "11660768",
   "url": "https://www.dot-st.tw/SalePage/Index/11660768",
-  "title": "PAGEBOY【網路限定55價】男女PBLIM系列接觸涼感寬版丹寧繭型長褲-二色-638590",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11660768/0/639312242668930000?v=1",
-  "current_price": 1555,
+  "title": "PAGEBOY男女PBLIM系列接觸涼感寬版丹寧繭型長褲-二色-638590",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11660768/0/639316296275100000?v=1",
+  "current_price": 1990,
   "original_price": 2990,
   "min_price": 1555,
   "max_price": 2990,
   "listed_date": "2026-03-26",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": null

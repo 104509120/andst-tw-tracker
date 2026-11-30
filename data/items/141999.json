@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 63
+    },
+    {
+      "date": "2026-11-30",
+      "price": 45
     }
   ],
   "salepage_id": "10187255",
   "url": "https://www.dot-st.tw/SalePage/Index/10187255",
   "title": "LAKOLE世界名作系列貼紙-四色-141999",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10187255/0/639292252812170000?v=1",
-  "current_price": 63,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10187255/0/639316296438370000?v=1",
+  "current_price": 45,
   "original_price": 90,
-  "min_price": 63,
+  "min_price": 45,
   "max_price": 90,
   "listed_date": "2024-10-14",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 63,
+    "to": 45,
+    "amount": 18,
+    "pct": 28.6
+  }
 }

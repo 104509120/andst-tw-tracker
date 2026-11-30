@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 890
+    },
+    {
+      "date": "2026-11-30",
+      "price": 534
     }
   ],
   "salepage_id": "12090230",
   "url": "https://www.dot-st.tw/SalePage/Index/12090230",
   "title": "LAKOLE桌上型保溫壺1000ml-二色-636337",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090230/0/639229224093970000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090230/0/639316296438370000?v=1",
+  "current_price": 534,
   "original_price": 890,
-  "min_price": 890,
+  "min_price": 534,
   "max_price": 890,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-11-30",
+    "from": 890,
+    "to": 534,
+    "amount": 356,
+    "pct": 40.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "status": "not_found"

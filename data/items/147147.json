@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 955
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1183
     }
   ],
   "salepage_id": "10255441",
   "url": "https://www.dot-st.tw/SalePage/Index/10255441",
-  "title": "LAKOLE【網路限定55價】【新色到】女水洗顯瘦繭型丹寧長褲-四色-147147",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10255441/0/639312242617500000?v=1",
-  "current_price": 955,
+  "title": "LAKOLE【新色到】女水洗顯瘦繭型丹寧長褲-四色-147147",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10255441/0/639316296447300000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
   "min_price": 955,
   "max_price": 1690,
   "listed_date": "2024-10-25",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null

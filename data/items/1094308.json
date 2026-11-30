@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1855
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2490
     }
   ],
   "salepage_id": "12300275",
   "url": "https://www.dot-st.tw/SalePage/Index/12300275",
-  "title": "Heather【網路限定55價】蓬鬆毛絨雙拉鍊連帽休閒外套-二色-1094308",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300275/0/639312847846670000?v=1",
-  "current_price": 1855,
+  "title": "Heather蓬鬆毛絨雙拉鍊連帽休閒外套-二色-1094308",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300275/0/639316352440270000?v=1",
+  "current_price": 2490,
   "original_price": 2490,
   "min_price": 1855,
   "max_price": 2490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
