@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/669158/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お部屋のアクセントになる配色のコードパイピングクッション 存在感のあるプリントデザインに加え、縁を彩るコードパイピングがアクセントになったオリジナルクッション。\nふんわりとした中綿入りで、ソファやベッドの背当てとしてはもちろん、くつろぎ時間のお供にもぴったり。\n裏面は無地になっているので、その日の気分やインテリアに合わせて使い分けても◎\n\nオリジナル インテリア 中綿入りクッション 背当て ソファ リビング 模様替え",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

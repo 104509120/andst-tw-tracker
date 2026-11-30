@@ -19,8 +19,14 @@
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1052821/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "メタリックなジップ意匠と重厚ソールが光る、エッジの効いた厚底ジップシューズ\n\nDESIGN フロントのセンタージップに加え、サイドからかかと周りにかけてあしらわれたジッパーテープの意匠が目を引くモードな一足。\n無骨でボリュームのある厚底タンクソールを組み合わせ、存在感抜群のトレンドシルエットに仕上げました。\nセンタージップ仕様により、靴紐を結ぶ手間がなく着脱もスムーズ。\nなめらかで質感の高い合成皮革を使用しており、シックな見た目とお手入れのしやすさを両立しています。\n脚長効果を発揮する厚底ソールで、モード系から街履きのストリートスタイルまで幅広く対応します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

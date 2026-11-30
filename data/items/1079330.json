@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079330/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "髪に添えるだけで華やぐ。ふんわり贅沢なレース×プリーツのボリュームシュシュ 繊細なカットワークレースと上品なプリーツ素材を贅沢に重ね合わせた、華やかさ満点のボリュームシュシュです。\n存在感のあるふんわりとしたシルエットが、サッと髪をまとめるだけで後ろ姿を印象的に演出。\nクリーンなホワイトカラーが、コーディネートに爽やかさと優しげなニュアンスをプラスしてくれます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

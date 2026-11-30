@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/177811/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルな素焼きの鉢。\n飾る場所を選ばないコンパクトなサイズ感です。\n素焼きのザラっとした質感と観葉植物がマッチします。\nお好みのグリーンを入れて、手軽にお楽しみいただけます。\n\n※商品タグに「本商品はポットのみの単品販売はいたしません。」と記載がございますが、こちらの商品ページでは単品販売となります。\n※製品の特性上「寸法・色のばらつき」「色・釉薬のムラ」「穴・突起・黒点」がみられます。器の表情としてお楽しみください。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/657237/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "niko and ...の新たなバスシリーズ『バブリングバブル』 バスタイムが楽しくなるアイテムが登場！\nカラフルでPOPなカラーリングのストライプとロゴが目を引くバスマット。\nシンプルになりがちなお風呂場を華やかに彩ってくれるアイテムです。\nフカフカの踏み心地で、お風呂上がりに足元の水滴を優しく吸い取ってくれます。\nぜひ同じシリーズアイテムと一緒にお使い頂き、楽しいバスタイムをお過ごしください！\n【Bubbling BUBBLE（バブリングバブル）】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【Bubbling BUBBLE（バブリングバブル）】\n石鹸の泡ってなんか幸せな気持ちにさせてくれて気分をリフレッシュさせてくれる。泡のようにライフスタイルも無限大で自分色にしてほしい。Bubbling bubbleはそれぞれのバスタイムをPOPでカラフルに彩るバスシリーズです。\n\nBubbling BUBBLE バブリングバブル オリジナル コーナーマット バスマット バスサニタリー インテリア お風呂 洗面所 バスタイム",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

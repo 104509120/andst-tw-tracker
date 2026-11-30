@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1045549/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロなNYアートを閉じ込めたガラスキーホルダー ニューヨークをモチーフにした、オリジナルのガラスキーホルダー。\nぷっくりと立体感のあるガラスパーツが、レトロなグラフィックを引き立てます。\n表裏で異なるデザインを楽しめるのもポイント。\n鍵やバッグ、ポーチに付けてちょっとしたアクセントに◎\n\nオリジナル キーリング キーチャーム ストラップ ニューヨーク",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

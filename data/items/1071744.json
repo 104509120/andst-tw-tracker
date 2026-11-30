@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1071744/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n柔らかなコットン100%のシャツコール素材を使用しました。\n【デザイン】\n軽羽織にぴったりなショート丈のドルマンシャツです。\nゆったりとした身幅とアームでリラックス感のある着心地に仕上げました。\n比翼仕立てでカジュアル過ぎないデザインがポイントです。\n\n【スタイリング】\n同素材のスカーチョと合わせてセットアップでも楽しめます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

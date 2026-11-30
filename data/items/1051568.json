@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051568/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "胸元にリッチな華やかさを演出してくれるローリングビジューネックレス。\n首元をすっきりと細く見せてくれる女性らしいシルエットです。",
+    "detail_zh": "滾動的珠寶項鍊為您的胸前營造出豐富華麗的外觀。\n它具有女性化的輪廓，使您的頸部看起來整潔而修長。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

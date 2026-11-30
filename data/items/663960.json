@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663960/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クロスデザインにビジューをあしらったイヤーカフ。\n上品なデザインで、顔回りを華やかにしてくれるアイテムです。",
+    "detail_zh": "耳骨夾採用十字架設計和珠寶。\n產品設計優雅，可提亮您的臉部。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

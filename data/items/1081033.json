@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1081033/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お手入れらくらくステンレス\n\n・素材 ステンレス ステンレスのチェーンとパールのレイヤードネックレス。\nステンレスのマグネット磁石を採用し、付け外しがらくらく。\nきれいめやカジュアルなどで、幅広く使えるアイテムです。\nワンポイント トレンド プレゼント 通勤 通学 トレンド デイリー使い",
+    "detail_zh": "易於清潔的不銹鋼\n\n・材質：不鏽鋼。分層項鍊，配有不銹鋼鍊和珍珠。\n採用不銹鋼磁鐵，易於安裝和拆卸。\n這是一款百搭單品，可用於簡潔風格和休閒風格。\n一分潮流禮物通勤上學潮流日常使用",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

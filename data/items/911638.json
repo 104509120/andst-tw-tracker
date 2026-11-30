@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911638/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン ケーブル編みのデザインが高見えするニットトップス。\nフロント部分のおおきめTwinRワッペンロゴがコーデのアクセントに。\nゆるっと抜け感のあるドロップショルダーシルエットですが お袖部分はリブなのでしっかり留まってだらしなく見えないデザイン。\nGIRLYコーデにもカジュアルコーデにもお使いいただけます。\n◆素材 ケーブル編みで立体感のあるニット素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング ちょうど良い丈感でどんなボトムスとも合わせやすいアイテム。\nフレアデニムパンツやミニスカート合わせでGIRLYな着こなしや、 ホックデニムパンツやカーブデニムパンツ合わせでカジュアルなコーデが◎ 上からアウターを着たときもロゴが見えるので、 シンプルになりがちなアウターを着るコーデにもピッタリ。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

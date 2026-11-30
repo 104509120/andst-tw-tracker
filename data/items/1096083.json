@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1096083/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 通気性、保温性に優れたワッフル素材です。\n軽く伸縮性もあり、柔らかな肌触りが特徴です。\n■デザイン■ ゆったりとしたワイドなサイズ感で、脇のドロストを絞ることで異なったシルエットを楽しめるアイテムです。\n長短の丈違いで展開しています。バックはヘンリーネックデザインにしており、前後2wayで着用が可能です。\nリボン付きなのでウエストに巻いたり、ネックに巻いたりと様々なアレンジができます。\n\n■スタイリング■ パンツ、スカートどちらとも相性よく着ていただけるアイテムです。\n長い丈はカプリパンツを合わせると今年らしいスタイリングに。\nカジュアルなパンツはもちろん、サテンスカートなど女性らしいボトムとも相性◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

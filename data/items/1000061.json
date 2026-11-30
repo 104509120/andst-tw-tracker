@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000061/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "キラキラ輝く雪のオーナメント ゴールドグリッターが輝く雪の結晶型のオーナメントセット。\n3Dの立体感で高見えします。\n3個セットなので、今あるクリスマスツリーへの付け足しなどにもおすすめです。\n一緒に展開しているツリーやオーナメントと合わせて飾りつけをお楽しみください。\n■原産国：台湾\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント セット グリッター 雪 結晶",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

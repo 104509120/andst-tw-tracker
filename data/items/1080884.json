@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1080884/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お手入れらくらくステンレス\n\n・素材 ステンレス ステンレス製の華奢アソートチェーンの展開。\nステンレスのマグネット磁石を採用し、付け外しがらくらく。\n特にキラチェーンがお勧めで、つけるだけで、目を引く存在になってくれます。\nステンレス ワンポイント プレゼント 旅行 お出かけ 通勤 通学",
+    "detail_zh": "易於清潔的不銹鋼\n\n・材質：不銹鋼 我們正在開發各種精緻的不銹鋼鏈條。\n採用不銹鋼磁鐵，易於安裝和拆卸。\n特別推薦Kira Chain，光是戴上它就引人注目。\n不鏽鋼一點禮物旅行郊遊通勤上學",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

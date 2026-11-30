@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1088460/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン １枚持っておくととっても便利な、着回し力抜群のトップス。\nフロントのおとなっぽTwinRの刺繍ロゴがワンポイントに。\nメロウ処理をされたお袖、裾、首元が高見えする毎年大人気のアイテムですが、 今年は首元がレース仕様のデザインが新しく登場。\n秋冬のガーリーコーデに大活躍間違いなしのアイテムです。\n◆素材 伸縮性のあるテレコ素材。\n水分を吸収し、発熱する吸湿発熱素材で 寒い季節でも暖か◎ ◆サイズ感 ゆったりジャストコンパクト\n\n◆スタイリング 1枚でも、ニットやスウェットのインナーとしても ロングシーズン着用いただけるアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

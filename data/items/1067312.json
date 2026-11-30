@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1067312/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "艶やかな光沢感が美しいチェーンMIXの3連ロングネックレス。\n普段使いからオフィスカジュアル、パーティーなど休日のお出かけにもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

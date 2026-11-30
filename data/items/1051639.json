@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051639/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラーで揃えて楽しむ、推しごとシリーズ\n\nお客さまの声をもとに、人気のマルチWAYトートをアップデート。\n口元がファスナーで閉まる仕様に変更、さらに、BIGサイズのうちわ用ポケットにマジックテープがつき留められるようになりました。\n大容量かつ安心して使えるマルチウェイを実現しています。\nA4ファイルやノートパソコンも楽に収納できるサイズ、型崩れ防止で取り外しできる底板付きで、通勤通学にもおすすめです。\n推しごとシリーズアイテム一覧はこちら ブラウザ・PCの方はこちら 推しごとシリーズアイテム一覧 推し活 遠征 ライブ コンサート 旅行 お出かけ レオパード アニマル キャンバス",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

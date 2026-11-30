@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047359/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎年人気のプレゼントボックスタイプのオーナメント オリジナルのプリントでお作りしたプレゼントBOXのオーナメント。\n飾ることでよりワクワクする、お子さまにも人気のデザイン。\n紙素材なので軽く、ツリーの枝にかけても枝に負担がありません。\nstudio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：フィリピン\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント 紙 プレゼントボックス",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

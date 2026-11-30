@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051199/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "オーガンジー素材のパールがついたシュシュ。\nお団子やポニーテールのまとめ髪にさっとつけるだけで華やかに。\nプレゼントにもおすすめのアイテムです。",
+    "detail_zh": "由透明紗材質製成的珍珠髮圈。\n只需將其塗抹在髮髻或馬尾辮上即可打造華麗外觀。\n此商品也推薦作為禮物。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

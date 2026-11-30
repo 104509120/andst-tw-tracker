@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1074902/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "存在感のあるシルエットと素材で主役級の一着\n\n■ポイント ヴィンテージ加工がかかったコーデュロイ素材のバレルレッグパンツが登場。\nしっかりとした太さのカーブラインで、立体感のあるコーデに仕上がります。\n前後には斜めにカットしたサイドシームを入れており、360度どこから見ても美しいカーブシルエットで着用いただけます。\n■素材 厚みのあるコーデュロイ素材で、暖かく秋冬にぴったりのパンツです。\nさらに表面にフェード加工をかけており、ヴィンテージ感を演出してくれます。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

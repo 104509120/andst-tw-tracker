@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1089560/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン お姉さんぎゃる見え間違いなしなアイテム。\nニットとファーの異素材MIXで存在感バツグン◎ WZIP仕様、お袖部分が取り外せてファーベストのみでの着用も可能なので お好きなシルエットで着ていただけるのがポイントです。\n◆素材 伸縮性のあるニット素材。\nふわふわで触り心地の良いフェイクファー素材。\n\n◆スタイリング ミニボトムともロングボトムとも相性の良いアイテム。\nお袖をはずしてパーカーやフーディの上から着るのもカワイイ！\nカラーアイテムや柄物アイテム合わせも、いつものコーデがより お洒落さん見えします◎ ☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

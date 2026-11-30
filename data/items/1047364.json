@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047364/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ツリーをより華やかに クリスマスツリー装飾の定番、人気の星形ツリートップ。\nビーズとスチールでお作りした、輝くデザインにしました。\n陽に当たるとキラキラと輝き、夜はイルミネーションが反射してまた違った雰囲気に。\nstudio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：インド\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ツリー全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ツリートップ ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

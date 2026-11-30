@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000060/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ミニチュア感が可愛いオーナメント ミニミニサイズのオーナメント6個セット。\nクリスマスを連想させる可愛いモチーフはカラーごとに異なり、お気に入りのデザインが見つかります。\nツリーに飾るのはもちろん、お皿にのせたり、アクセサリーツリーに飾っても可愛らしく仕上がります。\n一緒に展開しているツリーやオブジェと一緒に飾るのもおすすめです。\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント セット ミニ ミニチュア",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

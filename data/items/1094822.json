@@ -19,8 +19,16 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1094822/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nシーズンムードを高めてくれるふわふわのファー素材に 存在感のあるフォルムが可愛いハーフムーンバッグ。\n2種類の異なるショルダーが付属しているので スタイリングやシーンに合わせてムードをチェンジできるのもポイント◎ ペットボトルが納まるサイズ感も嬉しい♪",
+    "detail_zh": "【設計】\n可愛的半月形包袋，採用蓬鬆的毛皮材質製成，增強季節氣氛，造型個性。\n它配有兩種不同型別的肩帶，因此您可以根據自己的造型或場合改變心情。它的尺寸也非常適合放置塑膠瓶♪",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/671862/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "きらめくビーズがテーブルを華やかに。\nビーズの星モチーフが、存在感のあるコースター。\nガラスビーズならではの上品な輝きが食卓やデスクを華やかに彩り、置くだけでアクセントになるデザインです。\nグラスやマグカップのコースターとしてはもちろん、アクセサリーや鍵などの小物を置くトレーとしても◎ 使わない時もインテリアの一部として楽しめます。\nご自宅用にはもちろん、ちょっとしたギフトにもおすすめのアイテムです。\n\nオリジナル グラスマット コースター アクセサリートレー スター ギフト ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

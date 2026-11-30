@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051570/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "華やかさと女性らしさを演出してくれるソヨギリボンネックレス。\n首元や鎖骨のラインを美しくスマートに魅せてくれます。",
+    "detail_zh": "這款Soyogi 絲帶項鍊散發著魅力和女性氣質。\n它讓你的頸部和鎖骨線條看起來美麗又靈活。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

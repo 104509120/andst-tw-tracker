@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/896041/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ナチュラルカラーでまとめたリース ナチュラルな天然素材を生かしてお作りしたリース。\nまとまった色合いでどんなインテリアとも相性良く、飾る場所を選びません。\nキラキラと輝くラメや星は冬景色の様で、クリスマスの後も飾っていただけます。\n玄関先やインテリアのオブジェとして飾ってお楽しみください。\n■原産国：中国\n※本製品は天然素材を使用しているため、仕上がりに個体差がございます。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈リース＆ウォールデコ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas リース 定番 スター ナチュラル ラメ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

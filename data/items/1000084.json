@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000084/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ちょっと珍しいクリスマス仕様のイエティ ヒマラヤ山脈に住んでる未確認生物のイエティがクリスマス仕様に！\n雪や冬を全身で楽しんでいる姿をオーナメントにしました。\n毛むくじゃらのもこもこ感がかわいくてたまりません♪ studio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オブジェ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas イエティ UMA オブジェ オーナメント 羊毛フェルト",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

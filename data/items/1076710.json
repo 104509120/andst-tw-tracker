@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1076710/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "落ち感が綺麗な女性らしい一着 ほんのり甘めな大人ブラウス\n\n【素材】\n落ち感のある楊柳生地にジャガード柄をあしらった生地を使用。\n肌離れが良いのも特徴です。\n【デザイン】\nダブルフロント仕様の大人可愛いブラウス。\n腰上くらいの着丈にボックスシルエット、裾のフリルとボリューム袖でほんのり甘さを加えています。\nリボン＋釦開き仕様なので、羽織として使えるのも嬉しいポイントです。\nトップス ブラウス シャツ ジャガード\n\n【スタイリング】\n綺麗めパンツと合わせた女性らしい着こなしはもちろん、あえてカジュアルなパンツと合わせた甘辛コーデもおすすめ。\nリボンを外してタンクトップや薄手のカットソーなどに羽織っても素敵です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

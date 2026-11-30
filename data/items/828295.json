@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/828295/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふわふわの毛並みが可愛いトナカイシリーズ 毎年大人気のウッドトナカイシリーズが今年も登場。\nこちらは、ちょこんと立つ姿が可愛らしいナチュラルカラーのオブジェ。\nあたたかみのあるデザインは、子ども部屋などにも相性抜群でシーズン以外も飾ってお楽しみいただけます。\n愛らしい表情をしたふわふわの毛並みのトナカイは、置くだけで癒し効果も。\nstudio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：中国\n※天然木を使用しているため、個体差がございます。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オブジェ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas トナカイ ウッド 天然木 オブジェ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

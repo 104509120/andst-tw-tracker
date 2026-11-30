@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1069330/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nどんなコーデにも合わせやすいニットビーニー。\nオリジナルロゴ入りのレースパッチを付けて ヘザーらしいフェミニン感を演出◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

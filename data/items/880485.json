@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/880485/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン フードマフラーがSETになった、コーデの主役になるニットトップス。\nニットトップス：胸元にTwinRのロゴ入りでシンプルなデザイン。\nゆるっとルーズめなシルエットで自然に華奢見え◎ フードマフラー：ポケット付きでかわいさも温かさも叶う優秀アイテム！\nポケット部分にはTwinRのロゴ入り。\n◆素材 もちもちで肌触りの良いニット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング フードマフラーとセットで着るだけでこなれ感たっぷりな着こなしに。\nロングボトムともミニボトムとも相性の良いアイテム。\n柄物やカラー物を取り入れるのも、よりお洒落さん見えしてオススメ。\nニットトップス単体でもシンプルなデザインなので着回し力◎ フードマフラーは別のコーデと組み合わせてもカワイイので 1着あるだけで様々な着こなしが楽しめます！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051733/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "顔まわりを華やかに印象づけるオープンハートサガリネックレス。\n上品な仕上がりで、デイリー使いから特別な日のドレスアップまで幅広くマッチします。",
+    "detail_zh": "這款開放式心形 sagari 項鍊可為您的臉龐帶來華麗外觀。\n優雅的外觀適合各種場合，從日常使用到特殊場合的裝扮。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

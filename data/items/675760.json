@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/675760/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ベル型オーナメントでツリーを可愛くデコレーション！\nカラー毎に違ったイラストが施されたベルモチーフのオーナメント！\n軽量な紙素材の為、お子様やペットのいるお家でも安心◎ 他のオーナメントと合わせて、自分好みの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 オーナメント サンタクロース 飾り ベル 子供部屋",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

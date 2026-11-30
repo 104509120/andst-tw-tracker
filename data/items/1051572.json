@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051572/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "上品で知的な印象なアニマルムーンネックレス。\n主張しすぎず、毎日のコーディネートになじむデザインのアイテムです。",
+    "detail_zh": "動物月亮項鍊，給人優雅知性的印象。\n是一款既適合日常搭配又不會過於誇張的設計。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

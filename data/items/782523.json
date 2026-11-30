@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/782523/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスを彩るお洒落なボールオーナメント 編み込まれたライン模様が華やかで高見えするオーナメント。\n2サイズ展開なの為、ツリーの大きさやコーディネートに合わせてお選びいただけます◎ 他のオーナメントと合わせて、自分だけの装飾をお楽しみください！\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 オーナメントボール 飾り",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

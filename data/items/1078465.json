@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078465/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nしなやかさと程よいハリのある綿混素材を使用しました。\n【デザイン】\nボリュームスリーブがかわいいBOXシルエットのショートトレンチです。\nバックフレアで後ろ姿も素敵にきまります。\n微光沢素材でカジュアル過ぎない印象に気を付けました。\n\n【スタイリング】\n同素材のタックパンツ(1078464)と合わせてセットアップでも楽しめます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

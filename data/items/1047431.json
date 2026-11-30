@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1047431/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロなメニューや料理を描いた、ユニークなステーショナリーアイテム 居酒屋のメニューや料理をモチーフにした、オリジナルのクリアファイル。\nレッドは居酒屋の壁にずらりと並ぶ短冊メニュー、ブルーはビールやおつまみなどを描いたイラストデザインです。\n小さなめのバッグにもはいるコンパクトなA5サイズ。\n書類を分けて整理できる、仕切り付きなのも嬉しいポイント◎ 同じ居酒屋シリーズのアイテムと合わせて使えば、さらに雰囲気たっぷりに楽しめます。\n\nオリジナル 居酒屋 ステーショナリー ユニーク 昭和 レトロ A5 文房具 書類 レシート 整理",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

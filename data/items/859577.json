@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/859577/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "通気性の良いメッシュ素材を使用し、カラビナ付きで鞄などに取り付けられて、イヤホンなどの小物の収納に最適です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

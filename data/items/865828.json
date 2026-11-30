@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/865828/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスを彩る、キラキラの雪の結晶 きらきらと煌びやかなラメをまとったスノーオーナメント！\n軽量なプラスチックでできており、扱いやすいのが嬉しいポイント◎ ツリーにはもちろん、壁面やドアの飾りつけにもおすすめです！\nniko and ...のオブジェやオーナメントと合わせて自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 プラスチック製 飾り 雪の結晶 スノー ラメ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

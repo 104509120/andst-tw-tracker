@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090086/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nニットと程よくツヤ感のある布帛を組み合わせたジレワンピースです。\n高めに切り替えたギャザーデザインがポイントで、体型カバーにもピッタリ。\nパンツやワンピースに合わせて裾の揺れ感を活かしたレイヤードスタイルがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

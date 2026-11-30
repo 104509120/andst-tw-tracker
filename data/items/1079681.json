@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1079681/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ トンプキン機という希少価値が高い編み機を使って編んだ綿100％の裏毛です。\n生地に負荷をかけずに時間をかけて編むことで、ふっくらと柔らかい風合いの生地に仕上がります。\n■デザイン■ 袖にタックを入れて立体感のあるシルエットに仕上げました。\n脇や袖下は裁ち切り始末でカジュアルさをプラス。\nゆったりとしたサイズ感ですがクロップド丈なので重くなりすぎず、ボトムとのバランスも取りやすいです。\n\n■スタイリング■ ワイドパンツやハーフパンツを合わせてカジュアルに着こなしたり、女性らしいサテンスカートやタイトスカートとの合わせもオススメ。\nキャミワンピの上に着用したり、シアーインナーとのレイヤードも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

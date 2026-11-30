@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1088341/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n＜ハート・パール・サテンシリーズ＞ 小ぶりのハートとパールが交互についた さり気ないのに存在感があるネックレスです。\n普段使いからお出掛けシーンまで 幅広いスタイリングに合わせやすい◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

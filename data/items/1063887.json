@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1063887/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン ベロアとレースが目を惹くトップス♪ セットのキャミソールはフロントのリボンがアクセントになり、シンプルになり過ぎないのもポイント！\n優秀な着回し力だけでなく、洗練されたレイヤードスタイルを叶えてくれるアイテムです◎ ２．スタイルアップ デコルテがきれいに見えるため、首元や顔周りをスッキリ見せてくれます。\n袖がピタッとしすぎず二の腕を華奢見えさせてくれます♪\n\n【スタイリング】\nぷりっとしたミニボトム合わせでトレンド感たっぷりの甘めスタイルが完成！\nデニム合わせで甘すぎない大人の抜け感あるコーデもおすすめ◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

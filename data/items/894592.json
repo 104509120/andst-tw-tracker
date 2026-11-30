@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/894592/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ビーズで豪華にクリスマスを彩ろう！\nクリスマスカラーのビーズを、ふんだんに使った刺繍が魅力的なオーナメント。\nユラユラと揺れるパーツのついたユニークなモチーフ展開で、個性的なアイテムをお探しの方にピッタリ◎ ツリーの装飾にはもちろん、ドアや壁面などに飾るのもおすすめです！\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 サンタ おもちゃ 飾り ガラス ビーズ スター ベル ツリー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

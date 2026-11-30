@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1076937/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ストラップが取り外し可能な2WAY仕様\n\n■ポイント ふわふわなファーとムートンを組み合わせた、存在感のあるアイテム。\nしっかりとボリュームのある厚底仕様なので、脚長効果も抜群。\nヒールとの高低差が少ないので、疲れにくいのもポイント◎ バックストラップは取り外し可能なので、その日の気分やスタイリングに合わせてアレンジ可能です。\n幅広いアイテムと相性が良いので、ロングシーズン活躍すること間違いなしです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

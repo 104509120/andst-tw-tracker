@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/816992/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ベイカーポケットがアクセント\n\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン ベイカーポケットがアクセントのAラインフレアスカート。\n気になる腰回りのカバーもできます。\n腰回りはスッキリしながら、裾に向かって広がり過ぎない上品なフレア感が魅力。\n後ろはパネル切り替えで、スタイルアップ効果を。\n・おすすめスタイリング ブルゾン等メンズライクなアイテムに抜け感をプラスして、コーデを格上げしてくれます。\nメルティクルー金ボタンカーディガン/759457と合わせてお仕事スタイルにも。\nスタイルUP フェミニン お出かけ ワーク",
+    "detail_zh": "飾有麵包口袋\n\n・功能 可機洗 減少靜電\n・設計：A 字形喇叭裙，飾有麵包袋。\n您也可以遮蓋腰部區域。\n單品腰部修身，優雅的喇叭形不會向下擺過度展開。\n背面設有面板開關，可增強您的風格。\n- 推薦款式：為男士單品（如束腰上衣）增添休閒感，提升整體造型。\n搭配 Melty Crew 金色羈扣開襟衫/759457，打造職場風格。\nStyle UP 女性化 外出工作",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

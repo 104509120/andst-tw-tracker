@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/888075/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルisベスト 色んな場所に置けるツリー プリザーブドフラワーとドライフラワーで作ったシンプルツリー。\n赤い実とゴールドのトップ、リボンでシンプルですが大人っぽく飾ることが出来ます。\n部屋の中で場所をとらないツリーを探している方におすすめです。\n■原産国：中国\n※本製品は、天然素材を使用しているため、色味やサイズ等一点ずつ仕上がりに個体差がございます。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ツリー全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ツリー ミニ シンプル",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

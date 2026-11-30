@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1063871/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "贅沢なデザインが目をひくデザイン インナーコートとしても活躍するボレロジャケット\n\n【素材】\n柔らかなコットン素材を使用。\n薄手で軽い着心地ながら、2枚仕立てでしっかりとした作りです。\n【デザイン】\n幾何柄とフラワーモチーフを組み合わせた総柄刺繍が目をひくボレロジャケット。\n開きの羽織としてはもちろん、コートのインナーとしても長くお使いいただけます。\nややボリュームがありながら長すぎない着丈でバランスよく着こなせるのもポイントです。\nアウター ジャケット 刺繍\n\n【スタイリング】\nいつものスタイリングにさっと羽織っていただくのが◎ リボンを結んだり垂らしたりと、お好みやコーデに合わせてアレンジをお楽しみください。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

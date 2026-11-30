@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1091869/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ しっかりとした張り感と肉感が特徴的な綿100%の天竺です。\n■デザイン■ 裾にレースを使用したトップスです。キレイ目な素材にすることでカジュアルすぎず、1枚でも着やすく仕上げました。\nニットやウラケなどのインナーとしてお使いやすいサイズ感にしています。\n\n■スタイリング■ 1枚でももちろん、ジャケットやニット、ウラケ等とのレイヤードに使えるアイテム。\nデニム等のカジュアルパンツとも相性がよく、1枚プラスするだけでトレンド感のあるスタイリングになります。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

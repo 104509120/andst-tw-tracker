@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1068147/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "可憐な小花の刺繍を全体にあしらった、上品でフェミニンなシュシュ。\nさっと結ぶだけでフリルの綺麗な立体感が生まれ、後ろ姿にさりげない華やかさをプラスしてくれます。\n普段使いはもちろん、オフィスでのまとめ髪や休日のお出かけなど、シーンを問わず重宝するアイテムです。",
+    "detail_zh": "優雅而女性化的髮圈，全身飾有漂亮的小花刺繡。\n只要快速繫上，荷葉邊就能營造出美麗的立體效果，為你的背影增添微妙的魅力。\n這款產品適合日常使用，也適合在辦公室紮起頭髮或度假時外出。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

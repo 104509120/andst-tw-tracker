@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1088941/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "気分を上げるカラーとBIGロゴ\n\n・デザイン 配色のフロッキープリントが目を引くスウェット。\n気分の上がるカラーとゆったりとしたサイジングで、とりあえず着ておけばサマになるアイテムです。\n・おすすめスタイリング レースレイヤードやボリュームボトムと合わせた今年ならではのスタイリングがおすすめです。\n通学 トレンド デイリー使い お出かけ 旅行 秋 冬 カラースウェット オーバーサイズ",
+    "detail_zh": "色彩和大標誌可提升您的心情\n\n・設計：引人注目的植絨印花配色運動衫。\n鮮豔的色彩和寬鬆的尺寸，是一款即使只穿也能讓你看起來很性感的單品。\n・推薦造型推薦今年獨有的造型，搭配蕾絲層疊和寬鬆下裝。\n學校趨勢 日常穿著 外出旅行 秋冬 彩色衛衣 Oversized",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

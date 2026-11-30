@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051656/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もっちりと弾んでふんわりソフトな着心地、Hug meシリーズ\n\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン 思わずハグしたくなるようなモチフワな質感の素材を使用した、ふんわりと軽く暖かいニットスカーフ。\n柄編みのデザインが効いているので、一枚でスタイリングのポイントになります。\nジャケットやコートの肩掛けのポイントにおすすめです。\nワンポイント 重ね着 レイヤード 防寒",
+    "detail_zh": "Hug me系列，彈性十足，穿著柔軟\n\n・功能 可機洗 減少靜電\n・設計 蓬鬆、輕盈、溫暖的針織圍巾，採用蓬鬆質感的材質製成，讓人忍不住想要擁抱它。\n圖案設計很有效，因此可以成為造型焦點。\n推薦用作夾克和外套的肩帶。\n要點一：分層穿衣、防寒",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

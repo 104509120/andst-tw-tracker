@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047358/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "選ぶのも、飾るのも楽しいオーナメント 手描きのハンドメイド感があるペーパーマシェオーナメントが今年も登場！\n手彩色のため、1点ずつ柄や色に個体差があるのもハンドメイドならではの良さがあります。\n落としても割れる心配もないので、お子様と一緒に飾り付け出来るのも人気のポイント。\n毎年少しずつ集めて増やしていく楽しさもあります♪ studio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：インド\n※手彩色のため、1点ずつ色や柄に個体差があります。ご了承ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オーナメント 紙 ハンドメイド イラスト",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

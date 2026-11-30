@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1074876/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "身長＋7cm!?\n驚く軽さでスタイルアップ\n\n■ポイント 7cmソールを使用し、圧倒的な身長盛れが期待できるフェイクレザーシューズが登場。\n柔らかくゴムのような弾力があるEVA素材のソールを使用しているので、軽さと歩きやすさ兼ね備えた一足です。\nまた、ソール底はタンクソールを採用することで、高いグリップ力が生まれ天候にも左右されにくいです。\n丈の長さや幅のボリュームがあるデニムやスラックスと組み合わせていただくと、裾を引きずらずにきれいに穿いていただけます。\n\n====== ■参考サイズ S：25.5~26cm M：26.5~27cm L：27.5~28cm ======",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

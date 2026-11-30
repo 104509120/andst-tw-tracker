@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1042756/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "niko and ...人気商品にインテリアに馴染むシアーカラーが仲間入り！\n使い道は無限大の便利アイテム niko and ... オリジナルレジカゴのミニサイズに、NEWデザインが登場！\n定番のレジカゴミニと同サイズだから、使い勝手もバツグン。\n透け感のあるカワイイ仕上がりで、お部屋のアクセントにもぴったり。\n色違いで集めたくなる3色展開。\nコンビニやちょっとしたお買い物のエコバッグ代わりとしてはもちろん、収納アイテムとしても活躍してくれます。\n■容量：8.8L 大人気【レジカゴ】シリーズのアイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル レジカゴ ミニ 収納 カゴ バスケット エコバッグ 買い物 コンビニ アウトドア レジャー ガレージ インテリア オリジナル キッチン リビング 半透明",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,16 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1067324/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ トレンド感あるフードのようなニットワッチ。\nフードのように被れ、顔まわりを包み込みながら小顔見えを演出。\n寒い季節もしっかり防寒してくれ、とても今年らしい印象にも見せてくれます。",
+    "detail_zh": "■設計■ 看起來像時尚兜帽的針織手錶。\n它可以像兜帽一樣穿戴，包裹住你的臉，同時讓你的臉看起來更小。\n即使在寒冷的季節，它也能保護您免受寒冷，並為您帶來非常季節性的外觀。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

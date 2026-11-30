@@ -20,7 +20,13 @@
   "max_price": 230,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/865826/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスを彩るお洒落なオーナメント キラキラのラメで彩られたプレートオーナメント。\n軽量なプラスチックでできており、扱いやすいアイテムです。\nツリーにはもちろん、壁面やドアの飾りつけにもおすすめ！\nniko and ...のオブジェやオーナメントと合わせて自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り プラスチック製 メリークリスマス",
+    "detail_source": "jsonld"
   }
 }

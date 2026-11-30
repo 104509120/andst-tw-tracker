@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/779497/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アンティーク風デザインで大人なクリスマス シルバー、ゴールドのアンティークデザインなオーナメント。\n光沢のある質感で、シンプルだけど存在感のあるアイテムです◎ ツリーにはもちろん、壁面やドアの飾りつけにもおすすめ！\nniko and ...のオブジェやオーナメントと合わせて自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り アンティーク レトロ シンプル",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

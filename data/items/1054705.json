@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1054705/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ニュアンス感たっぷりのコネクトドロップラインリング。\nモード、カジュアル、きれいめなど幅広いスタイリングのアクセント使いにおすすめです。",
+    "detail_zh": "連線滴線環具有豐富的細微差別。\n推薦作為多種風格的點綴，包括時尚、休閒和簡潔。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

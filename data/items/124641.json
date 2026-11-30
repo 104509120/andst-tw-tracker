@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/124641/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LAKOLEオリジナル美容機器シリーズ 鼻毛の処理がカンタンにできる、専用シェーバー。\nなかなか処理が難しい鼻毛をキレイにカットできます。\nコンパクトなので、ポーチに入れて持ち歩きも可能です。\n男女問わずユニセックスでお使いいただけます。\n\n【使い方】\n電源をONするだけの簡単操作。\nヘッドは取り外しできるので、お手入れもラクチンです。\n■付属品：お手入れ用ブラシ ■対応電池：単4形アルカリ乾電池×1(別売り) ▼オリジナル美容機器のラインナップはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1045550/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ニューヨークの街を切り取った、ポップな3連チャーム ニューヨークをテーマにした3連キーホルダー。\n「NYC」のグラフィックやニューヨークの街並み、イエローキャブなど、街を象徴するモチーフを3つのガラスチャームに落とし込みました。\nぷっくりと立体感のあるチャームと、シルバーカラーのメタルパーツの組み合わせがクールなアイテムです。\nキーリングタイプなので鍵にはもちろん、バッグやポーチのキーチャームとして取り付けるのも◎ いろんなキーホルダーと組み合わせて使うのもおすすめです。\n\nオリジナル キーリング キーチャーム ストラップ ニコロゴ ニューヨーク ギフト プレゼント プチギフト",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

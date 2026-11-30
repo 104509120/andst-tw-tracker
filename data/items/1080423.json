@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080423/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 適度な厚みのフリース素材を使用しています。柔らかい風合いで着心地の良い素材です。\n■デザイン■ 適度にゆとりを持たせたフリースプルオーバーです。\n裾はドロストすることでシルエットを変えることができます。\n衿からフロントは配色のパイピングを施したのがポイント◎\n\n■スタイリング■ 厚すぎない適度な肉感のフリース素材を使用し、ジャケット等のインナーとしても使えるようにしました。\nスカートを合わせるとカジュアルダウンできるのでオススメ。\nインナーにカラータートルをレイヤードしたり、ZIPを開けて抜け感をプラスするとまた違ったスタイリングを楽しめます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

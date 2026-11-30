@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657147/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\nジャガード生地を使用したA4サイズのトートバッグ。\nジャガード織りの手法でイラストを丁寧に表現し、プリントでは出せない奥行きと温かみのある風合いに仕上げました。\n日常使いから通勤・通学まで、幅広いシーンで活躍します。\n\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "匯集世界傑作、設計柔和的人氣系列。\nA4 尺寸手提袋，採用提花布料製成。\n插圖採用提花編織方法精心表現，營造出印花無法達到的深度和溫暖質感。\n它適用於多種情況，從日常使用到上班或上學通勤。\n\n▼同系列的其他陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

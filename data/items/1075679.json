@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075679/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シルエットが可愛い女性らしい一枚 嬉しいダブルフロント仕様のフリルブラウス\n\n【素材】\n合成繊維のカットジャガードを裏面で使用。\n透け感のある素材です。\n【デザイン】\n女性らしい印象で着用できる、ダブルフロント仕様のブラウス。\n襟のギャザーからたっぷりと広がる裾幅がポイントです。\nゆったりとしたシルエットとお袖のボリューム感も可愛いポイント◎ トップス ブラウス シャツ 2WAY\n\n【スタイリング】\n綺麗めなスタイリングはもちろん、デニムやチノパンなどのカジュアルなボトム合わせもおすすめ。\n季節が進んだら薄手のハイネックニットやカットソーをレイヤードしていただくのも素敵です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

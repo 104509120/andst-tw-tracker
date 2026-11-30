@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1042757/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "niko and ...人気商品にインテリアに馴染むシアーカラーが仲間入り！\n使い道は無限大の便利アイテム niko and ... オリジナルレジカゴに、NEWデザインが登場！\n定番のレジカゴと同サイズだから、使い勝手もバツグン。\n透け感のあるカワイイ仕上がりで、お部屋のアクセントにもぴったり。\nお買い物はもちろん、収納アイテムとしても活躍してくれます。\n■容量：26L 大人気【レジカゴ】シリーズのアイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル インテリア 収納 バスケット 買い物カゴ 半透明 ショッピング エコバッグ 買い物カゴ ガレージ収納 アウトドア キャンプ レジャー 洗濯カゴ ランドリー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

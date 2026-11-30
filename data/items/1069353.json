@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1069353/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nいつもの冬コーデにプラスするだけで 旬な装いにアップデートしてくれる フェミニンムードのバラクラバ。\n表面感のあるケーブル編みの暖かみと贅沢なニットフリルが 顔まわりを華やか＆小顔に見せてくれるアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

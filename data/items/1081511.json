@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1081511/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n＜ハート・パール・サテンシリーズ＞ ボリューム感が可愛い♪定番人気のバンスクリップ。\nサテン素材に大小のパールを散りばめた きゅんとくる大人可愛いデザインです！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

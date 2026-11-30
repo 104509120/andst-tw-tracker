@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/896116/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "セットで簡単に飾り付けできる卓上ツリー studio CLIPならではのリアルなツリーにオーナメント、LEDガーランド、足隠しをまとめた毎年大人気のセットツリー。\n今年は、カラーによって足隠しの種類も異なるデザインにブラッシュアップ！\nオーナメントは、ラメのボールやモチーフのオーナメントなどバラエティ豊かに揃えました。\n割れる心配もないため、お子様と一緒に飾り付けるのも◎ 省スペースで飾りたい方、一式揃えてすぐに飾りたい方におすすめです。\n■セット内容\n・50cmツリー\n・足隠し\n・LEDガーランド(電池は別売り)\n・オーナメント：6種類×3個 ■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ツリー全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas セットツリー 足隠し LEDガーランド オーナメント",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

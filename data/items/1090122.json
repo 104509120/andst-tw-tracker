@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1090122/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 華奢なボールチェーンにさりげなく花モチーフを配置し、可憐さとモードな雰囲気を併せ持つデザインが特徴です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

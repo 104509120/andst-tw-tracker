@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090089/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nアイレットの透かし模様が特徴のニットカーディガン。\n胸元と袖口に施したコットン素材のフリルデザインがフェミニンな印象を演出してくれます。\n羽織としてはもちろん、前を閉じてトップスとしても着こなせる万能ニットです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

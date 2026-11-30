@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1080509/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "裏起毛で冬でも心地よい着心地\n\n・デザイン 脚のラインを綺麗に見せる微フレアパンツ。暖かな裏起毛と優れたストレッチ性で、寒い季節も快適に着用いただけます。\n腰まわりをすっきり見せるダミーポケット仕様や、アジャスター付きのウエストゴムなど細部までこだわりが詰まった一着です。\n\n・おすすめスタイリング レースキャミセットなど、チュニック丈のトップスを合わせたスタイルアップ効果抜群のスタイリングがおすすめです。",
+    "detail_zh": "羊毛襯裡即使在冬天也能提供舒適感\n\n・設計：微喇叭褲，凸顯腿部線條。溫暖的拉絨襯裡和出色的彈性使其即使在寒冷的天氣也能舒適穿著。\n這款單品注重細節，包括一個讓腰部看起來整潔的假口袋和一個帶調節器的鬆緊腰帶。\n\n・推薦造型 我們建議搭配蕾絲吊帶衫等長版上衣，以增強您的風格。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

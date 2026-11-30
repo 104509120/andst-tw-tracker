@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/849743/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "テーブル上を可愛く演出するミニツリー 卓上に置くのにちょうど良いサイズ感のミニツリー。\nゴールドのオーナメントやラメなども付いて華やかな印象にしてくれます。\n場所を選ばないので、玄関やデスクの上などちょっとしたスペースに季節感を取り入れられるのも◎ クリスマスディナーなどと一緒に飾っても素敵です。\n■原産国：中国\n※本製品は天然素材を使用しているため、仕上がりに個体差がございます。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オブジェ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas オブジェ インテリア ミニツリー 卓上",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

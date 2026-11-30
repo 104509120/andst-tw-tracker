@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/854138/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "木の繊維を高密度に圧縮して作られた菜箸2膳セット。\n耐久性が高く、長く使えます。\n色移りしにくいのもうれしいポイント。\n食洗機も対応できます。\n\n■食洗機、電子レンジ、オーブン、IH、直火：不可\n※初めてお使いになる際は、柔らかいスポンジに食器用洗剤をつけて洗い、水気をよく拭き取ってからご使用ください。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

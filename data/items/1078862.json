@@ -23,8 +23,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078862/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "その日の気分で異なるスタイリングが楽しめる2WAY仕様 柔らかな肌触りが特徴のカーディガン\n\n【素材】\n7ゲージで作成されたダブルフェイス仕様でモヘアライク素材を使用した透かし柄ニットカーディガン。\nモヘアのような繊細な起毛感が特徴の素材を使用。\n【デザイン】\nフェミニンになり過ぎず、大人っぽく見せてくれる繊細な透かし柄がポイント◎ トップス ニット カーディガン 2WAY\n\n【スタイリング】\n前後2WAYで着用でき、スタイリングの幅が広がる1枚です。",
+    "detail_zh": "手感柔軟的兩用開襟衫，可依照當天的心情享受不同的風格。\n\n[材質]\n雙面鏤空針織開襟衫，採用 7 針馬海毛材質製成。\n由具有類似馬海毛的細膩拉絨紋理的材料製成。\n【設計】\n精緻的鏤空圖案，讓你看起來成熟又不會太女人味是亮點◎ 上衣 針織開衫 2WAY\n\n[造型]\n這款單品可以前後兩種穿著方式，擴大您的造型選擇。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000102/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ツリーのアップデートにピッタリなオーナメント クリスマスをイメージさせるガラス製のオーナメント。\nツリーに飾るだけでより楽し気な雰囲気や立体感が生まれます。\nボールオーナメントと相性が良いので、オーナメントを追加で購入したい方にもおすすめ◎ studio CLIPのツリーやオブジェと組み合わせてお楽しみください。\n■原産国：中国\n※ガラス製の為お取り扱いにはご注意ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オーナメント全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ガラス セット オーナメント",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

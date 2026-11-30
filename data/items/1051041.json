@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1051041/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン レピピ定番のモコモコファーフーディ。\nもこもこなファーでトレンド感＆大人っぽい雰囲気に。\nお袖にはtwinRの刺繍ロゴ入りでワンポイントに。\nフードの裏地もファーで後ろ姿もふんわりボリューム感のシルエットがカワイイ。\nどんなボトムとも合わせやすく、裾はドローコード付きなので コーデやシーンによってシルエットの変化も叶います！\n◆素材 ふわふわ、モコモコなフェイクファー素材。\nおうちの洗濯機で洗濯していただけます◎ ◆サイズ感 ゆったり\n\n◆スタイリング ミニボトム×レースアップブーツやエンジニアブーツ、ウエスタンブーツなどで あまめお姉さんな着こなしがオススメ。\nデニムパンツ合わせでカジュアルGIRLYな着こなしも。\nミトンやマフラー、イヤーマフなど冬の小物を合わせるのも 季節感がたっぷりでカワイイ着こなしに♪",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

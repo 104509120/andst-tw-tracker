@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1051099/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "人気のデザインがブランケットになって登場！\n寒い日に大活躍のお洒落なあったかアイテム◎ 人気のトラマットデザインのブランケット。\n個性的で、つい撫でたくなるような可愛さが魅力です！\n使っていない時でも、ソファやベットに置いておくだけでインテリアのアクセントに◎ 同じデザインの湯たんぽカバーとセットでお使いいただくのもオススメです！\nあったか小物アイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nブランケット 防寒 ひざ掛け リビング ソファ 虎 アニマル アウトドア ベッド プレゼント あったかグッズ スロー マルチクロス ギフト",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

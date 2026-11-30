@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1076931/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドデザイン！存在感抜群のブーツが登場。\n\n■ポイント ゆったりとした筒周りでこなれたルーズ感を演出してくれる一足。\n厚底仕様に加え、筒のドレープが立体感を演出するので、スタイルアップ効果◎ 足首部分にはさりげないリベットデザインが施されているのもポイントです。\nミニ丈のボトムスと合わせることで、脚長効果抜群なスタイリングが叶います。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047363/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ツリーをより華やかに。\nツリーに欠かせない星型のツリートップ。\n毎年人気のブリキタイプは控えめな光沢感でレトロな雰囲気があり、主張しすぎないところもポイント。\n木製オーナメントを飾ったナチュラルなツリーにも、トーンを抑えた大人テイストなツリーにも合わせていただけます。\nstudio CLIPのツリーや脚隠しと組み合わせてお楽しみください。\n■原産国：インド\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ツリー全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ツリートップ ブリキ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

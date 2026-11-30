@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759306/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フェアアイル柄が映えるモヘヤライクのニット\n\n・デザイン モヘヤライクな素材でふんわり軽やかな印象のスキッパーニット。\n着やすい程よい厚みに仕上げています。\n襟、裾、袖口を濃色で締め、メリハリのある印象でカジュアルになりすぎず着やすいです。\n・おすすめスタイリング シャツと合わせて、襟をレイヤードすると今年らしくコーディネートできます。\n総柄 防寒 クリスマス 冬 重ね着",
+    "detail_zh": "帶有費爾島圖案的仿馬海毛針織布料\n\n・設計 以類似馬海毛的材質製成的船長針織，給人一種柔軟、輕盈的印象。\n厚度恰到好處，方便配戴。\n衣領、下擺、袖口都採用了深色，給人一種犀利的感覺，穿起來不會太隨便。\n・推薦造型：搭配襯衫，疊搭衣領，打造今年的協調造型。\n全圖案防寒聖誕冬季分層",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

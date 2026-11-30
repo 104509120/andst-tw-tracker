@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081485/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "起毛感が程よく温かみを感じる一着 着回しのきく起毛レースプルオーバー\n\n【素材】\n微起毛のジャガードニットソーを使用。\nやや透けのある編み地ながら、起毛感が程よく温かみを感じる素材感です。\n【デザイン】\nやや透け感のある編み地がポイントのニットプルオーバー。\n大きすぎないサイズ感に、ゴムギャザーで膨らみをだした袖口のデザインがポイントです。\nシンプルなデザインで着回しがきくのも◎ トップス ニット レース\n\n【スタイリング】\nパンツにもスカートにも合わせやすく、幅広い着こなしをお楽しみいただけます。\nインにシャツやシアーカットソーを合わせたレイヤードコーデもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

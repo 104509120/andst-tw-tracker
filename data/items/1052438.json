@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052438/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "幅広い着こなしを楽しめるレイヤードアイテム スタイリングを格上げしてくれるスカートワンピース\n\n【素材】\n着心地のよい綿100%の素材を使用。\n華やかな3Dレースを施しています。\n【デザイン】\nスタイリングに華やかさをプラスするスカートワンピース。\n巻きスカート・キャミワンピース・ジレ風にご着用いただける、着回し力抜群なアイテムです。\nウエスト部分にはボタンがあるので、サイズ調節も可能◎ ボトム スカート\n\n【スタイリング】\nパンツスタイルに巻きスカートとして合わせていただくのがおすすめです。\nシンプルなスタイリングを華やかに見せてくれます。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086542/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ドットプリント×3D刺繍の贅沢なデザイン 一枚で着映えする3Dレースドットブラウス\n\n【素材】\n綿100%の生地にドットプリントと3D刺繍を施しました。\n製品洗い加工で仕上げています。\n【デザイン】\n着こなしの幅が広がるダブルフロント仕様のブラウス。\nフリルの端を断ち切りに仕上げた、抜け感のあるフリル襟が大人可愛い一枚です。\n一枚で決まるドットプリント×3D刺繍のデザインが◎ トップス ブラウス シャツ ドット レース\n\n【スタイリング】\nデニムやチノパンなど、パンツ合わせのワンツーコーデがおすすめです。\n羽織としてもお楽しみいただけますので、ロンTやシアートップスに羽織っても素敵に決まります。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

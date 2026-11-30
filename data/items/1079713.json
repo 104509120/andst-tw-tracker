@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079713/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アレンジ自在のマルチレースチョーカー 今期のトレンドであるレース素材を取り入れた、アレンジ自在のマルチチョーカーです。\n首元に巻いてレースチョーカーとして華やかさをプラスするのはもちろん、頭に巻いてヘッドバンド風にアレンジすれば、旬のこなれ感のあるヘアスタイルが簡単に完成します。\nまた、いつものバッグの持ち手に結んでワンポイントにするのもおすすめで、アイデア次第で手軽に印象チェンジが楽しめます。\n\nレース チョーカー ヘアアレンジ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

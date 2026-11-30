@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079329/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "秋冬コーデのアクセントに。シックに映えるふんわりチェック柄シュシュ 秋冬のヘアアレンジをシックに彩る、ほっこり温かみのある素材感が魅力のボリュームシュシュ。\n落ち着きのあるクラシカルなチェック柄とふんわりとした立体的なボリュームで、サッと束ねるだけで季節感たっぷりの後ろ姿に仕上げてくれます。\nコートやニットなどの重ためな秋冬スタイリングにも負けない存在感があり、普段使いからお出かけまで幅広く活躍。\n落ち着いたトーンのカラーバリエーションは、大人のカジュアルスタイルにぴったり馴染みます。\n\nシュシュ チェック 秋 ボリューム",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

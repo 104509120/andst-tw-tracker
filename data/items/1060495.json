@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1060495/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さりげないフラワー刺繍が可愛い、ニットマフラー\n\n■ポイント 毎年ご好評をいただくニットマフラーが今年はアップデート。\nベーシックなカラーリングのニットマフラーに、配色のフラワー刺繍を施しました。\n程よいサイズ感の刺繍なので、スタイリングに影響しすぎず、顔回りを華やかにしてくれます。\nさらに、ブランドロゴ入りのレザーパッチを付けることで高級感をプラス。\nニット生地は肉厚でハリ感を持たせつつ、軽いのも嬉しいポイント。\n見た目、付け心地にこだわったアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

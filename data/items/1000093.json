@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000093/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "コンパクトなお部屋にも飾りやすい90cmツリー studio CLIPならではの本物そっくりな松ぼっくり付きのクリスマスツリー。\n高さ90cm・幅50cmとすっきりとしたシルエットで飾る場所を選ばないコンパクトなサイズ感。\n展開している大きさの中では小さめなサイズですが、しっかりと存在感もございます。\n簡単に組み立てることが出来て、収納しやすいボックス付きなのも嬉しいポイント◎ 一緒に展開している足隠しやオーナメントでより華やかに仕上がります。\n■原産国：中国\n※サイズや形状、枝先の本数等に多少のばらつきがあります。製品の特性としてご理解ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ツリー全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ツリー 90cm もみの木風 コンパクト",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

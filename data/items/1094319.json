@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1094319/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 起毛感のある暖かな糸を使用したニットとなります。\nまた、手触りも柔らかく去年よりも軽量化した着心地の良い素材になっています。\n■デザイン 毛足のあるシャギー素材がシーズンムードを高めるクルーネックカーディガン。\nクルーネックの前開きデザインでベーシックに仕上げ、存在感のある素材感を引き立てるシンプルなデザインに。\nブラックのボタンを合わせることで、全体を引き締めアクセントを効かせています。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

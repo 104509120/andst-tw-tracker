@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051741/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ピアスホールが開いていなくてもつけられる、ノンホールピアス。\n耳が痛くなりやすい通常のイヤリングよりも、ラクチンなつけ心地です。\nギフトにもおすすめのアイテムです。",
+    "detail_zh": "即使穿孔未開啟也可以穿戴的非穿孔耳環。\n它們比普通耳環更容易穿戴，因為普通耳環容易傷害耳朵。\n此商品也推薦作為禮物。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

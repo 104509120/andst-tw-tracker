@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/894590/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "刺繍で彩られたクリスマスオーナメント ガラスビーズや刺繍で描かれたサンタや雪だるまが個性的なオーナメント！\nユニークなデザインで、個性的なアイテムをお探しのか何もぴったり◎ niko and ...のツリーやインテリアと合わせて自分だけのデコレーションをお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 サンタクロース スノーマン ツリー 飾り 刺繍 ガラス ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

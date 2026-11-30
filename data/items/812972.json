@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/812972/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリスマスをユーモラスに彩るオーナメント アンティーク調のゴールドカラーがどこに飾っても映える、プラオーナメント。\n個性豊かなモチーフで、ちょっぴり変わったものをお探しの方にもぴったり◎ 軽量なプラスチック素材を使用しており、お子様やペットのいるご家庭でも安心です。\nniko and ...のツリーやインテリアと合わせて、自分だけの装飾をお楽しみください！\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 プラスチック製 飾り 恐竜 アニマル 鍵 子供部屋",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

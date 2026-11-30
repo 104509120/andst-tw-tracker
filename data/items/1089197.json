@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1089197/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタッズデザインがシンプルなコーデのアクセントに\n\n■ポイント リアルなレザー調の質感を再現したPUレザー素材を使用し、見た目の重厚感と扱いやすさを両立した一本。\nモチーフ調に打ち込んだスタッズデザインがアクセントになり、シンプルなコーディネートにも程よいアクセントを加えてくれます。\nバックルも全体の風合いに合わせて、ヴィンテージ感ある仕上げにまとめ、小物からコーデの完成度を高められます。\n穴の数も多めに施したので、様々なご体型の方に楽しんで頂けます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

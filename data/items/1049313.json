@@ -19,8 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1049313/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\n表面は肌触りの良いフランネル素材、裏面はボア素材のダブル仕様で保温力に優れたブランケットです。\n暑い季節は室内の冷房対策に、寒い季節にはふんわりと暖かくお使いいただけます。\n\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_zh": "匯集世界傑作、設計柔和的人氣系列。\n正面採用法蘭絨材質，觸感舒適，背面採用蟒蛇材質，保暖性極佳。\n它可以在炎熱的季節用來為房間降溫，並在寒冷的季節讓您保持溫暖和蓬鬆。\n\n▼同系列的其他陣容請點選此處＞使用瀏覽器觀看時請點選此處＞使用應用程式觀看時請點選此處",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

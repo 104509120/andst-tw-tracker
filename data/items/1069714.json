@@ -19,8 +19,16 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1069714/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レイヤード風デザインで1枚でサマ見え\n\n・素材/機能 アンチピリング 2WAYストレッチ イージーケア 静電気軽減 遮熱 モチモチして柔らかくストレッチ性があり、 洗濯しても型崩れしにくいダンボール素材です。\n・デザイン 首元と裾からアクセントカラーがチラ見えする、フェイクレイヤードデザインです。\n\n・おすすめスタイリング ボトムスを選ばずスタイリングがサマになり、ベイカーパンツやカーゴパンツを合わせたカジュアルな着こなしもおすすめです。\nヘビロッTEEシリーズ一覧はこちら アプリの方はこちら ヘビロッTEEシリーズ",
+    "detail_zh": "分層設計，只需一件即可打造迷人外觀\n\n・材質/特色：抗起毛球、2向彈性、易護理、減少靜電、隔熱、有嚼勁、柔軟有彈性、洗滌後也不變形。\n・設計：人造分層設計，頸部和下擺處有強調色。\n\n- 推薦造型：您可以搭配任何下裝，我們也建議搭配麵包褲或工裝褲，打造休閒造型。\n按此處檢視 Hebiro TEE 系列列表 按此處檢視應用程式 Hebiro TEE 系列",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

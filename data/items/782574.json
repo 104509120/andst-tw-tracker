@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/782574/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "煌びやかな装飾が施されたオーナメント ビーズがきらきらとラグジュアリーな雰囲気のオーナメント。\n存在感のあるデザインで、目立たせたい場所のデコレーションにぴったりです！\nどんな大きさのツリーにも使いやすい５cmサイズ◎ 他のオーナメントと合わせて、自分好みの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り オーナメントボール ガラス ビーズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

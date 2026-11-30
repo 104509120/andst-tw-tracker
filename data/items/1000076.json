@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-11-30",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000076/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "優しい木のぬくもりを感じるちょこんとお座りオブジェ 天然木でお作りしたサンタさんとスノーマンの木彫りオブジェ。\n手足がぶらぶらと動き、お座りさせるととっても可愛いアイテム。\nサンタさんとスノーマン二つ並べても◎ 一緒に展開しているツリーやオブジェと並べるのもおすすめです。\n■原産国：中国\n※本製品は手作業の為、仕上がりに個体差がございます。\n※色移りにご注意ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈オブジェ全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas 木彫り サンタ スノーマン オブジェ",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",
