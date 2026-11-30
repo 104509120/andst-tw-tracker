@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1064085/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ちょっとしたまとめ髪も気分の上がるヘアアクセ チェック柄の生地に細いリボンが2つ付いたガーリーなシュシュ。\n落ち着いたカラーリングで秋冬のコーディネートにぴったり◎ ゆるっとルーズに結ぶだけでも可愛いヘアアレンジが完成♪ おうち時間からお出かけまで、幅広いシーンにおすすめです。\n▼新作＆おすすめアイテムを紹介しています！▼ >>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand スタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う セルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが 毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\n\ntiny tiny ティニーティニー ヘアアクセサリー シュシュ チェック柄 リボン",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

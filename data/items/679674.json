@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/679674/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "旅行に大活躍！荷物をコンパクトにすっきり収納 studio CLIPでも人気なトラベルポーチが新しくなって登場！\nナチュラルな凹凸のあるチェック柄を使用し、主張しすぎないどなたでも使いやすいデザインしました。\n2層式の構造で衣類を分けて収納出来て、ファスナーを閉めるだけできゅっと圧縮してコンパクトに変身！\n上部に持ち手が付いているので、持ち運びも楽々。\nキャリーケースの中をスッキリと整理整頓できる便利なアイテムです。\n旅行に便利な収納シリーズはこちら Lサイズコンパクト収納ポーチ＞＞ ハンギングポーチ＞＞ ■洗濯：不可 ■原産国：中国\n\nトラベル 収納 整理整頓 ポーチ 圧縮 チェック",
+    "detail_source": "jsonld"
   }
 }

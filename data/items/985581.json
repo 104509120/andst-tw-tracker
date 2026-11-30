@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/985581/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "程よくお洒落なバイカラー\n\n・機能 晴雨兼用 紫外線遮蔽率99%以上 完全遮光\n・デザイン どんなスタイルにも合わせやすいお洒落なバイカラーの長傘。\n日傘としても雨傘としてもお使いいただけます。\n生地の裏面にポリウレタン樹脂でコーティング加工を施し、全色紫外線遮蔽率99%以上。\n日差しを眩しく感じにくく、ヒートカット効果も期待できます。\n\n持ち運びに便利な折り畳みタイプ PUバイカラー晴雨折り畳み ブラウザ・PCの方はこちら↓ PUバイカラー晴雨折り畳み",
+    "detail_source": "jsonld"
   }
 }

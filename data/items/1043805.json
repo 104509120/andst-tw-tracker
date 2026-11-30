@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1043805/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "コンパクトで多収納が嬉しいミニ財布 カジュアルな素材感とニコロゴネームがアクセントのミニ財布。\n手のひらに収まるコンパクトなサイズ感ながら、中身が見やすく機能面も充実！\n内装には4つのカードポケットを完備し、お札は折らずにそのまま収納可能です。\n外側に配置された小銭入れは間口が大きく開くため、スムーズに取り出せるのも便利なポイント。\nメイン使いにはもちろん、ちょっとしたお出かけやミニバッグの日にもおすすめです。\n\n財布 ウォレット ミニ財布 ニコロゴ レオパード柄 星",
+    "detail_source": "jsonld"
   }
 }

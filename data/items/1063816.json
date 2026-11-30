@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1063816/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ちょっとしたまとめ髪も気分の上がるヘアアクセ ストライプ柄の生地にカラフルなパイピングの組み合わせが可愛いシュシュ。\n程よいボリューム感で、シンプルなまとめ髪もぱっと華やかに仕上がります。\n毎日のお出かけにはもちろん、おうち時間にもおすすめです。\n\nヘアアクセサリー シュシュ ストライプ柄",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/667503/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さらっと心地よく、ひんやり快適。\n冷感ファブリックシリーズ クールなバンダナ柄が印象的なシートクッション。\n柄の中にさりげなく隠れた、シロクマデザインにも注目です◎ ひんやりとした肌触りで、暑い季節も快適にお使いいただけます。\n底面には滑り止め付き。\n程よいクッション性があり、そのまま座布団のように使ったり、チェアパットとしても活躍します。\nインテリアに馴染みつつ、さっと置くだけでさりげないアクセントに。\n\nオリジナル ペイズリー インテリア 夏用 シートクッション 座布団 チェアパッド 冷感 ファブリック シロクマ",
+    "detail_source": "jsonld"
+  }
 }

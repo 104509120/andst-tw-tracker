@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1074089/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 落ち感のあるテレコ素材を使用しています。柔らかく着心地の良い素材です。\n■デザイン■ タイト過ぎないサイズ感でインナーとしても、1枚でも着やすいアイテム。\nフェイクレイヤードデザインの配色がポイントとなり、シンプルな着こなしも今年らしい印象に。\n\n■スタイリング■ シンプルなデザインなのでデイリーに着ていただけるアイテム。\nコンパクトなデザインなのでボリュームのあるボトムともバランスよく着ていただけます。\nジャケットなどのインナーとしても活躍します。",
+    "detail_source": "jsonld"
   }
 }

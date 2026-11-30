@@ -19,16 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1051043/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 肌触り良く、ボリューム感のあるストールのソリッドカラーシリーズ。\nそのまま肩にかけるだけでも存在感があり、首元に巻くと顔周りを包み込むようなボリュームが生まれ、小顔効果が期待できます。",
-    "detail_zh": "■設計■ 純色系列的披肩，觸感柔軟，有體積感。\n只需將它戴在肩上即可彰顯個性，而當您將其繞在脖子上時，它會形成包裹臉部的體積，讓您的臉看起來更小。",
+    "detail_ja": "■デザイン■\n肌触り良く、ボリューム感のあるストールのソリッドカラーシリーズ。\nそのまま肩にかけるだけでも存在感があり、首元に巻くと顔周りを包み込むようなボリュームが生まれ、小顔効果が期待できます。\n\n素材：ポリエステル98% ナイロン2%",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/675858/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "美濃焼きのオーバルカレー皿。\n手に持ちやすい大きさながらも、しっかり深さがありカレーや煮物などにぴったり。\nひとつひとつ手で描かれた柄と、クラフト感のある形状であたたかみのあるアイテムです。\n\n■食洗機、電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。\nご使用にあたり問題はございません。\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

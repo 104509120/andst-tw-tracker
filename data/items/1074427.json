@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1074427/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "羽織るだけでサマになる絶妙なサイズ感\n\n・デザイン ダンボール素材ならではの、ほどよいハリ感が特徴のジップカーディガン。\nキレイ目な表面感と、ほどよく抜け感がありながら大きすぎないサイズでサマ見え間違いなしです。\nダブルジップで、パンツからスカートまで、様々なアイテムと相性抜群です。\n羽織 ハオリ WZIP クルーネック 体型カバー 気温差 寒暖差",
+    "detail_source": "jsonld"
   }
 }

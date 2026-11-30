@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/801655/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ミニポーチ付きのトートバッグ バッグと同じ柄のミニサイズのポーチが付いたキャンバストート。\n厚みのあるキャンバス生地なので、たくさん入れても安心感があります。\nしっかりと大きさもあるので、旅行などにも大活躍♪ 小花柄やドットのかわいい柄がプリントされて、人と被りにくいのも嬉しいポイントです。\nシンプルなコーディネートに合わせてアクセントとして持つのも◎ ■洗濯：不可 ■原産国：中国\n※摩擦により色が移る場合がございます。取り扱いにはご注意ください。\n\nトート バッグ キャンバス プリント 柄 ビッグ 旅行 トラベル 小花柄 フラワー ドット",
+    "detail_source": "jsonld"
   }
 }

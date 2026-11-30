@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1046531/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "一枚でも羽織りでも着回せる主役級カーディガン\n\n・デザイン ほどよいシアー感があり、さらさらとした素材が特徴のコットンブレンドのカーディガン。\nトレンドのフリル付きで、一枚で着映えるアイテムです。\nフリルは前立てのみで、印象的ながらも甘くなり過ぎないのがこだわりポイント。\nプルオーバーのようにも着やすいよう着丈は少し短めですが、身幅や袖は肌離れのよいサイズ感で着やすいです。\n・おすすめスタイリング ボタンを閉じて、プルオーバーのように着用するのがおすすめ。\n羽織 ハオリ 気温調整 通勤 仕事 オフィス 食事会 懇親会 赤",
+    "detail_source": "jsonld"
   }
 }

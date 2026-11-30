@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657111/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふっ素樹脂加工でお手入れ簡単なフライパン。\nミニサイズなので、お弁当作りなどの少量の調理にも大活躍。\n\n■ガス火専用 ■直火：可 ■食洗機、電子レンジ、オーブン、IH：不可",
+    "detail_source": "jsonld"
   }
 }

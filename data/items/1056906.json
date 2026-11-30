@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056906/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 高品質なコットンを使用した11.2ozのデニムです。\n自然なスラブにより、味わい深いヴィンテージ感が表現できる素材となっております。\n\n■デザイン ジャストサイズの身幅で、着丈はやや短めの3rsタイプのデニムジャケットです。\nコートを羽織る時季にはミドルレイヤーとして使うのもおすすめです。\n同素材のデニムパンツと合わせて、SETUPで着るのもおすすめです。\n【LFM(U)】デニムワイドストレートパンツ",
+    "detail_source": "jsonld"
   }
 }

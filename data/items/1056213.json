@@ -20,7 +20,13 @@
   "first_seen": "2026-11-25",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1056213/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1本で決まる大人のレイヤード。存在感溢れるミックスチェーンネックレス\n\n・素材 汗や水に強く、金属アレルギーを起こしにくいステンレス製。\n・デザイン 質感や太さの異なるチェーンをバランスよく組み合わせた、ボリューム感のある3連ショートネックレス。\n計算された絶妙なレイヤードが首元をパッと華やかに魅せ、シンプルなトップスのアクセントに大活躍。\n1本着けるだけで今っぽいこなれ感が完成する、デザイン性と存在感を兼ね備えたアイテムです。\nプレゼント ワンポイント デイリー使い",
+    "detail_source": "jsonld"
   }
 }

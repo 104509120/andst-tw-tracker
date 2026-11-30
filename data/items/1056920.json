@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056920/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFFPRODUCE more+me WEBスタッフのRioがプロデュースする 「リアルに欲しいを詰めた、こだわり小物」\n\n見た目はコンパクトなのに、500mlペットボトルや折りたたみ傘までしっかり入る大容量の巾着バッグです。\nデザインは無駄を削ぎ落としたシンプルさを追求しつつ、小物を整理しやすいよう内ポケットを配置。\n肩にかけたときのバランスが一番きれいに見えるよう、ストラップの長さにもこだわりました。\nスエード見えするヌバッグ風素材を採用し、気兼ねなくデイリーにお使いいただけます。\nカジュアルコーデに合わせやすい「ベージュ」・「ブラウン」とモノトーンコーデと相性のいい「ホワイト」の3色展開です。\n\n【SNS】\n・STAFF BOARD\n・Instagram 全ラインアップはこちら↓ ブラウザ／アプリ",
+    "detail_source": "jsonld"
   }
 }

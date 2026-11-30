@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077760/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nふんわり丸みのあるフォルムがトレンド感を惹き立てる 大人かわいいバルーンショートパンツ。\n程よいボリューム感を持たせつつ、 腰まわりはすっきり見せてくれる絶妙なシルエットにこだわりました。\nミニ丈なので足元をすっきりと見せ、脚長効果も抜群です。\n\n【スタイリング】\nフリルやリボンをあしらったフェミニンムードのトップスや、 トレンド感のあるデザイントップスと合わせるのがおすすめ。\nシルエットにメリハリをつければ、360度どこから見ても抜かりない 大人可愛いスタイルが完成します。",
+    "detail_source": "jsonld"
   }
 }

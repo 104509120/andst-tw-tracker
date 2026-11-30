@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/635822/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人っぽさもあるジャガードトート ジャガード織りの生地を使用したトートバッグ。\n花柄にアクセントとしてステッチを入れて、デザインポイントに。\nベースカラーを大人っぽいカラーに揃えたので、コーディネートの合わせやすさも◎ しっかりとした生地感に、マチ＆ポケット付きで日常使いしやすいバッグです。\n■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n\nトートバッグ 花柄 ジャガード",
+    "detail_source": "jsonld"
   }
 }

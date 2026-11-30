@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1072746/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのボトムレイヤードが楽しめるフェイクスウェード巻きベルト\n\nお手持ちのボトムに合わせるだけで、簡単にトレンドスタイルが楽しめます。\nフロントはスナップボタン使用なので、簡単に着脱ができるところが◎ 左右で異なるポケットが、スタイリングにこなれ感をプラスします。\n取り入れやすいカラー展開も魅力です。",
+    "detail_source": "jsonld"
   }
 }

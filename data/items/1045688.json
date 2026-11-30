@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045688/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "タックを寄せた上品デザイン\n\n・素材/機能 合成皮革 3ROOM 軽量\n・デザイン ソフトなレザー見えする合皮を使用したボストンバッグ。\n口元に寄せたタックがポイント。\nサイドに付いているベルトと、細いショルダーが上品な印象を与えます。\n中は部屋が3つに分かれており、真ん中はファスナー付きで安心。\n口元が大きく開くため、物の出し入れや収納がしやすいです。\n柔らかく軽量なため、普段使いから通勤、トラベルにもおすすめです。\nバーガンディー 通勤 通学 旅行 お出かけ 肩掛け",
+    "detail_source": "jsonld"
   }
 }

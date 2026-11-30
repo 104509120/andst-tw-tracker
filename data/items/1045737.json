@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1045737/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "DAYLILY＝ヘメロカリス(ユリに似た花) 一枚でサマになるグラフィックTシャツ\n\n【Design／Detail】\n背面のアーティスティックなグラフィックが目を惹く一枚。\nシンプルになりがちな夏のコーデにアクセントを添えるアイテムです。\n肩幅と身幅にゆとりを持たせたリラックスシルエット。\n着回しのしやすいスタンダードな着丈です。\n【Fabric】\n表に綿、裏面にポリエステルを配置したプレーティング天竺を使用。\n肌触りの良さと、汗ジミを目立ちにくくする機能を両立した生地。\n暑い時期も気兼ねなく着ていただけます。\n【Function】\n＞REDUCE SWEAT STAINS－No2 汗ジミ軽減機能が備わっています。\n\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
   }
 }

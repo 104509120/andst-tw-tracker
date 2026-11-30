@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1079155/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFFPRODUCE more+me 人気スタッフRinaがプロデュースする 「もっと私らしく自分が主役になれる服」\n\n膨らみのあるモヘヤライクなアクリル素材を使用しています。\nボリューム感が特徴的な素材となっております。\nレースのようなフリルのデザイン、メリハリのあるシルエットにこだわりました！\n柔らかいニット素材のフリルで、上品で大人フェミニンな印象に。\n程よいボリューム感もありながら、ハイウエストな位置にメリハリがつく切り返しがあるので、低身長さんなどでもバランス良く着れる一枚です。\nこれ一枚で映えるニットなので、 スカートでフェミニンなコーデや、デニムで甘辛コーデなど幅広く合わせてもらえたら嬉しいです！",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/659937/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n前後どちらでも着用できる2WAY仕様が嬉しいリブニット。\n使い勝手のよいシンプルなボディは 身体のラインを美しく演出し、上半身をすっきり見せてくれます。\nネックラインと裾に施した繊細なレース使いで フェミニンな華やかさをプラスしたのもポイント◎\n\n【スタイリング】\n1枚で着用するのはもちろん、ワンピースのインナー使いにも おすすめ！\nレースが程よいアクセントになって、 着回し力の高さとスタイルアップを同時に欲張れる 万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

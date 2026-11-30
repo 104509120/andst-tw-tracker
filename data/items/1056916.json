@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1056916/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nトレンドのBIGシルエットに繊細なレースディテールをプラスした、 着映え抜群のシャツ。\n肩を落としてオフショルダーで着れば、 抜け感のあるヘルシーなスタイリングに。\nボタンを留めてベーシックなシャツとしても着用できる2WAY仕様です。\n裾と袖口にはレースをあしらい、 カジュアルなチェック柄とトレンドの花柄にHeatherらしいフェミニンさをプラス。\nその日の気分に合わせて印象チェンジが楽しめる、 この秋注目の主役級アイテムです♪\n\n【スタイリング】\nゆったりとしたサイズ感でミニボトムはもちろん、 デニムやロングスカートとも相性抜群です。",
+    "detail_source": "jsonld"
   }
 }

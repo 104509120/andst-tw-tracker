@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1074449/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "異素材切替で華やかに決まるドルマンプルオーバー\n\n・機能 マシンウォッシャブル\n・デザイン 光沢感のある異素材切り替えがポイントの、ドルマン風チュニックプルオーバー。\n胸下で素材を切り替えたペプラムデザインで、スタイルアップ効果抜群です。\n腰まわりが隠れるのもうれしいポイント。\n抜け感のあるボートネックで、甘すぎずこなれ感が出ます。\n・おすすめスタイリング ペプラムデザインなので、デニムやシンプルなパンツ合わせがおすすめ。\nきれいめ素材なので、オンオフ問わず幅広いシーンに活躍してくれます。\n洗える 家庭洗濯 トレンド お出かけ 旅行 テーマパーク きれいめ サテン ニット 体型カバー ドッキング",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1072698/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "秋のコーディネートの主役に 軽やかな着心地のフレアスカート\n\n【素材】\nヴィンテージ風のフラワープリントを施した生地を使用。\n裏地が無く、軽やかな着心地です。\n【デザイン】\n秋のスタイリングに華やかさをプラスするフラワープリントスカート。\nウエストはオールゴム仕様＋紐付きなのでストレスフリーな穿き心地です。\nフレアシルエットですが、腰回りはボリュームを抑えたデザインですらりと縦長の印象に◎ ボトム スカート ロングスカート フレア\n\n【スタイリング】\n軽やかな印象なので、オーバーサイズのスウェットやニットともバランスよく着こなせます。\nワントーンの大人な着こなしも素敵です。",
+    "detail_source": "jsonld"
   }
 }

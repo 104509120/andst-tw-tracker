@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/636681/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 コーマ糸を使用し、表面を毛羽焼き加工することでなめらかな肌触りで、高級感のある素材。\n■デザイン 程良くルーズなオーバーシルエットで、一枚で着ても様になるロングスリーブTシャツです。\nシンプルなデザインをベースに胸元のワンポイント刺繍でデザインしたコンセプトロゴがポイントになり長くお使い頂けます。",
+    "detail_source": "jsonld"
   }
 }

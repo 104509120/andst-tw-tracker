@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/864916/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎日のお買い物から旅行のサブバッグまで、タフに使えるパッカブルエコバッグ。\n内側ポケットにくるりと収納できるパッカブル仕様で、コンパクトに持ち運び可能です。\n広げればマチ付きの大容量サイズに。\n肩掛けしやすい幅広の持ち手で、重い荷物の負担を軽減します。\n\n▼カラー違いのブラックはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

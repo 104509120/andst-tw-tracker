@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1053625/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "耳元に花咲く、繊細なレースの魔法 トレンドのレース素材を使用した、フェミニンでエレガントなピアスです。\nまるで耳元で小さな花が咲いたような、繊細で愛らしいデザインが魅力。\n大ぶりながらもレースならではの透け感と軽やかさがあり、顔まわりをぱっと華やかに魅せてくれます。\n甘すぎない洗練されたデザインで、カジュアルな普段使いから、お出かけスタイル、パーティーシーンまで幅広く活躍するアイテムです。\n\nレース ピアス ボタニカル フラワー ナチュラル",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1051544/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スライダー式パッケージに入ったシールセット ロゴや色んなキャラクターたちが入ったステッカーセット。\nスマホに挟んだり、ノートなどのデコレーションにピッタリ。\nスライダー式ジッパーバッグは、別の小物を収納したりと色んな用途でも使えます。\n■原産国：日本\n〈らんま1/2全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)高橋留美子・小学館／「らんま1/2」製作委員会\n\nらんま1/2 らんま シャンプー あかね Pちゃん 玄馬 パンダ シール ステッカー セット スライダー式 ジッパーバッグ",
+    "detail_source": "jsonld"
   }
 }

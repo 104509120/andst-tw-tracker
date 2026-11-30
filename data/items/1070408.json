@@ -19,8 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1070408/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "厚底デザインで自然にスタイルアップが叶うアイテム。\nソール部分は厚くてゴツめのシルエット、\nボリューム感のあるスニーカーですがとっても軽量なので\nたくさん歩くお出かけや通学、ダンスなど普段使いにもピッタリ◎\n大人顔負けのデザインで自然に高見えします！\nジャンル問わずどんなコーデにもなじみやすいカラーリングです。\n選べる3足1200円(税込)！合わせにオススメなソックスはこちら★\nアプリでご覧の方はこちら\nブラウザでご覧の方はこちら\n\n素材：甲材：合成皮革 ポリエステル 底材：合成底",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

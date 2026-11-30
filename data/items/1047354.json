@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1047354/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロな彩りで、空間にアクセントをプラスするファブリックアイテム レトロモダンな幾何学柄が印象的な、オリジナルのマット。\n玄関やベッドサイド、デスク下など、さまざまな場所に取り入れやすい50×70cmサイズです。\n落ち着いたレッドとブルーの2色展開。\n暮らしになじむモダンデザインが、お部屋のアクセントになり、足元から暮らしを彩ります。\n裏面には滑りにくい加工を施しているため、日常使いにも安心。\nお部屋の模様替えにもおすすめのアイテムです。\n\nオリジナル マット レトロ モダン アクセント 玄関 ベッドルーム 敷物 玄関マット ベッドサイド",
+    "detail_source": "jsonld"
   }
 }

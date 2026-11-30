@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1069274/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n1枚で映えコーデが完成するドッキングデザインの バルーンワンピース。\nクラシックなチェック柄のシャツワンピースに ポロニットを重ねたレイヤード風のデザインは 着るだけでトレンド感漂う主役級のアイテムです。\nアクセントになった袖口のリボンディティールや 太ももまわりを自然にカバーしてくれるバルーンシルエットもポイント◎\n\n【スタイリング】\nロングブーツや厚底ローファー×ソックスを合わせた 韓国っぽコーデがおすすめ！",
+    "detail_source": "jsonld"
   }
 }

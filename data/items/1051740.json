@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1051740/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ピアスホールが開いていなくてもつけられる、ノンホールピアス。\n耳が痛くなりやすい通常のイヤリングよりも、ラクチンなつけ心地です。\nスターモチーフでトレンド感もあるアイテムです。",
-    "detail_zh": "即使穿孔未開啟也可以穿戴的非穿孔耳環。\n它們比普通耳環更容易穿戴，因為普通耳環容易傷害耳朵。\n本商品以星星為主題，充滿時尚感。",
+    "detail_ja": "ピアスホールが開いていなくてもつけられる、ノンホールピアス。\n耳が痛くなりやすい通常のイヤリングよりも、ラクチンなつけ心地です。\nスターモチーフでトレンド感もあるアイテムです。\n\n素材：合金 鉄 ガラス 止め具:樹脂",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1063837/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デコレーションも楽しめる万能ポーチ バッグやベルトループなどに取り付けて持ち運べる、カラビナ付きのミニポーチ。\nハート型のポーチにniko and...のロゴが刺繍されたキュートなアイテム。\nスパンコールのワッペンチャームもアクセントに◎ 手のひらサイズで、リップや鍵、目薬などのすぐに取り出したい小物を入れるのにぴったり！\nファスナー付きなので、中身が落ちる心配がないのもうれしいポイント。\n単品ではもちろん、他のチャームと組み合わせるのもおすすめです！\n\nチャーム ストラップ キーホルダー チェーン カスタム デコレーション ハート ポーチ 小物入れ ニコロゴ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

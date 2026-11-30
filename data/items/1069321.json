@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1069321/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n1枚で着てもさまになる♪大人可愛いを詰め込んだ フェミニンムードのファーベスト。\n思わず触れたくなるふわふわのファー素材に 取り外し可能な胸元のリボンがアクセントになった 特別感たっぷりのデザインです。\n高めのウエスト切り替えからふんわりと広がる ペプラムシルエットはメリハリのあるラインを演出し、 スタイルアップ効果抜群も抜群！\n\n【スタイリング】\nミニボトム×ロングブーツにトップス感覚で合わせた 今っぽコーデがおすすめ◎ デニムを合わせた甘辛コーデや コンパクトなトップスをレイヤードしたスタイリングも可愛い♪",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/656390/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "これひとつでキッチンをすっきり見せ キッチンに欠かせないボトルラックとディッシュラックを掛け合わせた便利なアイテム。\nシンプルですっきり見えするので、そのまま出しておいても圧迫感がありません。\n一時的にまな板やペットボトルなどを乾かす場所としても◎ キッチンの限られたスペースを有効活用してくれるアイテムです。\n■原産国：中国 [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nアクセントカラーを使ったカジュアルなシリーズを展開します。\n※製造工程上、ワイヤー部分に吊り跡が見られる場合がございますが、製品の特性としてご理解ください。\n\nHOUSEHOLD GOODS ボトルラック ディッシュラック 水切り",
+    "detail_source": "jsonld"
   }
 }

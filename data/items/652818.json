@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652818/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アイスネックリングと合わせてお使いいただける保冷剤。\n常温に戻ってしまったアイスネックリングの再凍結に便利です。\n別売りのネックリングケースにぴったり入る丸型です。\n\n【使用方法】\n平らな状態にして、冷凍庫で約3時間冷やしてから使用してください。\n▼別売りのアイスネックリングはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ ▼一緒にお使いいただけるポーチ等はこちら\n・メッシュ保冷ショルダーポーチ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・クールリングポーチ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1063930/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nビジューロゴがアクセントになった ショート丈のフーディ。\nZIPを閉じればしっかり立ち上がる大きめのフードが 小顔効果抜群！\nデコルテをのぞかせると抜け感が生まれ、 大人可愛くスタイリングしていただけます。\n\n【スタイリング】\n同素材を使用した 「アソートレイヤードスカパン 1063922」や 「アソートポンチフレアパンツ 1063926」との セットアップコーデがおすすめです！",
+    "detail_source": "jsonld"
   }
 }

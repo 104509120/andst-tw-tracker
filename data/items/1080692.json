@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1080692/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "どこから見ても美シルエット♪ 切替フリルミニスカート\n【デザイン】\nハイウエスト×切替デザインで、 はくだけで抜群のスタイルアップと美脚効果を叶える優秀ミニスカート。\nウエスト周りはすっきり見せつつ、 切り替え下からふんわり広がるフレアラインがメリハリのある上品なシルエットを演出します。\nカラーは華やかなアイボリーツイードと、洗練された印象のグレーの2色展開。\n冬のデートや特別な日のお出かけもぴったりなアイテムです。\n\n【スタイリング】\nロングブーツと合わせれば、大人フェミニンな「キレイめお姉さんスタイル」の完成◎",
+    "detail_source": "jsonld"
   }
 }

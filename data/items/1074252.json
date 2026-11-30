@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074252/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "SETで着るとカワイイ！同素材のボトムスはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら\n\n◆デザイン フロントのワッペンロゴデザインがカワイイ、 ゆったりと着られるルーズパーカー。\nロゴやポケット部分についたスタッズがワンポイントに。\nWZIP仕様なので、コーデやシーン、ボトムスによって お好きな開閉具合で着用していただけます。\n◆素材 動きやすさたっぷりのスウェット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング 同デザインのスウェットパンツと合わせるSETUPスタイルがオススメ！\nホックデニムパンツやカーブデニムパンツ合わせでカジュアルに、 フリルショーパンやミニスカート合わせで甘辛MIXなコーデに。\nキャミソールやタンクトップの上から羽織ったり TシャツやロンT合わせで軽アウターとしても、上からデニムやレザーの アウターを重ねるのもカワイイ。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

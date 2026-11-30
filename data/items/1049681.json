@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1049681/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのフリルディテールがポイント♪ 1枚で着てもサマになるサマーニットベスト\n\n■Design 異なる編み柄をミックスさせた表情豊かなニットトップスが登場。\nスタイリング映えするフリルデザインが最大のポイントです。\nアームホールと裾にフリルを施すことで、華やかな印象に。\n程よく薄手なので、Tシャツの上に重ねたレイヤードスタイルも楽しめます。\n■Material 夏場でもさらっと快適な細番手の糸を使用。\n伸縮性があり、軽やかな着心地が魅力です。\nスタイリングに取り入れやすいカラーバリエーションで展開。\n■Styling デニムと合わせた、定番のカジュアルスタイルが◎ 今年はミリタリーボトムとのスタイリングが特にオススメです。\n気温に合わせてインナーを選ぶと長い季節楽しめます。",
+    "detail_source": "jsonld"
   }
 }

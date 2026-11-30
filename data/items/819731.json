@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/819731/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリアなお花が映える、フェミニンなパール調ネックレス 上品な光沢感のある小粒のパール調ビーズとポイントでクリアな立体フラワーモチーフをあしらったネックレス。\nどんなお洋服にも涼しげにマッチする薄いパープルと、スタイリングの差し色になってくれるグリーンの2色展開。\n\nシンプルになりがちな夏のTシャツコーデにプラスするだけでアクセントになるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

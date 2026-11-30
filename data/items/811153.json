@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/811153/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "じゃらじゃらデザインが可愛いPVCケース 魔法の天使クリィミーマミ×studio CLIPのコラボから、PVCカードケースが登場！\nマミの『魔法のステッキ』と『ネガ』or『ポジ』の可愛いチャーム付き。\nカード以外にもリップや目薬など、すぐに取り出したい物を入れても便利◎ バッグなどに付けてチャーム感覚で使える便利なアイテムです。\n■原産国：中国 (C)ぴえろ\n\nクリィミーマミ マミ カードケース 小物 収納 チャーム 魔法のステッキ ネガ ポジ PVC ポーチ",
+    "detail_source": "jsonld"
   }
 }

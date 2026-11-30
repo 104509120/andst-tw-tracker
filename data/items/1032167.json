@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1032167/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レイヤードしたようなウエストデザインがポイント♪ 1枚でサマになるワイドデニム\n\n■Design 合わせやすさと、エッジのバランスが魅力のワイドデニム。\nダブルウエストデザインで、コンパクトトップスとの相性◎ 薄手で柔らかい生地感で、暑い季節も快適に過ごせます。\nストレートワイドなシルエットなので、ラインを拾いにくく、脚を長く綺麗にみせてくれるところも魅力です。\n■Material 薄手で柔らかい生地を使用。\n肌に張り付きにくく、汗ばむ季節も快適に過ごせます。\n■Styling 甘めのブラウスと合わせたスタイルが今年らしく◎ トップスをインして、ウエストを見せるスタイルもオススメです。",
+    "detail_source": "jsonld"
   }
 }

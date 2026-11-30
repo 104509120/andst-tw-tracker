@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1047407/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "取り外し可能なポーチ付きで、 普通のベルトとしても、トレンドのウエストマークアイテムとしても使える こなれ感たっぷりの2WAYベルト。\nポーチにはRがtwinになったレピピのロゴが型押し、サイズの異なるスタッズが あしらわれているのがカワイイポイントです◎ パンツに合わせたり、ワンピースの上に合わせるのもオススメ。\nいつものコーデやシンプルなコーデに合わせるだけで、一気にコーデが お洒落な着こなしになる万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

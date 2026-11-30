@@ -23,8 +23,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1076459/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "使いやすいデザインとリラックス感のあるシルエットが魅力\n\n■ポイント ざっくりとしたリブ編みで仕立てたニット素材のZIPパーカー。\nシンプルなデザインでワードローブに取り入れやすく、様々なテイストのコーデに合わせられます。\nダブルジップ仕様なので、上下を開けて抜け感を出す着こなしもおすすめです。\n程よくゆとりのあるドロップショルダーシルエットで、重ね着してもごわつきにくく快適な着心地です。\n■素材 アクリルが含まれているので保温性があり、これからの季節の羽織りにぴったりです。\n厚みがありますが軽量なので、ストレスフリーな着心地です。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

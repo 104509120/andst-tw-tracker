@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1063867/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気のアイテムが秋冬仕様にアップデート！\n大人可愛いレースデザインのVネックカーディガン\n\n【素材】\nソフトタッチなウール見え素材を使用。\n起毛感が特徴です。\n【デザイン】\n7ゲージで作成されたレース付きVネックカーディガン。\n前立てから襟ぐりまで続くレースがポイントの大人可愛いデザインです。\n嬉しい前後2WAY仕様なので、幅広い着こなしをお楽しみいただけます。\nトップス ニット 2WAY レース\n\n【スタイリング】\n甘めなデザインですが、デニムパンツやチノパンなどカジュアルなアイテムとも好相性◎ 襟元や袖口からインナーを覗かせた着こなしもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

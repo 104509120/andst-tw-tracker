@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1055456/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "2027年版、猫好きさん必見の卓上カレンダー 「ねこと○○」をテーマに描かれた、イラストレーターそで山かほ子によるマンスリーダイアリー。\n中のページはシンプルでアレンジしやすく、使いやすいアイテムです。\nコンパクトで持ち歩きに便利なサイズ感が嬉しいポイント◎ ■2026年12月始まり ■月曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 スケジュール帳 マンスリー 手帳 ノート ネコ 猫 そで山かほこ イラストレーター B6",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

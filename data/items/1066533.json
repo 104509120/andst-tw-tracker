@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066533/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "洗えるツイルキャップ\n\n・素材/機能 手洗い可能 しっかりとしたツイル素材でありながら、 ご自宅で手軽に洗えるため、 汗ばむ季節やアクティブなシーンでも常に清潔に着用できます。\n・デザイン フロントに施された上質な刺繍デザインが、 シンプルなメンズコーデの絶妙なワンポイントになる洗えるツイルキャップです。\n汗や汚れが気になってもご自宅で手軽に洗えるため、 普段使いからアウトドアまでいつでも清潔に活躍する万能アイテムです。\n\n・おすすめスタイリング スポーティな装いはもちろん、 綺麗めなコーディネートの外しアイテムとしても幅広く合わせていただけます。",
+    "detail_source": "jsonld"
   }
 }

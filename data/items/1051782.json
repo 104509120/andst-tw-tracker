@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1051782/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "2027年版、干支のヒツジをモチーフにしたダイアリー 2027年の干支のヒツジが表紙と裏面で全身がつながるデザインのダイアリー。\n塩ビ素材のカバーなので、汚れもサッと拭き取れます。\n中面は、月間の見開きページのみでスケジュールを管理する、マンスリータイプ。\nウィークリーページが無いため、薄くて軽く、持ち運びにも便利◎ コンパクトに持ち歩けるポケットサイズなのも嬉しいポイントです。\n■2026年10月始まり ■月曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 手帳 ノート スケジュール帳 カレンダー 干支 未 ひつじ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

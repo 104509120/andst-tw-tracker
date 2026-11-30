@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1076066/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ もちっとした糸に起毛加工で毛足感を出しています。\nふんわり軽くソフトタッチな風合いで柄の入ったWジャガード編みです。\n■デザイン■ 柄を起毛加工でぼかした真面目すぎないアーガイル柄のカーディガン。\n柄の配色がどれも合わせやすく優しい印象になります！\nボデイは少しゆったりなバスト感で着丈はコンパクトですっきり着用可能。\n\n■スタイリング■ 主役になる1枚なのでボトムはシンプルに合わせるのがおすすめです！\nロングスカートにスニーカー合わせでデイリーに、ブーツを合わせておでかけスタイルなど着回しを楽しんでいただけます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

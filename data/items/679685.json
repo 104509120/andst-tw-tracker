@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/679685/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "遊び心とカジュアルさを兼ね備えたステーショナリーシリーズ 韓国クリエイターの感性が詰まったデザインを、日常のステーショナリーとして楽しめるCREATORS CIRCUS。\n海外クリエイターのデザインや韓国テイストの文具を楽しみたい方に適したアイテムが魅力的。\n実用性の中に、クリエイティブな感性を感じられるシリーズです。\nこちらは、大きさとデザインが異なった付箋のセット。\n勉強や仕事のちょっとしたメモをするのにちょうど良いアイテムです。\n■原産国：日本\n\nCREATORS CIRCUS クリエーターサーカス 付箋 ふせん セット NEONMOON ネオムーン Wai kei ワイケイ",
+    "detail_source": "jsonld"
   }
 }

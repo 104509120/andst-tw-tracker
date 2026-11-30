@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1079157/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFFPRODUCE more+me 人気スタッフtoyo .がプロデュースする 「もっと私らしく自分が主役になれる服」\n\nウールライクなふっくらとしたボリューム感のある合繊素材をハイゲージで編み立てることで軽い着用感とシワになりにくい仕上がりとなっています。\nウエスト部分にはフリルをあしらい、シンプルすぎず華やかに着られるデザインに仕上げました！\nフロントのハートボタンがさりげないアクセントになってくれます。\n程よくコンパクトなシルエットで、スカートにもパンツにも相性抜群です◎ カラーは、大人の女性にも取り入れやすい秋冬らしい3色展開にしました！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

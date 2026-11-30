@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/672069/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アジアン雑貨 ラタン素材で雰囲気アップ タイでハンドメイドで一つずつお作りしたラタン製のコースター。\nグラスを置くだけで一気に涼し気な雰囲気に。\n一緒に展開しているグラスと合わせて使うのがおすすめです。\n■原産国：タイ\n※本製品は、ハンドメイドのため一点ずつ仕上がりに個体差がございます。\n\nアジア アジアン雑貨 ラタン コースター ハンドメイド",
+    "detail_source": "jsonld"
   }
 }

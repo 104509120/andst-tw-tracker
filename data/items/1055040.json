@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1055040/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "リバーシブルで着こなしの幅が広がるトレンドのムートンベスト\n\n【素材】\n柔らかなポリエステル素材を使用。\n【デザイン】\nボアとスウェードをボンディングした柔らかい生地を使用したムートンベスト。\n表裏どちらでも着用出来るリバーシブル仕様で、ボア面とスウェード面で２つの表情を楽しめます。\nあえてフロントに留め具を無くし、着流しでさっと羽織って着用出来ます。\nベスト ジレ ムートン ボア\n\n【スタイリング】\nショート丈なのでレイヤードコーデが組みやすいのがポイント。\n寒い時期には手持ちのコートにインしても使えてオシャレで便利なアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

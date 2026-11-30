@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/678470/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "一定時間冷たさが持続する「PCM素材」のアームカバー。\n約28℃前後で温度をキープし、ひんやり感が安定します。\n冷感が弱くなった場合は、風通しの良い場所やクーラーの効いた室内に置いておくだけで、再び冷却効果が復活。\n何度でも繰り返し使えるので、毎日の外出やアクティビティに大活躍します。\n紫外線カット率99%で日焼け対策ができるのも嬉しいポイント。\nアームホール付きで、手の甲までカバーできます。",
+    "detail_source": "jsonld"
   }
 }

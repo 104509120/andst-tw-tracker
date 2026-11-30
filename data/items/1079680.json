@@ -19,8 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1079680/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "■素材■ トレンド性が高い綿100%のアイレットジャガード素材を使用しています。\n■デザイン■ タイト過ぎないサイズ感でアウトでもインでも着やすいプルオーバーです。\nフロントはZIPでハイネックデザインです。衿は高すぎずZIPを閉めても着やすくしました。\n無地と花柄プリントのアソートで展開しています。\n■スタイリング■ タイトスカートを合わせて女性らしく着こなしたり、ワイドパンツ等と合わせてカジュアルに着こなしたり。\nコンパクトなシルエットなのでボリュームのあるボトムともバランスよく着ていただけます。\nジャケットのインナーとして着るのもオススメです。\n\n素材：綿 100%\n洗濯表示：ホワイト05で計測しています。",
+    "translator": "gtx",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

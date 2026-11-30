@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1056355/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "2種類の生地で仕立てた、ふんわり小花柄シュシュ\n\nクラシカルな小花柄の生地と、ほんのり透ける無地のシアー生地を贅沢に組み合わせ、表情豊かな仕上がりに。\n2種類の生地を使うことで、たっぷりのボリューム感と、奥行きのある上品な雰囲気を作り出しています。\nさっと結ぶだけで、ヘアスタイルに女性らしい華やかさをプラス。\n手首につけて、コーディネートのアクセントにするのもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

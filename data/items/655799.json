@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655799/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "木目を活かしたシンプルな形状のウッドスタンド。\n観葉植物や多肉植物との相性抜群です。\n複数鉢をバランス良く飾れて、空間に奥行きを演出します。\nフラワーベース、小物、アロマ、キャンドルのディスプレイ台としても活躍するアイテムです。\nサイズ違いのMサイズと組み合わせて、一緒にディスプレイするのもおすすめ。\n\n■耐荷重：2kg ▼同シリーズのMサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

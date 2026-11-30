@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1044421/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ベロア風の質感で大人っぽくきまるビスチェ\n\n・デザイン ベロア見えするモール素材のビスチェ。\n伸縮性があり着脱しやすいです。\n一枚で着映えるペプラムデザイン。\nペプラム部分とボディが同柄の編み地ですっきりと見え、大人っぽく仕上げています。\n・おすすめスタイリング ボリュームのあるパンツや、細身のスカートと合わせやすいです。\nカットソーはもちろん、シャツとも相性が良いです。\n重ね着 レイヤード キャミ 着映え Aライン 体型カバー お出かけ 旅行",
+    "detail_source": "jsonld"
   }
 }

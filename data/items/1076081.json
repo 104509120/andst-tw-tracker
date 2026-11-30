@@ -20,7 +20,13 @@
   "max_price": 3090,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1076081/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "機能性とデザイン性を両立した、デイリーに頼れるスタイリッシュショルダー\n\nDESIGN マットで柔らかなフェイクレザーを使用した、トレンド感あふれるショルダーバッグ。\nフロントやサイドにあしらわれた豊富なポケットデザインが、シンプルなスタイリングにアクセントをプラスします。\nフロントには斜めに配置されたジップポケットとフラップ付きポケット、両サイドにもポケットを備え、鍵やスマートフォンなどの小物を整理してスマートに収納可能。",
+    "detail_source": "jsonld"
   }
 }

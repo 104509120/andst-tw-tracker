@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/670091/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "折り込むだけで組み立て簡単！\n折り込むだけで簡単に組み立てられる収納ボックス。\n使わないときはフラットに折りたたむことができるので収納も困りません。\n背面にワンポイント刺繍があるのもおすすめポイント。\nセットで揃えていただいてもかわいいですよ。\n■原産国：中国\n※椅子としての使用はできません。\n※摩擦(特に湿った状態)により色移りすることがございます。他の物との組み合わせにご注意ください。\n〈ぽっこし全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)KENELEPHANT\n\nぽっこし 収納 収納ボックス 折り畳み セット",
+    "detail_source": "jsonld"
+  }
 }

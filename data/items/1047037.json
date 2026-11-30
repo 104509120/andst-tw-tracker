@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1047037/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "今年らしいスタイリングが叶う♪ いつものスタイルを格上げしてくれる紐ベルト\n\nシンプルなスタイルにプラスするだけで、抜け感を演出してくれます。\n大きめなトップスや、ジャケット、ワンピースなど幅広いアイテムに合わせて楽しめるところが◎ いつものスタイルをおしゃれに見せてくれる万能ベルトです。",
+    "detail_source": "jsonld"
   }
 }

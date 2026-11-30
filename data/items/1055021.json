@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1055021/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "空気のように軽い、エアかるシリーズ\n\n・機能 撥水 晴雨兼用 抗菌防臭 軽量\n・デザイン 水濡れに強い加工で、雨の日でも安心して履ける晴雨兼用ブーツ。\n4cmの浸水に4時間耐える防水性を備えています。\nトレンドの厚底デザインですが、見た目に反して軽くストレスフリー。\n適度なボリューム感でカジュアルすぎず、さまざまなスタイリングに合わせやすいです。\n天気問わずデイリーに使えます。\nさらにインヒール内蔵で脚長効果も期待できます。\n完全防水ではありません。\n梅雨 悪天候 台風 通勤 通学 レイン アウトドア キャンプ 旅行",
+    "detail_source": "jsonld"
   }
 }

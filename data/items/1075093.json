@@ -30,7 +30,13 @@
     "pct": 33.6
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1075093/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nフロントに大きくあしらわれたリボンと 裾周りのふんわりとしたバルーンシルエットが パッと目を惹く着映え感抜群のジップパーカー。\n身頃部分にはリラクシーなスウェット生地を使用。\nデイリーに使いやすい着心地の良さはそのままに、 裾回りにはハリのある異素材をドッキングすることで 動くたびにふわりと広がる可愛らしい立体感をキープしてくれます。\n\n【スタイリング】\nカジュアルになり過ぎないよう、ミニボトムにブーツを合わせて メリハリのあるスタリングを◎",
+    "detail_source": "jsonld"
   }
 }

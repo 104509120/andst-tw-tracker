@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056921/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFFPRODUCE more+me WEBスタッフのRioがプロデュースする 「リアルに欲しいを詰めた、こだわり小物」\n\nマルシェバッグのフォルムをベースに、デイリーユースにぴったりの大容量トート。\n巾着バッグの素材とは変化をつけ、軽やかで万能なナイロン素材を採用しています。\nA4資料や13インチPCが収まり、通勤・通学にも最適です。\nショルダーストラップを長めに設計しているため、 厚手のアウターを着る季節でもストレスなく肩掛けが可能。\n開口部には中身が見えにくいスナップボタンが付いており、 小物をすっきり整理できる内ポケットも備えた、使い勝手の良い設計です。\n「急いでいる朝でも、これを持っておけば大丈夫！」と思える使いやすいデザインで、 どんなコーディネートにも合わせやすい「ベージュ」と「ブラウン」の2色展開です。\n\n【SNS】\n・STAFF BOARD\n・Instagram 全ラインアップはこちら↓ ブラウザ／アプリ",
+    "detail_source": "jsonld"
   }
 }

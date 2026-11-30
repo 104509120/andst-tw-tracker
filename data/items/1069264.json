@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1069264/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 アクリルの軽さと保温性、ポリエステル・ナイロンの耐久性、レーヨンと再生繊維（セルロース）のなめらかな肌触りと毛のあたたかみを兼ね備えた、快適で扱いやすい素材です。\n■デザイン 立体的でクラフト感のある編み地が特徴の、ややゆとりのある短丈シルエットのポロカーディガンです。\n襟付きデザインなので、ジャケット感覚で羽織れるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

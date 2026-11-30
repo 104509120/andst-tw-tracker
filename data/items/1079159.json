@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1079159/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFF PRODUCE more+me 人気スタッフサトムラがプロデュースする 「もっと私らしく自分が主役になれる服」\n\n適度な厚みで着心地の良い綿の天竺素材になります。\n日常使いしやすいボーダーTを作成しました。\nゆったりとしたシルエットにたぷっとした袖がポイントです☆ また、丈感はインしてもしなくても大丈夫ば絶妙な長さに設定し、体型カバーも叶う一枚です。\n今回カラー展開はベーシックで使いやすいカラーと個性のあるカラーの３色展開でどんなテイストの方でも楽しめるカラーをご用意しました。",
+    "detail_source": "jsonld"
   }
 }

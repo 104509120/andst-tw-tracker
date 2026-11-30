@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063346/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 表面に起毛感のある花柄レース素材を使用しています。\n■デザイン■ タイト過ぎないサイズ感で1枚でも着やすく仕上げました。\n袖はクシュっとなるように少し長めに。\nシンプルなデザインですが、 素材やサイズ感が今年らしいアイテムです。\n\n■スタイリング■ ジャケットなどと合わせると今年らしいスタイリングに。\nまだ暑い生地は1枚でももちろん、Tシャツ等をレイヤードしてもかわいいです。",
+    "detail_source": "jsonld"
   }
 }

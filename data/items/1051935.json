@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051935/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nデコルテを華やかに演出するBIGリボンと ボリューミーなパフスリーブが最大限に女の子らしさを 惹きたててくれるブラウス。\n身頃はコルセット風の切り替えデザインを入れて、 程よくボディラインに寄り添いウエスト周りを すっきり華奢見えさせてくれるのがポイントです！\n\n【スタイリング】\nデニムやコンパクトなミニボトムを合わせて 甘さを抑えたキレイめな大人コーデがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

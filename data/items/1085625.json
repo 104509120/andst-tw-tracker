@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1085625/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 1枚はもちろん、カーディガンやパーカーなどの インナーとしても着ていただけるとっても便利なコンパクトトップス。\nフロント部分にはTwinRのロゴ刺繍入りでさり気ないワンポイントに。\nどんなボトムスとも合わせやすい絶妙な丈感で、 自然にスタイル良く見せてくれるアイテムです◎ ◆素材 綿100%の着心地の良い素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング ホックデニムパンツやカーブデニムパンツ、スウェットパンツ合わせで カジュアルストリートな着こなしが◎ ミニボトムと合わせてコンパクトなコーデもカワイイ。\nカーディガンやパーカーからちらっと見える着こなしも。\nシンプルなデザインなので、柄物やカラーのアイテムなどとも相性バツグン！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

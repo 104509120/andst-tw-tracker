@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051872/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "見た目も暖かいふわふわのシャギー起毛\n\n・素材/機能 手洗い可\n・デザイン ふんわりとしたやわらかな肌触りが魅力の、シャギー起毛マフラーです。\n表面に長めの毛足（シャギー加工）を施しており、 見た目にもほっこりとしたぬくもりが伝わります。\nふわふわの質感に仕上げています。\n・おすすめスタイリング ふっくらとしていて暖かく、 首元にくるっと巻くだけで秋冬コーデにやわらかな季節感をプラス。\n主張しすぎないシンプルなデザインと生地感なので、 どんなお洋服にも合わせやすいのが魅力です。\nプレゼント デイリー使い 旅行 お出かけ 通勤 通学",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/902693/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フロントに遊び心のある乗り物モチーフとロゴ刺繍をあしらった、モチーフロゴキャップ。\nウォッシュ感のある落ち着いた風合いの生地に、刺繍を施し、大人のカジュアルスタイルにぴったりなアイテムです。\nそれぞれのカラー毎に異なるモチーフやロゴをデザイン。\n背面のアジャスターでサイズ感の微調整が可能です。\n綿100%なのでオールシーズンお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

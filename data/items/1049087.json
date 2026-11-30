@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1049087/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "学校やお出かけに持ち運びやすい\n\n・機能 高通気 イージーケア\n・デザイン 毎年大人気の「ズットパットシャツ」が、新しいデザインになって今年も登場しました。\n裾がドロスト仕様になっているため、コードをキュッと絞ることで丈感の調整ができ、スタイルアップ効果が叶います。\nサラッとした肌触りの素材感で、まだ暑さが残る時期から快適に着ていただける一着です。\n\n・お勧めスタイリング ウエストレイヤードイージーパンツや、デニムパンツなどのロングボトムとのスタイリングがおススメです。\nインナーを選ばずパッと羽織れる万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

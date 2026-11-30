@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063393/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カジュアルからきれいめまで幅広く馴染む機能派バッグ\n\n・素材/機能/アップデート 撥水ポリエステル 2way\n・デザイン/アップデートポイント 綺麗見えする撥水加工をしたポリエステル素材とPUのハンドルを組み合わせたトートバッグ 内装はPCが収納できるスリーブや小物用ポケット、ボトルポケットがついており、 外観のスッキリした見た目とは反して機能的な作りになっています。\n\n・お勧めスタイリング クリーンカジュアルからビジネススタイルまで合わせ易いデザインです。",
+    "detail_source": "jsonld"
   }
 }

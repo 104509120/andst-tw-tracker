@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074248/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン こなれ感たっぷりのロンT。\nラグラン×レースのデザインでカジュアル過ぎないGIRLYな印象に。\nフロントには存在感のある英字グラフィックが施されていて コーデのアクセントに。\n季節の変わり目や日除け、冷房対策にも◎ ◆素材 柔らかくて着心地の良い素材。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング ホックデニムパンツやカーブデニムパンツ、カーゴパンツ スウェットパンツ合わせでメンズライクな着こなしや ショーパン、デニムスカート合わせで甘辛MIXなコーデがオススメ。\n足元はボリューム感のあるブーツやミュールを合わせると お洒落さん見えしてカワイイ。",
+    "detail_source": "jsonld"
   }
 }

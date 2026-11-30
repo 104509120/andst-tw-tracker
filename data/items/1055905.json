@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1055905/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n「2WAYレーストリムBIGシャツ 1056916」と セットでスタイリングできちゃうニットビスチェです。\nフロントにはシャツ生地と同素材のリボンを施し、 1枚でも着映えするアイテムに仕上げました。\nウエストで切り替え、裾に向かって広がるシルエットなので 腰周りもすっきりとカバーしてくれます。\n\n【スタイリング】\nジャケットのインナー使いやレイヤードアイテム次第で 着回しが楽しめるアイテムです◎",
+    "detail_source": "jsonld"
   }
 }

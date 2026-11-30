@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1057835/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ メランジ感を色に合わせて組み合わせたリブ組織のニット。\n■デザイン■ 絶妙な色のメランジが特徴です。\nトレンドのフリルが可愛い印象の1枚。\n肩幅、身幅は少しコンパクトですがリブなので 体のラインを拾わず着丈も程よく短いのがポイントです。\n\n■スタイリング■ フリルが可愛い印象ですがあえてパンツ合わせも素敵です。\nワンピースの羽織りとしてもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

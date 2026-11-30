@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052729/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クラフト感のある総レース柄がスタイリングを華やかに 嬉しいダブルフロント仕様のニットカーディガン\n\n【素材】\nバルキーな膨らみを持った綿素材を使用。\nクラフト感のある総レース柄がポイントです。\n【デザイン】\n3ゲージで作成されたダブルフロント仕様のニットカーディガン。\nクロシェライクなニットパーツと刺繍レースを組み合わせた、デザイン性のある一着。\n前後2WAYで着用可能なため、スタイリングの幅が広がります。\nトップス カーデ ニット 2WAY\n\n【スタイリング】\nインにシャツやカットソーを合わせていただくのがおすすめ。\n襟にデザインのあるブラウスを合わせた甘めの着こなしも素敵です。",
+    "detail_source": "jsonld"
   }
 }

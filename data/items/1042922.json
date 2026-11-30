@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1042922/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ミニスカート風だから安心\n\n・デザイン ミニスカートよりもカジュアルに穿きやすいペプラムショートパンツです。\nショートパンツ一体型のため、沢山動いても安心です。\nショートパンツ付きのデザインにすることで可愛くなりすぎず、甘めにも辛めにも幅広くコーディネートできます。\n右側のみパンツ部分にポケットが付いており、便利に使えます。\nまた、後ろウエストのゴムはアジャスター仕様になっているため、簡単にサイズ調節が可能です。",
+    "detail_source": "jsonld"
   }
 }

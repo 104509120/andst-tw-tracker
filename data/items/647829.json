@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/647829/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "内ポケットに収納して、付属のカラビナをバッグやリュックに付けておけば、いざというときにすぐ使えるエコバッグ。\n肩から掛けても落ちにくい持ち手と、しっかり容量のあるサイズ感で何個あっても便利なアイテム。\n毎日楽しくお使いいただけるカラーリングをご用意しました。",
+    "detail_source": "jsonld"
   }
 }

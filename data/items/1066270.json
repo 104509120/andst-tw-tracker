@@ -23,8 +23,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1066270/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "トレンド継続中のネコミミワッチ。\n柔らかいふわふわなシャギー素材がカワイイ♪\n被ると暖かい＆一気に秋冬ムード高まるアイテムです◎\n\n素材：本体:ナイロン100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": {
     "date": "2026-11-26",

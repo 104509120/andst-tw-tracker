@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/647566/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アイスネックリングを持ち運べる、メッシュ保冷ショルダー付きポーチ。\nショルダーは取り外し可能なので、外してポーチとしてもご使用いただけます。\nマチがあり、お菓子などの小物の持ち運びにも便利です。",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1066512/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バックルの位置を変更可能★ シンプルで幅広いスタイルに合わせやすいサボ\n\nビンテージライクな風合いで、幅広いスタイルに合わせやすいボリューム感が控えめのサボ。\nバックルを足の甲側に倒すことで、さりげないアクセントに♪ かかとの後ろに移動すると、足をしっかりホールドしてくれます。\n高すぎない太めのヒールなので、安定感があり、歩きやすいところが◎ さりげなくスタイルアップしてくれるところも嬉しいポイントです。",
+    "detail_source": "jsonld"
   }
 }

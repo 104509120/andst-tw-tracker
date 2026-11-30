@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1057755/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n3.5ゲージのモヘア混素材を使用しています。\n【デザイン】\nモヘア混ならではのヘアリーでふくらみのある素材感が素敵なベストです。\n糸の表情を活かした甘編みで、柔らかな雰囲気に仕上げています。\nいつものコーディネートにプラスするだけで秋冬コーデに早変わり。\n8,9月ごろはレイヤーせずに使うと先取りコーデが簡単に完成します。\n\n【スタイリング】\nシンプルなデザインなのでブラウスやTシャツ、どんなインナーともベストバランスで着ていただけます。\n発色の良さを味わえるカラフルなカラー展開で、コーディネートのポイントになります。",
+    "detail_source": "jsonld"
   }
 }

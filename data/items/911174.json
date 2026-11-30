@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/911174/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ポジティブなメッセージを刺繍した、シンプルで使いやすい万能キャップ 洗いを掛けた風合いの良いコットン生地と、細かな千鳥格子柄の生地をアソートで使用した、こなれ感たっぷりのキャップ。\nフロントには小さめのロゴをあしらい、どんなスタイリングにも馴染むシンプルで使いやすいデザインに仕上げました。\nそれぞれの刺繍ロゴには各国の「前向きな意味を持つ言葉」が込められています。\n\n帽子 キャップ コットンキャップ ロゴキャップ",
+    "detail_source": "jsonld"
   }
 }

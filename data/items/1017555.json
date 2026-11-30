@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1017555/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタッズデザインがカワイイ、即トレンド見えするポーチ。\nRがtwinになった、レピピロゴの型押しが 主張しすぎずワンポイントに。\nチェーン付きなのでベルトループに付けてウエストマークしたり、 バックに付けるのがオススメです。\nリップや目薬、ミニサイズのミラーや、ICカード、ヘアアクセなど 小物を持ち運ぶのにピッタリなサイズ感です。\nGIRLYさんも使いやすいピンク、ウエスタン感あるブラウン、COOLなブラック こなれ感たっぷりな3色展開です。",
+    "detail_source": "jsonld"
   }
 }

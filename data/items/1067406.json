@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1067406/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "はずむ、ときめく 行き先は自由 らくっションシリーズ\n\n・機能 撥水 抗菌防臭\n・デザイン グローバルワークの秋冬定番商品。\nサッと履けて暖かく、柔らかい履き心地でデイリー使いに大人気です。\nアッパーには光沢のあるスエードや、シボ感のあるレザー調の素材を使用。カジュアルなデザインながら高級感があります。\n様々な色・柄のファーがつま先まで暖かく、足当たりのふわふわ感にこだわり。\nインソールにはクッション内蔵、ソールにも屈曲性があり、しなやかな履き心地。\n一度履くとやみつきになる一足です。\n通勤 通学 旅行 お出かけ 仕事 オフィス デイリー使い",
+    "detail_source": "jsonld"
   }
 }

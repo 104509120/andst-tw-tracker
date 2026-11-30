@@ -19,8 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074915/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "ふわふわもこもこで一気に秋冬ムード高まるシュシュ。\ntwinRのシルバーロゴプレートが付いていて、動く度揺れるのがカワイイ。\nサイドでくくるのが今期のトレンドです◎\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

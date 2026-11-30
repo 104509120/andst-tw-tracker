@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/682411/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スマホを可愛く簡単にアレンジ ウシシとプチンのマスコットが揺れるスマホチャーム。\nお手持ちのスマホやタブレットに装着して、簡単にアレンジできます。\nチャームは取り外し可能で、別のアイテムに付けても◎ 手に取るたびに癒されるアイテムです。\n■原産国：中国\n※落下防止を保証するものではありません。\n※取り外しする際は、剥がす際に端からゆっくりと剥がしてください。\n〈ぽっこし全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)KENELEPHANT\n\nぽっこし ウシシ プチン スマホ チャーム",
+    "detail_source": "jsonld"
+  }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066914/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "旬スタイルが即完成\n\n・デザイン 薄手のロンTと起毛感のあるビスチェのセットアイテム。\nスタイリングを考える手間なく、これ一つで今っぽさが叶います。\nシンプルデザインで、バラバラでも着回しできるのも嬉しいポイント。\nインナーはさらっとしていて、ロングシーズン活躍します。\nビスチェの肩紐は長さ調整可能。\n伸縮性もあるので着脱楽ちんです。\n・おすすめスタイリング ワイドパンツやコクーンパンツなど、ボリュームがあるボトムと好相性。\nコスパ SET キャミ 旅行 お出かけ",
+    "detail_source": "jsonld"
   }
 }

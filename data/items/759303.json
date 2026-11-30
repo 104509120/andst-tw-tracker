@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759303/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毛玉になりにくく、ながーく着られる\n\n・機能 アンチピリング 毛玉になりにくい マシンウォッシャブル\n・デザイン なめらかかつサラッとしている、着心地の良い素材を使用したリブカーディガン。\n身体のラインを拾いすぎず、程よいフィット感のあるすっきりとしたシルエットです。\n配色の重ねえりがポイント。\nボタンは小さめで、トップスとしても着やすいです。\n・おすすめスタイリング ボタンを留めて旬なトップスとして、開ければ軽やかなアウターに。\n配色デザインがきいているので、一枚でトレンド感のあるスタイルが完成します。\n家庭洗濯 洗える 羽織 ハオリ バイカラー 通勤 仕事 細見え",
+    "detail_source": "jsonld"
   }
 }

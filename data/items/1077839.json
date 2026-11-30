@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077839/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nボリューム感たっぷりの立体フリルが目を惹く主役級オフショルニット。\nぐるりとあしらわれたフリルが顔まわりをパッと明るく魅せ、トレンド感あふれる華やかな印象に。\n身頃はすっきりとしたリブ編みで身体のラインを綺麗に魅せつつ、高めのウエスト位置からふんわり広がるペプラムシルエットで細見え効果も◎ 1枚でとびきり甘く仕上がるので、特別な日のおでかけやデートにもぴったり♪\n\n【スタイリング】\nミニボトムを合わせるとスタイルアップ効果抜群！\nフレアパンツを合わせればオトナっぽコーデに仕上がります◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

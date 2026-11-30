@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1057348/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nカジュアルなカットショートパンツに裾レースを施して ヘザーらしい甘めアクセントをプラスしたアイテムです。\n伸縮性のある柔らかなカットソー素材なので、 コンパクトなシルエットなのに履き心地は抜群！\n1枚でもレイヤードでも幅広くスタイリングしていただけます。\n\n【スタイリング】\nミニワンピースやオーバーサイズのトップスを合わせて 裾からレースをちらっとのぞかせるスタイリングがおすすめ◎",
+    "detail_source": "jsonld"
   }
 }

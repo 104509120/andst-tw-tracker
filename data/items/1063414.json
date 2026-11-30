@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063414/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 綿100%とポリエステルを編み込む事で、綿の柔らかさとポリエステルの軽さを表現したニットとなっています。\nまた、ダブルジャガードという編み方なので、膨らみを持たせてスウェットのような見え方を表現しています。\n■デザイン カジュアルになりがちなヘンリーネックをニットで表現しました。\n三本針や袖口リブのタックデザインなどスウェット見えしつつ、ニットなので品がありキレイめな見え方に仕上げています。\n抜け感のあるヘンリーネックが、一枚でもレイヤリングが叶うアイテムです。",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 29.7
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1070427/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ヴィンテージライクな風合いが魅力♪ 着回し力抜群のスウェットトップス\n\n■Design JEANASISで定番のスウェットに新作が登場♪ 裾や袖、襟元をボーダー生地で修理したようなデザインがポイントです。\nゆとりのあるオーバーサイズでスタイリングにこなれ感をプラス。\nヒップにかかるくらいの着丈なので、ボトムを選ばずに楽しめます。\n■Material 肌柔らかい肌当たりのウラケ生地を使用。\nヴィンテージ加工を施すことで柔らかい生地に仕上げました。\n■Styling デニムと合わせた王道のカジュアルスタイルが◎ ジャケットを合わせたり、スカートを合わせたミックススタイルもオススメです。\nインナーにシャツを合わせたスタイルも今年らしくて◎\n※本製品は生産の過程で加工の色味・風合いに個体差が生じます。",
+    "detail_source": "jsonld"
   }
 }

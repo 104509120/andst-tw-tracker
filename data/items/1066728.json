@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066728/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スポンディッシュな素材感が魅力の一着\n\n・素材/機能 吸水速乾 イージーケア ポリエステルながらスポンディッシュな素材感の、 ライトクッションシリーズ新素材。\n・デザイン 全体的にミニマルなデザインに仕上げています。\nポケットはシームポケットにすることで、 都会的な印象にしています。\n\n・おすすめスタイリング クリーンなスラックスと合わせて、 都会的なスタイリングがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

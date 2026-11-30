@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/824120/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "イージーケアで日常使いしやすい大人見え羽織りシャツ\n\n・素材/機能 お手入れが簡単なイージーケアのネップ調素材です。\nごわつきが少なく、カジュアル過ぎないネップ見えが着用シーンの幅を広げます。\n・デザイン リラックスフィットの羽織りシャツデザインです。\n秋冬のインナーとしても、室内着の羽織りとしてもシーズンを通して活躍するデザインに仕上げています。\n\n・お勧めスタイリング クリーンなボトムスからカジュアルなボトムスまで幅広く合わせていただけます。\nまた、アウターのインナーとしても主張し過ぎないアクセントになるためおすすめです。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1074224/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n360度どこから見ても可愛い！\nドレスライクに着映えるミドル丈のトレンチコート。\n存在感抜群なリボンと裾フリルが目を惹く主役級のアイテムです。\n高めのウエスト切り替え＆付属のウエストベルトで キュッとマークすれば、自然とスタイルアップ効果も期待できます◎\n\n【スタイリング】\n襟元のBIGリボンは取り外し可能な2WAY仕様。\nリボンをはずせば大人っぽいクラシックなトレンチスタイルにも 早変わり◎ 通勤・通学から特別なお出掛けの日までデイリーに合わせやすい アイテムです。",
+    "detail_source": "jsonld"
   }
 }

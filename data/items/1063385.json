@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063385/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "普段使いに便利なコンパクトショルダー\n\n・素材/機能 合成皮革\n・デザイン シュリンク調の合皮とスムース調の合皮を コンビで使用したPUショルダーバッグ。\nコンパクトながら、財布、スマホ、 サングラスなどが収納できる可能で 普段使いしやすいサイズ感です。\nメインルーム以外に2箇所小物の収納できるポケット付きです。\n\n・おすすめスタイリング クリーンなスタイリングに合わせやすいアイテムです。\n男女問わずお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

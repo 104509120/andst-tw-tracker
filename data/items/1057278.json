@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1057278/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラフルなモチーフが魅力★ シンプルスタイルのアクセントにピッタリなチャーム\n\n様々な形のカラフルモチーフに、メタリックなボールチェーンを合わせることで、アクセサリー感覚で幅広いアイテムに合わせやすいチャームに仕上げました。\n取り外し可能なスマホタブ付きなので、スマホチャームとしても◎ お手持ちのチャームと重ね付けして、バッグなどに付けるのもオススメです。",
+    "detail_source": "jsonld"
   }
 }

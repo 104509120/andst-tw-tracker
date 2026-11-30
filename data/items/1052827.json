@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052827/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n存在感のあるレースリボンが目を惹く、フェミニンな半袖カットソー。\n胸元にあしらった大きなレースリボンが、コーデの主役になるデザイン。\n甘さのあるディテールながら、シンプルなシルエットで幅広いスタイリングに取り入れやすい1枚です。\n身体に程よくフィットするコンパクトなシルエットで、すっきりとした印象に。\n自然な細見えを叶えながら、女性らしいラインをきれいに演出してくれます。\n\n【スタイリング】\nデニムでカジュアルに着こなすのはもちろん、 ミニボトムやスカートと合わせたガーリーなスタイリングにもおすすめ。",
+    "detail_source": "jsonld"
   }
 }

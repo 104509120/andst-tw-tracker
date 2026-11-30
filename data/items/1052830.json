@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1052830/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "前後2WAYで着用可能♪ 甘すぎないパネルレースがJEANASISらしいレーストップス\n\n■Design 柔らかく着心地の良い生地で仕上げたレースカーディガン。\n程よい透け感が、大人で上品な印象をプラス♪ 身体のラインを拾い過ぎない身幅と、ややコンパクトな着丈でワイドなボトムとの合わせもしやすいところが◎ 甘い印象になり過ぎず、合わせるアイテム次第でモードにもカジュアルにも着こなせるアイテムです。\n■Material 柔らかく、程よい伸縮性のある生地を使用。\n肌にあたってもチクチクしにくく、ストレスなく着用いただけます。\n■Styling ミリタリーパンツや、スウェットパンツのようなカジュアルボトムと合わせたスタイリングがオススメです。\nタンクトップやキャミソールはもちろん、Tシャツの上にも羽織りやすいところが嬉しいポイント♪",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1056206/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプル服のアクセントに！デイリーに使えるステンレス×きらめきガラス。\n\n・素材・機能 金属アレルギーを起こしにくく、お手入れも簡単なステンレス製。\n・デザイン・こだわりポイント 繊細な小粒ガラスを敷き詰めた、顔周りを華やかに彩るショートネックレス。\n丁寧にカットされたガラスが光の角度に合わせてキラキラと煌めき、上品な胸元を演出します。\n特に差し色になる「レッド」は、スタイリングのワンポイントとしてこれからの季節に一押し。\n汗や水にも強いステンレス素材なので、デイリー使いにもぴったりのアイテムです。\nワンポイント お出かけ 旅行 シンプル デイリー使い",
+    "detail_source": "jsonld"
   }
 }

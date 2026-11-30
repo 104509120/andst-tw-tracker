@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1056121/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "おうち時間に映えるルームシューズ 大胆なアニマル柄がアクセントになる、オリジナルのルームシューズ。\nゼブラ柄とジラフ柄をイメージした、存在感のある2デザインをご用意しました。\nインテリア感覚で楽しめる、遊び心のあるデザインに仕上げています。\nご家庭で洗えるウォッシャブル仕様なのも嬉しいポイント。\nユニセックスで使いやすいデザインなので、ご家族やパートナーとペアや色違いで揃えたり、プレゼントとしてもおすすめです！\nあったか小物アイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル インテリア スリッパ 室内履き アニマル柄 ゼブラ ジラフ 新生活 ルームシューズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

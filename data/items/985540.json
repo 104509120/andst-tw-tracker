@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/985540/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バンブー風ハンドルとナチュラルな素材がポイント☆\n\n【デザイン】\nバンブーハンドルがポイントの晴雨兼用傘。\n傘部分はリネン調の素材で、おしゃれ見えするアイテムです。\n●生地の裏面はポリウレタン樹脂でコーティング加工を施し、どのカラーも紫外線遮蔽率99％以上！\n●日差しを眩しく感じにくく、ヒートカット効果も◎ ●耐水性に優れ、急な雨でも安心♪ シンプルな無地に加え、ポイントになるドットもありどんなコーディネートにもマッチ◎ 毎日のお出かけに欠かせない一本に♪",
+    "detail_source": "jsonld"
   }
 }

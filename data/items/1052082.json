@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052082/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n光沢感のある上品なサテン素材に繊細なレースをあしらった 気分の上がるカップ付きキャミソール。\n胸元のくしゅっとしたギャザーデザインが デコルテ周りを華やかに見せてくれるのも嬉しいポイント◎ 淡いパステルカラーにレーストリムがアクセントになり、 甘すぎない大人可愛いを演出してくれるアイテムです。\n\n【スタイリング】\n「フリル裏毛フーディ 1052569」や 「パターンメッシュカーディガン 1052565」 のインナー使いに◎ おうち時間に特別感をプラスしたスタイリングが可愛い♪",
+    "detail_source": "jsonld"
   }
 }

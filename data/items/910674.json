@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/910674/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "製品洗い加工が引き出すこなれ感のある表情\n\n・素材 クラシックな雰囲気を持つ綿100%のデニムを使用しています。\n定番のインディゴに加え、ブラックとブラウンの3色展開です。\n製品加工を施し、古着のような味わい深い表情に仕上げています。\n・デザイン クラシックなワークスタイルのデニムカバーオールです。\n製品洗い加工を施すことで、柔らかな着心地と古着のようなこなれた表情に仕上げました。\nオリジナルのタックボタンもポイントになっています。\n\n・おすすめスタイリング 同素材のデニムペインターと合わせたカジュアルセットアップスタイルがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

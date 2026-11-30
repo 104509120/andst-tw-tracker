@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/664230/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気のやわらかタオルがリニューアルしました！\n定番人気の無地とトレンドのストライプが新登場。\nやわらかく分厚すぎない素材感で、毎日お使いいただけます。\n旅行やスポーツの時にも◎\n\n▼同素材のバスタオルはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

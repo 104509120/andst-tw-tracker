@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063353/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さらっと羽織って即おしゃれ！\nやわらかカラーの爽やかストライプシャツ ■デザイン■ やわらかなトーンのカラー展開が今年らしい、爽やかなストライプ柄長袖シャツ。\n少し肩の落ちたリラックス感のあるシルエットと、裾の前後差デザインが今っぽい「こなれ感」を演出します。\n\n■スタイリング■ ベーシックなデザインなので、男の子も女の子も可愛く着こなせます。\nニットやスウェットの下に重ねて襟を出すレイヤードスタイルにもぴったり。\n普段着にはもちろん、ちょっとしたお出かけやお稽古ごと、行事にもおすすめです。\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

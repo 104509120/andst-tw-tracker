@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051930/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nフリルの端にテグスを縫い込み、 波打つような立体フリルが特徴的なミニスカート。\n程よいボリューム感と華やかなビジュアルが コーデの主役になるアイテムです。\n動きのでるシルエットがスタイリングに軽さをプラスしてくれるのもポイント！\n\n【スタイリング】\nコンパクトなトップスを合わせれば ボトムスとのコントラストが生まれスタイルアップ効果も抜群◎ カジュアルなチェックシャツやメンズライクなジャケットコーデの 外しにも可愛い♪",
+    "detail_source": "jsonld"
   }
 }

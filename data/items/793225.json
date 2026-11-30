@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/793225/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "猫に優しいお皿 CAT BY CLIPのオリジナルロゴが入った猫用のお皿。\n履き戻ししやすい猫ちゃんために、少し高さを出しました。\n落ち着いたブルーとアイボリーの2色展開で、どちらもどんなお部屋にも馴染むおしゃれなカラーです。\n■電子レンジ・食洗機・オーブン：不可 ■原産国：中国\n※本製品は一点ずつ仕上がりに個体差がございます。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY 猫 ネコ お皿 フードボウル",
+    "detail_source": "jsonld"
   }
 }

@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1074025/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "コーデを完成させる高級感のある一本\n\n■ポイント ペイズリー/コモン柄など様々な柄が施されたネクタイ。\nジャガード織りで仕上げているので、表情に奥行きがありながら高級感もあります。\nユニセックスでも使いやすいように、落ち着いた配色に仕上げております。\nプレゼントやギフトにもおすすめです。\n■スタイリング 柄やカラーによって様々なテイストと合わせて頂けます。\nブラック・ネイビーコモンはクリーンテイストでの合わせがおすすめです。\nボルドーペイズリー・レッドコモンはストリートテイストでの合わせがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

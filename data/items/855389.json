@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/855389/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "真空二重構造で、冷たい飲み物も温かい飲み物も、適温をキープするステンレスマグカップ。\n温かい飲み物が冷めにくい蓋つきです。\n外さなくてもスライドするだけで、飲み口にアクセス可能。\nカラフルなカラーとシンプルなロゴの組み合わせで、オールシーズンお使いいただけます。\n\n■容量：300ml ■保冷・保温：(保温効力)38℃以上[6時間]、(保冷効力)14℃以下[6時間] ■食洗機、電子レンジ、オーブン、IH、直火：不可",
+    "detail_source": "jsonld"
   }
 }

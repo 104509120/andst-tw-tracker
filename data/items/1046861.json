@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1046861/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nやわらかな10オンスのの甘織デニムを使用しはきやすくなっています。\n【デザイン】\n華奢なストラップとゆるっと感がかわいいデニムサロペット。\n深め股上のタックワイドパンツシルエットで足首が見えるクロプト丈がおすすめ。\nご自身の体形に合わせて、ストラップでお好きな着丈に調整できます。\nナチュラルからカジュアルまで幅広いテイストのコーデを楽しんでいただけます。\n\n【スタイリング】\nお気に入りのブラウスや、Tシャツ、ハイゲージのニット、タートルネックなど インナー使い次第でオールシーズン愛用していただけます。",
+    "detail_source": "jsonld"
   }
 }

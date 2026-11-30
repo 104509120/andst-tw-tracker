@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052572/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n旅行の時に下着を可愛くしまっておける あると便利なランジェリーポーチ。\n2層構造なので、たっぷり収納できて 仕分けもしやすい万能デザイン◎ おうちでの下着収納に使用しても可愛くておすすめ！",
+    "detail_source": "jsonld"
   }
 }

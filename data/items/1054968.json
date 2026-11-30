@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1054968/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nくるくるとした表面感がかわいいウール混のブークレ素材を使用しています。\n【デザイン】\nぱっと目を引くフリンジがかわいいニットビスチェです。\nバランスよく見えるようにフリンジの長さにもこだわりました。\nリボン付きで前後2WAYで使用することができます。\nナチュラルで合わせやすいメランジカラー展開になっています。\n\n【スタイリング】\nTシャツやシャツに重ねるだけでトレンド感のあるコーディネートが完成します。",
+    "detail_source": "jsonld"
   }
 }

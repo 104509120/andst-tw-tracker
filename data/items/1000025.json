@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000025/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "立体的でかわいいデザートピック ピクルスがちょこんと乗ったステンレス製のデザートピック。\nポーズの異なるピクルスの2本セットです。\nピクルスのモチーフはやや大きめで、目と口は立体で表現しているので、存在感があり飾っておくだけでもかわいいです。\n果物やチーズを食べるときや、お祝いの日のケーキトッパーとしてもおすすめ。\n■原産国：中国\n【pickles the frog】\nかえるのピクルスこと、pickles the frogは1994年に雑貨系ぬいぐるみとして誕生しました。\nやわらかい手触りと上目遣いの大きな瞳に癒される！と 発売当時から多くのみなさまにかわいがられてます。\n〈かえるのピクルス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)1994 NAKAJIMA CORPORATION\n\nかえるのピクルス ピック キャラクター デザートピック カトラリー",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/802035/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "吹き出しデザインが特徴的なロゴクッション CAT BY CLIPオリジナルクッション。\nもちもちで気持ちいい素材を使用しています。\nお部屋のアクセントにもぴったりです。\n■原産国：中国\n※洗濯はお避け下さい。\n※濃色は色落ちすることがあります。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY クッション",
+    "detail_source": "jsonld"
   }
 }

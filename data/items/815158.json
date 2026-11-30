@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/815158/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "甘くなりすぎないランダムレースで仕上げた巻きベルト\n\nボトムの上に巻くことで、簡単にレイヤードスタイルが完成する巻きベルト。\nランダムレースで仕上げることで、甘すぎないクラフト感を演出しました。\nデニムのようなカジュアルパンツに合わせたスタイルや、ジャケットのようなモードなアイテムと合わせたクラシカルなスタイルにも◎ 起毛感が少なく、薄手の生地感なので、暑い季節に重ねても快適にお過ごしいただけます。",
+    "detail_source": "jsonld"
   }
 }

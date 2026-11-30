@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1094466/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n＜ハート・パール・サテンシリーズ＞ リボンの先端に付いたパールがアクセント◎ まとめ髪にプラスするだけでぐっと華やかになる バンスクリップです。\n簡単にヘアスタイルが決まるので忙しい朝のスタイリングに♪",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

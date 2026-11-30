@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/652755/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レモン柄で爽やかなエプロン レモンの柄がプリントされたエプロン。\nバッククロスされているので、動いてもずり落ちにくいのも使いやすいポイントに。\n肩紐の長さもボタンで簡単に調整できます。\n前でリボンを結ぶとワンポイントになって更に可愛さもアップ♪ 大切な方へのギフトとしてもおすすめです。\n■原産国：中国\n※汗や摩擦により色落ち、もしくは他の製品に移染することがありますのでご注意ください。\n※一つ一つ手作りしておりますので、多少の織むら、縮みがございます。\n※タンブラー乾燥はお避け下さい。\n\nレモン エプロン バッククロス プレゼント ギフト",
+    "detail_source": "jsonld"
   }
 }

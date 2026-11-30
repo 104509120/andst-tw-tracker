@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652835/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "水で濡らして絞って振るだけで冷たくなる、クールタオル。\nカラビナタイプのボトル付きで持ち運びに便利のため、アウトドアにも大活躍です。\n\n【使用方法】\n1.本体を水に濡らしてください。\n2.水分がしたたらない程度に絞ってください。\n3.3～5秒ほど強めに振ってください。生地温度が低下し、冷たくなります。\n(振る時には周りに人がいないことを確認してください)\n※水に濡らして、絞って振れば何度でもお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

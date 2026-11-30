@@ -23,8 +23,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1070368/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 20Dナイロンリップストップ生地を使用した軽量で引き裂きに強く、耐久性に優れた素材です。\nシアー感と軽やかさが特徴の薄手ナイロン素材です。\n■デザイン 首周りにボリュームを持たせたアノラックパーカーです。\n程よい透け感がコーディネートに抜け感をプラスし、羽織るだけで旬なスタイリングが完成します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

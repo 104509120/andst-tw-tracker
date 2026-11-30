@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1043527/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シャーリング使いが今年っぽいブラウスチュニック\n\n【デザイン】\nさりげなく裾がピコ始末になっているところがポイントのチュニックです。\nウエスト切り替え部分は絞ることができるのでスタイリングによって雰囲気を変えることも◎ フロントはリボンで結ぶ仕様なので、リボン結びや垂らしたままでも着用できます！\n【スタイリング】\n・軽やかな素材なのでワイドパンツから細身パンツまで合わせやすいです！",
+    "detail_source": "jsonld"
+  }
 }

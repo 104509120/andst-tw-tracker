@@ -24,7 +24,13 @@
   "max_price": 990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1049084/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "他と差がつくデザインデニムパンツ\n\n・素材 デニムならではの魅力として、一枚一枚風合いに違いがあります。\n他の製品では味わえない雰囲気をお楽しみください。\n・デザイン カジュアルコーデの定番であるデニムパンツに、ターンバックデザインとウエストの異素材使いを落とし込んだ、他と差がつくタック入りデニムパンツです。\n薄すぎず厚すぎない程よい生地感で、シーズンを問わず着回せるのも魅力。\nウエストはアジャスターゴム仕様で、簡単にサイズ調整が可能です。\n紐は飾り紐です。",
+    "detail_source": "jsonld"
   }
 }

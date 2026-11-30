@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1017620/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑い時期でも快適な接触冷感素材を使用したワイドパンツ\n\n■Design バリエーション豊富な柄・カラー展開が魅力のワイドパンツが登場♪ すとんと落ちるストレートシルエットで、脚のラインを拾わず美脚効果が期待できます。\nウエストゴムのイージー仕様で着心地が良いところが◎ ■Material 凹凸のあるさらっとした接触冷感生地を使用。\n程よく薄手でありつつ、裏地付きなので安心して着用できます。\nシワが気になりにくい素材なので、日常使いはもちろん、旅行にもオススメです。\n■Styling BIGシルエットトップスと合わせたルーズなスタイリングが◎ コンパクトトップスと合わせると、今年らしいスタイリングが完成します。\nブラウスを合わせたキレイめカジュアルスタイルもオススメです。",
+    "detail_source": "jsonld"
+  }
 }

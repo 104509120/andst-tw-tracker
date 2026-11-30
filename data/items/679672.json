@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/679672/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "暑い日に大活躍！保冷ポーチ studio CLIPでも人気なトラベルポーチが新しくなって登場！\nナチュラルな凹凸のあるチェック柄を使用し、主張しすぎないどなたでも使いやすいデザインしました。\nファスナーを開けるとがばっと開くタイプの四角い保冷ポーチ。\n保冷機能有の裏地＋保冷剤入れ用のメッシュポケットが付いているので 入れた物の冷たさをキープしてくれます。\n溶けやすいお菓子やメイク道具、保冷グッズなどの収納にも◎ 日常使いはもちろん、夏の旅行やレジャーシーンでも活躍してくれるポーチです。\n■原産国：中国\n\nトラベル 収納 整理整頓 ポーチ 保冷 アウトドア レジャー",
+    "detail_source": "jsonld"
   }
 }

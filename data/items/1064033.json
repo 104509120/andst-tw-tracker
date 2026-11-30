@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1064033/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "周りと差のつく個性派アクセ ハートモチーフのビーズが連なったポップな印象のネックレス。\n程よいボリューム感で、デコルテラインのアクセントぴったりです。\nオンオフ問わず、幅広いスタイリングに合わせていただけます。\n\nアクセサリー ネックレス ビーズ ハート",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

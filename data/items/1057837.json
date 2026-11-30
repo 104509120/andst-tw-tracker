@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1057837/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "動くたびさりげなく輝くスパンコールがポイント★ 暑い時期から長く着られるキャミソール\n\n■Design グリッターモールとスパンコールを組み合合わせた、シンプル過ぎないクロシェキャミ。\nインナーを変えることで、長い期間着用可能♪ 甘めにも、カジュアルにも合わせやすく、幅広いスタイルが楽しめます。\nバックリボン仕様で、身幅の調節いただけます。\n■Material 甘めの編み地で、通気性が良く、暑い季節から快適に着用可能です。\n柔らかい糸にスパンコールを施すことで、メリハリのある印象に♪ ■Styling 半袖Tシャツやノースリーブに重ねたスタイルが◎ 長袖に重ねたり、ジャケットを重ねたりすることで、秋まで長く着まわせます。",
+    "detail_source": "jsonld"
   }
 }

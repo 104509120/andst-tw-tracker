@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1051205/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "配色チェック柄がアクセントのショルダーバッグ◎\n\n■ポイント 大容量×ポケット付きの万能ショルダーバッグが登場。\n外側にはDカンも付いているので、普段使いから推し活まで幅広くお使いいただけます。\nスタイリングのアクセントになるカラーと使いやすい落ち着いたカラーの2色展開◎ 長さも調節できるので、お好みのスタイルで身に着けていただけます。\n幅広いシーンで活躍すること間違いなしなアイテムです。",
+    "detail_source": "jsonld"
   }
 }

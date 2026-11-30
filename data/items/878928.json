@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/878928/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "様々なスタイリングに活躍するデニムワイドパンツ\n\n【デザイン】\n身体のラインに沿わないシルエットで、脚が綺麗に長く見えるデニムパンツです。\nストレッチ性に優れたパンツで動きやすさも◎\n【スタイリング】\n・チュニック、短丈トップス、レイヤードなどトップスを選ばずに様々なスタイリングをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

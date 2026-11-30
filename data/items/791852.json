@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/791852/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気の世界の名作シリーズから、iPhoneケースが登場しました！\nケース表面のプリントをぷっくりとしたエポキシ樹脂でコーティングした、厚みがあり上品なケース。\nボタンやカメラ周りもしっかりと保護してくれるので安心です。\nストラップホールがあり、お好きなストラップをつけることができます。\n\n■対応サイズ：iPhone16,17サイズ ▼サイズ違いの[iPhone13/14/15]はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

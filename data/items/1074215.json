@@ -20,7 +20,13 @@
   "max_price": 890,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1074215/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "「服を傷つけない」手軽にドレスアップできるボタンカバー\n\npoint □お手持ちの四つ穴ボタンの上から被せるだけで、いつものコーディネートを一瞬で華やかにアップデートしてくれる □さりげなく光るビジュー付きで上品な印象 □カフス部分にも装着可能 □ギフトにも選びやすい万能さ styling スタンドカラーやハイネックブラウスの一番上のボタン、またはフロントに2個並べて付けます。首元に視線が集まることでお顔まわりがパッと明るくなり、お食事会やデートにもぴったりな華やかさに仕上がります。",
+    "detail_source": "jsonld"
   }
 }

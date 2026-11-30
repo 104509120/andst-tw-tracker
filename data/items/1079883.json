@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1079883/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン\n・肩のリボン取り外し可能 秋冬らしいチェック柄がコーデの主役に♪ 肩のリボンがフェミニンなアクセントになります。\n２．スタイルアップ ウエストが程よくシェイプされ、スタイルアップ効果抜群！\nデコルテをきれいに見せるスクエアネックで首元や顔周りをスッキリ見せてくれます。\n\n【スタイリング】\nロングブーツ合わせは間違いなし！な王道スタイルアップコーデ♪ ファーブルゾンを合わせて秋冬感たっぷりな甘めなコーデ ワンピース×ロングコートで大人な甘めフェミニンコーデの完成！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

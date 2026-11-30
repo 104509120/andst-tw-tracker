@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1064226/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ふんわり包み込む贅沢なボリューム感。\n耳元を優しく暖かく包み込み、冷たい風からしっかりと守ってくれます。\n普段のお出かけはもちろん、冬のテーマパーク、イルミネーション、アウトドアや旅行など、寒い日のイベントにも大活躍するイチオシの防寒アイテムです。",
-    "detail_zh": "奢華的體積，輕柔地包裹著您。\n它溫柔而溫暖地包裹著您的耳朵，保護它們免受冷風的侵襲。\n不僅適合日常外出，也適合冬季主題樂園、燈飾、戶外活動、旅行等寒冷天氣的活動，是推薦的寒冷天氣商品。",
+    "detail_ja": "ふんわり包み込む贅沢なボリューム感。\n耳元を優しく暖かく包み込み、冷たい風からしっかりと守ってくれます。\n普段のお出かけはもちろん、冬のテーマパーク、イルミネーション、アウトドアや旅行など、寒い日のイベントにも大活躍するイチオシの防寒アイテムです。\n\n素材：ポリエステル100％",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

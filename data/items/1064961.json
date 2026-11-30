@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1064961/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ずっと履いていたくなる、ふわふわな一足 ふわふわ、もこもこのボリューム感が魅力のオリジナルルームシューズ。\n足元を包み込むような、毛足のあるやわらかな素材感がポイント。\nカラーは、お部屋に馴染みやすいグレーとアイボリーの2色展開。\nシンプルながらも存在感があり、インテリアにも自然に馴染むデザインです。\nご家庭で洗えるウォッシャブル仕様なので、デイリーに使いやすいのも嬉しいポイント。\n自分用にはもちろん、新生活に向けたルームアイテムとしてもおすすめです。\nあったか小物アイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル インテリア スリッパ 室内履き 室内履き 新生活 ルームシューズ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

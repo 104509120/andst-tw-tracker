@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1050063/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "都会的なグラフィックが存在感を放つロンT\n\n【DESIGN／DETAIL】\nゆとりを持たせたサイジングでリラックス感のある着心地を演出。\n前身頃に着る人、見る人に訴えかけるグラフィックを配置し、一枚で様になるデザインに。\n街中からアクティブシーンまで、幅広いシーンで扱いやすい万能なカットソーです。\n【FABRIC】\n元々なめらかなスムース素材にさらにエンザイム加工（酵素を溶かした水に生地を浸す）を施すことで、表面の繊細な毛羽立ちをなくし、シルクのようにしっとりとした質感と上品な光沢感が特徴です。\n抗菌防臭機能を備えています。\n【BENEFIT】\nNo.5 NO WORRIES | 気にしなくていい\n\n【NUMERALS】\n都市生活をより快適に、スマートに楽しむためのブランド「NUMERALS」。\n洗練されたデザインと日常を快適にする機能を融合したアパレルやグッズを展開しています。\n私たちがデザインするのは、機能そのものではなく、都市生活を心地よくする体験。\n「快適さ」「自由さ」といった日常で感じる価値を“数字”をアイコンに表現しています。\n都市生活をもっと自由に、もっと快適にするライフスタイルを提案します。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
   }
 }

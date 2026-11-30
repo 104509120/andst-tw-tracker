@@ -19,16 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1090224/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ ふんわりとした毛足と質感が異なる、 秋冬のスタイリングに映えるフェイクファーシュシュです。",
-    "detail_zh": "■設計■ 人造毛皮髮圈，具有蓬鬆的絨毛和不同的紋理，非常適合秋冬造型。",
+    "detail_ja": "■デザイン■\nふんわりとした毛足と質感が異なる、\n秋冬のスタイリングに映えるフェイクファーシュシュです。\n\n素材：ポリエステル",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

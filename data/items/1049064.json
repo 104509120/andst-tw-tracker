@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1049064/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 表面感のあるストライプドビー素材です。\nコットンの柔らかな風合いで着やすい風合いに仕上げています。\n■デザイン■ シャツとキャミビスチェがセットになっていて 様々な着こなしを楽しめるアイテムです。\nビスチェは前後2wayでの着用が可能。\n肩紐に調整カンが付いているのでお好きなバランスで着ていただけます。\nシャツはシンプルなレギュラーシャツですが、表情のあるストライプドビーの素材を使用し、 一枚で着てもおしゃれ見えします。\n\n■スタイリング■ コクーンパンツでカジュアルにも サテンスカートでキレイめにも様々なボトムと相性良く着ていただけます。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1056979/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ぷっくりとしたガラスモチーフがこなれ感をプラス♪ 単体でもセットでも付けられる2連ネックレス\n\nハートモチーフ付きの2種類のチェーンを組み合わせた存在感のあるネックレスと、シンプルな細めのスネークチェーンがセットになったネックレス。\n立体的なガラスのハートモチーフは、甘くなりすぎず、大人なスタイルにも馴染みます。\n長すぎず、幅広いアイテムと合わせやすいところが嬉しいポイント♪",
+    "detail_source": "jsonld"
   }
 }

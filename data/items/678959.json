@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/678959/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "いつもの持ち物をアップデート 推しやペットなど、お気に入りのミニサイズ写真を入れて持ち運べるチャーム。\nバッグやポーチ、ベルトループなどに付けるだけで、簡単デコレーションが完成！\n単品使いはもちろん、他のチャームと組み合わせて自分だけのカスタマイズも楽しめます♪ お友達とお揃いにしたり、ちょっとしたプレゼントにもおすすめです。\n\nアクセサリー チャーム 推し活 カスタム デコレーション",
+    "detail_source": "jsonld"
   }
 }

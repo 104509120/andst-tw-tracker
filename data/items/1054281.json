@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054281/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 細かなチェック柄が上品な印象を与える先染めブロード素材です。\nブロード特有のなめらかな表面感と適度なハリ感があります。\n主張しすぎないミニチェック柄で、カジュアルからきれいめまで幅広いスタイリングに対応できます。",
+    "detail_source": "jsonld"
   }
 }

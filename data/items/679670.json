@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/679670/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "旅行時に活躍！歯ブラシポーチ studio CLIPでも人気なトラベルポーチが新しくなって登場！\nナチュラルな凹凸のあるチェック柄を使用し、主張しすぎないどなたでも使いやすいデザインしました。\n旅行やオフィスなど持ち運びに便利な歯ブラシポーチ。\n濡れてもさっとふけるPVC素材を使用。\nまた、ボタン付きのハンドルで洗面所に引っかけたり吊るしたり出来ます。\n背面はメッシュ生地を使用しているので通気性も抜群。\nいつでも衛生的なのも嬉しいポイントです◎ メッシュポケットには、糸ようじや歯磨き粉などを収納してください。\n■原産国：中国\n※歯ブラシは付属していません。\n\nトラベル 収納 歯ブラシ ポーチ PVC チェック",
+    "detail_source": "jsonld"
   }
 }

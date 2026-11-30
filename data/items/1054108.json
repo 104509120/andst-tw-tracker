@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054108/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スウェットライクで楽に着られるセットアップ\n\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン なめらかなモール糸を使用した、スウェットライクなプルオーバーと、Iラインスカートのセット。\nシンプルながらも配色襟が華やかな印象で、スキッパーの程よい空きが抜け感を演出してくれます。\nスカートは細めのリブにウエストゴムで、楽ちんながら細見えします。\n・おすすめスタイリング セットアップでそのまま着るだけで、簡単にトレンドライクな大人カジュアルコーデがきまります。\n足元をショートブーツなどで合わせた、季節感あるスタイリングがおすすめです。\n洗える 家庭洗濯 SETUP セットアップ 着回し コスパ 大人カジュアル 通学 お出かけ 旅行 帰省 楽ちん",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

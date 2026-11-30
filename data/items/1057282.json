@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1057282/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "チェーンハンドルがワンポイントにピッタリ♪ 小物を収納できるポーチ付きチャーム\n\nスマホストラップとしても、バッグチャームとしても活躍するアイテム。\nしっかりとしたチェーンハンドルがポイントになるので、アクセサリー感覚でスタイリングにプラスワンしやすいところが◎ 小さいポーチには、ミニコスメやイヤフォンなどサッと取り出したい小物を収納可能です。",
+    "detail_source": "jsonld"
   }
 }

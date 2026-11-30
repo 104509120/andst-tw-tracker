@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/888186/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "鏡を見るたびに気分が上がるミラー 魔法の天使クリィミーマミ×studio CLIPのコラボから壁掛けミラーが登場！\nマミの道具『ルミナスター』を模った可愛いデザイン。\nミラーにはサインも入っていて、ファンにはたまらないポイントがたくさん。\n壁に掛けたり、お気に入りの場所に置いて飾ってお楽しみいただけます。\n■原産国：中国\n※衝撃を与えると破損する恐れがありますので、お取り扱いにはご注意ください。破損した場合は直ちに使用を中止してください。\n(C)ぴえろ\n\nクリィミーマミ― ルミナスター ミラー 壁掛け",
+    "detail_source": "jsonld"
   }
 }

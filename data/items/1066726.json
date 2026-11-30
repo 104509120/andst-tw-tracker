@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066726/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もっちり快適な着心地の重ね着風トップス\n\n・素材/機能 イージーケア 三層構造により空気を含んだ、 もっちりとした膨らみを持つライトクッションシリーズです。\n・デザイン 18チャコールと50グレージュには安定の白インナー。\n36ボルドーと76グリーンにはライトグレー、 15ライトグレーにはライトイエロー、 86グレーネイビーには杢グレーのインナーにすることで、 トレンド感のあるカラーレイヤードスタイルを楽しむことができます。\n\n・おすすめスタイリング スラックスと合わせて綺麗めにまとめたスタイリングがおすすめです。\nまたカジュアルなボトムスと合わせて、 リラックス感のあるスタイリングとも相性が良いです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

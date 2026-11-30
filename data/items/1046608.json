@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1046608/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "存在感抜群なチェーンネックレス。\n\n■ポイント ランダムのチェーンが4重になっている、ボリューム感満点のネックレスが登場。\n光によって輝き方が異なるのがポイントです。\n長さも変化させているので、いつものコーデにプラスするだけで存在感のあるスタイリングが叶います。\nカジュアルからきれいめまで幅広いスタイルと相性の良いアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

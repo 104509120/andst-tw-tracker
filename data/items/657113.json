@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657113/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "仕切り付きの角型フライパン。\n2品同時調理できるので時短になります。\n片側卵1個分の玉子焼づくりにちょうどいいサイズです。\n\n■IH、直火：可 ■食洗機、電子レンジ、オーブン：不可",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1009950/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お部屋のアクセントに！\n存在感たっぷりのぬいぐるみミラー。\n玄関に置くと、毎日の帰宅時に癒しを与えてくれること間違いなしです。\n壁に掛けても使用できるループ付きです。\n■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合があります。他のものとの組み合わせにご注意ください。\n※ミラーはガラス製のため、衝撃による割れにご注意ください。\n〈ぽっこし全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)KENELEPHANT\n\nぽっこし 鏡 ミラー 壁掛け",
+    "detail_source": "jsonld"
+  }
 }

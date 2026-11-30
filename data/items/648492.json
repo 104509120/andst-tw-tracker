@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/648492/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ジューシーなフルーツモチーフ ガラス製のフルーツ箸置き。\nガラスの透明感がみずみずしく、添えるだけで夏らしい印象に。\nミニオブジェの様に飾ってお楽しみいただくことも◎ つい集めたくなる可愛さです。\n■原産国：中国\n\nガラス 箸置き フルーツ キウイ パイナップル スイカ バナナ",
+    "detail_source": "jsonld"
   }
 }

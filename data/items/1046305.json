@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1046305/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "今年のレイヤードに欠かせない優秀ベスト\n\n・デザイン 今年のレイヤードスタイルに欠かせない、レースベスト。\n透け感の強すぎない大判柄のカットワークレースで、年代問わず着やすいです。\nTシャツに重ねるのはもちろん、キャミソールと合わせてノースリ風のトップスとしても活躍。\n深めのVネックで、すっきり着られます。\n・おすすめスタイリング ワイドシルエットのパンツやナロースカート合わせで、イマドキなコーディネートに。\nサロペットの上から羽織るのもおすすめです。\n重ね着 着回し 羽織 ハオリ チュニック ジレ 着映え 旅行",
+    "detail_source": "jsonld"
   }
 }

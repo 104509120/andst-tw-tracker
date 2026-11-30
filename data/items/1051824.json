@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051824/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "動きやすく穿きやすいストレッチ素材\n\n・デザイン 細すぎず太すぎず、シルエットが綺麗に見える微フレアパンツです。\nストレッチが効いているため動きやすく、履き心地も抜群の素材を使用しています。\n裾レースやリボンのアップリケなど、選ぶのも楽しいデザインアソートでご用意しました。\n後ろウエストのゴムはアジャスター仕様（ボタンホール付きのゴム）になっており、簡単にサイズ調整が可能です。\n\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧 130-160cm展開の同商品はこちら",
+    "detail_source": "jsonld"
   }
 }

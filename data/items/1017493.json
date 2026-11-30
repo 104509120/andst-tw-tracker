@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1017493/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フタを開けずにワンアクションで水分補給ができる、フリップストロータイプのボトル。\nストローを倒すと密閉され、ハンドル付きで持ち運びに便利です。\n真空断熱二重構造で保冷効果が長持ちするのも嬉しいポイント。\n\n■容量：500ml ■食洗機、電子レンジ、オーブン、IH、直火：不可 ■保冷：保冷効力9℃以下(6時間)\n※持ち運びの際は漏れ防止のため、せんユニットをしっかりと閉め、本体を立てた状態にしてください",
+    "detail_source": "jsonld"
   }
 }

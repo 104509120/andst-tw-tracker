@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045729/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "梅雨や夏の気温差対策に\n\n・素材/機能 超軽量 撥水\n・デザイン 驚くほど軽く、シャカ感を軽減し、着心地と機能性を兼ね備えたフード付き撥水ブルゾンです。\n程よくゆとりのあるオーバーサイズシルエットで、Tシャツやタンクトップの上から気軽に羽織れるのが魅力。\n梅雨シーズンや天候が変わりやすい日のライトアウターとしても頼れる一着です。\n\n100-120cm展開の同商品はこちら",
+    "detail_source": "jsonld"
   }
 }

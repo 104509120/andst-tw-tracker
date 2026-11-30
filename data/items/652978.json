@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/652978/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "抗菌防臭機能で快適さが続く定番キャップ\n\n･機能 抗菌防臭 UVプロテクト マシンウォッシャブル\n・デザイン コットンツイルの定番型キャップです。\n後ろのベルトでサイズ調整が簡単にでき、季節や性別を問わずに被ることができます。\nつばは6.7cmと標準の長さで、視界を遮りません。\n・おすすめスタイリング カジュアルなコーディネートはもちろん、きれいめなスタイルの外しアイテムとしても重宝します。\n性別を問わないデザインのため、家族やパートナーとのシェアもおすすめです。\nアウトドア 公園 運動会 体育祭 ママ キャンプ お出かけ 日焼け 日差し 紫外線 カジュアル 大人カジュアル",
+    "detail_source": "jsonld"
   }
 }

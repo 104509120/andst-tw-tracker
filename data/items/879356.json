@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/879356/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レピピで大人気のガチャベルト。\nシンプルなボトムスのアクセントに。\n穴のないタイプなので、自分のウエストにぴったり合わせて調整が可能！\n長く使えて、ゆるめのボトムスのウエストマークにも大活躍します。\nガシガシ使える丈夫なキャンバス地。\nどんなコーデにも馴染む、クールなシルバーの金具を採用。\n扱いやすいバックル構造で、着脱も簡単◎ お出かけの日にはもちろん、毎日の通学コーデのアクセントにも。",
+    "detail_source": "jsonld"
   }
 }

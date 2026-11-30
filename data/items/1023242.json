@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1023242/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "新世紀エヴァンゲリオン×HARE 作中に登場するシーンの総柄が特徴のフレアスカート\n\npoint □ハリ感のある総柄プリントにチュールをレイヤードしたデザインスカート □チュールを重ねることで程よくボリュームが出て女性らしい雰囲気に □作中に登場するシーンを全面にプリント set item\n・ブラウザの方はこちらから\n【シアーカットはコチラ】\n【シアーシャツはコチラ】\n・アプリの方はこちらから\n【シアーカットはコチラ】\n【シアーシャツはコチラ】",
+    "detail_source": "jsonld"
   }
 }

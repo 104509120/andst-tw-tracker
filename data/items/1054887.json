@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054887/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "静電気を抑えて快適に巻ける万能マフラー\n\n・機能 静電気軽減 ハンドウォッシャブル\n・デザイン 秋冬コーデのワンポイントになる、空気が乾燥する季節に嬉しい「静電気軽減」機能付きマフラー。\n無地ながら豊富なカラバリで、顔周りをパッと明るく華やかに魅せてくれます。\n巻き方次第で首元にふっくらとしたボリュームを作れ、アレンジを楽しめます。\n脱ぎ着する際のパチパチ感や髪の毛の乱れを抑え、ストレスなく快適に着用できます。\n通勤・通学の綺麗めスタイルから休日のカジュアルな装いまで、シーンを選ばず万能に活躍するアイテムです。\n通勤 通学 差し色 カラー 防寒 雪 旅行 クリスマス お出かけ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

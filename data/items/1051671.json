@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1051671/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ ニュアンスのあるカラフルなパーツを、表情豊かなブラックのコードで繋ぎ合わせたネックレスです。\n透明感のあるクリアパーツ、深みのあるべっ甲風やメタリック、 天然石のような風合いの多色パーツを絶妙なバランスで配置しました。\nパーツの間に結び目を入れることで、素材ごとの個性が引き立ち、胸元に軽やかな立体感を演出します。",
+    "detail_source": "jsonld"
   }
 }

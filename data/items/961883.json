@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/961883/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "累計販売10000本突破！！\n\n■ポイント\n・メタルのバックルがアクセントになる高級感溢れるレザーベルト！\n・上品な質感のレザーを使用し高見え間違いなし！\n・ギフトやプレゼントにもおすすめです！\n■デザイン 高級感溢れるメタルサルカンレザーベルト！\n程よく太めの幅に仕上げ今年らしいトレンドの形に仕上げました〇 スクエアバックルはRAGEBLUEだけのオリジナルデザインになるよう、型を起こして作成しました！\n\n【RAGEBLUE MENS】最新アイテムはここからCHECK ＞＞ブラウザをご利用のお客様はこちら＜＜ ＞＞アプリをご利用のお客様はこちら＜＜",
+    "detail_source": "jsonld"
   }
 }

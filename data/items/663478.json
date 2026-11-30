@@ -20,15 +20,14 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663478/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "樹脂ポストタイプのピアス。\n小ぶりなリボンモチーフにビジューをあしらった華やかなデザイン。\nパールを組み合わせたかわいらしいアイテムです。",
-    "detail_zh": "樹脂柱型耳環。\n華麗的設計，帶有飾有珠寶的小絲帶圖案。\n結合了珍珠的可愛單品。",
+    "status": "ok",
+    "detail_ja": "樹脂ポストタイプのピアス。\n小ぶりなリボンモチーフにビジューをあしらった華やかなデザイン。\nパールを組み合わせたかわいらしいアイテムです。\n\n素材：合金 ガラス プラスチック ポスト:樹脂",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1057306/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "普段使い、旅行、アウトドアなどマルチに活躍する、ボディーバッグです。\n大人の男性にぴったりな落ち着いた雰囲気のバッグです。\n\n【素材】\n・アクセントとして、上質な表情の合成皮革（フェイクレザー）を組み合わせています。\n・しっかりとした厚みがありながらも軽量で、毎日使える耐久性が魅力です。\n【デザイン】\n・バッグの中で迷子になりがちな鍵やスマホなどの小物をすっきりと整理整頓できます。\n・背負ったときに余計な膨らみがなく、アクティブに動いてもブレにくい抜群のフィット感を実現しています。",
+    "detail_source": "jsonld"
   }
 }

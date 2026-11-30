@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1076929/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのフェイクレイヤードデザインが目を惹く１着\n\n■ポイント ２枚のトップスをレイヤードしたようなデザインのチェックシャツが登場。\n柄を統一することで、存在感がありながらも挑戦しやすいデザインになっております。\n胸元には大きめのポケットを採用し、コーデにアクセントを与えてくれます。\nゆとりを持たせたサイズ感で、重ね着が多くなるこれからの季節にぴったりです。\n■素材 吸湿性のある綿素材を使用しており、重ね着しても蒸れにくいです。\n摩擦にも強い素材なので、ご自宅でのお洗濯もしやすいです。\nまた、レーヨンも含まれているので、滑らかで快適な着心地を実現しております。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

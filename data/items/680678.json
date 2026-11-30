@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680678/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "上品に決まるクリーンなデニム風シャツ\n\n・素材/機能 デニム見えながらもクリーンで上品見えする素材です。\n通常のデニム以上の家庭での取り扱いの簡単さもポイントです。\n・デザイン シンプルで着回ししやすいキレイ見えの羽織りタイプのシャツです。\n脇のスリット開きをなくし、よりミニマムでボックスシルエットな羽織りシャツへのアップデートしました。\n\n・おすすめスタイリング クリーンながらもカジュアルな素材感なので、ボトムは綺麗目なものにしてバランスをとるのがおすすめです。\nアーバンシリーズ一覧はこちら アーバンシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   }
 }

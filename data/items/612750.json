@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/612750/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "組み合わせてオリジナルのインテリアに インド製のハンドメイドタイル。\nCLIPで展開しているハンドメイドタイルと同じサイズ・釉薬仕上げをしているので、一緒に組み合わせてお楽しみいただくことが出来ます。\n植物の下に敷いたり、小物を置いたりしてお使いください。\n■原産国：インド\n※ハンドメイドのため。一点ずつサイズや仕上がりに個体差がございます。\n※色ムラやピンホール、多少のヒビが見られる場合がございます。製品の特性としてご理解ください。\n\nタイル ハンドメイド インテリア",
+    "detail_source": "jsonld"
   }
 }

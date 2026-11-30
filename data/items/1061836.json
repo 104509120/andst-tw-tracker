@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1061836/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "コーデのアクセントになるメッシュ編みが魅力\n\n■DETAIL ざっくりとした格子状のメッシュ編みが特徴のパーカー。\n着るだけでコーディネートに華やかさを与えてくれます。\nドロップショルダーやダブルジップで抜け感も演出。\n■SILHOUETTE 身幅と袖にボリュームをもたせたシルエット。\nゆるっとしたサイズ感でレイヤードにぴったりです。\n■FABRIC アクリル100%でとても軽く、しわにもなりにくいです。\nメッシュ編みですがチクチクせず、柔らかな着心地も魅力です。\n■STYLING 個性的なメッシュ編みデザインで、シンプルなアイテムに足すだけでコーデを格上げしてくれます。\nダブルジップ仕様なので上下を開けてインナーやベルトを見せる着こなしもおすすめです。\nフードのついたカジュアルなデザインで、Tシャツやカーゴパンツとも相性抜群です。\n====== ■参考サイズ FREE：160cm~ ======",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/629825/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アジアン雑貨 おいしそうなご飯のマグネット 色んな国のご飯をリアルなマグネットにしました。\n食品サンプルの様で可愛く、つい集めたくなってしまいます。\nキッチンや玄関などお気に入り場所にくっつけてお楽しみください♪ ■原産国：タイ\n\nアジア アジアン雑貨 タイ マグネット ミニチュア",
+    "detail_source": "jsonld"
   }
 }

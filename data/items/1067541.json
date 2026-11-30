@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1067541/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "見るたびキュン！キュートなお顔のサンドが主役のミニチュアキーチャーム 愛くるしい表情の食パンやサンドイッチ、カラフルなスイーツパーツをクリアなポーチにぎゅっと詰め込んだ、遊び心あふれるキーチャームです。\nチェック柄のフチがアクセントになったジッパーバッグ風のデザインで、バッグやポーチ、鍵につけるだけでいつもの持ち物をポップに彩ります。\nバリエーションは赤チェックと青チェックの2種類。\n自分用にはもちろん、お友達とお揃いにしたり、プチギフトにもぴったりな癒やしアイテムです。\n\nキーチャーム フード ミニチュア サンドイッチ",
+    "detail_source": "jsonld"
   }
 }

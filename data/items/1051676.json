@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051676/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さらっと羽織れる万能シャツ\n\n・機能 イージーケア\n・デザイン 程よい透け感が魅力のシアーシャツです。\nさらっと軽やかに羽織れるので、季節の変わり目や室内の気温調整にも重宝します。\nトレンド感のあるクロップド丈で、着るだけで自然とスタイルアップが叶う一着です。\n\n・お勧めスタイリング ウエストレイヤードイージーパンツやデニムパンツなど、ロングボトムとのスタイリングがおすすめです。\nデニムパンツにロングスカートをレイヤードさせ、ワンランク上のスタイリングをするのも良いです。",
+    "detail_source": "jsonld"
   }
 }

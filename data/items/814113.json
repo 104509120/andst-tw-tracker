@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/814113/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人っぽく華やぐワイドプリーツスカート\n\n・機能 シワ防止 着用時シワになりにくい マシンウォッシャブル\n・デザイン 軽さのある素材を使用したワイドプリーツスカート。\nこなれた雰囲気の幅広プリーツで大人っぽく着られます。\n腰回りはすっきりとしながら、裾にかけてゆるやかに広がるシルエットもポイント。\n・お勧めスタイリング 幅のあるプリーツなのでコンパクトめなトップスでメリハリを出したり、ボリューム感のあるニットやカットソーで、ルーズに抜け感あるスタイリングで着こなすのがおすすめです。\nチェック お出かけ 旅行 きれいめ 体型カバー デート プレッピー スクール 半端丈",
+    "detail_source": "jsonld"
   }
 }

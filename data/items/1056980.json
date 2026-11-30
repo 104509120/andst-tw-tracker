@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1056980/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ビンテージライクな雰囲気が魅力★ シンプルで使いまわししやすいチョーカー\n\n立体感が控えめなシルバーのパーツが、馴染みが良く、使いまわしがしやすいところが◎ 後ろのアジャスターで、紐の長さも簡単に調節可能です。\nモードにも甘めにも合わせやすく、幅広いスタイルに合わせて楽しめます。",
+    "detail_source": "jsonld"
   }
 }

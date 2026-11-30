@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063406/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "快適機能でデイリーに使えるワッフルパーカー\n\n・素材/機能 吸水速乾 イージーケア ポリエステル素材のワッフル生地を使用し、機能性もありながらカジュアルに着こなせるワッフル素材です。\n・デザイン 程良くカジュアルなワッフル素材を、トレンドのジップパーカーに仕上げています。\nシルエットはやや着丈短めにしており、ワイドパンツと合わせることでトレンド感のあるスタイリングが楽しめます。\n\n・おすすめスタイリング デニムと合わせてトレンド感のある着こなしや、スラックスと合わせて綺麗めにまとめた着こなしがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

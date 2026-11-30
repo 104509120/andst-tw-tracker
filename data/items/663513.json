@@ -20,15 +20,15 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663513/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "樹脂ポストタイプのピアスセット。\nニュアンス感のあるハートやリボンモチーフの組み合わせがかわいらしいアイテムです。",
-    "detail_zh": "樹脂柱式耳環組。\n心型和緞帶圖案巧妙結合的可愛單品。",
+    "status": "ok",
+    "detail_ja": "樹脂ポストタイプのピアスセット。\nニュアンス感のあるハートやリボンモチーフの組み合わせがかわいらしいアイテムです。\n\n素材：合金 鉄 ガラス ポスト:樹脂",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered",
+    "review_ja": "良い点\n可愛いデザインが多く、特に色合いが好評です。また、価格に対する量の多さも評価されています。耳元を派手にしたくない方には、ワンポイントとしても使いやすいとの意見もあります。樹脂タイプのピアスが増えることを望む声もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1073321/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "乾燥する季節のお守りに。マルチに使えるこなれ静電気軽減ゴムセット 乾燥する季節に気になる髪の広がりやパチパチ感を和らげてくれる、頼れる静電気軽減機能がついたセットゴム。\n髪をやさしくまとめるヘアゴムとしてはもちろん、ブレスレット感覚で手首につけておくだけでも静電気対策として大活躍します。\nデイリーに使いやすいシンプルなデザインを揃えたお得なセットなので、その日の気分やスタイリングに合わせて重ねづけを楽しめるのも嬉しいポイント。機能性とデザイン性を兼ね備え、秋冬のプチギフトや普段使いにぴったりのアイテムです。",
+    "detail_source": "jsonld"
   }
 }

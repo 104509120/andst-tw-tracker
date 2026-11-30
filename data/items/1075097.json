@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1075097/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "羽織るだけで華やか美シルエット◎ ツイード風ラメニットカーディガン\n【デザイン】\n上品なラメ糸を織り込んだ、 まるでツイードのような表情豊かなニットカーディガン。\nフロントに並べたヴィンテージライクな金ボタンが クラシカルで高級感あるアクセントをプラスしてくれます。\nトレンドのショート丈デザインなので 着るだけで自然とウエスト位置が高く見え、スタイルアップ効果も抜群！\n\n【スタイリング】\n1枚で前を閉じてトップス風に着るのはもちろん、 フリルヘムTEEやブラウスとレイヤードして 裾からチラ見せさせるスタイルも甘さがプラスされておすすめです♪",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/811161/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "魔法の天使クリィミーマミ×studio CLIPのコラボから ブランケットINクッションが登場！\nハートのクッションを開けると、マミを刺繍したブランケットが出てくる優れもの。\nリラックスタイムやお子様のお昼寝、車内のひざ掛けとしても重宝します。\nご家庭にひとつあると便利なアイテムです。\n■洗濯：可(洗濯ネット推奨) ■原産国：中国\n※濃色は色落ちすることがあります。\n(C)ぴえろ\n\nクリィミーマミ― クッション ブランケット ひざ掛け ハート ふわふわ もこもこ",
+    "detail_source": "jsonld"
   }
 }

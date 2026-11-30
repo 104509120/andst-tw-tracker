@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1077399/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "きゅっと絞った巾着フォルムがトレンド感を高めてくれるショルダーバッグ。\nギャザーが生み出すやわらかな立体感が、女性らしくこなれた雰囲気を演出します。\n長めのストラップで肩掛けしやすく、デイリーのお出かけから旅行のサブバッグまで幅広く便利に使えます。",
-    "detail_zh": "緊緊擠壓抽繩造型的單肩包，增強了時尚感。\n褶皺營造出柔和的立體感，營造出女性化且成熟的氛圍。\n長肩帶可輕鬆挎在肩上，方便日常外出和旅行包等多種用途。",
+    "detail_ja": "きゅっと絞った巾着フォルムがトレンド感を高めてくれるショルダーバッグ。\nギャザーが生み出すやわらかな立体感が、女性らしくこなれた雰囲気を演出します。\n長めのストラップで肩掛けしやすく、デイリーのお出かけから旅行のサブバッグまで幅広く便利に使えます。\n\n素材：表地：合成皮革 裏地：ポリエステル",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

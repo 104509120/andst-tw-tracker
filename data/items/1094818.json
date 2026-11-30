@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1094818/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n＜ハート・パール・サテンシリーズ＞ 2重で結ぶとフリルのボリュームが出る 新しい形のシュシュです。\n散りばめられたパールが高見えに◎ 普段使いはもちろん、オケージョンシーンにもおすすめ。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1066190/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "動きやすさ抜群！デイリー使いにぴったりな配色ラグランスリーブ ■デザイン■ ヴィンテージ感あふれるトップス。\nフロントには、どこか懐かしく味わい深いクラシック調のキャラクターを大胆に配置しました。\n袖の配色切り替えと、こなれ感を演出する裾のラウンドヘムで、王道のアメカジスタイルの完成。\n1枚でスタイリングが決まる、存在感抜群の主役級アイテムです。\nアウターのインナーとしても映える優秀アイテムです。",
+    "detail_source": "jsonld"
   }
 }

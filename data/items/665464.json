@@ -30,7 +30,13 @@
     "pct": 40.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/665464/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "筆塗りの模様が特徴的な、日本製の美濃焼きそばちょこ。\nひとつひとつ異なった模様で、表情の違いをお楽しみいただけます。\n和洋問わず使いやすいデザインで、そばちょことしてだけでなく湯呑み、スープカップ、デザートカップなど通年使えるマルチカップです。\n\n■容量：250ml ■食洗機、電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。ご使用にあたり問題はございません。",
+    "detail_source": "jsonld"
   }
 }

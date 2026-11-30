@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1066858/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 筒上が足元を覆うようなカバーデザインと、ボリュームのあるソールが存在感抜群の一足。\n履き心地はスニーカーのように快適。\n歩きやすさとクッション性を両立しました。くしゅくしゅさせたり、ベルトを外したり、 いろいろなスタイリングができます。つま先の裏に消臭抗菌テープが入っています。",
+    "detail_source": "jsonld"
   }
 }

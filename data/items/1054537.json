@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1054537/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタッズとハトメがあしらわれた大きめなハートと シルバーのリングデザインでコーデが一気にお洒落さん見えするベルト。\nミニワンピース、ルーズなTシャツなどいつものコーデの上から ウエストにゆるっと付けるだけでこなれ感たっぷりな着こなしに。\nサイドの結んだ紐が垂れるデザインもアクセントに。\nチェーンベルトやコンチョベルトを重ね付けしてもカワイイ。",
+    "detail_source": "jsonld"
   }
 }

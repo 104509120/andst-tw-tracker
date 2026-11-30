@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/672124/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\nポーチとエコバッグのセットアイテム。\n今回のエコバッグは３Dで立体感のあるぬいぐるみ仕様にアップデートしました。\nポーチとしてもお使いいただけるアイテムです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
   }
 }

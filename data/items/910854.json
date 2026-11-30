@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/910854/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "合わせてつけるとカワイイ！ファーチャームはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら\n\nリボンのついたオシャレなデザインがポイント。\nフロント、サイド、内側にもポケット付きなので、 ごちゃ付かずに細かいITEMもしっかり収納できます。\n500mlのペットボトルも入るので 1日お出かけや遠出にもピッタリなサイズ感。\nDカン付きなので、チャームやキーホルダーで自分好みにアレンジも◎ あまめさんやGIRLY好きにオススメのITEMです。\n万能なブラック、大人見えのシルバー、あまめのピンク、 トレンド継続中のドット の4色展開です。",
+    "detail_source": "jsonld"
   }
 }

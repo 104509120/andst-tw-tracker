@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/762326/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "愛らしい動物たちに癒されるステーショナリー 作家「KOTETSU」さんのイラストが描かれているA4クリアファイル。\n書類の整理整頓がしやすい3ポケットタイプです。\nお気に入りのデザインで、仕事や学業が捗ります。\n■原産国：中国\n【藤代 鼓哲】\n2010年8月7日、横浜生まれ。\n0歳8ヶ月で沖縄県今帰仁村へ移住。その後はずっと山暮らし。\n2歳で絵を描き始め、毎日毎日、現在も描き続けている。\n動物大好き、今は犬、猫、ニワトリ×2、亀と生活中。\n動物と虫たちを愛するコテツアートをお披露目します。\n\nKOTETSU コテツ イラスト ファイル A4",
+    "detail_source": "jsonld"
   }
 }

@@ -19,8 +19,15 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1084776/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "スタイリングのアクセントに♪\n存在感抜群なBIGシュシュ\n大きめサイズで、髪や手首に付けるだけでこなれた印象に仕上げてくれるアイテム。\nシンプルなデザインで、幅ひろいスタイルに合わせやすいところが嬉しいポイントです。\n\n素材：ポリエステル 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/669704/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "プールや水場で活躍するキッズ用トートバッグ。\nビニール素材なので、汚れてもさっと拭けるのも嬉しいポイント。\n内ポケット付きで、小物の整理にも便利です。\n\n▼サイズ違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼その他水遊びアイテムはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063582/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 優しい風合いの素材感でポリエステルとナイロンの少しもちっとした素材。\nカラーも柔らかい色合いで見た目も素材もよく着やすい１枚。\n■デザイン■ ボディは程よくゆったりした身幅感とショート丈のバランス感が可愛い１枚です。\nボタンもリングのスナップボタンで着脱も楽なカーディガンです。\n\n■スタイリング■ ショート丈にゆったりしたボトムと合わせたスタイリングや トレンドのハーフパンツを合わせたスタイリングも新鮮です。\nロングのインナーと合わせてコーディネートに変化付けて楽しめる１枚。",
+    "detail_source": "jsonld"
   }
 }

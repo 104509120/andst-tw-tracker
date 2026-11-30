@@ -30,7 +30,13 @@
     "pct": 33.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1051050/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ カジュアルなショルダーバッグです。\n配色コードがポイント。\nショルダーは短い部分をスマホストラップとしても使用可能です。\nスマホやミニサイズなど、小さな貴重品の持ち歩きに便利です。\nカジュアルなお出かけスタイルにぴったりです。\nこちらの商品は撥水加工を施しております。",
+    "detail_source": "jsonld"
   }
 }

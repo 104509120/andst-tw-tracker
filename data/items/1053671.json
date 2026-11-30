@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1053671/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "胸元のイラストがポイント スタイリングに取り入れやすい長袖プルオーバー\n\n【素材】\n程よく地厚な天竺素材を使用。\n肌触りと着心地の良さも特徴です。\n【デザイン】\n胸元のTOMOTAKEさん描き下ろしのイラストが可愛らしい長袖プルオーバー。\nフォルムのあるお袖と左袖口には『CAT BY CLIP』のオリジナルロゴも施されています。\n使いやすい長めの着丈で、インでもアウトでも着こなしやすい一枚です。\nトップス カットソー ロゴT ロンT\n\n【スタイリング】\nカジュアルにパンツでもスカートにも合う一枚。\nビスチェやベストを重ねたトレンド感のあるレイヤードコーデもおすすめです。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

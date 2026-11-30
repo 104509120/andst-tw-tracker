@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1051787/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 綿混のしっかりした肉感の素材。\n■デザイン■ トレンドのギャザーディティールをキャミソールに落とし込んだ1枚。\nストラップはホルターネックにもできる2WAY仕様です。\n\n■スタイリング■ インナーとしても、Tシャツの上にレイヤードしても可愛い1枚。\nワンピースにレイヤ－ドして大人っぽく、 ボトムもスカート、パンツ、ショート丈、ロング丈選ばずスタイリングできます。",
+    "detail_source": "jsonld"
   }
 }

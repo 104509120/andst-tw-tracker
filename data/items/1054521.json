@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054521/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "とろける肌ざわり\n\n・素材/機能 マシンウォッシャブル 柔らかく肌触りの良い糸を使用しているため チクチクするニットは苦手というお子様にも安心して着用いただけます。\n・デザイン 毎年人気のメルティシリーズから登場した配色カーディガン。\n首元、袖口、ポケット口にあしらったバイカラー配色デザインがパッと目を引き、羽織るだけでこなれ感のあるスタイリングが完成します。\n\n・おすすめスタイリング デニムパンツを合わせると大人っぽコーデの完成です。\n裾からレースをレイヤードさせるとトレンド感がアップします。",
+    "detail_source": "jsonld"
   }
 }

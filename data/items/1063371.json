@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1063371/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "甘くなり過ぎないデザインがポイント♪ 今年らしいフラットシューズ\n\n甘い印象になりがちなメリージェーンを、スクエアトゥで仕上げることで洗練された印象をプラスしました。\nフラットな靴底で安定感抜群♪ 足を程よく固定してくれるストラップ付きで、歩きやすいシューズに仕上げました。\n素足での着用はもちろん、タイツやソックスとも好相性です。\n抗菌招集テープ付きで気になる臭い対策も◎",
+    "detail_source": "jsonld"
   }
 }

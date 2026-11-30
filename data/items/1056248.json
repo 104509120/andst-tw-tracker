@@ -23,8 +23,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056248/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "季節の変わり目に大活躍！大人っぽく決まる定番デニムシャツ\n■デザイン■\nゆったりとしたシルエット＆後ろ下がりの裾デザインで、着るだけでこなれ感アップ！\n両胸のフラップポケットと存在感のあるボタンがアクセント。\nボタンを閉めてメインのトップスとしても、\nTシャツの上にサッと羽織るライトアウターとしても使える優秀アイテム。\n程よいユーズド感が爽やかで、カジュアルコーデにぴったりの明るめのブルーに\n落ち着いた深みのあるインディゴで、少し大人っぽくきれめに見せたいときにもおすすめのワンウォッシュでご用意。\nKIDSサイズガイドはこちら\nKIDS展開店舗はこちら\n\n素材：綿100%\n洗濯表示：ブルー(85)で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

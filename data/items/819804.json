@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/819804/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "サイズ調節可能！大人のコードブレス 夏らしいナチュラルなコード素材に、メタルビーズを並べた、デイリーに使いやすいコードブレスレット。\nカジュアルなコードの風合いにメタルの洗練された輝きが加わることで、ラフになりすぎず大人っぽい印象に。\nスライドするだけで簡単にサイズ調節ができる仕様なので、着脱がスムーズなのはもちろん、ご自身の手首のサイズに合わせてぴったりフィットさせられます。\nフェスやアウトドアなどのアクティブなシーンにもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

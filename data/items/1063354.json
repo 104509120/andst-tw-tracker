@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063354/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚でおしゃれに決まる！\nくすみカラーが魅力のウエストシャーリングシャツ ■デザイン■ ウエストのシャーリングギャザーから広がるペプラムシルエットが魅力のブラウス。\n衿つきのデザインで「きちんと感」を出しつつ、 ギャザーのディテールで女の子らしい可憐さをプラスしました。\n高めのウエスト位置にギャザーが入っているため、着るだけで自然とメリハリがつき、スタイルよく着こなせます。\n\n■スタイリング■ デニムやパンツと合わせてカジュアルダウンしても、 スカートと合わせてお出かけ風にまとめても決まる万能アイテム。\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

@@ -20,15 +20,14 @@
   "max_price": 990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1045080/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "温かみのある太畝コーデュロイ生地が季節感を高めてくれる、大人カジュアルなキャップ。\nフロントにあしらわれたワンポイントのアルファベット刺繍が、コーディネートの程よいアクセントになります。\n浅すぎず深すぎない絶妙なフォルムで、かぶるだけで小顔効果とこなれた雰囲気を演出します。",
-    "detail_zh": "這款成熟的休閒帽採用溫暖的厚羅紋燈芯絨布料製成，增強了季節感。\n正面的一點字母刺繡是您服裝的完美點綴。\n不淺不深的精緻造型，一戴就營造出小臉效果和成熟氣息。",
+    "status": "ok",
+    "detail_ja": "温かみのある太畝コーデュロイ生地が季節感を高めてくれる、大人カジュアルなキャップ。\nフロントにあしらわれたワンポイントのアルファベット刺繍が、コーディネートの程よいアクセントになります。\n浅すぎず深すぎない絶妙なフォルムで、かぶるだけで小顔効果とこなれた雰囲気を演出します。\n\n素材：ポリエステル100％",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

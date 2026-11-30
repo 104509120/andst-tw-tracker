@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/702898/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "猫ちゃんが良く遊んでくれる猫じゃらし CAT BY CLIPオリジナルのぽんぽんタイプの猫じゃらし。\n猫の爪に引っ掛かりやすい素材を使用しているので、よく遊んでくれます。\n運動不足の解消や猫ちゃんとのコミュニケーションの道具としてもおすすめです。\n■洗濯：不可 ■原産国：中国\n※猫じゃらしは別売りです。パーツのみの販売となります。\n※本品は猫用のおもちゃです。用途以外でのご使用はお控えください。\n※必ず飼い主の目の届く範囲でご使用ください。\n※洗濯は、お避けください。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY 猫 ネコ ロープ ボール 猫じゃらし おもちゃ",
+    "detail_source": "jsonld"
   }
 }

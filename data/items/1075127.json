@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1075127/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 軽やかな樹脂素材のピンドット柄ヘアバンス。\n髪を留めるだけで、レトロで大人可愛いこなれ感を演出します。\nオフィスから休日まで幅広く使える万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

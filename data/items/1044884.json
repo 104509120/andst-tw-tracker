@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1044884/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nA4サイズやノートPC(14インチ～15インチ推奨)もすっぽり収納できる デイリーユースに最適な大容量トートバッグです。\nフロントのレースアップリボンでヘザーらしい 程よいフェミニンさをプラスしました。\n長めのハンドルは肩への負担を軽減し、 荷物が多い日も快適に持ち運べます。\nマチが広く荷物がたっぷり入るので、 お仕事バッグとしてはもちろん、 荷物が多くなりがちな休日のお出かけにもおすすめです。\nPCがそのまま入れられるようにクッション材も入っているのがポイント！",
+    "detail_source": "jsonld"
   }
 }

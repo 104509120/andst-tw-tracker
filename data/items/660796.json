@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660796/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "暑い日のお出かけに、アイスリングや溶けやすいお菓子などを入れておける保冷ポーチ。\nカバンの中を濡らさずに持ち運べるのが嬉しいポイントです。\nポーチ中の生地は保冷生地を使用しているので、保冷剤と一緒に入れて、持ち運びながらもヒンヤリ感が長持ちします。\n\n※本品は防水加工ではないため、液体や氷等えお直接中に入れないでください。\n※熱い物やドライアイスをポーチの中に入れないでください。劣化や変形、破損の原因となります。",
+    "detail_source": "jsonld"
   }
 }

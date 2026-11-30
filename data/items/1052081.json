@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052081/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nランジェリーライクなパターンメッシュ生地を使用した とびきりガーリーなキャミソール。\nバストラインを縁取るように施したレースのトリミングが デコルテを美しく見せ、甘さの中に程よい大人っぽさをプラスしてくれます。\n\n【スタイリング】\n同素材を使用した「パターンメッシュカーディガン 1052565」 とのアンサンブル風セットアップコーデがおすすめ！\nトレンド感のあるあざと可愛いスタイリングを叶えてくれます◎",
+    "detail_source": "jsonld"
   }
 }

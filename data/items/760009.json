@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/760009/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "かぶるだけで簡単着脱仕様のエプロン。\n軽くてさらっとしたサッカー生地を使用し、暑くなりがちな夏場のキッチンでも気軽に使えます。\nしっかりと長さがあるので男女問わずお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

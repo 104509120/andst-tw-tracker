@@ -20,15 +20,15 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663509/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "ワイドデザインのフープピアス。\nシンプルながらも存在感のあるアイテムです。\n上品にもカジュアルにもおすすめ。",
-    "detail_zh": "寬圈設計環形耳環。\n這個專案很簡單，但具有很強的存在感。\n推薦用於優雅和休閒服裝。",
+    "status": "ok",
+    "detail_ja": "ワイドデザインのフープピアス。\nシンプルながらも存在感のあるアイテムです。\n上品にもカジュアルにもおすすめ。\n\n素材：合金 ポスト:チタン",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered",
+    "review_ja": "良い点\nシンプルなデザインで使いやすいと多くの方が感じており、普段使いから特別な日まで幅広く使用されています。安っぽく見えない高見えゴールドが好評で、程よいサイズ感が華やかさを演出します。顔まわりのアクセントとしても存在感があり、服装を選ばずカジュアルにもきれいめにも合わせやすいとの意見が多数寄せられています。特に夏にたくさん使いたいとの声もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1066557/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nカジュアルさと可愛さを両立した 着回し力抜群のフリルヘムカットソー。\nヘンリーネックですっきりと見せつつ、 袖口と裾のフリルで上品な甘さをプラスした1着。\nシンプルになりがちなカットソースタイルに華やかさを与えてくれます。\n\n【スタイリング】\nあえてぷりぷりなミニボトムにロングブーツを合わせた 甘々コーデがおすすめ！",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/801804/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "くつろぎながら爪とぎできるラウンド型爪とぎ CAT BY CLIPのオリジナルロゴが入ったラウンド型爪とぎ。\n猫ちゃんが爪とぎしやすい段ボール素材でお作りしました。\n落ち着いたブルーで、どんなお部屋にも馴染むおしゃれなカラーに。\n猫ちゃんが好きなまたたびのおまけ付きです。\n■原産国：中国\n※本製品は猫用です。用途以外でのご使用はお控えください。\n※生後1年未満や妊娠をしている猫、体調の悪い猫にはまたたびを与えないでください。\n※猫の体質により反応には個体差があります。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY 猫 ネコ 爪とぎ またたび",
+    "detail_source": "jsonld"
   }
 }

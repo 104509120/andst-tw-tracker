@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1080910/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "一気にトレンド感が出る 華奢見えデザインシャツ\n\n■Design クシュっとしたシャーリングデザインをたっぷり取り入れた長袖シアーシャツが登場。\nややコンパクトなシルエットが今年らしく、スタイルアップするアイテムです。\n立体的なシルエットでスタイリングの主役になります。\n無地2色とトレンドのドット柄2色の4色展開です★ ■Material 程よいシアー感でさらっとした着心地が魅力。\n暑い時期の日焼け＆冷房対策にも◎ ■Styling コンパクトなデザインなのでボリュームパンツとの相性抜群です！\nデニムと合わせたカジュアルスタイルもオススメ。",
+    "detail_source": "jsonld"
   }
 }

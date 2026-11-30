@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1042291/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カジュアルコーデと相性抜群のパラコードモバイルショルダー 今絶妙なカラーコンビと、数パターンの編み方をMIXした贅沢なデザイン。\nくるっと向きを変えるだけで印象が変わるので、その日のコーデに合わせたアレンジが楽しめます。\nシンプルな服装にプラスするだけで、一気にこなれ感アップ！\nお好みのケースに装着できる透明のストラップシート付きで、ギフトにもおすすめです。\n\n#スマホショルダー #スマホストラップ #モバイルショルダー #モバイルストラップ #モバイルグッズ #スマホグッズ #ショルダーストラップ",
+    "detail_source": "jsonld"
   }
 }

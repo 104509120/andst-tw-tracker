@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1056210/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1本で決まるレイヤード。きらめく繊細チェーンのショートネックレス\n\n・素材・機能 汗や水に強く、金属アレルギーを起こしにくいステンレス製。\n・デザイン・ポイント 繊細な細身のチェーンを重ねた、ショートタイプの2連ネックレス。\n華奢なチェーンが光の角度によってきらりと輝き、首元をぱっと華やかに演出してくれます。1本着けるだけで洗練されたレイヤードスタイルが完成する、デイリーにも特別な日にも重宝するアイテムです。\nトレンド デイリー使い 旅行 ワンポイント",
+    "detail_source": "jsonld"
   }
 }

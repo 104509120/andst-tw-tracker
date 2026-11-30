@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052080/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n顔まわりを華やかに見せてくれる、フレンチガーリーな半袖ブラウス。\nデコルテをすっきりと綺麗に見せてくれるスクエアネックと、 たっぷりとボリュームを持たせたバルーンスリーブがポイント。\nネックラインにあしらった繊細なレースフリルが、フェミニンなムードをぐっと高めてくれます。\n胸元の華奢な配色リボンがさりげないアクセントになり、甘さの中にもメリハリのある印象に。\nデイリーからお出かけまで、着回し力抜群の主役ブラウスです。\n\n【スタイリング】\nデニムやミニボトム、ロングスカートまで幅広いアイテムと好相性◎",
+    "detail_source": "jsonld"
   }
 }

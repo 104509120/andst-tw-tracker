@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1063389/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さまざまな使い方で楽しめるスカーフ\n\n身に付けたり、バッグに付けてたり、様々な使い方が可能です。\nスタイリングのポイントにピッタリ♪",
+    "detail_source": "jsonld"
   }
 }

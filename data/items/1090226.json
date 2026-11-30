@@ -19,16 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1090226/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ シックなバイカラーのストライプ柄。クシュッとした立体感があるデザインです！",
-    "detail_zh": "■設計■ 別緻的雙色條紋圖案。設計有一種脆脆的三維感覺！",
+    "detail_ja": "■デザイン■\nシックなバイカラーのストライプ柄。クシュッとした立体感があるデザインです！\n\n素材：ポリエステル",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/656036/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "夏の音色を感じる風鈴 ガラスの中にモチーフを閉じ込めたデザインのウィンドチャーム。\nまるで鳥や星を閉じ込めて、素敵な音色を奏でているよう。\n音と目で涼しさを感じられる夏の風物詩を感じるアイテムです。\n■原産国：インド\n※※ガラス製のため気泡等が現れる場合がありますが、手作りならではの味わいとしてお楽しみください。\n\n風鈴 ウィンドチャーム ガラス",
+    "detail_source": "jsonld"
   }
 }

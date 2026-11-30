@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045704/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "最旬メッシュニットとタンクのセット\n\n・デザイン 程よい透け感とヘンリーネックが今っぽい、メッシュニットとリブタンクトップのセットアイテムです。\n前立ての内側や裾にあしらった配色ラインが、コーディネートのさりげないアクセントに。\nインナーを付属のタンクからTシャツなどに変えてレイヤードすれば、季節をまたいで長く着用していただけます。\n\n・おすすめスタイリング デニムコクーンパンツをはじめ、デニムアイテムと相性抜群です。\nインナーを半袖TシャツからロンTへ変えることで、夏から秋口まで長く楽しめる優秀なおしゃれニットです。\nGOODデニムコクーンアソートパンツ/キッズ/1042913 アプリの方はこちら",
+    "detail_source": "jsonld"
   }
 }

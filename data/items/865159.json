@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/865159/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "軽くて機能性抜群のパッカブルリュック。\n内ポケットに本体を丸ごと収納できるパッカブル仕様。\nキャリーオン機能やサイドのメッシュポケットを備え、機能性も◎ ミニマルなデザインで、幅広いシーンに馴染むアイテムです。\n\n▼カラー違いのブルーはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

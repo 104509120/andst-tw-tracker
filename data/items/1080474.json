@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080474/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 綿アクリルの着やすい素材で薄すぎない肉感です。伸縮性もよくシルエットもきれいに出る素材のニットカーディガンです。\n■デザイン■ トレンドのナポレオンディテールを取りいれたニットカーディガンはハード過ぎない様ボタン位置を少し上に、 シンプルなデザインのボタンで着やすく落とし込んでいます。\nボディ感も程よくゆとりのある寸法設定にしています。\n\n■スタイリング■ デニムパンツと足元はブーツをあわせたおとなのシンプルスタイリングやボリュームあるスカートとロングブーツでおとなっぽいスタイリング、 ハーフパンツとロングブーツ合わせでトレンド感たっぷりのスタイリングも楽しめます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

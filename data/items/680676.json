@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680676/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "とろみ感素材が魅せるきれいめ羽織り\n\n・素材/機能 洗い加工を入れないことにより生地にハリ感を残しています。\nそれにより肌離れや落ち感を軽減しています。\n・デザイン リラックスしたムードを最も演出しやすいオープンカラータイプのシャツです。\n襟元デザインに合わせてシルエットもリラックスに1枚で羽織りやすいスタイルにしています。\n\n・お勧めスタイリング クリーンからカジュアルまで、幅広くスタイリングで活躍します。\nモード寄りのカラー展開をしているので、スタイリングのアクセントとしてもおすすめです。\nサラサマシリーズ一覧はこちら サラサマシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   }
 }

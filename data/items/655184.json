@@ -30,7 +30,13 @@
     "pct": 50.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655184/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "保冷剤入りの保存袋。\nおにぎりや溶けやすいチョコレートなどのおやつを、冷やしたまま持ち運びたい時に便利です。\n3枚セットで、繰り返しご使用いただけます。\n\n■耐冷温度：-20℃ ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可\n【使用方法】\n平らな状態にして冷凍庫で2～3時間冷やしてから使用ください。\n※使用前に破損箇所がないか必ず確認してください。\n※袋を開ける際、無理に引っ張らないでください。",
+    "detail_source": "jsonld"
   }
 }

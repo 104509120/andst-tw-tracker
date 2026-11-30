@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1051640/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン ワンポイントロゴの刺繍をあしらったボーダー柄のニット帽です。\nモノトーン配色の為、コーデに幅広く取り入れることができます。\nTシャツ一枚やノースリーブトップスにボリュームパンツとの合わせがおすすめです。\nまたご自身用としてはもちろん、ギフトやプレゼントにもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

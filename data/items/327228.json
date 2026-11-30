@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/me/disp/item/327228/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "太めのロープでトレンド感のあるハンドルストラップ。\nカジュアルなファッションと合わせやすく、 ぷらんと手持ちスタイルやモバイルグリップ替わりにおすすめです。\n透明のストラップシート付きなので フックの付いていないケースにもご使用いただけます。\n\n#モバイルグッズ #スマホグッズ #iphoneグッズ #スマホショルダー #スマホストラップ #ハンドルストラップ",
+    "detail_source": "jsonld"
   }
 }

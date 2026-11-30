@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1080076/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スエード素材で仕上げた、こなれショルダーバッグ\n\n■ポイント ウエスタンライクなフラップがアクセントのショルダーバッグ。\nV字にカーブしたフラップが、ヴィンテージ感を演出してくれます。\nフェイクレザー×スエードで仕上げているので、 高見え間違いなしの上品アイテムに。\n綺麗めからカジュアルまで、幅広いスタイルと相性の良いバッグです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

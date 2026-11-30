@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1050660/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ケーブル編みがカワイイミトン。\n手の甲部分のボタンで留めればフィンガーレスでも使える2wayタイプ。\nレピピロゴプレートとファーがポイント。\nこの冬大活躍すること間違いなし！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

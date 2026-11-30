@@ -30,7 +30,13 @@
     "pct": 40.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/794106/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "小ぶりなサイズと持ち手がかわいい、ミニガラスボウル。\nディップソースを入れたり、ちょっとした小鉢としてお使いいただけます。\n小物を入れるインテリアとしてもおすすめです。\n\n■容量：90ml ■耐熱温度差：120℃ ■食洗機、電子レンジ、オーブン、IH、直火：不可 ▼その他ガラスシリーズはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

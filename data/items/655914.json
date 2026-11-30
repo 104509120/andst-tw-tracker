@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655914/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "UVプロテクト機能付きのバケットハット。\nデイリー使いはもちろん、フェスや旅行などのアウトドアシーンで活躍します。\nトレンドに左右されず長くお使いいただけるデザインです。\n綿のやわらかい肌触りと、ナイロンのハリ感・軽さが両立しているのも嬉しいポイント。\n内側にはアジャスター付きで、フィット感の微調整が可能です。",
+    "detail_source": "jsonld"
   }
 }

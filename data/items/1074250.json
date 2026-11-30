@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074250/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "SETで着るとカワイイ！同素材のトップスはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら\n\n◆デザイン こなれた印象のスウェットパンツ。\nルーズなシルエットで履くだけでお洒落さん見えします。\nベルトループ付きなので、コーデやシーンに合わせて ベルトを付けたスタイルも楽しめる優秀アイテム◎ スタッズ、サイド部分にはRが刺繍されていてさり気ないワンポイントに。\n裾部分はドローコード付きなので、シルエットを変えて着用いただけます。\n◆素材 柔らかくて着心地の良いスウェット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング 同素材のトップスと合わせるSETUPスタイルがオススメ。\n足元はミュール合わせで大人っぽく決めたり、 レースアップブーツや厚底のスニーカー合わせが◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

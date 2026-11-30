@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1054671/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "手元を優しく、上品な印象に魅せてくれるミニパールリング。\nシルバーとゴールドの2色展開で、お手持ちの時計やアクセサリーに合わせてコーディネートを楽しめます。",
-    "detail_zh": "迷你珍珠戒指，為您的雙手帶來溫柔優雅的印象。\n有銀色和金色兩種顏色可供選擇，您可以享受與手錶和配件搭配的樂趣。",
+    "detail_ja": "手元を優しく、上品な印象に魅せてくれるミニパールリング。\nシルバーとゴールドの2色展開で、お手持ちの時計やアクセサリーに合わせてコーディネートを楽しめます。\n\n素材：合金 プラスチック ガラス",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

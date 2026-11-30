@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1043903/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デザイン性とは歩きやすさを兼ね備えたクオリティの高い一足\n\n■ポイント シューレース部分のハトメや、ボディ部分のメタルパーツがアクセントになるボリュームソールシューズ。\nマットなブラックとストリート気分なキャメルカラーで様々なテイストに合わせて頂ける一足。\nクッション性の高いスニーカーソールに加えて柔らかな生地感なので、歩きやすく快適な履き心地です。\nさらに驚くほど軽量なので、長時間の着用でも安心です。\n高さのあるソールを使用しているので、スタイルアップ効果も抜群です。\n====== ■参考サイズ S：25.5~26cm M：26.5~27cm L：27.5~28cm ======",
+    "detail_source": "jsonld"
   }
 }

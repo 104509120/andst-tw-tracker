@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/590773/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ステンレス製のミルクピッチャー。\n注ぎ口が短くとがっているので、カップの液面に近い狙ったところにミルクを注ぎやすい構造です。\n握りやすい取っ手なので、ラテアートの様な繊細な作業でも安定してミルクを注げます。\n\n■容量：350ml ■食洗機・電子レンジ・オーブン・IH・直火：不可\n※電子レンジはご使用いただけません。\n※鉄などの金属と接触したまま放置しないでください。サビ発生の原因になります。",
+    "detail_source": "jsonld"
   }
 }

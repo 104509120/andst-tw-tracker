@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054133/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのレース×フーディ\n\n・デザイン トレンドの総柄レースとヘンリーフーディー型を、掛け合わせた欲張りトップス。\nストレッチが効いた素材で着心地抜群。\n程よいシアー感なので一枚着としても使えます。\n上からスウェットやニットを重ね着してフーディを出せば、ワンランク上のレイヤードスタイルが完成します。\n・おすすめスタイリング デニム合わせはもちろんのこと、上からサロペットやキャミワンピと合わせてのレイヤードスタイルもおすすめです。\n着映え 総柄 レース 透け 重ね着 着回し 旅行 お出かけ",
+    "detail_source": "jsonld"
   }
 }

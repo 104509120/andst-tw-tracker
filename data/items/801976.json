@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/801976/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スニーカーソールがアクセントになったストレッチブーツ。\nトレンドのボリューム感がありつつも、上品な印象で、きれいめからカジュアルまで合わせやすいアイテムです。\n内側にサイドファスナーを完備し、脱ぎ履きもスムーズ。\nブラックはスムース調、チャコールはスエード調の2色をご用意しました。",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1061835/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レザーのような上品見えするデニム生地を使用\n\n■デザイン レザーのような表情をしたハーフパンツが登場。\n上品な雰囲気の中にダブルニーデザインを取り入れることで、ストリートなスタイリングにも相性抜群です。\nシックなブラックカラーに打ち込まれたリベットもコーデのアクセントに。\n■素材 やや薄手のデニム生地を使用。\n表面にPU加工を施すことで、レザーのような雰囲気に変わり、上品かつ高見えします。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/999555/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "人気のトラマットがミニサイズになって登場！\nインパクト抜群のトラデザインが目を引く、ミニマット。\nコンパクトなサイズ感で、眼鏡やスマートフォン、鍵やアクセサリーなどの小物置きにもおすすめ。\n裏地には滑り止めも付いています。\nデスクや棚に置くだけで、日常にさりげないアクセントを添えてくれるアイテムです。\nぜひ他のアニマルシリーズと合わせてお部屋のコーディネートをお楽しみください！\n☆オススメのアニマルグッズはこちら！\n＞＞ブラウザの方はこちら ＞＞and ST アプリの方はこちら\n\nオリジナル インテリア プレゼント ミニマット ギフト トレイ アニマルモチーフ 小物置き",
+    "detail_source": "jsonld"
   }
 }

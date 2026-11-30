@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054030/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 \"程よいハリ感と心地よい肌触りが特徴。\nシワにもになりにくく、サラッとした軽い着心地でロングシーズン着用できる素材。\" ■デザイン 一枚着でも様になる程よくゆとりを持たせたサイズ感。\nルーズなシルエットでトレンドに左右されず幅広いコーディネートに合わせられ ロングシーズン着用できる一着です。\n首元のスカーフは取り外し可能なので、スタイリングに合わせて付けたり、 外したりして着用できます。",
+    "detail_source": "jsonld"
   }
 }

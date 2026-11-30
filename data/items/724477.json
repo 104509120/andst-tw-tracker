@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/724477/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 ポリエステルでありながら、ウールの様な膨らみと風合いを表現したウールライクファブリックになります。\nシワや毛玉にもなりにくく、お手入れも簡単な素材です。\n■デザイン フロントのタックを脇寄りに配置して、フロントの腰回りをスッキリさせたワイドシルエットのトラウザーになります。\nウエスト周りはイージー仕様なのでストレスフリーな穿き心地です。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/702674/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気の世界の名作シリーズから、うちわが登場しました！\n香川県丸亀市でつくった、手のひらサイズの小判型うちわ。\n独自の特殊製法により、扇面の仕上がりが美しく、完成度の高いのがポイント。\nバッグやポケットにも入るサイズなので、かさばらず持ち運びにも便利です。\n定型封筒に入れたり、そのまま郵送(定型外料金)することも可能なので、ギフトにもおすすめ。\n\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

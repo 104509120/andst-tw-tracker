@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054888/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 皆様のお声に応え、サイズを見直し！\n一番きれいに見えるけど、脚のラインを拾わない、そんなサイズ感を追求しました。\n取り外し可能な1.5cmインヒール付きインソールを採用でさりげなくスタイルアップ。\n軽量・クッション性のあるアウトソールを採用。\n嬉しい「抗菌防臭」機能つきつま先の裏地に消臭・抗菌効果のある「デオドランテープ」を使用しており、 蒸れやすい季節でもニオイを気にせず安心して履けます。",
+    "detail_source": "jsonld"
   }
 }

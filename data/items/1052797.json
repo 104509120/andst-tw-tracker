@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1052797/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 柔らかい風合いが特徴のレース素材を使用しています。\n適度なシアー感で軽さのある素材です。\n■デザイン■ タイト過ぎないサイズ感で1枚でも着やすく仕上げました。\n袖はクシュっとなるように少し長めに。\nシンプルなデザインですが、素材やサイズ感が今年らしいアイテムです。\n\n■スタイリング■ 1枚でももちろん、Tシャツ等をレイヤードしたり、ジャケットのインナーとしても活躍します。\nニットや裏毛等のインナーとしても使え、長い期間着ていただけます。",
+    "detail_source": "jsonld"
   }
 }

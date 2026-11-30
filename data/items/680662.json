@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/680662/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "上品さとカジュアルさを兼ね備えた一着\n\n・素材/機能 さらっとした肌触りのシンプルな天竺の編地です。\nマシンウォッシャブル、アンチピリング、接触冷感、UVケア、速乾機能が付いた、お手入れの楽な素材です。\n・デザイン ボタン付きのデザインのため、着こなしの幅を広げてくれます。\n後襟を少し高くすることで、襟ぐりがシャープに見えるデザインに仕上げました。\n\n・おすすめスタイリング シャープなVネックのカーディガンなので、すっきりとしたきれいめのボトムスと合わせて大人っぽく見せるスタイリングがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

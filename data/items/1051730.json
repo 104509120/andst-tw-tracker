@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051730/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "総柄がかわいい\n\n・機能 防風 マシンウォッシャブル\n・デザイン 防風裏地付きで、冷たい風をしっかりシャットアウトしてくれます。\n存在感のあるビッグカラーは、襟を開けても上まで閉めても決まるため、その日の気分や好みに合わせて着こなしを選んでいただけます。\n袖巾にゆとりを持たせた、ふんわりと可愛らしいシルエットも魅力です。\n\n・おすすめスタイリング トレンドの柄がアクセントのアウターのため、ボトムスはシンプルなデニムパンツなどがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

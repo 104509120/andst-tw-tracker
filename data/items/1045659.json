@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1045659/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルで着回しのきく一枚 着心地の良い8分袖カットソー\n\n【素材】\nUSAコットンのさらっとした天竺を使用。\n着心地の良さも特徴です。\n【デザイン】\nシンプルで着回しのきく8分袖カットソー。\n程よくゆったりとしたサイズ感で、インでもアウトでも幅広いスタイリングにご活用いただけます。\n使いやすいベーシックなカラー展開もポイント◎ トップス カットソー インナー\n\n【スタイリング】\nパンツにもスカートにも合う一枚。\nキャミワンピやベストのインに合わせていただくのもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

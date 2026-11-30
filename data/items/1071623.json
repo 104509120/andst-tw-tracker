@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1071623/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n程よいハリと厚みのコットンリネン素材を使用しています。\n【デザイン】\n秋らしいオリジナルのカラーストライプ柄を採用。\nピンクとブラウン、それぞれに合わせてピッチを調整し、イメージの異なる2柄に仕上げました。\nドロワーズのようなゆったりとしたボリュームシルエットで裾は緩やかなゴムでギャザーフリルに仕立てました。\nソックス合わせやブーツ合わせが楽しみやすいクロプト丈です。\n\n【スタイリング】\n同素材のワンピースと合わせたセットアップコーデもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

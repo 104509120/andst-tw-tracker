@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1053674/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "可愛らしいフリルデザインがポイント 体型カバーも叶うシャツチュニック\n\n【素材】\nハリコシのあるコットン素材を使用。\nしっかりとした素材感です。\n【デザイン】\n大人可愛いシャツチュニック。\n小さな襟周りにあしらったフリルレースとカフスのレースがポイントの一枚。\n前後差のある丈感なのでレイヤードもこなしやすく、さりげなく体型カバーが叶うのも嬉しいポイントです。\nシャツ チュニック レース フリル\n\n【スタイリング】\n定番のデニム合わせはもちろん、レースパンツやフリンジデザインのパンツ合わせもおすすめ。\n甘めな印象ですが、カジュアルなボトムスと好相性です。",
+    "detail_source": "jsonld"
   }
 }

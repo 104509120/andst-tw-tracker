@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1049609/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nクラシカルなアーガイル柄と胸元の細リボンが フレンチガーリーな雰囲気を演出してくれるニット。\nウエスト部分は太めのリブ切替デザインで コルセットライクなメリハリシルエットを叶えてくれます。\n\n【スタイリング】\n同素材のミニスカートとセットアップでのコーディネートが可能です。\n統一感のあるきれいめカジュアルなお洒落が楽しめます◎ ミニスカートはこちら▼▼ 「アーガイルタイトミニスカート 1049598」",
+    "detail_source": "jsonld"
   }
 }

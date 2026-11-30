@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/678476/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さらっとした履き心地で、快適に過ごせるスリッパ。\n前空きで通気性がよく、コットン素材の優しい肌触りです。\n来客用にも便利な左右どちらでも履けるデザインで、ノンストレス。\nシンプルなカラーと素材感で、どんな暮らしにも自然に馴染みます。\n\n■対応サイズ：(M)23～25cm、(L)25～27cm",
+    "detail_source": "jsonld"
   }
 }

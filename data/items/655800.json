@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655800/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "桐特有の軽さで、土や道具を入れても扱いやすい、ウッドボックス。\n取っ手付きで、移動・持ち上げがスムーズ。\n木目を活かした素朴な風合いに、ロゴプリントがアクセントになっています。\n経年変化で色味や風合いが深まり、愛着が湧くアイテム。\n一点一点木目が異なり、天然素材ならではの個性をお楽しみいただけます。\n\n▼Lサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

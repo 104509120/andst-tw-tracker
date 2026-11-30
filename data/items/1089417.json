@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1089417/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 今季トレンドのミリタリーデザインのショートパンツ。\nバルーンシルエットなので履くだけで スタイルアップして見える、優秀アイテム◎ ウエストは後ろ部分がゴム仕様なのでしっかり伸びて履きやすい。\n短丈ですが裾部分にも内側にゴム入りで、安心して着用していただけて 動き回ってもシルエットが崩れにくいデザイン。\n◆素材 柔らかいデニム素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング あまめのニットやシャツなどと合わせてカジュアルGIRLYな着こなしや、 ゆるっとルーズなシルエットのニット、トップスから ちらっとショーパンが見えるコーデもカワイイ。\n足元はルーズソックスにレースアップブーツや、エンジニアブーツ、 ウエスタンブーツなどのボリューム感のあるブーツ合わせが◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

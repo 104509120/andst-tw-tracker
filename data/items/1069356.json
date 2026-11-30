@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1069356/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nアレンジ自在なイヤーマフ。\n頭頂部に芯が無いタイプなのでバッグにも収納しやすく、 お手持ちのキャップに合わせて使っても可愛い♪ 小顔効果抜群なファーのボリューム感もポイント！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

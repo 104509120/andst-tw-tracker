@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1043803/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アクセサリー感覚で持ち歩くマルチウォレット ポップな素材感とニコロゴネームがアクセントのがま口財布。\n取り外し可能なチェーンショルダー付きで、アクセサリー感覚で持ち歩けるキャッチーなアイテムです。\n内装には、カードポケットと小銭が散らばらないファスナーポケットを完備し、お札は折り畳んで収納可能。\nお財布としてはもちろん、カードケースやキーケースとしてもマルチに活躍してくれます。\nちょっとしたお出かけから、荷物を減らしたいレジャーシーンなどにもおすすめです。\n\n財布 ウォレット がま口 カードケース キーケース ニコロゴ チェーンショルダー 2WAY ドット柄 カウ柄 チェック柄",
+    "detail_source": "jsonld"
   }
 }

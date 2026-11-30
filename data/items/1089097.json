@@ -19,8 +19,15 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1089097/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "ふわふわなファーが心地よい、万能ショルダーバッグ。\n■ポイント\nふわふわとした柔らかな毛足と、滑らかな手触りがポイントのファーバッグ。\nシンプルな無地と存在感のあるバンビ柄の2色展開なので、\nスタイリングのアクセントとして活躍すること間違いなし◎\n収納力も高いので、デイリーユースにもおすすめです。\nスタッズをあしらったベルトは長さの調節が可能なので、\n肩掛けや斜め掛けなど、お好みのスタイルで楽しめるアイテムです。\n\n素材：表地（鞄用）:ポリエステル 裏地（鞄用）:ポリエステル 付属部分:合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

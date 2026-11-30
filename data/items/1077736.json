@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1077736/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "経年変化が楽しめるスターデザインリング\n\n■ポイント 真鍮素材でつくられた、経年変化まで楽しめるデザインリング。\nスターモチーフのデザインがアクセントになるので、シンプルなコーデに取り入れるだけで小慣れた印象に仕上がります。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

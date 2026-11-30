@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051901/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nセットアップコーデが可能なスリムショートパンツ。\nすっきり見えするコンパクトなシルエットにこだわりました。\n裾には取り外し可能なレースをプラスして大人可愛いアイテムに◎ レースを取り外せばシンプルデザインにチェンジでき、 着回し万能なのもポイントです！\n\n【スタイリング】\n「アソートリボンビスチェ 1051949」や 「レーススリーブミドルジャケット 652969」 とのセットアップコーデがおすすめ♪",
+    "detail_source": "jsonld"
   }
 }

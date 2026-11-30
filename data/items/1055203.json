@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1055203/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "紐のアレンジで表情が変わる防寒キャップ ナチュラルな温かみを感じるネップ糸を編み込んだリブニットを使用し、こなれた雰囲気に仕上げたイヤーフラップキャップ。\n長めの耳当てがお顔まわりを優しく包み込み、冬の冷たい風からしっかり守ってくれる防寒アイテムです。\nぽこぽことした表情豊かなネップ糸がナチュラルで優しい雰囲気を演出し、リブ編みの立体感が頭のラインを拾いすぎず、すっきり見せてくれます。\nサイドから伸びる長めの紐は、そのままルーズに垂らしてニュアンスを楽しんでも、顎の下でキュッと結んでキュートに仕上げるのもおすすめです。\n\n帽子 ニット帽 フライトキャップ イヤーフラップ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

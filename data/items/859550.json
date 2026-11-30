@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/859550/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "記念日などのおめかしに オリジナルデザインの猫ちゃん用ロゼッタ。\nマジックテープで簡単に着脱できる仕様に。\n記念日や誕生日などのお祝いにぴったりなデザインにしました。\n特別な日を華やかに彩る記念アイテムで、お写真撮影にもおすすめです。\n■洗濯：不可 ■原産国：日本\n※本製品は観賞用、または写真撮影用の装飾用装身具です。長時間や常時の装着はおやめください。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY 猫 ネコ 記念日 誕生日 ロゼッタ",
+    "detail_source": "jsonld"
   }
 }

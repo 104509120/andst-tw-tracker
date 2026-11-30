@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/577775/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 伸縮性のある繊細なチュールに全面フロッキープリントを施し さらにUSED加工を加えた、ベロア調のカットソー生地です。\n■デザイン■ トレンドのベロア調素材の長袖カットソー。\n程よい加工感で光沢を抑えカジュアルに仕上げました。\n前後２wayで着用いただけます。\n\n■スタイリング■ キャミワンピのインナーや、 ジャケット合わせなど様々なアイテムとの合わせを楽しんでいただけます。",
+    "detail_source": "jsonld"
   }
 }

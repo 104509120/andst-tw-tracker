@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1067154/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 ふっくらとした畦編みで、立体感のある表情に仕上げたアクリル100％ニット。\n程よい厚みと柔らかな風合いが特徴で、シンプルながらも編地の凹凸が存在感を演出します。\n軽やかな着心地で、デイリーに取り入れやすい素材です。\n\n■デザイン 畦編みの立体的な表情が特徴のニットボディに、肩と肘をナイロン素材で切り替えたコマンドニット。\n異素材のコントラストがミリタリーライクなアクセントを効かせ、ニットの柔らかな印象にタフなムードをプラス。\n程よく無骨ながらも、デイリーに取り入れやすいデザインに仕上げています。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

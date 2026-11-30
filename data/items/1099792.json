@@ -20,15 +20,14 @@
   "max_price": 1690,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1099792/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\nやわらかい合皮素材を使用した、コロンとした丸みがかわいいトートBAG。\nロングハンドル仕様なので、アウターを着ても持ちやすいハンドルがうれしい。",
-    "detail_zh": "【設計】\n可愛的圓形手提包，由柔軟的合成皮革材料製成。\n長把手讓您即使穿著外套也能輕鬆握持。",
+    "detail_ja": "【デザイン】\nやわらかい合皮素材を使用した、コロンとした丸みがかわいいトートBAG。\nロングハンドル仕様なので、アウターを着ても持ちやすいハンドルがうれしい。\n\n素材：表地：合成皮革 裏地：ポリエステル",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

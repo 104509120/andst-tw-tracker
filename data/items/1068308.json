@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1068308/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリアポーチにぎゅっと可愛いを詰めました クリアなクマなどのミニチュアが入ったキーホルダー。\nカラーによってミニチュアが異なるのもポイント。\nポーチは開けることも出来るので、ご自身でお気に入りの物を詰めても◎ バッグなどに付けてお楽しみください。\n■原産国：中国\n\nキーホルダー チャーム ミニチュア クマ くま",
+    "detail_source": "jsonld"
   }
 }

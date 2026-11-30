@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/633429/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n\n他にない光沢感のオーロラ生地を使用した折り畳み傘。\n手元はカラビナ仕様となっているので、ドアや玄関、バッグにも簡単に掛けられます。\n主に日傘としてお使いいただけますが、防水加工も施しているため、突然の雨などにも使用できる晴雨兼用傘です。\n\n■晴雨兼用 ■遮光率100% ■紫外線遮蔽率100％ ■遮熱効果あり ■防はっ水",
+    "detail_source": "jsonld"
   }
 }

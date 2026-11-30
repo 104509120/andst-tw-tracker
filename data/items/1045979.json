@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1045979/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トラッドで存在感のあるチェック柄と千鳥格子柄の両方を楽しめる2WAYマフラー。\n首元にサッと巻くだけでスタイリングに華やかさと立体感をプラスしてくれます。\n巻き方次第で表情が変わり、カジュアルからきれいめまで幅広い装いのアクセントとして重宝します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

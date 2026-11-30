@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1092202/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n温かみのある上品なベロア素材に 裾の繊細なレースのトリミングが目を惹くショートパンツ。\nフロントにあしらったクラシカルな金ボタンがアクセントになり、 はくだけでヴィンテージライクな装いを演出します。\n広がりすぎないすっきりとしたコンパクトなシルエットと 絶妙な丈感で、腰まわりを華奢に見せつつ脚長効果を発揮。\nカラーは使い勝手の良いブラックに加え、 こっくりとした季節感をプラスするキャメル、ブラウンの3色展開です。\n\n【スタイリング】\nケーブルニットやリブニットなどレディライクなトップス合わせが おすすめです。\n旬のロングブーツや厚底シューズと合わせればバランス感も抜群！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

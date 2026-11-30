@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1069216/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 膨らみのあるモヘヤライクなアクリル素材にストレッチ糸を引き揃えることで立体感のある表情に仕上げた素材となっています。\n■デザイン■ バストとスカートでリブの太さを変え編み変化を取り入れたニットワンピース。\n形はシンプルなデザインですが同じ素材のPTと合わせるとバランスも良く雰囲気あるスタイリングが決まります。\n\n【同素材アイテム】\n1068091 パターンメッシュストール 1069204 モヘヤタッチスリットフレアパンツ 1069206 モヘヤタッチフリルパンツ",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075719/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ボリューム感が可愛いワイドシルエット シンプルで着回しのきくスウェット\n\n【素材】\nやや薄手の裏毛素材を使用。\n着心地の良さも特徴です。\n【デザイン】\nシンプルで使いやすいスウェットプルオーバー。\n袖口にボリュームを出したワイドなシルエットが可愛い一枚。\n袖口をリブで締め、カジュアルな雰囲気に仕上げました。\nトップス スウェット\n\n【スタイリング】\n長すぎない着丈なので、裾からレースやインナーを見せたレイヤードスタイルがおすすめ。\nカジュアルな印象ですが、フレアスカートやナロースカートなど女性らしいアイテムとも相性抜群です。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/675779/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【CITY CREEK】からレジャーシーズンにピッタリな2026年の新作アイテムが登場！\nネイチャーグラフィックが映える、CITY CREEKのネオプレンクージー。\n500ml缶に対応し、ドリンクの冷たさをキープしながら結露も軽減。\nネオプレン素材ならではのクッション性で、持ちやすさも◎ キャンプやピクニック、フェスなどのアウトドアシーンにぴったり！\n気分で選べるデザインで、使う時間もさりげなく彩ってくれるアイテムです。\n【CITY CREEK(シティクリーク)】の2026年、新作アイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK(シティクリーク)】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK（シティクリーク）】\n意味は「CITY＝街」、「CREEK＝小川」。\n都会と自然をつなぐ小川（クリーク）のように、フィールドだけでなく室内での使用も想定して誕生した niko and ...オリジナルのアウトドアファニチャー＆ツールシリーズです。\n\nCITY CREEK シティクリーク レジャー ピクニック アウトドア フェス ボトル 保冷 キャンプ 500ml缶",
+    "detail_source": "jsonld"
+  }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/670965/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\nデニム見えする生地を使用した、晴雨兼用の折り畳み傘。\nどんなスタイルにもマッチしてするデザインです。\nデニムなのでカジュアル感もありつつ、手元は白のフェイクレザーできれいめにも合わせやすいアイテム。\n傘袋はポーチ型のため、傘を綺麗にたたまなくてもスムーズに収納可能で、様々な用途でご使用いただけます。\n\n■遮光率100% ■紫外線遮蔽率100% ■遮熱効果あり ■防はっ水",
+    "detail_source": "jsonld"
   }
 }

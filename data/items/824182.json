@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/824182/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 毛足が長く、肌触りの良いふんわりとしたシャギー素材を使用した今年らしいベスト。\n■デザイン■ ロング丈が好評でしたのでボタンシャギーベストショート丈を今年アップデートしております。\nファスナーを開ければ羽織にもある万能アイテムです。\n\n■スタイリング■ ロンＴなどと相性良く着用いただけるようになっており暑い時期から長い季節スタイリングを楽しめるアイテムです。\nショート丈ですと裾レイヤードのアイテムとも合わせやすくスタイリングも着回し抜群です。",
+    "detail_source": "jsonld"
   }
 }

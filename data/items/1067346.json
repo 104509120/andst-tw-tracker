@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1067346/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人っぽく上品に華やぐメタルビーズの2連ネックレス 繊細なメタルビーズをあしらった、華奢で洗練された印象の2連ネックレスです。\n首元に自然な奥行きと上品な輝きを与え、取り入れるだけで顔まわりをパッと明るく魅せてくれます。\n主張しすぎない絶妙なボリューム感のため、キレイめなブラウスやシャツと合わせたオフィススタイルから、Tシャツやニットと合わせたカジュアルコーデまで幅広く相性抜群。\nオン・オフ問わずデイリーに活躍する万能アクセサリーです。\n\nネックレス 2連 メタルビーズ シンプル オフィス",
+    "detail_source": "jsonld"
   }
 }

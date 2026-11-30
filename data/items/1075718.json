@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075718/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ほんのり透け感のある一着 大人のラフな着こなしを楽しめるシアーダンボールプルオーバー\n\n【素材】\nやや透け感のある薄手のダンボール素材を使用。\n肌触りの良さも特徴です。\n【デザイン】\nラフなシルエットのシアーダンボールプルオーバー。\n嬉しいダブルフロント仕様なので、肌寒い時期のカーディガンとして着用したり、あきを後ろにしてプルオーバーとしてもご着用いただけます。\n秋の大人なリラックススタイルに◎\n\n【スタイリング】\nボタンを外していつものスタイリングにさらっと羽織っていただくのがおすすめ。\nあきを後ろにして、シャツやカットソーに重ねても◎",
+    "detail_source": "jsonld"
   }
 }

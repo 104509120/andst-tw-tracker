@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/812571/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人のリラックス感を演出する上品トップス\n\n・デザイン 着心地を考え、程よくゆとりを持たせたややリラックス感のあるレギュラーシルエットです。\n男女兼用で使えるやや小襟気味のレギュラーカラーシャツです。\n\n・おすすめスタイリング 色柄含めカジュアル表現をしっかりしているアイテムのため、 綺麗なボトムと合わせてカジュアルダウンした大人のリラックススタイルにもおすすめ。\nカジュアルなボトム合わせも、 好みに合わせて色柄を楽しく選んでいただければと思います。",
+    "detail_source": "jsonld"
   }
 }

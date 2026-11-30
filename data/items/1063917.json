@@ -30,7 +30,13 @@
     "pct": 20.2
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1063917/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nラメをブレンドした透かしケーブル柄が 軽さをプラスしてくれるトレンド感抜群の ショート丈ボレロカーディガン。\nふわっと柔らかいモヘアタッチのニット素材を使用し、 上品で洗練された印象に仕上がるアイテムです。\nフロントは可愛く紐をリボン結びしたり、垂らしてニュアンスをプラスするのも◎\n\n【スタイリング】\nキャミワンピースやビスチェの上に羽織るだけで、 スタイルアップと旬なレイヤードスタイルが即完成！\nデイリーのお出かけからちょっとしたお呼ばれコーデにも◎",
+    "detail_source": "jsonld"
   }
 }

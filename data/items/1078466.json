@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078466/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着るだけでおしゃれに見える万能Tシャツです\n\n【素材】\nシルキーバイオ加工を施したコットン100%の天竺素材を使用しています。\n【デザイン】\nカジュアルすぎない滑らかな表面感と肌触りが人気のシルキーバイオ天竺をフォトTにしました。\n加工を施すことでインクを馴染ませ、ヴィンテージのような優しい印象に仕上げています。\n花や果実をモチーフに写真を厳選。一部は今回のために撮り下ろしたこだわりの1枚となっています。\n体型をひろわないゆったりとしたシルエットで、ブラウスを中に着てプルオーバーっぽく着るのもおすすめです。\nカーディガンやニットベストと重ねて、フォトを覗かせたり、INでもOUTでも活躍します。",
+    "detail_source": "jsonld"
   }
 }

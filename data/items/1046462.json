@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1046462/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "はずむ、ときめく 行き先は自由 らくっションシリーズ\n\n・機能 晴雨兼用 撥水 抗菌防臭 特殊な加工により3cm3時間の浸水に耐えられる防水機能付き 完全防水ではありません。\n・デザイン 晴雨兼用で、お天気が心配な日にも安心してはけるマニッシュシューズ。\nベーシックなレースアップと、着脱らくちんなセンターゴアのアソートデザイン。\n本格的なマニッシュシューズの佇まいでありながら、非常に屈曲性に優れていてしなやかに足にフィットします。\nカジュアルスタイルはもちろん、シルエットが非常にキレイなので通勤、通学にもおすすめです。\n雨の日 梅雨 新生活 ON オフィス 仕事 お出かけ 旅行",
+    "detail_source": "jsonld"
   }
 }

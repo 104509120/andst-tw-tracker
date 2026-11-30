@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/681089/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大きめサイズが使いやすいビニール傘 透明ビニール生地にシンプルなペンチェックをプリントした傘。\n透明生地なので、風がある日などでも視界良好で歩くことが出来ます。\nまた、通常のビニール傘よりも5cm(直径にすると10cm)大きいので、大雨の日でも濡れにくいのも嬉しいポイントに。\n今日は濡れたくない！と思う日に持ち歩きたい可愛さと使いやすさを兼ね備えた傘です。\n■親骨の長さ：65cm ■原産国：中国\n\n傘 ビニール傘 長傘 チェック プリント 大きめ",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/656088/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "夏らしいコースターで季節感を マリンなモチーフがかわいいビーズで作られたコースター。\n取り入れやすいコースターで簡単に夏らしい食卓にイメージチェンジ出来ます♪ つい集めたくなるアイテムです。\n■原産国：インド\n※色・サイズ・ビーズに多少ばらつきがあります。\n※製品の裏面に接着のシミが出る場合がございますが、製品の特性としてご理解ください。\n\nコースター マリン 海 夏 ビーズ",
+    "detail_source": "jsonld"
   }
 }

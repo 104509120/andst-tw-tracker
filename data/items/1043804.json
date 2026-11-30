@@ -20,7 +20,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1043804/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "使い勝手抜群のミニ財布が、キャッチーなデザインになって登場！\nポップな素材感とニコロゴネームがアクセントの二つ折り財布。\n全体的に柔らかな質感で嵩張りにくく、出し入れしやすい小銭入れやお札スペース、カードポケットなど機能面も充実！\n小ぶりのバッグにも収納しやすいスマートなサイズ感で、荷物をコンパクトにまとめたい身軽なお出かけにもおすすめです。\n\n財布 ウォレット ミニ財布 L字財布 ニコロゴ ドット柄 カウ柄 チェック柄",
+    "detail_source": "jsonld"
   }
 }

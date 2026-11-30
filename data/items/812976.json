@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/812976/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "＼＼KKfashion YouTube紹介アイテム／／\n\nジャラジャラと複数のパーツで構成されたバッグチャーム\n\n・ハンドストラップとしても使用できる2WAYタイプ\n・シンプルなレザーバッグやトートバッグにプラスしてカスタマイズするのがおすすめ◎",
+    "detail_source": "jsonld"
+  }
 }

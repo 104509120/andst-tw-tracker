@@ -30,7 +30,13 @@
     "pct": 40.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/627266/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルで使いやすい美濃焼きのどんぶり。\n比較的軽めのつくりで、毎日の食卓にぴったりです。\nうどんやそばなどに最適で、持ちやすいサイズ感で重宝するアイテム。\n\n■容量：930ml ■食洗機：可 ■電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。ご使用にあたり問題はございません。\n▼その他、美濃焼きシリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

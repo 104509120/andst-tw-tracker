@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054145/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "手元に抜け感をプラスする上品レーストップス\n\n・デザイン トレンドの総レースのプルオーバー。\n袖口ボタンのスリットで手元に抜け感や装飾感が出るので、1枚でもサマになります。\n寒い時期でもレイヤードインナーとして活躍すること間違いなしの1枚です。\n・おすすめスタイリング ニットやスウェットの中に着て袖口チラ見せレイヤードから、ジャケットのインナー使いにもおすすめです。\n通勤 通学 トレンド レイヤード",
+    "detail_source": "jsonld"
   }
 }

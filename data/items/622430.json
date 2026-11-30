@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/622430/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "塗箸の一大産地、福井県小浜市(若狭塗箸)で作られた、日本製のお箸。\n和柄の文様をモノトーンで仕上げ、現在風の箸に仕上げました。\n和と洋が上手く融合した箸になります。\n箸先はすべり止め加工を施し、掴みやすいのも嬉しいポイント。\n食洗機対応なのでお手入れも簡単です。\n\n■食洗機：可 ■電子レンジ、オーブン、IH、直火：不可 ▼その他、若狭塗シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

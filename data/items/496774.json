@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/496774/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "日本の伝統柄「七宝」をあしらった、日本製美濃焼きのボウル。\n和食以外にも、中華やアジア料理との相性がぴったり。\n楕円鉢はとんすいとしても使える使い勝手の良い形状です。\n\n■容量：400ml ■食洗機：可 ■電子レンジ：可 ■オーブン・直火・IH：不可\n※こちらの商品は、色むら、釉だれなど個々の質感に差が生じる場合がございます。\nご使用に際しては問題ございませんので、予めご了承ください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

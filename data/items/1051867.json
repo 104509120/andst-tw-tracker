@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051867/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "くるくる小さくまとまるハンギングポーチ。\n旅行はもちろん、洗面所など日常でも重宝します。\nフックで壁に吊るせるので、狭い場所でも場所を取りません。\n中身が見えるセパレートポケットで、欲しいものが一目でサッと取り出せます。",
+    "detail_source": "jsonld"
   }
 }

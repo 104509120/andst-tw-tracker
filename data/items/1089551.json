@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1089551/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "薄手のニットで重ね着しやすい★ 甘すぎないレーストリムフーディ\n\n■Design 伸縮性のあるリブ組織のニット生地にレースを施したモードな印象のトップス。\nダボっとしすぎないスッキリとしたシルエットで着膨れしにくいところが◎ 1枚でも、アウターのインナーとしても着用いただけます。\n■Material 柔らかく肌触りの良い生地で、チクチクしにくいところが◎ 厚すぎないニット素材でレイヤードしやすく、長い季節着用いただけます。\n■Styling ワイドパンツのようなカジュアルボトムと合わせたスタイリングがオススメです。\nテーラードジャケットのインナーとして着用し、フードを出すスタイルも今年らしく◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

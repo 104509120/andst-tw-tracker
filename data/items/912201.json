@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/912201/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラフルに時を刻む、デジタルクロック レトロゲームを思わせるドット調の表示が印象的な、オリジナルデジタルクロック。\nカラフルに光るLEDディスプレイがインテリアのアクセントとしてお部屋を彩ります。\n置き時計としてはもちろん、壁掛けにも対応している２WAY仕様。\n時刻表示のほか、アラームやストップウォッチ機能も搭載。\n機能性とデザイン性を兼ね備えたアイテムです。\n■USB給電式（ケーブル1.8ｍ付属） ■記憶用電池：CR2032コイン電池×1個使用(別売)\n\nオリジナル インテリア デジタル時計 置き時計 カラフル LEDクロック LEDクロック 掛け時計 ２WAY",
+    "detail_source": "jsonld"
   }
 }

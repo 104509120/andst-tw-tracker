@@ -34,7 +34,13 @@
     "pct": 54.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/824240/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ MVSという特殊紡績糸を使用することで、 クリアな表面感でありながら適度な落ち感とさらっとした 柔らかな風合いが特徴的なビエラ生地になります。\n■デザイン■ 2wayのストラップ付きデザインのレギュラーシャツになります。\nそのままシャツとして着用していただくのはもちろん、 ストラップを肩に通してビスチェのように胸元で巻いていただいても着用いただける 2way仕様になっています。\n\n■スタイリング■ 夏はTシャツ合わせでキャミビスチェとして、 秋口にかけてはレギュラーシャツとしてご使用いただけます。\n腰巻きでレイヤードとしての使い方も◎",
+    "detail_source": "jsonld"
   }
 }

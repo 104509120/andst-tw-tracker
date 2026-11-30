@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1069417/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンド感あふれるアーガイル柄\n\n・機能 マシンウォッシャブル\n・デザイン トレンドのアーガイル柄を大胆においた、Vネックカーディガン。\nコットン混素材で、秋口からすぐに着られます。\n深めのVネックがこなれた印象に。\n落ち着いた配色で、大柄ながら着やすいです。\n家庭洗濯 洗える 羽織 ハオリ トラッド プレッピー 着映え",
+    "detail_source": "jsonld"
   }
 }

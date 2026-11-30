@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066509/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "腰巻きも斜め掛けもできる便利なミニポーチ\n\nちょっとした小物入れとして重宝するウエストポーチ。\n腰元につけるベーシックな使い方はもちろん、肩から斜め掛けにして身につけるスタイリングもおすすめです。\nトレンド お出かけ 旅行 ワンポイント テーマパーク",
+    "detail_source": "jsonld"
   }
 }

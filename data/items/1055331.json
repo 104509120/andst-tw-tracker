@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1055331/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのレイヤードアイテム シンプルなパンツスタイルにプラスしたいカットワークレーススカート\n\n【素材】\n表面感があるコットン素材にスカラップ刺繍を施しました。\n製品洗い加工を施しています。\n【デザイン】\n半分ゴムを入れた伸縮性のある巻きスカート。\n裾回りに施されたスカラップ刺繍が贅沢なデザインです。\n腰に巻く際に脇でリボンを結ぶアレンジや、バスト上でビスチェのようにも着こなせる一着です。\nボトム スカート 刺繍 レイヤード\n\n【スタイリング】\nパンツの上に巻く定番の着こなしがおすすめ。\nロンTにビスチェのように合わせていただくのも素敵です。",
+    "detail_source": "jsonld"
   }
 }

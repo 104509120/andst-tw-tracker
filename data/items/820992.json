@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/820992/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふわふわとしたシルエットが特徴的なロゴチャーム CAT BY CLIPのロゴチャーム。\nTOMOTAKEさんの描き下ろしのアイテムです。\nどんなアイテムとも馴染む色合いになっています。\n■原産国：中国 -Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY チャーム 猫",
+    "detail_source": "jsonld"
   }
 }

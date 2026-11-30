@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/826493/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お手入れ簡単でデイリーに使えるニット\n\n・素材/機能 マシンウォッシャブル アンチピリング モダールコットンが混ざった素材とストレッチ糸を一緒に編んだミラノリブ組織です。\nピリングしにくく、家庭洗濯可能なケアが楽な素材です。\n・デザイン 襟ぐりのアイレット位置を調整。\n\n・お勧めスタイリング きれいめボトムでもカジュアルボトムでも合わせられます。",
+    "detail_source": "jsonld"
   }
 }

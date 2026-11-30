@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1017572/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nなめらかで落ち感のあるリネン混素材を使用しています。\n【デザイン】\nゆるっとしたボリューム感がかわいいブラウスです。\n体型を拾わないでシルエットで真夏も快適に来ていただけます。\n裾ドロスト仕様で自分好みのシルエットが楽しめるのと、ボタンを開けて羽織としても活用できます。\n\n【スタイリング】\n前後差着丈で、どんなボトムスとも合わせやすく、 Tシャツと合わせてベストのような着こなしもおすすめ。\n同素材のパンツと合わせたセットUPコーデもぜひ挑戦してみてください。",
+    "detail_source": "jsonld"
   }
 }

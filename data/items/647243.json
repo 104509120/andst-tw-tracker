@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/647243/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "サンリオキャラクターズ×LOWRYS FARMのコラボレーションvol.8 今回はサンリオキャラクターズのみんなが夏を先取り♪ 大き過ぎず、ちょうど良いサイズ感が特徴のぬいぐるみキーホルダー。\nキーホルダーの金具部分が取り外し可能な仕様になっているので、 ミニサイズのぬいぐるみとしてもお使いいただけます。\n夏にぴったりのデザインで全30種類をご用意しております。\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
+  }
 }

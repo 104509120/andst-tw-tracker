@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/888188/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ナチュラル見えするPP素材 ポリプロピレンで編まれたナチュラル見えの引き持ち手付きストッカー。\nラタンのような見た目ですが、PP素材なので水などにも強くキッチンに置くのにピッタリ。\n汚れが気になったら水洗いでき、衛生面でも安心です。\nストックの収納などにお使いください。\n同じシリーズと合わせれば更にお部屋をすっきり見せてくれるのでおすすめです。\n蓋付きストッカー ブレッドケース 蓋付きブレッドケース ■原産国：中国\n※商品によって個体差がございます。\n※食品を直接入れないでください。\n\nラタン ポリプロピレン PP ケース ナチュラル 収納",
+    "detail_source": "jsonld"
   }
 }

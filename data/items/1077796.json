@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077796/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン 裾全体にボリュームのあるファーが施されており、一見シンプルながら一癖ある華やかなデザイン！\n腰回りがすっきりとしたデザインで、腰のラインが綺麗に見えます！\n２．スタイルアップ 裾のファーにボリュームがあるため太ももが細見えします！\n\n【スタイリング】\nロングブーツや厚底のミドルブーツ合わせで、脚長効果が高まり旬なスタイリングが完成！\nゆとりのあるニットを合わせると女の子らしい甘めスタイルが完成！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

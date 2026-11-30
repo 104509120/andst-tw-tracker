@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1087783/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n脚長効果と高見えを同時に叶える、タイトショートパンツ。\nハイウエストとタイトなシルエットでウエスト位置を高く、 脚をキュッと長く魅せてくれます。\n無駄のないすっきりとしたシンプルデザインだからこそ、 どんなアイテムとも相性抜群で洗練された大人のスタイルに仕上がります。\n\n【スタイリング】\n女っぽいタイトなシルエットの甘めニットや ざっくり感が可愛いボリュームニットなど 上品で大人見えするスタイリングがおすすめ！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1044001/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nコットン素材にオリジナル刺繍を施したキャミソールです。\n【デザイン】\n三角デザインで、キャミ・ストール・ 腰巻スカートとマルチWAYで使えます。\nどのように使ってもかわいく見えるよう刺繍の配置にもこだわりました。\n華奢な肩紐でキャミとして使用しないときにも主張せずスッキリ見えすることができます。\n\n【スタイリング】\nロゴTシャツと合わせてカジュアルダウンさせた着こなしにおすすめです。",
+    "detail_source": "jsonld"
   }
 }

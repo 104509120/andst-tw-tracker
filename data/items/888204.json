@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/888204/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ナチュラル見えするPP素材の収納グッズ ポリプロピレンで編まれたナチュラル見えのブレッドケース。\nラタンのような見た目ですが、PP素材なので水などにも強くキッチンに置くのにピッタリ。\n汚れが気になったら水洗いもでき、衛生面でも安心です。\n他にも、リビングに置いて文房具や小物収納にしても◎ 同じシリーズと合わせれば更にお部屋をすっきり見せてくれるのでおすすめです。\nオーバルトレー 蓋付きストッカー ■原産国：中国\n※商品によって個体差がございます。\n※食品を直接入れないでください。\n\nラタン ポリプロピレン PP ブレッドケース 収納 ボックス ケース ナチュラル",
+    "detail_source": "jsonld"
   }
 }

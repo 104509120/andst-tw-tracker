@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1044022/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ ボリュームスニーカーのアウトソールを使用したローファーになります。\nトレンドのモカデザインで、ボリューミーなソールでしっかり盛れる一足になっています。内側に抗菌消臭テープを使用しています。\n\nボリュームソールシリーズ 累計販売数14万足突破！\n同シリーズアイテムはこちら 634544 ﾎﾞﾘｭｰﾑﾛｰﾌｧｰ 1110546 ｽﾄﾚｯﾁｽﾆｰｶｰｿｰﾙﾌﾞｰﾂ 994248 ﾎﾞﾘｭｰﾑｽﾆｰｶｰ",
+    "detail_source": "jsonld"
   }
 }

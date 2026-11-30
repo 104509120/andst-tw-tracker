@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/634807/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "涼し気な夏のテーブルコーディネートにぴったり ガラスをねじったデザインの箸置き。\n涼し気で夏っぽいデザインは、テーブル上の簡単な模様替えにもぴったり。\n3色購入して、家族間で色違いで楽しむのも◎ ■原産国：中国\n\n箸置き テーブルコーディネート ガラス",
+    "detail_source": "jsonld"
   }
 }

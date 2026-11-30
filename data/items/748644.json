@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/748644/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "使いやすい大きさのシール6枚セット 魔法の天使クリィミーマミ×studio CLIPのコラボから、ダイカットシールが登場！\nマミやネガとポジ、変身アイテムなどをセットにしました。\nキラキラのホロ加工も混ざり、それぞれの可愛さがたまりません。\nスマホケースに挟んだり、ノートに貼ったり…使い方は様々。\n身の回りの物をこのステッカーでマミ仕様に彩り下さい♪ ■原産国：日本 (C)ぴえろ\n\nクリィミーマミ― 魔法のステッキ ネガ ポジ マミ 魔法のコンパクト シール ステッカー キラキラ",
+    "detail_source": "jsonld"
   }
 }

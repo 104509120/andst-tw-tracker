@@ -20,15 +20,14 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663475/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "ハートモチーフを2つ連ねたピアス。\n小ぶりで、幅広いスタイリングに合わせやすいアイテムです。",
-    "detail_zh": "耳環有兩個相連的心形圖案。\n此單品體積小巧，易於搭配各種款式。",
+    "status": "ok",
+    "detail_ja": "ハートモチーフを2つ連ねたピアス。\n小ぶりで、幅広いスタイリングに合わせやすいアイテムです。\n\n素材：合金 ガラス ポスト：チタン",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

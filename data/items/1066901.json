@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066901/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デコラティブなこなれ羽織り\n\n・デザイン 華奢なレース使いがポイントの羽織ブラウス。\n太めの筒袖と、着ると少し後ろに抜けるシルエットでこなれ感が出ます。\n・お勧めスタイリング シーズンレスで使える素材なのでキャミ合わせはもちろん、薄手のニットの上に重ねるスタイルもおすすめ。\n甘めの印象なので、タックの入ったワイドパンツやカジュアルなチノ合わせ等でバランスをとって。\nハオリ 羽織り フェミニン ロマンティック レイヤード Vネック",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051941/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nカジュアルさとフェミニンムードを絶妙にミックスした、こなれ感たっぷりのヘンリーネックTEE。\n深めに開いた上品なUネックのヘンリーネックから、繊細なレースがのぞくレイヤード風デザインがポイント。\n1枚でトレンド感のある着こなしが叶います。\nデコルテをすっきりと美しく見せながら、レースの華やかさが女性らしい抜け感をプラス。\n身体に程よくフィットするコンパクトなシルエットで、自然なスタイルアップ効果も◎\n\n【スタイリング】\nデニムでカジュアルに、ミニボトムやスカートでフェミニンに。\nテイストを問わず着回せる、デイリーに活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -19,8 +19,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/880473/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン twinRのロゴが総柄でデザインされたニットトップス。\n首元、袖、裾部分はダメージ加工が施されているので、 着るだけでぎゃるっぽく、こなれ感のあるアイテム。\nコンパクトな丈感でどんなアイテムとも相性バツグンです。\n◆素材 しっかりとしたニット素材。\nマシンウォッシャブル対応 ◆サイズ感 ジャスト\n\n◆スタイリング コンパクトなショーパンやバルーンショーパン、 デニムプリーツスカート合わせで甘辛MIXなコーデや ホックデニムパンツや切り替えデニム、スウェットパンツなど ボリューム感のあるロングボトム合わせで、ストリートなコーデが◎ ネックレスやヘアアクセ、小物などを取り入れると こなれ感のあるコーデが完成します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

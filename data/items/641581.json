@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/641581/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "TOOLS FOR ENJOYING OUTINGS ～外出を楽しむためのツール～\n\n日常のちょっとした外出から、本格的なトラベルシーンまで活躍するシューズ。\n通気性の良いメッシュ素材で、着脱が楽にできるスリッポンタイプです。\nしっかりと厚みのあるソールで、履き心地も◎ ユニセックスでお使いいただけるシンプルなカラー展開。\n鮮やかなグリーンのピスネームがさりげないアクセントになっています。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

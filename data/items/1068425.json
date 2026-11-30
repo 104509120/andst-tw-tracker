@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1068425/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "デザイン性抜群のビーニーが登場◎\n\n■ポイント ハトメとリベットが施されたビーニー。\nデザイン性の高いアイテムながらもベーシックなカラー展開なので、幅広いスタイルと相性抜群◎ 浅めのビーニーなので、被りやすいのも嬉しいポイントです。\nストリートからきれいめまで様々なシーンで活躍してくれるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1071746/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人な雰囲気漂う秋らしい一枚 トレンド感のある着こなしを楽しめるフードシャツ\n\n【素材】\n柔らかなコットン起毛の素材を使用。\nナチュラルなシワ感が出るように、ほのかにシャーリングを入れた生地です。\n【デザイン】\n秋らしいチェックデザインのフードシャツ。\n前端からフードにかけて施したスカラップの刺繍がポイントです。\n程よくゆったりとしたサイズ感なので、一枚ではもちろんレイヤードもお楽しみいただけます。\n\n【スタイリング】\n秋口は一枚でさらっと着用したり、Tシャツやタンクトップに羽織っても◎ ハーフジップのカットソーやスウェットのインナーとしてご着用いただくのもおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

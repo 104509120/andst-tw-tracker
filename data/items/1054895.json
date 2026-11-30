@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1054895/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ゆったりとしたサイズ感でラフに着こなせる♪ 甘くなりすぎないノースリーブトップス\n\n■Design 程よい透け感のある涼しげな生地を使用したノースリーブトップス。\nゆったりとした着丈と身幅で、身体のラインを拾いにくいところが嬉しいポイント♪ 袖と裾にポイントでレースを施すことで、モードにもカジュアルにも着こなしやすいアイテムに仕上げました。\n■Material 薄手で肌離れの良い生地を使用しているので、暑い季節も快適♪ やや透け感のある生地で、涼しげな印象をプラスします。\n■Styling 柄のイージーパンツや、ワイドボトムと合わせたスタイリングがオススメです。\nジャケットを羽織るスタイルも◎ ワンピースや里ペットのインナーとしても活躍します。",
+    "detail_source": "jsonld"
+  }
 }

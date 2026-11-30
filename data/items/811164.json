@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/811164/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "マミの世界観をたっぷり詰め込んだポーチ 魔法の天使クリィミーマミ×studio CLIPのコラボからムーン型のポーチが登場！\nマミを大きく刺繍し、周りにたっぷりフリルを施しました。\n星形のカラビナ付きなので、お気に入りのチャームをじゃらじゃら付けてアレンジも可能◎ バッグなどに付けて持ち運ぶのもおすすめです。\n■洗濯：不可 ■原産国：中国 (C)ぴえろ\n\nクリィミーマミ― ポーチ カラビナ フリル マミ フリル カラビナ",
+    "detail_source": "jsonld"
   }
 }

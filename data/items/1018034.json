@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1018034/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎日使いたい波佐見焼の平碗 ご飯茶碗としてはもちろん。小鉢やとんすい・デザート鉢なとしてもご使用できる平茶碗。\n光沢が美しく、花開くような繊細な造形は、盛り付けた料理をより美味しそうに見せてくれます。\n電子レンジや食洗機対応で、日常的に使いやすいのも嬉しいポイントです。\n■電子レンジ、食洗機：可 ■オーブン：不可 ■原産国：日本\n※本製品は一点ずつ仕上がりに個体差がございます。\n\n波佐見焼 平茶碗 電子レンジ 食洗器 対応 日本製 食器 飴釉",
+    "detail_source": "jsonld"
   }
 }

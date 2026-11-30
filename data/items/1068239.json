@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1068239/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "無駄を削ぎ落としたスタイリッシュなスクエアフォルムが魅力のバックパック。\nノートPCやA4ファイルがすっぽり収まる設計で、見た目以上に優れた収納力を備えています。\nきれいめなオフィスカジュアルから休日のデイリースタイルまで、オン・オフ問わず幅広く活躍します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

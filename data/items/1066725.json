@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066725/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もっちり軽い着心地が魅力のライトクッション\n\n・素材/機能 イージーケア 三層構造により空気を含んだ、もっちりとした膨らみを持つライトクッションシリーズ。\n・デザイン グラフィックテーマはcycle of happiness(幸せの循環) GLOBALWORKを着ていただけるお客さまからその周りにいる人へ幸せが循環していく、そんな願いを込めたテーマです。\n07オフ/62イエロー：フロントにテーマロゴを刺繍。\nバックには幸せに必要な要素を羅列したグラフィック。\n14杢グレー：何気ない日常を祝うフラワーグラフィック。\n18チャコール：EUFLOWRIA＝EUPHORIA(幸福)＋FLOW(流れ)を組み合わせた造語ロゴ。\n50グレージュ：日々の思考を整理する、夜の読書時間をイメージしたグラフィック。\n\nライトクッションシリーズ一覧はこちら ライトクッションシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/824183/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ レーヨン、ナイロン、ポリエステル素材でもちっとした着心地の伸縮性の良い糸。\n■デザイン■ 主張し過ぎない細めのケーブル柄。\n着丈は短丈でビスチェ間隔で使える1枚です。\n前後衿の見え方が違うのと端のカールがさりげないディティールになっています。\n同じ柄と糸でボタンカーディガンもあります。\n\n■スタイリング■ 大きめのトップスにの上に着用できるレイヤードが可能な1枚。\nシャツワンピにレイヤードで大人っぽくも着れる1枚です。\n同糸のカーディガンと合わせて着るのがおすすめです。\nインナーとしても上からレイヤードしてもセットで様になる1枚です。",
+    "detail_source": "jsonld"
   }
 }

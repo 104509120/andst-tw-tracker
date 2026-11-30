@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063337/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カジュアルにも綺麗めにも馴染む万能パーカー\n\n・素材/機能 イージーケア クリーンなコットンブレンドのダンボール素材を使用しているので、カジュアルにもキレイ目にも合わせられる万能な素材感です。\n・デザイン 程良くゆったりしたリラックスシルエット。\nスタンド型のフードやダブルジップで、程よくスタイリングのアクセントになります。\n\n・おすすめスタイリング クリーンなスラックスと合わせて都会的なスタイリングがおすすめです。\nまたカジュアルなボトムと合わせて、リラックス感のある着こなしにも相性が良いアイテムです。",
+    "detail_source": "jsonld"
   }
 }

@@ -19,16 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663854/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "パールがアクセントになったイヤーカフ。\nチェーンがさりげなく揺れ、顔回りを華やかにしてくれるアイテムです。",
-    "detail_zh": "耳骨夾飾有珍珠。\n鏈條隨意搖曳，是提亮臉龐的單品。",
+    "detail_ja": "パールがアクセントになったイヤーカフ。\nチェーンがさりげなく揺れ、顔回りを華やかにしてくれるアイテムです。\n\n素材：合金 プラスチック ガラス 鉄",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、耳にしっかりフィットする点を評価しています。お値段がお手頃で、可愛いデザインのイヤーカフに出会えたという声が多数あります。LAKOLEのイヤーカフは高見えするため、色々と楽しむ方もいらっしゃいます。揺れる部分が可愛く、女性らしいデザインが好評です。縦に長いデザインが小顔効果をもたらすとの意見もあり、華やかさを感じる方が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": null
 }

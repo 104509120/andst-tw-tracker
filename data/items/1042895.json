@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1042895/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "上品なモールレース素材で秋の雰囲気を先取り\n\n・デザイン 上品な雰囲気のモールレース素材を贅沢に使用したキャミチュニック。\nベーシックカラーに秋カラーを加えた4色展開で、雰囲気を先取りできるお洒落アイテムです。\nロマンティックな総柄で、キャミソール合わせの一枚着としても着映え効果抜群。\n肩紐で着丈の長さ調整可能。\n秋口にはデニムシャツやロンT合わせのレイヤードスタイルで、長く活躍します。\n・おすすめスタイリング デニムと相性抜群。\n秋口にはロングブーツでのスタイリングもオススメです。\n重ね着 レイヤード キャミソール トレンド 流行り フラワー 花 レース 着回し 旅行 オレンジ カーキ",
+    "detail_source": "jsonld"
   }
 }

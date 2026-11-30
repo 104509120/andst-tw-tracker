@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/496775/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "職人がひとつひとつ丁寧に仕上げた、美濃焼きのHAKKAKUシリーズ。\n存在感のある形状と、温かみのあるカラーで、和洋中さまざまなお食事にお使いいただけます。\nオーバル皿は収納もしやすく、取り皿などはもちろん、アクセサリートレイとしてもお使いいただけます。\n\n■電子レンジ：可 ■食洗機：可 ■オーブン・IH・直火：不可\n※生産工程上、釉薬のムラなど多少の個体差があります。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/865146/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "容量が変わる拡張ボストンバッグ。\n底のファスナーを開くだけで容量がアップする、拡張機能を搭載しました。\nキャリーオン仕様で、重い荷物もスマートに運べます。\n使わない時はコンパクトに畳めるので、旅先のサブバッグやジム通いにも最適。\nひとつ持っておくと、荷物が増えても安心できるアイテムです。\n\n▼カラー違いのブルーはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052090/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n裾に施したほんのり甘いフリルデザインが ラフになり過ぎずフェミニンな印象をプラスしてくれる ショートパンツ。\n大人可愛い小花柄とベーシックな無地の2色展開です。\nウエストはゴム仕様でリラックス感も◎\n\n【スタイリング】\n同素材の「フリル裏毛フーディ 1052569」を合わせて セットアップで着用すればこなれ感抜群のおうちコーデが完成！",
+    "detail_source": "jsonld"
   }
 }

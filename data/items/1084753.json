@@ -19,8 +19,15 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1084753/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "ビーズチェーンが今年らしい★\n便利なスマホショルダー\nアクセサリー感覚でスタイリングに合わせやすいアイテム。\n素早く取り出したいスマホや小物を収納可能です。\n\n素材：樹脂 真鍮",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

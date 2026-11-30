@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/670330/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "きれい見え、大人のスウェットライクニット\n\n・機能 アンチピリング 毛玉になりにくい マシンウォッシャブル 静電気軽減\n・デザイン さらっとした表面感で、スウェットのように気軽に着られるニット。\nヘルシーなVネックと、ほどよくコンパクトなサイズ感が特徴です。\nキレイ目なスタイリングに仕上がるのも、ニットならではの嬉しいポイントです。\n・おすすめスタイリング 一枚でさらっと着るのはもちろん、まだ寒い時期にはシャツとのレイヤードがおすすめです。\n同色のスウェットライクVネックカーディガン/670342を肩掛けしたコーディネートも楽しめます。\n家庭洗濯 通勤 仕事 オフィス 細見え シンプル 薄手",
+    "detail_source": "jsonld"
   }
 }

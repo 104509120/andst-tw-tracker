@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1050283/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 水、汗に強く傷つくにくいステンレス素材を使用。\n変色しづらく耐久性に優れているのが特徴です。\n■デザイン■ 存在感のあるモチーフが胸元をきれいに引き立てる、Y字シルエットのステンレスネックレス。\nシンプルなコーディネートにプラスするだけで、上品なアクセントとこなれ感を演出してくれる万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

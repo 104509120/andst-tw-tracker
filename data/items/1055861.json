@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1055861/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ウール混糸の片畦編みでほど良いダレ感がある糸で 着やすい肌触りの素材。\n■デザイン■ ダレ感を利用して袖、着丈ともにほど良くボリュームが出る様丈感に設定。\nパフスリーブデザインなので袖をまくっても様になります。\n両開きのファスナーもデザインポイントです。\n\n■スタイリング■ ハイネックと袖のボリューム感がポイントなので タイトなIラインのスカート合わせはすっきりした印象に。\nメンズっぽくパンツ合わせもトレンドでおすすめです。",
+    "detail_source": "jsonld"
   }
 }

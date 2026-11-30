@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074243/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン シャツを腰巻きしたようなシルエットがポイントの レピピで大人気のデザインがショートパンツにアップデート。\nパンツの丈が短くなったことで抜け感のある着こなしに。\nウエストは総ゴムで着脱も楽ちんです。\n1枚でも、レイヤードしてもカワイイ ロングシーズン着用いただける万能アイテム◎ ◆素材 軽くて着心地の良い素材。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング ショート丈やコンパクトなトップスと合わせるのがオススメ。\nシャツや軽アウター×キャミソールやタンクトップの合わせも 大人っぽくコーデが決まってカワイイ。\nデニムパンツとのレイヤードも。",
+    "detail_source": "jsonld"
   }
 }

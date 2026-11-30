@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652834/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "氷と水を入れて繰り返しご使用いただける、ショルダー付きの氷のう。\n500mlのペットボトルが入ります。\nショルダー仕様のため、アウトドアやフェスなど野外の暑さ対策に便利なアイテムです。\n\n【使用方法】\n1.氷と少量の水を入れる 氷を小さめに砕くと、身体に密着しやすくなります。（容量の3分の2以上に氷や水を入れないでください。） 2.閉める 空気を抜いてから閉めるとムラなく冷やすことができます。キャップはしっかりとお閉めください。\n3.冷やす 冷やしたい部位に当てます。冷えすぎるため15分以内のご使用を推奨しています。",
+    "detail_source": "jsonld"
   }
 }

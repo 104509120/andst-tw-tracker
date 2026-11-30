@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1054912/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "フェミニンで上品なノンホールイヤリング。\n派手すぎず品よくまとめたい日常のシーンにも最適です。",
-    "detail_zh": "女性優雅的無孔耳環。\n非常適合您想要看起來優雅但又不想太浮華的日常場合。",
+    "detail_ja": "フェミニンで上品なノンホールイヤリング。\n派手すぎず品よくまとめたい日常のシーンにも最適です。\n\n素材：合金 ガラス 止め具：樹脂",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

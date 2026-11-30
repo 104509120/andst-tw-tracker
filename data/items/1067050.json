@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1067050/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "置くだけで存在感大のBIGクッション 大きな肉まんと桃まんが目を引くふわふわクッション。\nちょこんと付いたキャラクターのタグがさりげないワンポイントに。\nふかふかの出来立てのような抱き心地に癒されるアイテムです。\n■洗濯：不可 ■原産国：中国\n※濃色は色落ちすることがございます。\n〈らんま1/2全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)高橋留美子・小学館／「らんま1/2」製作委員会\n\nらんま1/2 らんま シャンプー クッション 肉まん 桃まん 中華",
+    "detail_source": "jsonld"
   }
 }

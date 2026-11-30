@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051642/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ベロアの光沢で魅せる大人スタイル\n\n・デザイン ストレッチの効いたベロア素材を使用したカップインキャミ。\nフロントは胸元が気にならないフラットラインで、デイリーにも着やすく仕上げています。\nバックは背中のラインが綺麗に見える、ほどよいカーブラインに。\n肩紐はお好みの長さに調整可能です。\n・おすすめスタイリング 秋の装いのポイントとして、インナーに合わせるだけで先取りスタイルが完成。\nシアーシャツをさらりと羽織ってボトムにはデニム合わせで大人カジュアルスタイルに。\n微光沢感 カップ付き Wストラップ レイヤード 重ね着 ヘルシー 高見え スクエア",
+    "detail_source": "jsonld"
   }
 }

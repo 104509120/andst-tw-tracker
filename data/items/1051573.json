@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1051573/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "大人可愛いデザインのスターフィッシュモチーフのネックレス。\nきれいめなオフィスコーデのハズしアイテムとしても年中活躍します。",
-    "detail_zh": "海星圖案項鍊，採用可愛的成人設計。\n一年四季都可以使用，是打造整潔辦公裝束的必備單品。",
+    "detail_ja": "大人可愛いデザインのスターフィッシュモチーフのネックレス。\nきれいめなオフィスコーデのハズしアイテムとしても年中活躍します。\n\n素材：合金 鉄 ガラス",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

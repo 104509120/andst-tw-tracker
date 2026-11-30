@@ -19,8 +19,15 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1085552/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "単体でもセットでも楽しめる★\n使い方のアレンジ可能なマルチWAYネックレス\nシンプルなスウェットスタイルにも付けるだけで抜け感をプラスしてくれるアイテム。\nそれぞれ単体でも付けられるので、付け方のアレンジがしやすいところも◎\n\n素材：真鍮 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

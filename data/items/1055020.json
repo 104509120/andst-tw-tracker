@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1055020/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n旬な足元を叶える、欲張りデザイン！\nロング⇔シャーリングで表情が変わる 2WAY仕様のシャーリングブーツです。\n程よいアクセントとトレンド感をプラスしてくれる ベルトディティールもポイント◎",
+    "detail_source": "jsonld"
   }
 }

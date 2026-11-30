@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/823994/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もこもことした立体的なブークレー糸で編み上げた、ブークレーカラーマフラー。\n首元に巻くだけでふんわりとしたボリュームが生まれ、顔周りを華やかに見せてくれます。\nシンプルなコートやジャケットにさっと合わせるだけで、スタイリングの主役として映えるアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

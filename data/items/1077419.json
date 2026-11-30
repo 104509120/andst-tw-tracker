@@ -19,8 +19,15 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1077419/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "裏起毛であたたかい\n・機能\n裏起毛\n・デザイン\n暖かく肌触りの良い裏起毛素材を使用したスウェットトレーナー。\nゆったりシルエットで一枚で可愛く決まり、チュール使いのロゴやクマのサガラ刺繍など豊富なデザイン展開も魅力です。\n通園・通学からお出かけまで幅広く活躍します。\n・おすすめスタイリング\nボトムスを選ばず着回せるバランスの良いシルエット。グラフィックやボディカラーのバリエーションが豊富で、デザイン違いで揃えるのもおすすめの万能アイテムです。\n100-120cm商品一覧\nはこちら\nアプリの方はこちら\n100-120cm商品一覧\n\n素材：本体：綿50% ポリエステル50% リブ：綿57% ポリエステル37% ポリウレタン6%\n洗濯表示：グレージュガラクマ50で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1068234/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "やわらかなフェイクレザーの質感と収納力が魅力の、トート＆ショルダーで使える2WAYバッグ。\n取り外し・長さ調節が可能なショルダーストラップ付きで、手持ち・肩掛け・斜め掛けとシーンに合わせてフレキシブルに活躍します。\n開口部は安心のファスナー仕様になっており、荷物の飛び出しを防ぎ防犯面でも安心してご使用いただけます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

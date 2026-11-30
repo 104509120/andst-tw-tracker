@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077803/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nずっと触っていたくなるような、とろける柔らかさが魅力的！着心地抜群なメルティシリーズ！\n美脚効果抜群のフレアパンツが登場。\n膝下からなだらかに広がるこだわりのフレアシルエットが、脚をすっきりと長く魅せてくれる「細見え」必至の一本です。\nリラックス感のある素材ながらも、だらしなく見えない絶妙な落ち感がポイント。\nストレスフリーな穿き心地で、トレンドのショート丈トップスと合わせたメリハリのあるスタイリングに大活躍します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

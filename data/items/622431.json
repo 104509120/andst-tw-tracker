@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/622431/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "塗箸の一大産地、福井県小浜市(若狭塗箸)で作られた、日本製のお箸。\n珍しい三角形状です。\n親指・人差し指・中指にしっかりフィットして持ちやすく、疲れにくくのが特徴。\n箸先はすべり止め加工を施し、掴みやすいのも嬉しいポイント。\n食洗機対応なのでお手入れも簡単です。\n\n■食洗機：可 ■電子レンジ、オーブン、IH、直火：不可",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077838/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nトレンドのペプラムシルエットとフロントの大きなリボンデザインがキャッチーなセットアイテム。\n華奢なレースのパイピングが全体を引き締め、上品な大人ガーリースタイルを演出してくれます。\nふんわり広がるペプラムデザインは、気になるお腹まわりをカバーしつつ ウエスト位置を高く魅せてくれるのでスタイルアップ効果も◎\n\n【スタイリング】\nミニボトムを合わせてガーリーにまとめたり、 フレアパンツと合わせてスタイルアップが叶うレイヤードコーデもおすすめ！",
+    "detail_source": "jsonld"
   }
 }

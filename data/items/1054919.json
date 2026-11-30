@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1054919/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "すっきりとスタイリッシュなロングレッグリボンネックレス。\n目立ちすぎない上品なきらめきとサイズ感なので、オフィススタイルや、清潔感を持たせたいシーンのアクセサリーとしても最適です。",
-    "detail_zh": "簡潔時尚的長腿絲帶項鍊。\n它具有優雅的光澤和不太引人注目的尺寸，因此非常適合作為辦公室風格或任何您想要乾淨外觀的場合的配件。",
+    "detail_ja": "すっきりとスタイリッシュなロングレッグリボンネックレス。\n目立ちすぎない上品なきらめきとサイズ感なので、オフィススタイルや、清潔感を持たせたいシーンのアクセサリーとしても最適です。\n\n素材：合金 鉄 ガラス 樹脂",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1049649/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 着るだけでレイヤードスタイルが作れるタンクトップ。\n裾部分にレースフリル付きで、上にTシャツやロンTを合わせるとカワイイ。\n細めの肩紐デザインなので、どんなアイテムとも合わせやすく ワンショルやオフショル合わせでも自然な着こなしに。\n少し長めの丈感で、ルーズなシルエットのアイテムとも、 レイヤードしていただける優秀アイテムです。\nどんなカラーとも相性の良い、オフホワイト、ブラック、グレー 3色展開です。\n◆素材 薄手のリブ素材。\n取り外し可能なパッド付き。\n◆サイズ感 ジャスト\n\n◆スタイリング TシャツやロンT合わせがオススメ。\nGIRLYなトップスとの合わせでよりあまめに。\nCOOLなITEMとの合わせで甘辛MIXなコーデに。\nヘアアクセでレースのアイテムを取り入れると裾部分のレースとリンクして よりオシャレに、かわいく着こなしていただけます。",
+    "detail_source": "jsonld"
+  }
 }

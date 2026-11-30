@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1075154/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン リボンがさりげないアクセントの、履くだけで着映えする主役級スカート！\nたっぷりと段があるデザインで、動くたび揺れる華やかな印象に♪ ２．スタイルアップ ボリューム感はありつつ、腰回りは広がりすぎないシルエットですっきりと着用できます。\n\n【スタイリング】\n短丈のトップスと合わせることでバランスのよいスタイルに♪ スウェットやパーカーを合わせて甘さをカジュアルダウン",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

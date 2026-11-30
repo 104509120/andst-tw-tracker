@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/666479/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 上品な光沢のあるシフォン生地に繊細なスタッズをちりばめたボリュームシュシュです。\n程よいシアー感が夏の装いにぴったり。\n普段使いはもちろん、結婚式などのオケージョンシーンやパーティーシーンのヘアアレンジにも◎",
+    "detail_source": "jsonld"
   }
 }

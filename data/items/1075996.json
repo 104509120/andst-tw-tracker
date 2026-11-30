@@ -30,7 +30,13 @@
     "pct": 23.3
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1075996/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドの着こなしが叶う★ いつものスタイルにプラスしやすいホルターネックビスチェ\n\n■Design トレンドのホルターネックデザインで、いつものスタイルを格上げしてくれるアイテム。\nシンプルなので、幅広いアイテムに合わせやすいところが◎ 結び方次第で、体型や着こなしに合わせて身幅を調節いただけます。\n■Material 柔らかくチクチクしにくいニット生地で着心地◎ 細かい編地で、フラット見えする表面感なので、綺麗めにも着こなせます。\n■Styling ロンTやシャツに重ねて楽しめます。\nインナー次第で秋から冬まで長く着まわせるところも嬉しいポイント♪ 綺麗めボトムとの合わせはもちろん、カジュアルボトムとの合わせも◎",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054074/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "軽やかに羽織れて華やぐ\n\n・デザイン 表面感のあるジャガード生地で、軽く羽織るのにぴったりなブルゾン。\nフロントのゴールドメタルジップがアクセント。\nシーズンレスに使える素材で、季節を問わず活躍します。\n袖のボリューム感が、こなれた印象に見せてくれます。\n・おすすめスタイリング 生地にポイントがあるので、シンプルなTシャツや薄手のニットに合わせるだけでスタイルがきまります。\n程よい透け感があるので、キャミやタンクトップのヘルシーインナーと合わせたスタイルもおすすめです。\nワンピやサロペの上にさらっと羽織っても。\n羽織 ハオリ 微シアー 気温調整 季節の変わり目 柄",
+    "detail_source": "jsonld"
   }
 }

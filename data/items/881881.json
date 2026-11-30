@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/881881/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン twinRの総柄デザインがインパクト大なギャル見えカーディガン。\n絶妙なかすれ感・ヴィンテージ風の風合いが魅力。\nドロップショルダー＆オーバーサイズめなシルエットで ゆるっと着られて華奢見えします◎ ◆素材 肌触りが良いもちもちのニット素材。\nマシンウォッシャブル対応 ◆サイズ感 ゆったり\n\n◆スタイリング インナーにはキャミソールやタンクトップ、ロンTや シャツなど合わせるのがオススメ。\nホックデニムパンツやカーブデニムパンツに、 足元はレースアップブーツやスニーカー合わせでカジュアル見え、 ミニボトム合わせで足元ロングブーツがぎゃる見えなトレンドコーデに。",
+    "detail_source": "jsonld"
   }
 }

@@ -19,16 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1044412/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ ふっくらとしたソフトな質感でありながら、程よい肉感と伸縮性が心地よく 被りやすさ抜群の細ボーダーがアクセントのニットワッチです。",
-    "detail_zh": "■設計■ 這款針織手錶質地蓬鬆柔軟，肉感和彈性恰到好處，並配有細邊框，方便穿戴。",
+    "detail_ja": "■デザイン■\nふっくらとしたソフトな質感でありながら、程よい肉感と伸縮性が心地よく\n被りやすさ抜群の細ボーダーがアクセントのニットワッチです。\n\n素材：アクリル100%",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

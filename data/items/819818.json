@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/819818/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お得なリング2個セット キャッチーなビーズを主役にした、今季トレンドのフラワーモチーフリングセット。\nぷっくりとしたお花編みのビーズリングをメインに、重ね付けしやすいシンプルなリングを組み合わせたお得なアソート。\nオレンジ×ライムグリーン、深みグリーン×ホワイトパール調、クリアラベンダー×ダークグレーなど、遊び心の効いた絶妙なカラー配色が手元をポップに彩ります。\n1つの指に贅沢に重ねてボリュームを出したり、複数の指に散りばめて付けたりと、その日の気分で楽しめます。",
+    "detail_source": "jsonld"
   }
 }

@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1017585/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドの柄をプリントしたプリーツパンツ\n\n【デザイン】\nプリーツで縦見えするので、脚長効果・美脚効果抜群のパンツです！\nウエストは総ゴム仕様で、暑い夏でもストレスなく着用することができます。\n【スタイリング】\n・チュニック、裾レイヤード、ラップベルトなどと合わせて腰回りをカバーする着こなしがおすすめです。\n・足元はボリュームのあるシューズと合わせるのが◎",
+    "detail_source": "jsonld"
+  }
 }

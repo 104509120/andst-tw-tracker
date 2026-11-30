@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1047405/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フロント部分のアイレット、スタッズデザインがカワイイ トレンド感たっぷりのミニショルダーバッグ。\nRがtwinになったレピピのロゴが型押しされていて、 さり気ないワンポイントに。\nショルダー部分は自分好みの長さで調節可能なので コーデやシーンによって変えるのが◎ カラバリ豊富なので、コーデの差し色にしたりアクセントにしたり、 全部欲しくなっちゃうアイテムです。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1047355/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロな彩りで、空間にアクセントをプラスするファブリックアイテム 落ち着いたカラーリングのラインデザインが印象的な、オリジナルのラグ。\n90×130cmの使いやすいサイズで、リビングやダイニング、ベッドサイドなど幅広いシーンにピッタリです。\n暮らしになじむモダンデザインが、お部屋のアクセントになり、足元から暮らしを彩ります。\n裏面には滑りにくい加工を施し、毎日の暮らしに取り入れやすい一枚です。\n\nオリジナル 敷物 ラグ ダイニング リビング モダン レトロ アクセントラグ ベッドルーム",
+    "detail_source": "jsonld"
   }
 }

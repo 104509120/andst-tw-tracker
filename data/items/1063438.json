@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063438/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着回し力抜群のセットアップアイテム\n\n・デザイン 簡単に今っぽいレイヤードスタイルが完成する着回し力抜群な3点セット商品です。\nセットで着るだけで大人顔負けのトレンドコーデが完成します。\nそれぞれ別々にお手持ちのアイテムと合わせていただくこともできるので、様々なスタイルを楽しんでいただけます。\nパンツの右脇にポケット有りです。",
+    "detail_source": "jsonld"
+  }
 }

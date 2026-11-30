@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/656329/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "配色メローがポイントのアームカバー。\n親指と小指を通し手の甲までカバーできます。\n洋服にも合わせやすいデザインなので、ファッションのポイントとしてはもちろん、冷房による冷え対策などにもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

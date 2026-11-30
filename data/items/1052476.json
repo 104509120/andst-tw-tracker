@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052476/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルなお洋服のアクセントに。繊細な輝きをプラスするチェーンネックレス 立体感のある独特の装飾を施した、表情豊かなデザインチェーンネックレス。\nモチーフのないシンプルな仕上がりでありながら、チェーン自体に光を拾う変化があるため、無地のカットソーやニットに合わせるだけでさりげない華やかさを演出してくれます。\n主張しすぎない繊細な太さで、デイリー使いからお出かけまで幅広く活躍。\n1本でシンプルに魅せるのはもちろん、お手持ちのペンダントネックレスとの重ね付けも楽しめる万能なアイテムです。\n\nチェーン ネックレス シンプル",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074246/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 着るだけでスタイルアップ出来る 1枚でレイヤードスタイルが叶うアイテム。\n立体感のあるフロントのシャーリングデザインと サイドのくしゅっとしたがフォルムが細見えします。\nデコルテを美しく見せてくれるシルエットですっきりカワイイ。\n◆素材 伸縮性のある着心地の良いリブ素材。\n◆サイズ感 ジャスト\n\n◆スタイリング ホックデニムパンツやフレアパンツ、スウェットパンツ、 デニムスカートやショートパンツなどどんなボトムスとも 相性バツグンで着回し力も◎ ロングボトムはカジュアルな着こなしに。\nミニボトムはメリハリのある甘めな着こなしに。",
+    "detail_source": "jsonld"
   }
 }

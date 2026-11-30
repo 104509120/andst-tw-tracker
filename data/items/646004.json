@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/646004/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バンブー素材のフタと、無骨さを感じさせるプラスチックを組み合わせたケーブルボックス。\nインテリアに馴染む、落ち着いたカラーリングに仕上げています。\n散らかりやすいコードやケーブルをしっかりと隠せます。\n\n▼その他、同シリーズのラインナップはこちら\n・BAMBOOティッシュケース ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・BAMBOOマルチボックス(M) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・BAMBOOマルチボックス(S) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/823997/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "温かみと快適さを両立したコーデュロイ素材\n\n・素材/機能 イージーケア シワ防止 コーデュロイの温かみのある表情はそのままに、 たて編みジャージ素材にすることでノンストレスな着心地を実現。\n自宅の洗濯機で洗えてイージーケア・シワ防止機能まで付いた高機能素材。\n\n・お勧めスタイリング ウール見えするURBANシリーズなどと合わせて綺麗なスタイリングにおすすめ。\n表面感が強く、主役になるアイテムの一つだと思うので、 素材感が強すぎないボトムとの合わせがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

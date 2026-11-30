@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/895996/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "見る角度で変わるキラキラを楽しめるiPhoneケース キラキラした2種類のホログラムが特徴的なiPhoneケース。\nシンプルなデザインが好きな方や、個性的なデザインをお探しの方にオススメです。\nベースがクリアなので、中にステッカーやシールを入れてアレンジしても◎ ■対応機種：iPhone16\n\nオリジナル クリアケース スマホケース ガジェット ホロ オーロラ レインボー iPhone16",
+    "detail_source": "jsonld"
   }
 }

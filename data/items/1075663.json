@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1075663/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nシボ感のある、さらりとしたコットン100%素材を使用しています。\n【デザイン】\nバテンレースを裾に贅沢にあしらったブラウスです。\nゆったりとした身幅とアームで1枚でもニュアンスが出るデザインに仕上げました。\n平らなくるみボタンもポイントになり、表面感をプラス。\nノンアイロンで楽しめるのもお嬉しいポイントです。\n\n【スタイリング】\n秋は1枚や羽織で、冬はニットの裾からレースを出してレイヤードなど通年通して着ていただけます。",
+    "detail_source": "jsonld"
   }
 }

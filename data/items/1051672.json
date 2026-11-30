@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051672/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ノースリーブとしても着回せる優秀ベスト\n\n・デザイン 表情のあるブークレ素材を使用したニットベスト。\nサラッとした肌触りの柔らかな着心地良い素材で、季節問わず着回しやすいです。\nVネックで顔周りをすっきりみせてくれます。\n・おすすめスタイリング 一番下のボタンだけはずして、ノースリーブプルオーバー風に着るのがおすすめ。\n肌寒くなってきたら同色系のシアーロンTなどとのレイヤードスタイリングを楽しんで。\n重ね着 レイヤード ノースリーブ 袖なし 羽織 ハオリ サマーニット 仕事 オフィス",
+    "detail_source": "jsonld"
   }
 }

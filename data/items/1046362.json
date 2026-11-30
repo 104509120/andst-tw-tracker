@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1046362/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "空気のように軽い、エアかるシリーズ\n\n・機能 軽量 抗菌防臭\n・デザイン トレンドの薄底ソールが新鮮なスニーカー。\n薄底ならではの屈曲性で、足裏にフィットします。\nクッション性の高いインソールも入っているので、はき心地楽ちん。\nはき口はゴムで着脱しやすく、歩行時に伸縮し、ストレスフリーです。\nバレエシューズのような軽やかさとスニーカーの快適さを合わせ持ち、楽にお洒落なスタイルが完成します。\n・おすすめスタイリング 足の甲を見せてバレエシューズ風にはくのも、ソックス合わせを楽しむのも両方かわいいです。\nストラップ ぺたんこ バレエコア トレンド フェミニン 旅行 お出かけ",
+    "detail_source": "jsonld"
   }
 }

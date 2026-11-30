@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066731/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "吸水速乾とイージーケアで快適な着心地\n\n・素材/機能 吸水速乾 イージーケア ポリエステルながらスポンディッシュな素材感の、 ライトクッションシリーズ新素材。\n・デザイン 全体的にミニマルなデザインに仕上げています。\n襟は編み立て襟を使用することで、 綺麗めな印象にしています。\n\n・おすすめスタイリング クリーンなスラックスと合わせて、 都会的なスタイリングがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

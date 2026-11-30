@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1089039/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ユニセックスで楽しめるアニマル刺繍キャップ\n\n・デザイン ほっこりとしたアニマル刺繍が目を惹く、コーデュロイ素材のキャップ。\n温かみのある生地感で秋冬のスタイリングに自然と馴染みます。\n・おすすめスタイリング 性別を問わず、メンズ・ウィメンズともにユニセックスで楽しんでいただけるアイテムです。\nデニムボトムスとの相性が◎ カジュアル お出かけ 公園 ピクニック 旅行 秋 冬 ワンポイント プレゼント",
+    "detail_source": "jsonld"
   }
 }

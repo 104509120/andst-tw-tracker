@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/808339/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルな縦長スクエア型のショルダーバッグ。\n必要最低限のアイテムをすっきり持ち運べるサイズ感です。\nクリーンにもカジュアルにも合わせやすいアイテム。\nショルダー紐は長さ調整が可能です。\n\n【素材】\n・シボ感と落ち着いた光沢のあるフェイクレザーを採用。\n【デザイン】\n・身体に沿うスリムなマチ設計で、斜め掛けした際もシルエットを崩さず、スタイルアップ効果も。\n・ストラップの根元に施された「結び目」のデザインが、さりげないアクセントに。\n・開口部はマグネットボタン仕様で、移動中でも片手でスマートに荷物へアクセス可能。\n・小物の整理ができる内ポケット付き。",
+    "detail_source": "jsonld"
   }
 }

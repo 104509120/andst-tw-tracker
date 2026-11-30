@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638464/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【晴雨兼用】長傘 晴雨兼用のボーダー柄の長傘。\n初夏にぴったりな明るいボーダー柄でお作りしました。\n同じデザインの遮熱遮光日傘×自動開閉の折り畳み傘もございます。\nこちら＞＞ ■原産国：中国\n\n長傘 傘 日傘 晴雨兼用",
+    "detail_source": "jsonld"
   }
 }

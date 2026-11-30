@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1046122/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シアー感と上品な光沢で魅せるトレンドインナー\n\n・デザイン トレンドのチュールフロッキーがポイントのインナー。\nベロアのような立体的な起毛感と上品な光沢を持ちながら、軽やかでシアーな雰囲気を楽しめるのが特徴です。\n前後2WAYで、センターのパイピングあり、なしどちらも楽しめます。\n一枚でもサマになり、冬のレイヤードスタイルにもおすすめ。\n・おすすめスタイリング 一枚でワイドパンツに合わせたり、カーディガンのインナーに合わせたり。\nロンT 通勤 オフィス 参観日 食事会 重ね着 レイヤード",
+    "detail_source": "jsonld"
   }
 }

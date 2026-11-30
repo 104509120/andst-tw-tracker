@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/675860/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "古くからガラス工芸で有名なトルコ製のガラスボウル。\n色彩豊かなガラスボウルは薬味を入れたり、アクセサリートレーとしても美しい一品です。\n\n■容量：40ml ■食洗機：可 ■電子レンジ、オーブン、IH、直火：不可\n※生産工程上、多少の個体差があります。ご使用にあたり問題はございません。\n▼その他ガラスシリーズはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

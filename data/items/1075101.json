@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1075101/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n大きなリボンが目を惹く、フェミニンムードたっぷりのニット。\n顔まわりを華やかに見せてくれる襟付きデザインに、 胸元の大きなリボンをあしらい、1枚で着映えするガーリーな印象に仕上げました。\n身体に程よくフィットするコンパクトなシルエットで、すっきりとした女性らしいラインを演出。\n1枚でもインナーとしても使える、着回し力抜群のアイテムです。\n\n【スタイリング】\n薄手でかさばりにくいので、ジャケットやアウターのインナーにも合わせやすく、レイヤードスタイルにも活躍します◎ ミニボトムやスカートを合わせた王道ガーリーコーデはもちろん、デニムでカジュアルダウンするのもおすすめ。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

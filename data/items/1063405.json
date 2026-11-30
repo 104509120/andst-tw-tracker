@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063405/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "甘すぎない大人っぽい抜け感のショルダー\n\n・デザイン ほんのりヴィンテージな表情を見せる、微起毛生地を使用した大人っぽいショルダーバッグです。\nフロントにはくしゅっとしたシャーリングとリボンをあしらい、フェミニンでありながらも上品で落ち着いた、甘すぎない絶妙なバランスに仕上げました。\nストラップを短めに調整してワンショルダーとして肩掛けすれば、きれいめで大人っぽい印象に。\n長めに調整して斜め掛けにすることで、カジュアルなスタイリングにもマッチします。\nストラップにあしらわれた部分チェーンが、スタイリングの程よいアクセントに映える一品です。",
+    "detail_source": "jsonld"
   }
 }

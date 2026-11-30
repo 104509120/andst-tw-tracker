@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1042789/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "一枚で着映えするレースブラウス\n\n・デザイン ハシゴレースやピンタックを組み合わせたカーデブラウス。\nボタンを開けて羽織としてもおすすめの一枚。\n襟元の紐はリボン結びにしたり、そのまま垂らしたりと気分によってアレンジして楽しめます。\nボリュームのある袖口フレアも今年気分のシルエット。\n一枚でコーディネートが華やかになるアイテムです。\n・おすすめスタイリング 甘めのブラウスなのでボトムはパンツでバランスをとるスタイルがおすすめ。\nコクーンパンツやイージーパンツと相性が良いです。\n羽織 ハオリ レース ベルスリーブ 体型カバー トレンド カラー 秋 お出かけ リボン",
+    "detail_source": "jsonld"
   }
 }

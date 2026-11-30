@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759299/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "オンオフ重宝するすっきりシルエットの1枚\n\n・機能 アンチピリング マシンウォッシャブル\n・デザイン なめらかだけどサラッとしている、着心地の良い素材を使用したリブニット。\n身体のラインを拾いすぎず、程よいフィット感のあるすっきりとしたシルエットです。\n・おすすめスタイリング オンにもオフにも着まわせるシンプルなトップスなので、1枚着はもちろん、ジャケットのインナーとしても活躍するアイテムです。\nレイヤードスタイルにもぴったりな1枚です。\n通勤 通学 きれいめ オフィシャルカジュアル お出かけ デイリー使い",
+    "detail_source": "jsonld"
   }
 }

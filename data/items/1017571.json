@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1017571/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nなめらかで落ち感のあるリネン混素材を使用しています。\n【デザイン】\nゆるっとしたボリューム感がかわいいカーゴパンツです。\n裾ゴム仕様のバルーンシルエットで履きやすくシルエットがとてもきれいです。\n見た目以上の軽さなので真夏でも涼しくはいていただけます。\nウエスト部分は紐付きで、ご自身の体形に合わせて調整可能になっています。\n\n【スタイリング】\nカジュアル過ぎない素材とデザインでTシャツ合わせでも、ブラウス合わせでも優しいナチュラルな印象にまとまります。\n・同素材のブラウスと合わせたセットUPコーデもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

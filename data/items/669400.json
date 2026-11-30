@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/669400/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "おいしそうなお菓子がメジャーに変身！\nかわいいビスケット風のカラビナ付きメジャー。\n持ち運びに便利かつ、キーホルダーとしてもお楽しみいただけます。\n見た目もかわいく、遊び心たっぷりなアイテムです。\n■洗濯：不可 ■原産国：中国\n\nメジャー ビスケケット お菓子 キーホルダー チャーム カラビナ",
+    "detail_source": "jsonld"
   }
 }

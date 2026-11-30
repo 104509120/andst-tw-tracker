@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1061832/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ロープ編み×シルバーが映えるスマホストラップ\n\nナチュラルなロープ編みデザインのスマホストラップ。\nシャープなシルバービーズとの組み合わせが絶妙で、手元にスタイリッシュなアクセントを添えてくれます。\nトレンド 旅行 お出かけ ライブ テーマパーク ワンポイント",
+    "detail_source": "jsonld"
   }
 }

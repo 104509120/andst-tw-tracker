@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/680214/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ モチッとした肌さわりでストレッチ性があり着心地が良いトップス。\n優しい温かさのある定番ニットです。\n■デザイン■ カラーバリエーションが豊富で、何枚でも買え揃えたくなる定番ニット。\n首元がきちんと首に沿うようにサイズ感をこだわったアイテム。\n全体的にタイトすぎず、緩すぎないサイズにしているので着心地良くレイヤードしやすくなっています。\n\n■スタイリング■ 程よいフィット感があるリブ素材は、 重ね着しやすいサイズ感なので1枚ではもちろん コーディネートのポイントとして、 ワンピースやビスチェのインナーとしても着ていただけます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

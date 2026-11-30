@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/744503/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "巻くだけで、いつものコーデが上品見え マルチに使えるスカーフ\n\nクラシカルで繊細な総柄デザインが美しい、インドプリントのシルクスカーフ。\nシルクならではの上品な光沢と滑らかな肌触りが魅力です。\n\n小さめのサイズ感なので、まとめ髪のアクセントとしてリボン結びにしたり、バッグのハンドルにくるりと巻き付けたりするのにちょうどよい大きさ。\n首元にさらりと巻くのはもちろん、デイリーの幅広いアレンジに大活躍する万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

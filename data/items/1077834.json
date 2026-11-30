@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077834/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nずっと触っていたくなるような、とろける柔らかさが魅力的！着心地抜群なメルティシリーズ！\nふわっとやわらかいあったか素材のWZIPフーディーが登場。\n嬉しいUVカット機能付き◎肌寒い季節の紫外線対策にもぴったりの優秀アイテムです。\n胸元には今年らしさ満点のキラキラなラインストーンロゴをあしらい、お顔周りを華やかに見せてくれます。\nたぽっとしたボリューム袖と、スタイルアップが叶う短丈シルエットのバランスが◎ボトムスを選ばず着回し力バツグン！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

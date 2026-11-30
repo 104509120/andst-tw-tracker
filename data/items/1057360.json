@@ -30,7 +30,13 @@
     "pct": 37.7
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1057360/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nレイヤード風の切り替えデザインが新鮮な プリーツミニスカート。\n斜めにカットされたアシンメトリーなプリーツラインが スタイリングにコントラストと動きをプラスします。\nミニ丈×計算されたボリューム感で脚長効果も抜群◎ 秋を先取りできちゃうカラー展開も魅力です。\n\n【スタイリング】\nシンプルにカットソーやシアーカーデを合わせた 秋を感じるスイッチコーデがおすすめ。\n足元はスタイルアップを叶えるブーツを合わせて◎",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1070151/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ビンテージライクな加工感がポイント★ 幅広い着こなしが叶うシンプルデニム\n\n■Design すっきりとしたシルエットで、ミニマルな着こなしが叶うデニムパンツ。\nシンプルなシルエットながらも、フラック加工を施した古着のような雰囲気が魅力♪ 幅広いトップスと合わせやすく、オールシーズン穿きやすいところが嬉しいポイントです。\n■Material コットンを使用した着心地の良いアイテムです。\n程よい厚みで季節問わず長く活躍します。\n■Styling ゆるっとしたオーバーサイズのトップスと合わせたカジュアルな着こなしがオススメです。\nジャケットのようなハンサムなアイテムとの合わせも◎\n※本製品は生産の過程で風合いに個体差が生じます。",
+    "detail_source": "jsonld"
   }
 }

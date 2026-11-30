@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063583/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人気ヘビロッTEEシリーズ\n\n・素材/機能 アンチピリング ネックがへたりにくい\n・デザイン 刺繍やフロッキープリント、転写プリントなど、バリエーション豊かなグラフィックを取り入れた長袖Tシャツ。\n繰り返し洗濯しても襟ぐりがヨレにくく、毛玉になりにくいタフな素材を使用しているため、デイリーにガシガシ着回せる頼れる一着です。\n袖口はリブ仕様になっているので、少し大きめサイズを選んでも手元がダボつかず、成長に合わせて長くご愛用いただけます。\n\nヘビロッTEEシリーズ一覧はこちら アプリの方はこちら ヘビロッTEEシリーズ 100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
   }
 }

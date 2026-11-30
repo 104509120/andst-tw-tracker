@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1055796/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "インナー使いしやすいシンプルなデザインと柔らかな着心地が特徴\n\n■DETAIL 広めに空いたネックデザインがポイントのロンT。\nシンプルで使いやすい無地のTシャツなので重ね着にぴったりです。\n■SILHOUETTE トップスやアウターからチラ見せできる長めの袖丈が特徴です。\n鎖骨が見えるゆるめのネックで苦しくならず快適に着用いただけます。\n■FABRIC 柔らかく薄めの素材なので肌あたりが良くインナー使いにぴったりです。\n綿100%なので吸湿性が高く、重ね着しても蒸れることなくサラッとした着心地です。\n■STYLING シンプルなデザインなのでカーディガンやジャケットのインナー使いがおすすめです。\nネックが広めに空いてるのでネックレスをつけると着映えします。\n裾は長すぎずほどよい丈感なのでインでもアウトでも着こなせます。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   }
 }

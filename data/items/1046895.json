@@ -18,5 +18,15 @@
   "first_seen": "2026-11-25",
   "min_price": 590,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1046895/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nランジェリー風のフロントデザインとバックリボンのディティールが 可愛いフェミニンなホルターネックトップス。\n重ね着アイテムとしても使えるホルターネックは 今シーズン注目のおすすめピース。\n1枚持っておくだけで今っぽいスタイリングに仕上がります。\nトレンドを意識したドット柄と花柄もポイント◎\n\n【スタイリング】\n柔らかなカットソー素材にはカジュアルなデニムや 質感の異なるアイテムを合わせてメリハリを。\nTシャツをレイヤードしたスタイリングも今年らしくておすすめです！",
+    "detail_source": "jsonld"
+  }
 }

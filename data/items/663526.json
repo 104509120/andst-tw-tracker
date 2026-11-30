@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663526/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "丈夫で保冷性に優れたハードタイプのクーラーボックス。\nスポーツやアウトドアなど、幅広いシーンで活躍します。\n内蓋にはめる保冷剤付き。\n\n■内容量：6L（目安：350ml缶(縦置き)×6本を収納可能）\n【使用方法】\n・保冷剤を冷やし、内蓋にはめてください。\n※保冷剤は凍らせる時間や環境によって膨張し、保冷ボックス本体の内蓋にハマりにくくことがあります。\n少し時間をおいてから入れるか、強く押すことではまりやすくなります。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1046488/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "星形とハート型のミラーチャーム。\n型押しでデザインされたtwinRロゴとスタッズが施されていて BAGに付けたときにワンポイントになるちょうど良いサイズ感◎ お出かけ先でメイク直しするときや、リップを塗りたい時に BAGについているととっても便利なカワイイアイテムです。",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/642965/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "清涼感がある夏にピッタリなトート 夏っぽい色味でお作りしたクリア素材×メッシュのトートバッグ。\n清涼感がある生地なので、夏のコーディネートにもピッタリ。\nちょっとしたお出かけや、サブバッグに丁度良いサイズ感。\nPVC素材で夏のレジャーシーンにもおすすめです。\n■原産国：中国\n※素材の特性上、他の素材と密着すると生地が貼りついたり、色移りすることがございます。\n\nトートバッグ 夏",
+    "detail_source": "jsonld"
   }
 }

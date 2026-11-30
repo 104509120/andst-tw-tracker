@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1048999/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "小さなロゴがポイントのデイリースカート ■素材■ 綿のやさしさとポリエステルの丈夫さを両立！\n洗ってもすぐ乾く！シワになりにくくお手入れラクラクなカットソースカート。\n元気いっぱいなキッズにぴったりな、動きやすくて可愛いアイテム。\n■デザイン■ 定番の無地から可愛らしい花柄もご用意！\n裾のロゴ刺繍が、さりげないアクセントになり、 ウエストは全ゴム仕様でお着替えもラクラク。\n同素材で展開している「ウラケZIPパーカー」と組み合わせることで、 統一感のあるセットアップスタイルが完成します！\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

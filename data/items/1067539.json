@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1067539/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "「かわいいパンの仲間たち」と一緒にお出かけ！バゲットミニチュアキーチャーム とってもチャーミングな表情のバゲットキャラクターが入った、ミニチュアキーチェーン。\n手のひらに収まるコンパクトなサイズ感で、バッグやポーチ、鍵などに付けて、毎日のお出かけに癒しと遊び心をプラス。\nパン好きにはたまらない、プレゼントにもおすすめのアイテムです。\n\nキーチェーン キーホルダー パン ミニチュア",
+    "detail_source": "jsonld"
   }
 }

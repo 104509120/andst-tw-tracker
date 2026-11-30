@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063427/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ソフトな肌触りで暖かい上質コーデュロイ\n\n・素材/機能 ソフトで丈夫な、コーデュロイ素材を使用。\n・デザイン 快適なはき心地と見た目にも暖かな表面感で、シーンを問わず幅広く活躍します。\n同素材のシャツもご用意しているため、セットアップでのコーディネートもお楽しみいただけます。\n\nコーデュロイシャツ/キッズ/1063434 アプリの方はこちら",
+    "detail_source": "jsonld"
   }
 }

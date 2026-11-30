@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/859551/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "猫ちゃんにやさしい首輪 小さな鈴がデザインポイントの首輪。\n猫ちゃんに優しい柔らかい紐でお作りしたので、首当たりが良くストレスなく付けていただけます。\n優しくなる音色は、どこにいるかの目印にも♪ 他にも様々な首輪をご用意しておりますので、お気に入りのデザインを見つけてみてください。\n■洗濯：不可 ■原産国：日本\n※本製品は猫用です。用途以外でのご使用はお控えください。\n※濃色は色落ちすることがあります。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY 猫 ネコ 首輪 鈴",
+    "detail_source": "jsonld"
   }
 }

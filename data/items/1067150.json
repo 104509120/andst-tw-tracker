@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1067150/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ポリウレタン入りで伸縮性に富んだ綿のリブ素材を使用しています。\n■デザイン■ カップがついた長袖トップスです。ネックは広めなデザインですが、カップがついているのでキレイに着こなしていただけます。\nカップは前後にあて布をつけることでホールド感があり安心して1枚で着用していただけます。\n\n■スタイリング■ シンプルなデザインなのでボトムを選ばずデイリーに使えるアイテム。\nコンパクトなデザインなのでボリュームのあるボトムともバランスよく着ていただけます。",
+    "detail_source": "jsonld"
   }
 }

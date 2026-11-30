@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045633/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "羽織っても閉めてもお洒落に決まる一着\n\n・デザイン コーチシャツ（袖口ゴム仕様）は、サッと腕まくりがしやすく、作業やアクティブなシーンで袖が邪魔にならない実用性と、こなれた雰囲気が魅力です。\n裾をゴムで絞った、丸みのあるシルエットもポイントです。\n\n・おすすめスタイリング デザイン性の高いシャツなので、ボトムを選ばずスタイリングが決まります。\nボタンを閉めてプルオーバーとしても、ボタンを開けて羽織としてもお洒落にきまります。\n100-120cm展開の同商品はこちら",
+    "detail_source": "jsonld"
   }
 }

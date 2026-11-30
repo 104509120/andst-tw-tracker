@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 2190,
   "max_price": 4390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/849894/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フラワーエンボス素材がポイントの モードに履けるフラットミュールサンダル\n\npoint □スクエアトゥでカジュアルな印象になりすぎずに使えるミュール □ストラップがないため着脱が簡単 □ソールはほぼフラットでストレスフリーに履ける □ソックス合わせはトレンド感のある着こなしに◎ □サイドは曲線にカットし、女性らしさをプラス styling エンボス加工で上品な印象で着用できるので、パンツスタイルにもスカートスタイルにも合わせやすいアイテムです。\nローファーのように見えるため、フェミニンからモードなスタイリングまで幅広いスタイリングにお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

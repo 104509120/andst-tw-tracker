@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1023339/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ひんやり快適な着心地が続く多機能トップス\n\n・素材/機能 吸水速乾 接触冷感 綺麗な素材感でサマ見えする多機能素材を使用。\n吸水速乾、接触冷感と残暑の時期にも嬉しい機能付きです。\n・デザイン ベーシックな程よいリラックスシルエット。\n細ピッチのボーダーを追加。\nやわらかい色味のボーダーでコーディネートに取り入れやすいです。\n\n・おすすめスタイリング リラックス感のあるキレイ目ボトムスと合わせて、大人リラックススタイルとしてまとめるのがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

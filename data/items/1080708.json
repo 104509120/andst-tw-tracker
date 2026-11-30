@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1080708/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n身体に馴染む着心地と、とろけるように柔らかい質感の フェイクレザーを使用した「メルティレザーフリルミニスカート」。\n甘すぎない絶妙なボリューム感で 着痩せと脚長効果をダブルで叶えてくれるアイテムです。\nウエストまわりはすっきり見せつつ、 裾に向かって華やかに広がる4段フリルが目を惹くデザイン◎ 気になるお腹や腰回りはスマートにカバーしながら、 ロマンティックなニュアンスをプラスしてくれます。\n\n【スタイリング】\n同素材を使用した 「メルティレザーファーブルゾン 1063901」と セットアップでスタイリングするのも可愛い♪",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

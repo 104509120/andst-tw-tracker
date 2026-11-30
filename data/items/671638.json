@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/671638/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "マルチウェイでお使いいただけるネックレス。\nシンプルにロングネックレスとして、カラビナ部分を取り外してショートネックレスとして、カラビナ部分にマンテルを通してY字ネックレスとして、3WAYでお使いいただけます。\nコーディネートに合わせてシルエットを変えてお楽しみいただけるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

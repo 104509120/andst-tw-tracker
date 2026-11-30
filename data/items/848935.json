@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/848935/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン フロントデザインがトレンド感たっぷりなTシャツ。\n胸元には「ハローキティ」のお顔とハートが ラインストーンでデザインされていて超CUTE。\n派手すぎないので、大人っぽく着こなせるアイテムです。\n体のラインをきれいに見せてくれるコンパクトなサイズ感で、 着るだけでスタイルアップ効果バツグン。\n定番のオフホワイト、COOLに決まるブラック、 爽やかで夏っぽいサックスブルーの3色展開です。\n◆素材 サラサラで着心地の良い素材。\n◆サイズ感 コンパクト\n\n◆スタイリング ルーズなシルエットのホックデニムパンツやカーゴパンツ、 スウェットパンツ合わせで上下のボリュームに差を付けた着こなしが◎ ミニスカート合わせでGIRLYにまとめるのもカワイイ。\nレースやシアーのソックス×サボやメリージェーン、 ミュールを合わせると韓国っぽく、トレンド感が出てオススメ。\nシャツやZIPパーカーからちらっと見せてもお洒落なコーデに。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第7弾は『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
   }
 }

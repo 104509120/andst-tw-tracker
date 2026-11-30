@@ -23,8 +23,9 @@
   "min_price": 755,
   "max_price": 1490,
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "not_found",
+    "resolver_version": 2
   },
   "last_drop": null
 }

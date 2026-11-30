@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/899010/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "薔薇のモチーフが存在感抜群なチェーンビスチェ\n\npoint □フロントに薔薇が連なったデザインの上品ビスチェ □部分的にチェーンを使用し、可愛らしくなりすぎずモードな印象で使える □肩紐のチェーンは内側にナスカンが付いている為、長さ調節が可能 □バックデザインもチェーンになるため、好きな位置で留めて好みのサイズで着用できる styling シンプルワンピやシャツに身に着けるだけで一気に上品になるので結婚式やお呼ばれにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

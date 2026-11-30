@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1046961/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クリア素材が夏らしいトートバッグ 魔法の天使クリィミーマミ×studio CLIPのコラボからPVC素材のトートバッグが登場！\nPVC素材を使用し中の荷物もちょっと透けて見える春夏に持ちたいバッグ。\nショルダーストラップ付きで、取り外し可能。\n肩掛けにしたり手持ちにしたりと使用用途によって変えることが出来ます。\n一緒に展開しているストラップなどを付けてアレンジするのもおすすめです。\n■洗濯：不可 ■原産国：中国\n※素材の特性上、印刷物や皮革、ビニール等との密着により色が移る場合がございます。\n※素材の特性上、ショルダー部分は伸びたり変形することがございます。\n(C)ぴえろ\n\nクリィミーマミ― PVC トート ハンドバッグ ショルダー ビニール",
+    "detail_source": "jsonld"
   }
 }

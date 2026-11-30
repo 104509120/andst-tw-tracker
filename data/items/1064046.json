@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1064046/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "持ち運びに便利なセットアイテム シュシュとポーチがセットになった便利アイテム◎ お手持ちのバッグやベルトループに取り付けて持ち運べます。\nポーチは鍵、目薬、アクセサリーなどの細かい物を入れるのにぴったり！\nファスナー付きのため、中身が落ちる心配がないのもうれしいポイント。\nシュシュは髪を結ぶのはもちろん、チャームとしてもお使いいただけます。\nちょっとしたお出かけから旅先まで、幅広いシーンで活躍するアイテムです。\n\nアクセサリー ヘアアクセサリー チャーム シュシュ ポーチ 小物入れ カスタム デコレーション",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

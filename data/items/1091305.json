@@ -30,7 +30,13 @@
     "pct": 26.2
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1091305/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シーズン問わず長い期間着用可能♪ ジャケットやカーディガンのインナーにオススメのポロ襟トップス\n\n■Design 程よい透け感がヘルシーな印象のポロトップスが登場。\n1枚着でもインナーでも使えるよう、程よいフィット感が魅力のアイテムです。\nヒップにかかるくらいの着丈で、年代問わず楽しめるアイテムに仕上げました。\n■Material 肌触りが滑らかなシルクのような質感が魅力。\n乾燥が気になる季節でも快適な着心地です。\n程よく伸縮性がある生地で、ストレスなく着用ができます。\n■Styling ジャケットやカーディガンの中に着ても着ぶくれしにくいところが◎ ビスチェやジレを重ねたレイヤードスタイルも今年らしくオススメです。",
+    "detail_source": "jsonld"
   }
 }

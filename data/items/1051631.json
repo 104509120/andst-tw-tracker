@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051631/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラーで揃えて楽しむ、推しごとシリーズ\n\n・デザイン/アップデート いただいたご意見をもとに、推しごとマルチWAYラメZIPトート/572599をアップデート。\n中のBIGサイズうちわ用ポケットにマジックテープが付きました。\n取り外しできるロゴチャームもポイント。\n口元にはファスナー、中には型崩れ防止の底板付きで安心。遠征にもぴったりです。\n大容量でA4ファイルやノートパソコンも楽に収納でき、通勤通学にもおすすめです。\n推しごとシリーズアイテム一覧はこちら ブラウザ・PCの方はこちら 推しごとシリーズアイテム一覧 コットン キャンバス 推し活 ライブ コンサート 現場 レオパード アニマル PC 旅行 サブバッグ",
+    "detail_source": "jsonld"
   }
 }

@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1055464/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "2027年版、インテリアに馴染む卓上カレンダー 活版印刷のやさしい風合いが楽しめる卓上カレンダー。\nインテリアに馴染む木製スタンド付きです◎ 推し活や月の満ち欠けなど、毎月楽しいイラストを全ページフルカラーで楽しめます。\n■2027年1月始まり ■日曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー 卓上 インテリア 活版印刷 デスクカレンダー イラストレーター チョークボーイ ミロコマチコ 木製スタンド付",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

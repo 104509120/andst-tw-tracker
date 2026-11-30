@@ -23,8 +23,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1068077/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "秋冬シーズンに大活躍するフライトキャップ。\nイヤーフラップ部分はもこもこのフェイクファー素材で、\n見た目のかわいさも寒さ対策も叶っちゃう！\nフロント部分には10が重なった10Cレピピロゴの刺繍入りです♪\nボリューム感があるので被るだけで自然に小顔見えも◎\n\n素材：【ブラック09，カモフラ78】 本体:綿100% ファー:ポリエステル100% 【レオパ―ド55】 本体:綿97％ ポリウレタン3％ ファー:ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": {
     "date": "2026-11-26",

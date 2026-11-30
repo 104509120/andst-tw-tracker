@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/877309/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "手軽に可愛くヘアアレンジ ボーダー×レースのカジュアルとガーリーのいいとこどりなシュシュ。\nさっと結ぶだけで、いつものまとめ髪も雰囲気を変えて楽しめます。\n程よいボリューム感のため普段使いしやすく、シンプルコーデのアクセントにもおすすめです。\n\nヘアアクセサリー シュシュ ボーダー レース",
+    "detail_source": "jsonld"
   }
 }

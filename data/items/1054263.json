@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054263/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "天然ウールならではの確かな保温性と柔らかな肌触り\n\n・素材/機能 羊毛100%\n・デザイン 秋冬のスタイリングに彩りを添える、ウール100%のマフラーです。\n天然素材ならではの高い保温性と柔らかな肌触りで、首元を優しく暖かく包み込んでくれます。\nギフトとしても喜ばれる、上質な仕上がりのアイテムです。\n\n・お勧めスタイリング 品のあるチェック柄は、コーディネートのアクセントに最適です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1067158/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ オリジナル柄のボーダー天竺を使用しています。\n適度な厚みで着心地の良い綿素材です。\n■デザイン■ トレンドのポロ襟にシャーリングデザインを施したアイテム。\nメリハリのあるシルエットでスタイルアップにも◎ 着丈違いで展開しています。\n\n■スタイリング■ スカート、パンツどちらとも相性よく着ていただけます。\n丈が長い方はスカート合わせ、短い方はパンツとの合わせが バランスよく着ていただけるのでオススメです。",
+    "detail_source": "jsonld"
   }
 }

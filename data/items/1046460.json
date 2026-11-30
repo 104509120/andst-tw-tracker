@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1046460/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毛玉になりにくく上品に見える上品ニット\n\n・素材/機能 好評のアンピリHGクルーネック、アンピリHGポロと同素材。\nピリングしにくく、お手入れも簡単な素材です。\n・デザイン 好評のポロ、クルーネックに少しカジュアル感のあるヘンリーネック型を追加。\n\n・おすすめスタイリング オンシーンで少しカジュアル感を追加したいときや、オフシーンで少しきれいめ感を追加したいときに使用できるアイテムなので、合わせるものを選びません。",
+    "detail_source": "jsonld"
   }
 }

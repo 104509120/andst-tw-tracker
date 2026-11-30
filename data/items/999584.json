@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/999584/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "クラシカルなベルトデザインがアクセントの三つ折り財布。\n上品な質感と機能性を兼ね備えたコンパクトウォレットです。\nマットな質感のフェイクレザーを使用し、落ち着いた印象に。\nコインケースはオープン仕様で大きく開き、出し入れしやすいのも嬉しいポイント。\nカードポケットも充実しており、機能性も◎",
+    "detail_source": "jsonld"
   }
 }

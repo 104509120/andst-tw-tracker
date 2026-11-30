@@ -19,8 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074910/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "学校や習い事、お出かけ、旅行など万能に使えるバックパック。\nスポーティーなコードがアクセントに。\nシンプルなデザインなのでどんなコーデとも合わせやすい◎\n・A4サイズがしっかり入るサイズ感\n・内側の背面にはノートPCも入る内ポケット付き\n・チェストベルトの高さが変えられるので身長や胸の高さなど\nお好みの位置で使うことが可能\n・背面にはキャリーケースに差し込めるベルト付き！\n機能性たっぷりの優秀アイテムです。\n\n素材：本体：ポリエステル 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/667590/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暑さをブロックする高機能サファリハット\n\n・素材/機能 遮熱 遮光\n・デザイン 優れた遮熱、遮光効果で強い日差しと暑さをブロックする、高機能なサファリハットです。\n小さく折りたたんでコンパクトに持ち運べるパッカブル仕様のため、バッグに常備しやすく、旅行やアウトドア、野外フェスにも大変便利です。\n\n・お勧めスタイリング このハットは広めのツバとマットな質感、そして落ち着いたカラー展開(ベージュ、チャコール、ブラック)なのでアウトドアに寄りすぎず 日常の街歩きにもすんなり馴染みます。",
+    "detail_source": "jsonld"
+  }
 }

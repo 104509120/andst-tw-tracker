@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1023670/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ウエストにフリルがついたデザインパンツ\n\n【デザイン】\nフリル部分はやわらかい素材を使用し、内側に折り返してフリルなしのベーシックスラックスとして着用も可能◎ ウエストの紐は飾りですが、縛って着用するのがおすすめです。\n【スタイリング】\n・トップスをウエストインしてデザインを活かしたスタイリングがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

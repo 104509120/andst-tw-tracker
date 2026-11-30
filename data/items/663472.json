@@ -20,15 +20,14 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663472/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "ビジューの輝きが華やかな印象のピアス。\nシンプルなので、カジュアルにも上品にも合わせやすいアイテムです。",
-    "detail_zh": "散發華麗寶石光芒的耳環。\n因為簡單，所以是休閒與優雅風格都能搭配的單品。",
+    "status": "ok",
+    "detail_ja": "ビジューの輝きが華やかな印象のピアス。\nシンプルなので、カジュアルにも上品にも合わせやすいアイテムです。\n\n素材：合金 ガラス ポスト：チタン",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

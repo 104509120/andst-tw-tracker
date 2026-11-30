@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051683/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "寒暖差対策にぴったり\n\n・デザイン ボタンを留めてブラウス風に着るのはもちろん、サッと羽織れる軽やかさで気温調整にも重宝するペプラムフーディシャツです。\nロングボトムス・ショートボトムスのどちらにも合わせやすい絶妙な丈感で、スタイリングの幅が広がる万能な一着に仕上げました。\n\n・お勧めスタイリング カジュアルなロングパンツと合わせて甘さを少しおさえ、カジュアルな着こなしがおすすめです。\n100-120cm展開の同商品はこちら",
+    "detail_source": "jsonld"
   }
 }

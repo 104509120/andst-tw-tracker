@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051944/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nスタイルアップを叶えてくれる美シルエットの キャミミニワンピース。\n華やかさを演出してくれるバルーンヘムに 胸元のレースのトリミングがフェミニンなポイント◎ シーズンムードを先取りできるカラーも可愛い！\n\n【スタイリング】\n「レーススリーブミドルジャケット 652969」と セットアップでスタイリングするのがおすすめ◎ コンパクトなカットソーやピタニットを合わせれば着回しも万能！",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/864902/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "丸みのあるシルエットが目を惹く、収納力抜群の巾着型バッグ。\nショルダーを外せば手提げポーチとしても使える2WAY仕様です。\n15cmの円形マチで、見た目以上にたっぷり入るのが嬉しいポイント。\nストラップは結び目で長さ調節が可能。\n男女問わず使いやすく、旅行からフェス、デイリーまで幅広く活躍するアイテムです。\n\n▼カラー違いのブラックはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

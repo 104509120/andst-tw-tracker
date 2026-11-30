@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/683920/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "動物達がお部屋を飾る、ユニークな2027年版カレンダー のりやハサミなどを使わずに、簡単に組み立てることができるペーパーキットカレンダー。\n6種類の動物キットがセットされており、パーツを台紙から取り外して動物を組み立てると、2カ月表記のカレンダーになります。\nカラフルな動物たちが、お部屋を彩り、インテリアのアクセントに◎ ■2027年1月始まり ■日曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー ダイカット 卓上 インテリア アニマル カラフル 動物",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

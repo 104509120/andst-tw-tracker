@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/680215/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ チクチク感のない、なめらかで気持ちいい肌触りが魅力。気軽に着られて、しっかり暖かさもあります。\n型崩れしにくくお手入れも簡単なので、普段使いに大活躍します！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

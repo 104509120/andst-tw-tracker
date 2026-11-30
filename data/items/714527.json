@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 596,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/714527/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "特徴的なシルエットがポイント！\nレイヤードも楽しめるプルオーバーブラウス\n\n【素材】\n表面感のあるサッカーストライプを使用。\nぽこぽことした生地の表面感が特徴です。\n【デザイン】\nポンチョのようなドルマンスリーブのプルオーバーブラウス。\nふんわりとしたシルエットが女性らしく、一枚で着映えするデザイン。\n長すぎない着丈なので、インナーとのレイヤードもお楽しみいただけます。\nトップス ブラウス シャツ\n\n【スタイリング】\n定番のデニムパンツやチノパン合わせがおすすめ。\n裾レースのインナーと合わせたレイヤードコーデも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

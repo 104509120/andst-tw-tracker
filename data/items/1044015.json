@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1044015/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "今季マストトレンドのレイヤードビスチェ\n\n【デザイン】\n華奢なコードレースと季節感が出るフェザー素材のビスチェです。\n後ろのリボンで調整が可能なので、合わせるトップスによって適切に着用することができます！\n【スタイリング】\n・Tシャツはもちろん、シャツやニットなど厚手素材の上からも着用しやすく、スタイリングの幅が広がる1枚です◎",
+    "detail_source": "jsonld"
+  }
 }

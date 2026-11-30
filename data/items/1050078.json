@@ -30,7 +30,13 @@
     "pct": 23.3
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1050078/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nスタイルアップが叶う、美シルエットのフレアスラックスパンツ。\nストレッチ性のある素材で、細身のシルエットながら快適な穿き心地が魅力。\n膝下から自然に広がるフレアラインが、脚をすっきり長く見せてくれます。\n裾にはスリットデザインを施し、歩くたびに抜け感をプラス。\nさりげなくあしらったリボンディテールが、シンプルな中にもHeatherらしいフェミニンなアクセントに。\n\n【スタイリング】\nチュニック丈やペプラムシルエットのトップスとの相性〇",
+    "detail_source": "jsonld"
   }
 }

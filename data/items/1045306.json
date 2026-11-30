@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1045306/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着回し力抜群♪ アシンメトリーデザインでモードな印象のキャミワンピース\n\n■Design フロントから裾にかけての斜めギャザー切り替えデザインがポイント★ JEANASISらしいエッジを効かせたアシンメトリーワンピースです。\n立体的なシャーリングデザインとイレギュラーヘムが動くたびに揺れる、動きのある1着。\nすっきりとしたシルエットなので、着ぶくれしにくくシャープな印象に。\n付属のアジャスターで着丈を調整できるところもうれしいポイントです。\n■Material サラッと軽やかな綿素材を採用。\n用尺をたっぷりと使用した贅沢な1着です。\nJEANASISらしいモードなカラー展開で、スタイリングに取り入れやすいところも◎ ■Styling インナー次第で長い期間楽しめるアイテム。\n暑い時期は半袖やタンクトップと合わせたスタイリングがオススメです。\n秋口はシャツやジャケットを羽織ったマニッシュなスタイルも◎",
+    "detail_source": "jsonld"
   }
 }

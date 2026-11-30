@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052733/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バランスを取りやすい綺麗なフレアシルエット アウトでもしっかり決まるドットプリントTシャツ\n\n【素材】\nさらっとした天竺を使用。\nトレンドのドットプリントを施しています。\n【デザイン】\n綺麗なフレアシルエットのドットプリントTシャツ。\n肩先が隠れるくらいの肩幅で、やや短めの綺麗なシルエットです。\nウエストをインしなくてもバランスよくスタイリングいただけます。\nトップス カットソー ドット フレア\n\n【スタイリング】\nアウトでも綺麗に着こなせるので、ストレートパンツやイージーパンツ合わせがおすすめ。\nトレンドのビスチェやキャミチュニックをレイヤードした着こなしも素敵です。",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/901587/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "色落ちしないキレイ見えデニム\n\n・素材/機能 マシンウォッシャブル イージーケア ストレッチ 軽量 GLOBAL WORK定番のURBAN DENIM AIRを使用。\n色落ちしないキレイなデニム素材を夏用に軽く仕上げた。\n・デザイン オーセンティックなデニムトラッカージャケット。\nトレンドのショート丈のボックスシルエット。\nステッチ配色#88。\n濃色にはスプラッシュペイントのデザイン。\n\n・お勧めスタイリング 同シリーズ同素材のセットアップがオススメ。\n今季は同シリーズにキャップもあり。\nインナーはTシャツで軽く。\nクリーンデニム/ペインターパンツ/896432 クリーンデニム/カーゴパンツ/897466",
+    "detail_source": "jsonld"
   }
 }

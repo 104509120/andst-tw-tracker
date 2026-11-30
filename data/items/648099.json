@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/648099/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n服の上から巻いて着用できる、フリーサイズのレインスカート。\nワンタッチのバックルで楽に着脱ができます。\n軽い雨をはじきやすい、はっ水生地を使用しています。\nウエスト内側のアジャスターで、サイズ調節が可能。\n収納袋付きで持ち運びにも便利です。",
+    "detail_source": "jsonld"
+  }
 }

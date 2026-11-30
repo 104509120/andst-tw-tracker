@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048839/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "コロンとした丸みのあるシルエットが女性らしく、大人可愛いトートバッグ。\nデイリーのお出かけから通勤、通学まで、オン・オフ問わず幅広いシーンで活躍します。\n\n【素材】\n・リアルレザーのような上品な質感でありながら、お手入れが簡単なフェイクレザー。\n・さらりとした質感で、荷物の出し入れがスムーズに行える丈夫なポリエステル仕様。\n【デザイン】\n・フロントやサイドに配置されたアウトポケットが、スマホやパスケースの収納に便利です。\n・カジュアルさの中に上品さを残した、大人の洗練されたニュアンスをプラスするデザイン。\n・",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/902751/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "上品なシアー素材で叶うキレイ目スタイル\n\n・デザイン コンパクトなクロップド丈にゆとりのあるシルエットのリブカーディガン。\nさらっとした素材で肌離れが良く、控えめなシアー感で涼し気です。\n上品な素材に華奢な配色デザインで、トレンド感のあるキレイ目なスタイリングが叶います。\n・おすすめスタイリング シンプルなデザインなのでオンオフ問わず着まわせます。\nタンクトップの肩掛けや、キャミソールやノースリーブワンピースなどにサラッと羽織るスタイリングがおすすめです。\n羽織 ハオリ バイカラー サマーニット 冷房 日焼け オフィス 通勤 仕事 二の腕カバー Vネック",
+    "detail_source": "jsonld"
   }
 }

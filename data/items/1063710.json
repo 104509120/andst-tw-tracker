@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063710/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "セットで着るだけでコーデが決まる一着\n\n・デザイン ちょうどいい肉感のミニ裏毛素材で仕立てた、便利なセットアップ。\nフードにあしらったレースとペプラムディテールが可愛らしいアクセントになり、セットで着るだけで手軽におしゃれなスタイリングが完成します。\nパンツのウエストは総ゴム仕様でお腹を締め付けず、快適な穿き心地を叶えます。両脇に便利なポケットが付いているのも嬉しいポイントです。\n\n・おすすめスタイリング セットで合わせて着用するだけで、簡単にワンランク上のコーディネートが完成します。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
   }
 }

@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/635823/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人っぽさもあるジャガードポーチ ジャガード織りの生地を使用したポーチ。\n花柄にアクセントとしてステッチを入れて、デザインポイントに。\nポーチは、コンパクトに見えますがマチとポケットが付いているのでたっぷり収納も出来て実用的♪ 上品な花柄は、ギフトにもおすすめです。\n■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n\nポーチ 花柄 ジャガード",
+    "detail_source": "jsonld"
   }
 }

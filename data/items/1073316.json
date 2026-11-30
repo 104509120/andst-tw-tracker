@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1073316/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "上品な光沢とパールの輝き。秋冬のスタイルを惹きたてる大人華やかシュシュ あたたかみのある上品なベロア素材に、繊細に煌めくパールをあしらったシックなシュシュです。\nなめらかな光沢感のある生地が季節感を高め、さっと結ぶだけで後ろ姿をワンランク上の可憐な印象に仕上げます。\nほどよいボリューム感があり、ポニーテールやハーフアップ、まとめ髪のアクセントにぴったり。\n普段使いはもちろん、暗くなりがちな秋冬コーデの差し色や、ちょっとしたお出かけ・フォーマルなシーンにも活躍する優秀アイテムです。\n\nシュシュ ベロア パール 秋冬 ヘアアレンジ",
+    "detail_source": "jsonld"
   }
 }

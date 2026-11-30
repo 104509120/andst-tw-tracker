@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1080923/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "コットンを使用した着心地の良さが魅力♪ 1枚でもレイヤードでもスタイリングが決まる万能トップス。\n\n■Design 身体のラインを拾い過ぎず、ゆったりし過ぎていない絶妙なサイズ感にこだわりました。\n甘織のコットン生地とアイレットを合わせたトレンド感抜群のアイテム。\n1枚着としてはもちろん、ジャケットやパーカーのインナーとしても◎ 今年らしいヘンリーデザインを、ホックで仕上げることで、華奢さとエッジをプラスしました。\n■Material コットンを使用しているので、肌触りが良く着心地抜群♪ 程よく薄手で、秋口や春先など気温調節が難しい時期にもオススメです。\n■Styling ジャケットやカーディガンのインナーとしての着用がオススメです。\nワイドボトムと合わせたスタイルも今年らしく◎",
+    "detail_source": "jsonld"
   }
 }

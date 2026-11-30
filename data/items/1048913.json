@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1048913/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ほんのり上品な光沢感と、インナーとして着やすい程よい厚みが特徴のベロア素材です。\n■デザイン■ 華奢な肩紐が2本並んだバックデザインがポイントのカップ付きキャミソール。\n胸元をしっかり支えてくれるホールド感があるので、 インナーのズレを気にせず1枚で安心して着用していただけます。\n\n■スタイリング■ 毎日のお洒落に大活躍する万能インナー。\nシーズンムードを高めてくれるベロア素材なので、 シャツやカーディガンなど、羽織りのインナーとして チラッと見せるだけで今年らしいこなれ感が出せます。",
+    "detail_source": "jsonld"
   }
 }

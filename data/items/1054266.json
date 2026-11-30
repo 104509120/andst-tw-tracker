@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054266/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "表裏で異なる表情を楽しめる上品なリバーシブル仕様\n\n・素材/機能 羊毛100%\n・デザイン 巻き方ひとつで表情が変わるリバーシブルマフラーです。\n気分やスタイリングに合わせてお好みの色柄をお選びいただけます。\n巻く際に表と裏のどちらが見えても、色柄の美しいコントラストが引き立ちます。\nアウターを羽織るほどではない気温の際も、ジャケットと合わせることで手軽に温度調節が可能です。\nギフトとしても喜ばれる、上質な仕上がりのアイテムです。\n\n・お勧めスタイリング ビジネスシーンのスーツやコートから、休日のきれいめカジュアルまで幅広く対応します。\nその日の気分やコーディネートに合わせて使い分けをお楽しみいただけます。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

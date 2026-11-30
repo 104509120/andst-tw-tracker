@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080712/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 雫のように揺れるドロップチャームが印象的。\n華奢なコードラインで胸元を軽やかに彩る、ナチュラルシックなネックレスです。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1050207/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ミリタリーを都会的に再編集した快適な穿き心地のカーゴパンツ\n\n【DESIGN／DETAIL】\n身体の動きに自然にフィットする伸縮性で、歩く、座る、移動するといった日常の動作もスムーズに。\n汗をかいても乾きやすく、サラッとした穿き心地が続きます。\nさらに静電気によるストレスを抑え、長時間の着用も快適。\nウエストベルト、三角カン、ジップ付きポケットなどギミックに溢れたアイテム。\n街歩きからアクティブなシーンまで、気負わず自由に動ける一本です。\n【SET-UP AVAILABLE】\n品名：[NUMERALS]FREE MOVEMENT STRETCH RIPSTOP BLOUSON 品番：1050120 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【FABRIC】\nストレッチ性に優れたリップストップ素材。\n静電気防止でほこりなどがつきにくく、吸湿速乾機能付きで快適な着心地に。\n【BENEFIT】\nNo.3 FREE MOVEMENT |自由に動ける\n\n【NUMERALS】\n都市生活をより快適に、スマートに楽しむためのブランド「NUMERALS」。\n洗練されたデザインと日常を快適にする機能を融合したアパレルやグッズを展開しています。\n私たちがデザインするのは、機能そのものではなく、都市生活を心地よくする体験。\n「快適さ」「自由さ」といった日常で感じる価値を“数字”をアイコンに表現しています。\n都市生活をもっと自由に、もっと快適にするライフスタイルを提案します。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
   }
 }

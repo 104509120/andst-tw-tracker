@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1067349/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "やさしい着け心地で耳もとを彩るブルームイヤリング 花をモチーフにした繊細なデザインと、耳に負担をかけないやさしい着け心地を両立したイヤリング。\n肌あたりがソフトな透明樹脂クリップを採用し、耳たぶを締め付けずにやさしくフィット。\n長時間の着用でも痛くなりにくく、まるで着けているのを忘れるような軽やかさが魅力です。\n可憐なお花モチーフが耳もとで可憐に煌めき、顔まわりをパッと華やかな印象へと導きます。\n普段のお出かけはもちろん、耳の痛みが気になってイヤリングを敬遠しがちだった方にもおすすめのストレスフリーなアクセサリーです。",
+    "detail_source": "jsonld"
   }
 }

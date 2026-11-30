@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/679671/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "旅行時に大活躍！アクセサリーポーチ studio CLIPでも人気なトラベルポーチが新しくなって登場！\nナチュラルな凹凸のあるチェック柄を使用し、主張しすぎないどなたでも使いやすいデザインしました。\n旅行などで外したアクセサリーの居場所になってくれるアクセサリーポーチ。\n大切なアクセサリーを持ち歩くときに使うと安心感があります。\nコンパクトですが、ピアス・リング・ネックレスなどが綺麗に整理整頓可能。\n巾着式ポケットも付いているので、一緒にコスメなどを収納しても◎ ■原産国：中国\n\nトラベル 収納 整理整頓 ポーチ アクセサリー",
+    "detail_source": "jsonld"
   }
 }

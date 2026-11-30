@@ -30,7 +30,13 @@
     "pct": 33.7
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/912206/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "定番アイテムが今年も登場！\n幅広い着こなしが楽しめる襟シャーリングインナー\n\n【素材】\n表面が綺麗めなさらっとした生地感の素材を使用。\n柔らかくて優しい肌触りが特徴です。\n【デザイン】\n毎年好評の襟シャーリングインナー。\nサイズ感はそのままに、トレンドのドット柄が新たに加わりました。\nそれぞれ雰囲気が異なるので、カラー選びが楽しいのも◎ トップス インナー ボーダー ドット\n\n【スタイリング】\nカジュアルなスウェットやニットのインに着用したり、ノーカラージャケットのインナーにもおすすめ。\n上品なブラウス合わせも素敵です。",
+    "detail_source": "jsonld"
   }
 }

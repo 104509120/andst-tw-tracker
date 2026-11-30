@@ -19,8 +19,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1088454/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタイリングのワンポイントに。トレンドのクロシェビーニーが登場\n\n■ポイント 立体感のある模様と繊細な編地が顔回りを華やかにしてくれるニット帽。\nフリルデザインが女性らしさを際立てます。\nふんわりとしたニット生地なので、締め付けも少なくストレスフリーな着用感なのも嬉しいポイント。\nシンプルなスタイリングに取り入れるだけで、一気におしゃれ見えする万能アイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/863056/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふんわり感が魅力！\n気軽にさっと羽織りやすいVネックファーベスト\n\n【素材】\nふわふわとした毛足がポイントのファーを使用。\n少し目の詰まったふわふわの細かな表面感が特徴です。\n【デザイン】\nふんわり感が大人可愛いVネックファーベスト。\nカジュアルにさっと羽織りやすく、脇には便利なシームポケット付き◎ フロントのV開きは深すぎず浅すぎない、絶妙な開き具合にこだわりました。\nフロントにはホックがついているので着こなしやお好みで開閉可能です。\nベスト ジレ ファー\n\n【スタイリング】\nシャツやロンTにさっと羽織るのがおすすめ。\nワンピース合わせのフェミニンな着こなしも素敵です。",
+    "detail_source": "jsonld"
   }
 }

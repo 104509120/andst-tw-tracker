@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052474/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ワンポイントで旬顔に。やさしい彩りのビーズフラワーヘアピン トレンドのビーズで仕立てた立体的なお花モチーフが目を惹くヘアピン。\n繊細に編み込まれた小さなビーズが光をやさしく反射し、ヘアスタイルに季節感と愛らしさをプラスしてくれます。\nサイドの髪をサッと留めたり、お団子やハーフアップのアクセントに差したりするだけで一気に旬な印象に。\n落ち着いたナチュラルなカラーリングなので甘くなりすぎず、大人のデイリーコーデにも自然になじむ万能ヘアアクセサリーです。\n\nビーズ フラワー 花 ヘアピン ヘアアレンジ",
+    "detail_source": "jsonld"
   }
 }

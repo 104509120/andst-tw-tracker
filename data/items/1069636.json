@@ -23,8 +23,14 @@
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1069636/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "季節感あふれるオンブレ柄と美しいグラデーションが魅力\n\n■デザイン オンブレチェック柄のシャツを裾に向かって、グラデーション染めを施したシャツ。\n境界線が自然に馴染む、ディップダイ(浸し染め)のような美しいグラデーションが小慣れた印象に。\n着丈も身幅も程よい大きさで、一枚着としてもインナーとしても重宝します。\n■素材 程よい厚みのコットン100％生地を使用。\n柔らかな質感と肌触りから季節感も漂います。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

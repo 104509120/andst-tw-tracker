@@ -20,15 +20,15 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663508/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "パステルカラーがポイントのフラワーモチーフピアス。\n程よい光沢感があり、顔回りを華やかにしてくれるアイテムです。",
-    "detail_zh": "以柔和色彩為焦點的花卉圖案耳環。\n這款產品具有恰到好處的光澤，可以提亮您的臉部。",
+    "status": "ok",
+    "detail_ja": "パステルカラーがポイントのフラワーモチーフピアス。\n程よい光沢感があり、顔回りを華やかにしてくれるアイテムです。\n\n素材：合金 プラスチック ポスト:チタン",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、デザインの可愛さや色合いを高く評価しています。特に、ゆらゆら揺れる花びらのデザインや、珍しい色味が好評です。また、価格に対するお得感や、どんな服装にも合わせやすい点が魅力として挙げられています。さらに、キャッチの工夫や、着けやすさについても好意的な意見が多く見られます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

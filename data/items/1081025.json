@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1081025/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着回し自由自在な万能セットアイテム\n\n・デザイン 2SETアイテムでお得に。スタイリングがすぐに完成するアイテムです。\n\n・おすすめスタイリング 季節が変わったら、インナーを変更して着回しできます。",
+    "detail_source": "jsonld"
   }
 }

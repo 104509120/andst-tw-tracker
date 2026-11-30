@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/667504/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さらっと心地よく、ひんやり快適。\n冷感ファブリックシリーズ クールなバンダナ柄が印象的なルームシューズ。\n柄の中にさりげなく隠れた、シロクマデザインにも注目です！\nひんやりとした履き心地で、暑い季節も快適に過ごせます。\nニコロゴ刺繍がさりげないアクセントに◎ ２サイズ展開なので、ご家族やパートナーとペアや色違いで揃えたり、プレゼントとしてもおすすめです！\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル ペイズリー インテリア スリッパ 冷感 ファブリック 夏用 ニコロゴ ウォッシャブル 洗える 洗濯可能 シロクマ",
+    "detail_source": "jsonld"
+  }
 }

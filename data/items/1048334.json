@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1048334/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "オールドイングリッシュ風のフロントロゴがカワイイ、ロゴキャップ。\nツバ部分にはトレンド継続中のシルバースタッズが施されています。\n王道で合わせやすいブラック、コーデのアクセントにぴったりなレオパード、 ヴィンテージライクでこなれ感たっぷりのチャコールグレー 3色展開です。",
+    "detail_source": "jsonld"
   }
 }

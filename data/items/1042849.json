@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1042849/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "『可愛い』を引き出す、こだわりのデザイン。\n■素材■ さらっと羽織れて着回し力抜群！\nデリケートなお子様のお肌にも安心な綿100%素材のカットソーカーディガン。\nカットソー素材だから柔らかく伸縮性があり、元気に動き回るキッズにぴったりです。\n■デザイン■ 歩くたびにふわっと揺れる裾のフリルが、 シンプルなコーデに程よい華やかさをプラス。\nすっきりとした身頃とボリュームのあるフリルのメリハリが、スタイルアップを叶えます。\nカラーは、シックなブラックと鮮やかなレッドの2色。\nどちらもコーデの主役になること間違いなし。\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

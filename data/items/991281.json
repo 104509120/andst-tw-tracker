@@ -30,7 +30,13 @@
     "pct": 40.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/991281/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "素地の黒土に、艶あり釉薬の表情が美しい、美濃焼きのシリーズ。\nボウルは円錐型で少し深さがあり、パスタなどのソースものを盛り付けるのに最適です。\n\n■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可\n※こちらの商品は、色むら、釉だれなど個々の質感に差が生じる場合がございます。\nご使用に際しては問題ございませんので、予めご了承ください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

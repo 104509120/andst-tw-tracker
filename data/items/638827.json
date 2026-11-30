@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/638827/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "同素材のジャケットとセットアップ対応♪ キレイめ×トレンドのコクーンシルエットパンツ\n\n■Design 今季注目のコクーンシルエットパンツです。\n柔らかいTR素材を使用し、きれいな落ち感とシルエットに仕上げました。\n丸みのあるコクーンシルエットですが、縦に切り替えのラインを入れることで、すっきりとした印象で着用いただけます。\nウエストのドローコードを絞ってサイズ調整が可能です。\n■Material とろみのある落ち感がキレイなTR素材を使用。\n特殊な柔軟仕上げを施し、シルキータッチで肌さわりの良い生地に仕上げました。\n■Styling 同素材のジャケットとセットアップでの着用が可能です。\nスウェットやケーブルニットのようなカジュアルなアイテムとのスタイリングもオススメです。\n▼同素材アイテムはこちら\n・【SET UP対応】テーラードWジャケット",
+    "detail_source": "jsonld"
   }
 }

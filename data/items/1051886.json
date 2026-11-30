@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051886/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n裾のレイヤードデザインがポイント◎ ボタンで取り外し可能な裾フリルが付いた プリーツミニスカートです。\n腰周りに切り替えを入れているので、 ウエストやヒップラインをすっきり綺麗に見せてくれます。\n\n【スタイリング】\n秋のムードを感じさせるチェック柄×プリーツデザインの ミニスカートには、上品にサマーニットを合わせた 先取りコーデがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

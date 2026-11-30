@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638465/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【UVカット・遮光・遮熱】便利な自動開閉 日傘 初夏にぴったりな明るいボーダー柄の折り畳み日傘。\n自動開閉機能付きで、片手でさっと開けて閉じられるのも使いやすいポイント。\nUVカット率99％以上・遮光遮熱効果もあるので、体感温度を下げる効果も期待出来ます。\n同じデザインの晴雨兼用長傘もございます。\nこちら＞＞ ■原産国：中国\n\n折り畳み 傘 日傘 自動開閉",
+    "detail_source": "jsonld"
   }
 }

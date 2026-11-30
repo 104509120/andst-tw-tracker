@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/669769/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎日着たくなる、やわらかなチェックエプロン キルト風のステッチを施したチェック柄が目を引く、オリジナルデザインのエプロン。\n腰紐を引いて首紐の長さを調整でき、自分に合わせたフィット感で着用できます。\nフロントには便利なポケット付きで、家事はもちろん、ガーデニングやDIYなど幅広いシーンで活躍。\n自分用はもちろん、贈り物にもおすすめのアイテムです。\n\nオリジナル エプロン チェック 長さ調整可能 ガーデニング 新生活 ギフト プレゼント",
+    "detail_source": "jsonld"
   }
 }

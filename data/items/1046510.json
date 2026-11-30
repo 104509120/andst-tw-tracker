@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1046510/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ウエストをギャザーで切り替えたメリハリのあるカーディガンチュニック\n\n【デザイン】\n袖口は丸くなるようなランタンスリーブにしているところがデザインポイント◎ 柔らかい素材ですが、リブを取り入れることで全体的にも締まりが出ます。\n屋外と屋内で気温の差が大きくなる季節におすすめです！\n【スタイリング】\n・ヒップが隠れる丈なので、ボトムスは細身からワイドまで幅広く合わせることができます！",
+    "detail_source": "jsonld"
+  }
 }

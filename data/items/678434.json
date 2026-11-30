@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/678434/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "人気のニコロゴデザインにカラフルなクリアケースが登場！\nクリアなボディにniko and ...ロゴが映えるiPhoneケース。\n衝撃に強く着脱が簡単なTPU素材を使用。\nカラー展開も6種類あり、シンプルなデザインが好きな方やPOPなデザインが好きな方にもオススメ◎ 自分用はもちろん、お揃いやプレゼントにもぴったりなアイテムです。\n■対応機種：iPhone13/iPhone14/iPhone15\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル スマホケース モバイルグッズ iPhoneケース スマホグッズ クリアケース スマホシート ガジェット ストラップホール 推し活",
+    "detail_source": "jsonld"
   }
 }

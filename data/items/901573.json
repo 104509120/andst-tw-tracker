@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/901573/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドレースを気軽に\n\n・デザイン 程良いシアー感とさり気ない凹凸感のあるシャーリングレースを使用したトップス。\n一枚で華やかな雰囲気を醸し出し、トレンドライクな印象になります。\n袖口のメロー仕様もポイント。\n前を開けて羽織っても、ボタンを後ろにしてクルーTシャツとしても楽しめる2WAYです。\nコンパクトめなシルエットでスタイルUPも。\n・おすすめスタイリング テレコタンクの上からサラリと羽織ったり、ボタンを後ろにしてサロペットのインナーに合わせるのがおすすめです。\nレース 洒落 羽織 ハオリ 前後 通勤 オフィス 仕事 フェミニン",
+    "detail_source": "jsonld"
+  }
 }

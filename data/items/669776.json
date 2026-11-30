@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/669776/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ステッチデザインがアクセントになったショルダーバッグ。\nフラップ付きのスクエアポケットがポイント。\n外出に必要最低限の荷物がコンパクトに持ち運べるサイズ感です。\n\n【素材】\n・落ち着いた印象のマットな質感のフェイクレザー。\n【デザイン】\n・配色のステッチデザインが程よくカジュアルな印象に。\n・メインルームはマグネットボタン仕様で、手間なく荷物の出し入れができます。\n・フラップ付きの前面ポケッもはマグネットボタン仕様で、防犯面も◎\n・メタルバックルとハトメを施したショルダーベルトは長さ調整が可能。スタイリングのアクセントにも。",
+    "detail_source": "jsonld"
   }
 }

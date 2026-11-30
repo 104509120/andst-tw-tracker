@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/588894/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 綿混の段ボール素材を使用し、さらっとした着心地がポイント。\n程よいハリ感と落ち感のある素材で、着用した際に綺麗な立体感の出るアイテムです。\n■デザイン■ 張りのあるダンボール素材で作成したフードパーカ。\nトレンドのフードパーカーをキレイめなダンボールの素材で作ることで、カジュアルになりすぎないのがポイント。\n\n■スタイリング■ バランスの良いサイズ感なので、様々なアイテムと相性よくお使いいただけます。\nショート丈は身幅と着丈のバランスがよく、使いやすいサイズ感になっています。",
+    "detail_source": "jsonld"
   }
 }

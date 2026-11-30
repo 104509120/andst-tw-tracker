@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1074057/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ポリエステルとレーヨンを混紡した柔らかなフライスです。\n■デザイン■ 配色のフェイクレイヤードデザインがポイント。1枚でもインナーとしても使いやすいサイズ感にしています。ネックは少し広めにして抜け感をプラス。\n\n■スタイリング■ シンプルなデザインなのでボトムを選ばずデイリーに使えるアイテム。ジャケットやキャミ等のインナーとしても活躍します。",
+    "detail_source": "jsonld"
   }
 }

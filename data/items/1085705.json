@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1085705/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 着るだけで主役級の10Cっ子が大好きなトップス。\nフロントのロゴプリント＋お袖のラインリボンがポイントに。\n肩部分のレースデザインがアクセントです。\nVネックでお顔周りもスッキリ見え。\nお袖はリブでしっかり留まる安心仕様です◎ ◆素材 しっかりとした裏毛素材。\n\n◆スタイリング どんなボトムスとも相性バツグンのアイテム！\nヘビロテプリーツスカートと合わせるのもオススメ。\nソックスやヘアアクセなどの小物にリボンのアイテムを取り入れるのも◎ ☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

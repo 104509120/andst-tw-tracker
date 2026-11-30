@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911283/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バッグに付けてかわいく持ち運べる、LIPポーチ。\nハート型のミラーチャーム付きで、いつでもどこでも メイク直しができちゃう優秀アイテムです。\nミラーの背面部分にはRがtwinになった、 レピピロゴの型押しデザインが施されていてカワイイ。\n合わせやすいブラック、大人見えなシルバー、 GIRLYさんにぴったりのピンク 3色展開です。",
+    "detail_source": "jsonld"
   }
 }

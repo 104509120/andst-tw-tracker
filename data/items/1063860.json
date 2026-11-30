@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063860/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "撥水素材と止水ファスナーで雨の日も頼れるバックパック\n\n・素材/機能 撥水ポリエステル\n・デザイン 止水ファスナーとマット調な素材のコンビ使いが特徴的なバックパック 内装はPCスリーブや小物の収納に便利なポケットが付いています。\nサイドポケットも付いているのでボトルや傘の収納に便利です。\n\n・お勧めスタイリング カジュアルからクリーンまで幅広いスタイリングに合わせやすいデザインです。",
+    "detail_source": "jsonld"
   }
 }

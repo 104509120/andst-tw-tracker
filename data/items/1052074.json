@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052074/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n上品で華やか♪胸元にデコレーションした立体的な フリルデザインがポイントのキャミソール。\n胸下切り替えのふんわりと広がるシルエットは 気になるウエスト周りを自然にカバーしつつ、 脚長効果も期待できます。\nシンプルに纏うだけでトレンド感溢れるフェミニンスタイルが 完成するアイテムです。\n\n【スタイリング】\n定番デニムにさらっと合わせた大人可愛いスタイリングがおすすめ！\nコンパクトなTシャツやニットをインにレイヤードしても◎",
+    "detail_source": "jsonld"
   }
 }

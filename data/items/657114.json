@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657114/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1台で「茹でる・沸かす・炒める・煮る・揚げる・炊く・和える」の7役使える便利なポット。\nコンパクトサイズで、調理や収納に場所をとりません。\n調理中の様子が見える、便利なガラス蓋付。\n内側は焦げ付きにくく、汚れもスルッと落とすことができるふっ素樹脂加工を施しています。\nサッと握りやすい持ち手で水切れの良い注ぎ口も便利です。\n\n■容量：2500ml ■IH、直火：可 ■食洗機、電子レンジ、オーブン：不可",
+    "detail_source": "jsonld"
   }
 }

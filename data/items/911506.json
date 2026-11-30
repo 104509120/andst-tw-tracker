@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911506/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン ルーズシルエットがカワイイ、 もちもちで着心地もバツグンのパーカー。\n胸元のレピピロゴシルバープレートと フロントポケット部分のスタッズがワンポイントに。\nWZIP仕様なのでコーデやシーンによってお好みの 開閉具合で着用していただけます。\n◆素材 2枚の生地を中糸でつなぎ合わせた構造で、 生地の中に空気層ができ保温性が高く軽くて柔らかい シワになりにくいダンボール素材。\n◆サイズ感 ゆったり\n\n◆スタイリング ゆるっとシルエットなので、ミニボトムと合わせて 女の子らしいシルエットで着こなすのが◎ ホックデニムパンツやカーブデニムパンツなどのデニムパンツ合わせで カジュアルやストリートなコーデも。",
+    "detail_source": "jsonld"
   }
 }

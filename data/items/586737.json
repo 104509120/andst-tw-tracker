@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/586737/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ロープデザインのカトラリーケース。\nざっくりとしたロープの外観が、ナチュラル・北欧・韓国風インテリアにマッチするアイテムです。\n同シリーズで揃えると統一感がでて、おすすめ。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

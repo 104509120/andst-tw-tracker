@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056905/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 高品質なコットンを使用した11.2ozのデニムです。\n自然なスラブにより、味わい深いヴィンテージ感が表現できる素材となっております。\n■デザイン フロントにディープタックをとった、トラウザー型の５PKTデニムパンツになります。\nシルエットは綺麗なワイドシルエットなので、 シンプルなトップスでもスタイリングが十分に決まる万能なパンツです。\n同素材のジャケットとSETUPで着るのもおすすめです。\n【LFM(U)】デニムトラッカージャケット",
+    "detail_source": "jsonld"
   }
 }

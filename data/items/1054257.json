@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054257/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カシミヤのようななめらかな肌触りを叶えるマフラー\n\n・素材/機能 マシンウォッシャブルの機能を備えています。\n・デザイン カシミヤのように柔らかく、なめらかな手触りが特徴の素材のマフラーです。\nご自宅の洗濯機で洗うことができ、清潔に保てます。\n\n・お勧めスタイリング ビジネススタイルから休日のカジュアルコーデまで、シーンを選ばず幅広く活躍するシンプルデザインのカラーマフラーです。",
+    "detail_source": "jsonld"
   }
 }

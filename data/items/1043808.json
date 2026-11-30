@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1043808/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "散らばりやすい小物も可愛く持ち運び ポップな配色とメッシュ素材が涼し気なポーチチャーム。\nバッグの中で迷子になりがちなイヤホン、リップ、アクセサリー、鍵などの小物をまとめて持ち運べるアイテムです。\nトートバッグやリュック、ボトムスのベルトループに取り付けるだけでアクセントになり、自分だけのカスタマイズを楽しめます。\n大きめのカラビナは、ちょっとしたお出かけにもそのまま持ちやすく使い勝手抜群です。\n\nチャーム ポーチ 小物入れ カスタム デコレーション ニコロゴ",
+    "detail_source": "jsonld"
   }
 }

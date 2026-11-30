@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077800/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nずっと触っていたくなるような、とろける柔らかさが魅力的！着心地抜群なメルティシリーズ！\n裾から覗く繊細なレースディテールが、ロマンティックなアクセントを添えるスカパンが登場。\nスカートのようなフェミニンなルックスでありながら、パンツ仕様なのでミニ丈でも安心してご着用いただける優秀アイテムです。\n腰回りをすっきりとまとめたコンパクトなシルエットが、脚を華奢に長く魅せてくれるスタイルアップ効果も◎。\n柔らかな風合いで着心地も良く、オーバーサイズのニットなどと合わせたメリハリのあるスタイリングがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1009951/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バッグやジャケットにプラス。日常の小物をおしゃれに彩る刺繍ロゴ缶バッジ 温かみのある生地をくるっと巻きつけ、ロゴ刺繍を施したやさしい質感の缶バッジです。\nツルツルとした通常の缶バッジとは一味違う、ファブリックならではのやわらかい風合いが魅力。\nお気に入りのトートバッグやリュック、アウターやジャケットの胸元・襟元につけるだけで、手軽に自分らしいアクセントをプラスできます。\n小物の模様替えや、コーディネートのワンポイントにぴったりのアイテムです。\n01：こんにちは/ありがとう 02：なんて素敵/元気？\n03：いいかんじ/元気？\n\n缶バッチ 刺繍 ロゴ",
+    "detail_source": "jsonld"
   }
 }

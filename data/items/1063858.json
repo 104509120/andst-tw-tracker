@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1063858/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nスタイルアップを叶える大人の上品ショートパンツ♪ コンパクトなシルエットとフロントのフラップデザインが アクセントになったアイテムです。\nすっきりとしたタイトなサイズ感で、脚長・スタイルアップ効果も抜群！\nデイリーに使いやすい無地のきれいめ素材と、 1枚でシーズンムードを高めてくれる上品なツイード素材をご用意しています。\n\n【スタイリング】\nハイウエストデザインなので、ショート丈のトップスと合わせたり、 タックインしてフラップを見せるスタイリングがおすすめです。\nボリュームのあるデザイントップスとも好相性◎",
+    "detail_source": "jsonld"
   }
 }

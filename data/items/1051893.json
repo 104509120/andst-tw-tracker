@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051893/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nトレンド感たっぷりのアシンメトリーデザインが目を惹く、主役級ミニワンピース。\n立体感のあるバルーンシルエットが、1枚で華やかな印象を演出。\nアシンメトリーなデザインで甘くなりすぎず、大人っぽい抜け感もプラスしてくれます。\n肩のリボンディテールがスタイリングのアクセントに◎ 程よいボリューム感のバルーンシルエットが、気になる腰回りやヒップラインをさりげなくカバーしてくれます。\n\n【スタイリング】\nブーツやパンプスを合わせたフェミニンなスタイリングがおすすめ。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/765916/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トイレもお気に入りの空間に ウシシの存在感抜群のトイレットペーパーホルダー。\nマジックテープで取り付け・取り外しも簡単。\nかわいいだけではなく、予備のトイレットペーパーをセット可能で使いやすさも◎ ホルダー部分は、宝箱をイメージしたデザインになっているのもポイントです。\n■原産国：中国\n※ペーパーホルダーの種類によってはご利用いただけない場合がございます。サイズや仕様をご確認の上、ご購入下さい。\n〈ぽっこし全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)KENELEPHANT\n\nぽっこし ウシシ トイレットペーパー トイレ ホルダーカバー",
+    "detail_source": "jsonld"
+  }
 }

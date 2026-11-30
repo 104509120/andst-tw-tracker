@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1074062/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 適度な肉感の裏毛を使用しています。\n柔らかい風合いで着心地の良い素材です。\n■デザイン■ ペプラムデザインがポイント。\nカーブさせたペプラムにたっぷりとギャザーを施しボリュームのあるシルエットに仕上げました。\n裾にボリュームがある分、袖はすっきりとさせ着やすくしました。\n\n■スタイリング■ 裾にボリュームを持たせているのですっきりとしたシルエットパンツやタイトスカート等と合わせるのがオススメです！\n1枚で着映えするアイテムなのでシンプルな着こなしも今年らしい印象に。",
+    "detail_source": "jsonld"
   }
 }

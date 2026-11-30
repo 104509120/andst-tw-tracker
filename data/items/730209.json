@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/730209/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アジアン雑貨 タイをイメージしたミニ巾着 明るいチェック柄に、フルーツや食材が映えるミニ巾着。\n現地の方が描いたイラストを使用し、タイの魅力がたっぷりつまったデザインに。\nまるで旅行に行ってハンドメイド品を購入したような気分が味わえます。\n■原産国：タイ\n※本製品は、ハンドメイドのため一点ずつ仕上がりに個体差がございます。織ムラ、色ムラ、プリントのズレ、多少のサイズの違い等が見られる場合がございます。\n\nアジア アジアン雑貨 ポーチ 巾着",
+    "detail_source": "jsonld"
   }
 }

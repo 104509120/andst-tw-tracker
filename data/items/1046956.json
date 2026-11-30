@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1046956/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n圧倒的な脚長効果と美脚シルエット！\nスタイリングの主役になるボリュームフリルが大人可愛い ショートパンツです。\nフェミニンムードの甘めデザインを上品な素材で仕上げて 大人っぽくもカジュアルにも着回せるのがポイント◎\n\n【スタイリング】\nボトムを主役にシンプルなTシャツを合わせたスタイリングがおすすめです。\n大人コーデにはレディライクにサマーニットを合わせたスタイリングも◎",
+    "detail_source": "jsonld"
   }
 }

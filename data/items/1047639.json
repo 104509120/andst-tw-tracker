@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1047639/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さっと被ってこなれ見え パネルの切り替えや丸みのあるフォルムがポイントのハンチング。\nナイロン素材を使用し、かぶるだけでぐっとこなれた印象に仕上がるアイテムです。\nコンパクトなシルエットで頭に馴染みやすく、ハンチング初心者の方にもおすすめ！\nカジュアルからトラッド、キレイめまで、いつものコーディネートにオシャレなアクセントをプラスしてくれます。\n\n帽子 ハンチング",
+    "detail_source": "jsonld"
   }
 }

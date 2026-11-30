@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1042913/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "立体的なシルエットで今っぽく決まる\n\n・デザイン 膝のダーツと脇のカーブシルエットで、立体的な丸みのあるパンツです。\nカーブが強すぎないため穿きやすく、いつものスタイルにすんなり馴染む一本です。\n厚すぎない素材のため、長い期間ご着用いただけます。\n後ろウエストはボタンホールで調節できるアジャスターゴム仕様なので、サイズ調整も簡単です。",
+    "detail_source": "jsonld"
   }
 }

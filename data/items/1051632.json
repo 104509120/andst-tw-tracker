@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051632/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "動きやすくて穿きやすい優秀ストレッチ\n\n・デザイン 細すぎず太すぎず、脚のラインが綺麗に見える微フレアパンツです。\nストレッチが効いているため動きやすく、履き心地も抜群です。\n装飾のないシンプルなデザインで、毎日のコーディネートに取り入れやすい一着に仕上げました。\n左右の前ポケットはダミー仕様で、後ろのベルトループは1本デザインです。\n後ろウエストのゴムはアジャスター仕様になっており、簡単にサイズ調整が可能です。\n\n100-120cm展開の同商品はこちら",
+    "detail_source": "jsonld"
   }
 }

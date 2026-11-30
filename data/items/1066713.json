@@ -19,8 +19,15 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066713/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "なめらかな肌触りと品のある配色が魅力のポロ\n・素材/機能\n家庭洗濯可能\n好評のメルティ素材です。\n天竺組織のインターシャを使用しており、なめらかな肌触りが特徴です。\n・デザイン\nベーシックなポロデザインです。\n品の良い今年らしい配色がポイントです。\n・おすすめスタイリング\nオンシーンのきれいめボトム合わせがおすすめです。\nまたジャケットインの着用でトラッドなスタイリングができます。\nメルティニットシリーズ一覧はこちら\nメルティニットシリーズ一覧 アプリの方はこちら\n\n素材：レーヨン48% ポリエステル30% ナイロン22%\n洗濯表示：ミドルグレー15で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

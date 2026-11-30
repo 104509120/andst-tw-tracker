@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1057782/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お好みや気分で柄の見え方を楽しめるダブルフロント仕様 スタイリングに取り入れやすいボーダープルオーバー\n\n【素材】\nベーシックな厚みの天竺ボーダーを使用。\n製品加工で程よく色褪せたヴィンテージ感を表現しました。\n【デザイン】\n程よいヴィンテージ感が可愛いボーダープルオーバー。\n柄の見え方を変えられるダブルフロント仕様で、柄の配色を逆にして雰囲気を変えたデザインです。\nお袖のさりげない刺繍がアクセントに◎ トップス カットソー ボーダー 2WAY 刺繍\n\n【スタイリング】\nパンツにもスカートにも合わせやすい一着。\nインにシャツやフリルブラウスを合わせたレイヤードもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/864921/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "カラビナ付きで、バッグやベルトループにつけられるポーチ。\nスタイリッシュなメッシュ素材で、丈夫さと軽さを両立しました。\n絶妙なサイズ感なので、カード類やイヤホン、鍵などの小物をスマートに収納。\n使いやすさもデザイン性も兼ね備えたアイテムです。\n\n▼カラー違いのブルーはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

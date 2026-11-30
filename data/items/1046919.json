@@ -18,5 +18,15 @@
   "first_seen": "2026-11-28",
   "min_price": 450,
   "max_price": 450,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1046919/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "透け感がカワイイ、お姉さん見えするシュシュ。\nトレンドのドット柄ですが、主張しすぎずさり気ないアクセントに。\n細めのリボンでサイドがぎゅっとした GIRLYなシルエットになっているデザインもカワイイ。\nいつものコーデにプラスするだけでお上品な印象に。",
+    "detail_source": "jsonld"
+  }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1068088/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドカラーのボーダーで旬なスタイルに\n\n・素材/機能 綿100％ 天然繊維の綿100％で肌にやさしい。\n・デザイン 人気のポロシャツに動物のプリントがポイントです。\n一部を刺繍にしているところもこだわりポイント。\nボーダーの色味にもトレンドカラーを取り入れたりとおすすめです。\n・おすすめスタイリング カジュアルにデニム合わせがかわいいです。\nボーダーが映えるようなコーディネートがおすすめ。\nカジュアル 秋 冬 お出かけ 旅行 デイリー使い トレンド 通学",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/670404/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "タックデザインがアクセントになったミニトートバッグ。\n取り外し可能なショルダー紐付きで、ショルダーバッグとして2WAYでお使いいただけます。\nコンパクトながら、お財布やポーチ、スマートフォンなどの必需品がしっかりと収まるサイズ感です。\n上品なツヤ感があり、シーンを問わずにお使いいただけます。\n\n【素材】\n・やわらかく、上品なツヤ感のあるフェイクレザー。\n【デザイン】\n・身体のラインに沿う丸みを帯びたシルエット。\n・マグネット式の開口部で、荷物の出し入れも楽にできます。\n・取り外し可能なショルダーストラップ付き。\n・ファスナーと、オープンの2つの内ポケット付き。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/706691/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "記念撮影にも大活躍のぬいぐるみ マグカップの形をした鮮やかなブルーが目を引くぬいぐるみ。\nねこちゃんが遊んだり、ふみふみしたりとくつろぐアイテムにもなります。\nカップ内に猫のおもちゃを入れたりしてちょっとした収納にも◎ 記念撮影などで猫ちゃんを入れて撮るのも写真映えしておすすめです。\n■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)により色移りすることがあります。他の物との組み合わせにご注意ください。\n-Animal Donation- ネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n\nCAT BY 猫 ネコ ぬいぐるみ",
+    "detail_source": "jsonld"
   }
 }

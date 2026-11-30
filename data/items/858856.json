@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/858856/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "心がときめく魔法のコンパクトデザイン 魔法の天使クリィミーマミ×studio CLIPのコラボからアクセサリーケースが登場！\nマミが変身するときに使う『魔法のコンパクト』をモチーフにしました。\n蓋を開けるとミラーがついているので、アクセを持ち運んで着用するときにとっても便利。\nクリィミーマミになりきれるファンにはたまらないアイテムです。\n■原産国：中国\n※衝撃を与えると破損する恐れがありますので、お取り扱いにはご注意ください。破損した場合は直ちに使用を中止してください。\n(C)ぴえろ\n\nクリィミーマミ― 小物 収納 アクセサリーケース コンパクト ミラー 小物入れ",
+    "detail_source": "jsonld"
   }
 }

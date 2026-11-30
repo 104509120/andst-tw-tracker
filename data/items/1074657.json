@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1074657/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nチェーンがついたトレンドデザインがポイント◎ 仕切りがたくさんあって使い勝手も抜群な ボストンバッグです。\n裏のポケットはファスナーを開けてキャリーオンできるので、 旅行などのシーンにもおすすめ！",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

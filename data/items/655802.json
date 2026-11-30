@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/655802/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "籐(ラタン)風の編みデザインで、自然素材のような温かみがあるバスケット。\n落としても割れにくく安心です。\n汚れても水洗い・拭き取りOKなのも嬉しいポイント。\n側面が編み仕様のため、熱や湿気がこもりにくくなっています。\n\n▼Mサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

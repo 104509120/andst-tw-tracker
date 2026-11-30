@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/680217/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 綿とバルキーアクリルのブレンド素材を使用し、 軽くて保温性に優れた柔らかな着心地の定番ニット２ＷＡＹハイショクステッチプルオーバーと同素材です。\n■デザイン■ 立体的な片畦編みに、前立てに配色を施したニットカーディガンです。\n袖口にボリュームを持たせて、かわいらしい甘めなシルエットです。\n\n■スタイリング■ 形はシンプルなのでお気に入りのワイドパンツやデニム、 フレアスカートなど相性抜群です。\n安心感のある素材なので、毎シーズンのコーデに活躍すること間違いなしです。",
+    "detail_source": "jsonld"
   }
 }

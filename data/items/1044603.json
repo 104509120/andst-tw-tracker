@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1044603/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "今シーズンも活躍！カラバリ豊富の定番ニットワッチ ニコアンドで長年愛される定番のニットワッチが今シーズンも登場！\nシンプルなデザインと柔らかいかぶり心地で、幅広いスタイリングに合わせやすい万能アイテムです。\nベーシックな定番色からコーデの差し色になるトレンドカラーまで、色違いで揃えたくなるラインナップをご用意しました。\n折り返し部分のニコロゴプレートが、程よいアクセントをプラス。\nちょっとしたお出かけからオシャレを楽しみたい日まで、マルチに活躍してくれます。\n\n帽子 ニット帽 ワッチ ニコロゴ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

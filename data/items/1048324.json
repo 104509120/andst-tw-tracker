@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1048324/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ポケットたっぷりで収納力バツグンのバックパック。\nフロント部分はメッシュ仕様になっているので中身が分かりやすい◎ Dカン付きでキーホルダーやチャーム、ミニポーチや定期を付けられる便利なデザイン。\nレピピロゴのラバーパッチがワンポイントに。\n背中にはクッション性のあるポケット付きで、パソコンやタブレットの持ち運びも安心です。\nシンプルなデザインでどんなコーデとも合わせやすいので 学校や習い事などのデイリー使いや修学旅行や林間学校、旅行や 荷物の多いお出かけなどにピッタリ◎",
+    "detail_source": "jsonld"
   }
 }

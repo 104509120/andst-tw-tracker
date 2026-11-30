@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1061797/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "日常生活を彩るステッカーシート\n\nイラストレーターのHONGAMAとJEANASISのスペシャルコラボレーション♪ コラボのために書き下ろしたイラストをあしらった、ステッカーシートです。\nぷっくり感が魅力。\n見ているだけで癒されるアイテムです。\nスマホや手帳に貼って楽しめます。\n▼特集ページはこちら▼\n・アプリの方はこちら\n・ブラウザの方はこちら ▼展開アイテム一覧はこちら▼\n・アプリの方\n・ブラウザの方\n【HONGAMA(ホンガマ)】\n幅広いメディアを横断しながら活動しているイラストレーター。独特の視点から生み出されるシュールでユーモアに 富んだイラスト作品を中心に、陶器やアニメーション作品なども手掛ける。",
+    "detail_source": "jsonld"
   }
 }

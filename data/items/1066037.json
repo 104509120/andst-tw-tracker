@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1066037/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふわふわのフェイクファーで、お部屋にあたたかなアクセントを。\nふんわりとした毛足と、ランダムな配色が印象的なオリジナルのクロス。\n床に敷いてアクセントマットとしてはもちろん、ソファやチェアに掛けてインテリアクロスとして楽しむのもおすすめ。\nブラックとブラウンの2カラー展開で、ナチュラルからモダンまでさまざまなインテリアに馴染みます。\n同じデザインのシートパッドと組み合わせれば、統一感のあるインテリアに。\n※柄の出方には個体差がございます。\nあったか小物アイテム一覧はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル faux インテリア インテリア アクセントマット フェイクファー ソファ リビング ムートン風ラグ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

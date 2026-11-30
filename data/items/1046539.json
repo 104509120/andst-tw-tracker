@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1046539/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\n表面感のあるジャガード生地が高見えする 主役級のキャミソール。\n胸元の大きなリボンディティールと ふんわり広がるロマンティックなバルーンシルエットは どこから見ても抜かりなく可愛く仕上がるデザイン◎ ウエストは高めの位置で切り替え、コントラストを付けることで お腹周りを自然にカバーしつつスタイルアップ効果も抜群です！\n\n【スタイリング】\n甘さを抑えたデニムコーデで大人カジュアルにスタイリングするのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

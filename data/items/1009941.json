@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1009941/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "華奢なチェーンにスターモチーフを3つあしらったブレスレット。\nフレームデザインで抜け感があるので、大人っぽく上品な抜け感を演出してくれるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

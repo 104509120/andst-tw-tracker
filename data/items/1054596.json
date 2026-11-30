@@ -34,7 +34,13 @@
     "pct": 38.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054596/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ トレンド感あふれるボリューミーな厚底ソールと、異素材コンビネーションが目を惹く一足。\n履くだけで自然な脚長・スタイルアップ効果、靴ひもを結ぶ手間を省くドローコードを採用しているため、 キュッと引くだけでワンタッチで理想のフィット感に調節でき、忙しい朝や脱ぎ履きの際もスムーズです。\nつま先の裏に消臭抗菌テープが入っています。",
+    "detail_source": "jsonld"
   }
 }

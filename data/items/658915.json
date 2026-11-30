@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/658915/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "硬すぎず、沈み込みすぎないEVA素材特有のクッション性が、程よく足裏のツボを刺激してくれる、フミフミサンダル。\n室内・屋外どちらでも使えて、丸洗い可能です。\nシックなカラーとロゴプリントが映える、おしゃれなサンダルです。\n\n■対応サイズ：(M)23.5～24.5cm、(L)26～27cm",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663647/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シアーのチュール素材に、ドット柄をあしらったヘアカフ。\nボリューム感のあるフリルが華やかな印象のアイテムです。\n透け感があることで重たい印象にならず、春夏はもちろん、オールシーズンお使いいただけます。\nヘアゴムに差して結び目に巻き付けるタイプで、簡単に着脱できるのも嬉しいポイント。",
+    "detail_source": "jsonld"
   }
 }

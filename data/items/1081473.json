@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1081473/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFFPRODUCE more+me 人気スタッフなっちゃんがプロデュースする 「もっと私らしく自分が主役になれる服」\n\nローリーズファーム大人気スカートになっちゃんが大好きなフリルを纏わせ、スペシャルなアイテムに仕上げました！\n従来のサテンスカートの良さを活かしつつ、同素材の裾フリルで動く度ときめくシルエット。\nもちろんウエストは総ゴム仕様！オシャレをしながらご飯を沢山いただける、ラクさも兼ね備えております！\n足捌きもしやすいよう、細かにシルエット調整されたスカートです◎ サテン生地の綺麗な光沢感も活かしたカラー展開で、 オケージョンシーンでも日常使いでも【オールシーズンいつでもどこでも】着用しやすいアイテムとなっております！",
+    "detail_source": "jsonld"
   }
 }

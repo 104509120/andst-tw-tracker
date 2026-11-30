@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/660737/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ノットデザインが上品な印象のバングル。\n華奢で、オンオフ問わずにお使いいただけます。\nステンレス素材は、水や汗に強く、付けっぱなしでもOKなのも嬉しいポイント。",
+    "detail_source": "jsonld"
   }
 }

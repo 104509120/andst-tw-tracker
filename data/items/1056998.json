@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056998/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロ可愛いアニマルたちと、毎日のお出かけを楽しく。\n■素材■ お子様にも安心の綿100%素材を使用。\n首元や袖口のリブにはポリウレタンを少し混ぜることで、 お洗濯を繰り返してもヨレにくく、脱ぎ着もしやすい仕様に仕上げました。\n毎日着たくなる、快適な一枚です。\n■デザイン■ 毎日着たくなる、アニマルプリントTシャツ。\n赤いリブがアクセントのコアラプリントに、 くすみカラー×ワニプリントのレトロな組み合わせ。\n男の子にも女の子にもオススメなネズミプリント！\nこの夏のヘビロテ間違いなしの一枚です。\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

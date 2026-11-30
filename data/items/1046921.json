@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1046921/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "チュニック丈のフレンチスリーブTシャツ\n\n【デザイン】\nヒップ回りが隠れて二の腕も気になりにくい袖感のTシャツです。\n身幅もゆったりしているのでお腹が大きくなっても安心して着用可能◎\n【スタイリング】\n・フレアパンツやナロースカートなど様々なボトムとも相性が良いので1枚持っていると着回しが効くアイテムです！",
+    "detail_source": "jsonld"
+  }
 }

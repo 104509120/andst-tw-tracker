@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1066499/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "アクセサリー感覚でスタイリングにプラス★ スタッズがポイントのミニショルダーバッグ\n\nコンパクトなミニバッグが登場♪ スタッズをふんだんにあしらい、JEANASISらしいモードな印象のアイテムに仕上げました。\n内ポケット付きで細かいものを収納できる機能性の高さもポイントです。\n付属ショルダーはサイズ調整が可能です。\nその日の気分に合わせて、肩掛け・斜め掛けとスタイリングを楽しめます。\n必要最低限のアイテムを十分に収納できるので、お出かけにピッタリです。",
+    "detail_source": "jsonld"
   }
 }

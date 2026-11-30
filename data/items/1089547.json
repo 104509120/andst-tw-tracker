@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1089547/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 胸元の刺繍デザインがワンポイントのトップス。\nお袖と裾部分はリブ仕様なのでルーズなシルエットですが ショート丈なのもあって、だらしなく見えずらいデザイン。\nレピピで大人気のAcidwashの加工感で、着るだけで こなれ感たっぷりなコーデが完成します◎ ◆素材 しっかりとしたデイリー使いできるスウェット素材。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング 丁度良い丈感でロングボトムともミニボトムとも相性バツグン！\nホックデニムパンツやカーブデニムパンツ合わせでカジュアルに、 裾プリーツスカートやフリルショーパン、カーゴショーパンなど ミニボトム合わせで甘辛MIXなコーデがオススメ。\n足元はレースアップブーツやエンジニアブーツ、ウエスタンブーツ、 ボリューム感のあるスニーカー合わせがトレンド感のある着こなしに◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

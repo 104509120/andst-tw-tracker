@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1049914/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "抗菌防臭機能付き アソートデザインで季節を感じるキャップ コーデュロイやチェック柄など、温かみのある秋冬素材を組み合わせたキャップ。\n表情豊かなアソートデザインで、フロントに施されたロゴ刺繍が被るだけで季節感を演出してくれます。\nカジュアルコーデにはもちろん、きれいめコーデの外しアイテムとしても相性抜群です。\n■DEODORANT（抗菌防臭） 汗帯に細菌の増殖を抑え、臭いの発生を抑制する加工をしています。\n\n帽子 キャップ ロゴキャップ 刺繍 コーデュロイ ブラックウォッチ チェック柄 タータンチェック柄 抗菌防臭 デオドラント",
+    "detail_source": "jsonld"
   }
 }

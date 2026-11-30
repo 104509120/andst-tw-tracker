@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1080943/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚は持っていたい シンプルなタイ付きレギュラーシャツ\n\n■Design タイ付きで1枚でスタイリッシュなコーデに仕上がるレギュラーシャツ。\nタイはその日の気分に合わせて取り外しできる仕様になっているのも嬉しいポイント★ 着丈はお尻がすっぽり隠れる長さなので、体型カバーにも◎ ■Material レーヨン×ポリエステルなので滑らかな肌触りで皺になりにくい素材です。\n薄手ながらにしっかりしている素材なので、シーズンレスで着ていただけます。\n■Styling 着丈が長めなので、細身のパンツや、ナローシルエットのスカートとの相性◎ カジュアルにデニムとの合わせもオススメです。",
+    "detail_source": "jsonld"
   }
 }

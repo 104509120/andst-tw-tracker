@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1023775/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "2027年版、カレンダーを日記や思い出のアルバムに◎ 世界にひとつのカレンダーが作れる、スケッチブック風のシンプルでオシャレなカレンダー。\nたくさん描けるフリーページが特徴で、イラストも描きやすい、さらりとした書き心地の良い紙を使用しています。\nペットやお気に入りの写真を飾ったり、推し活の記録や日記、アルバムのように作って後から読み返したりなど、使い方はあなた次第◎ ■2027年1月始まり ■月曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー インテリア ノート メモ 壁掛け スケッチ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

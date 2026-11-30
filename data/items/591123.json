@@ -28,5 +28,15 @@
     "to": 145,
     "amount": 29,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/591123/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キラキラスパンコールのポーチにエコバッグが入ったセット。\nポーチはチェーンがついているので、カバンなどのハンドルにぶら下げて持ち運べます。\nエコバッグは日常のちょっとしたお買い物に便利なサイズです。",
+    "detail_source": "jsonld"
   }
 }

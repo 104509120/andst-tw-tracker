@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/652845/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "色鮮やかな小花柄デザイン イラストレーターの浅野みどりさんのフラワーデザインのプレート。\n中央にお花が咲いたような、色鮮やかな雰囲気に仕上げました。\nちょっとした取り皿や副菜に丁度良いサイズ感です。\n一緒に展開しているマグカップやプレートと合わせてお使いいただくのもおすすめです。\n20cmプレートはこちら＞＞ マグカップはこちら＞＞ ■電子レンジ・食洗機・オーブン：不可 ■原産国：日本\n\n九谷焼 浅野みどり プレート",
+    "detail_source": "jsonld"
   }
 }

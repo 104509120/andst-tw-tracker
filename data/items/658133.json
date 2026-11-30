@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/658133/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フロントのメッシュポケットとドローコードがアクセントになった、ナップサック。\nサイドにメインポケットにアクセスできるジップがあり、荷物の取り出しが便利に。\nトップにはハンドル付きで、シーンによって持ち方を変えられます。\n小物の整理がしやすい内ポケットも完備。\nショルダー紐は長さ調整が可能です。\nナイロン素材で軽量なので、デイリーにはもちろん、アクティブなシーンにもおすすめ。",
+    "detail_source": "jsonld"
   }
 }

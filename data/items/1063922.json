@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1063922/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n裾から覗くレースがあざと可愛い♪ レイヤードデザインのスカパン。\nフロントのラインストーンロゴと、 インナーパンツの裾からちらりとのぞくチュールレースが目を惹く 計算されたデザインです。\n伸縮性があるポンチ素材を使用しているので、履き心地も抜群◎\n\n【スタイリング】\n単品使いはもちろん、同素材を使用した 「アソートポンチフーディ 1063930」と合わせたセットアップスタイルがイチオシ！",
+    "detail_source": "jsonld"
   }
 }

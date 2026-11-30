@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051822/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "柔らかく立体感のあるギャザーディテールとデザイン性の高いハンドルを組み合わせた、トレンド感あふれる2WAYミニバッグ。\n口元のギャザー寄せデザインと、ギャザー・ブレード調にデザインされた持ち手がフェミニンかつモダンな表情を演出。\n手持ちでも肩掛けでもコーディネートに繊細な華やかさを添えます。\n上品なハンドバッグとして手提げにするのはもちろん、付属のショルダーベルトを取り付ければ斜め掛け・肩掛けのミニショルダーとしても活躍する万能デザインです。",
+    "detail_source": "jsonld"
   }
 }

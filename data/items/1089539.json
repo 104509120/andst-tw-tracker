@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1089539/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン ゆったりシルエットがカワイイスウェットトップス。\nお袖と裾部分はリブ仕様なのでルーズなシルエットですが だらしなく見えずらいデザイン。\nレピピで大人気のAcidwashの加工感で、着るだけで こなれ感たっぷりなコーデが完成します◎ ◆素材 しっかりとしたデイリー使いできる素材。\n◆サイズ感 ゆったり\n\n◆スタイリング ホックデニムパンツやカーブデニムパンツ合わせでカジュアルに、 裾プリーツスカートやフリルショーパンなどミニボトム合わせで 甘辛MIXなコーデがオススメ。\n足元はレースアップブーツやエンジニアブーツ、ウエスタンブーツ、 ボリューム感のあるスニーカー合わせがトレンド感のある着こなしに。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

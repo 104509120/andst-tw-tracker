@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/674428/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのチャーム付きが嬉しいポーチ チェック模様が入ったマットな質感の四角いミニポーチ。\nキーチェーンが付いているので、バッグチャームとしてもかわいいアイテム。\nミニサイズですが、マチがあるので意外と物が入るのも嬉しいポイントです。\n一緒に展開しているトートバッグに付けるのもおすすめです。\nこちら＞＞ ■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)により色が移る可能性がございます。他の商品との組み合わせにご注意ください。\n\nポーチ チャーム キーホルダー",
+    "detail_source": "jsonld"
   }
 }

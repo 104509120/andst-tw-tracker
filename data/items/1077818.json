@@ -19,8 +19,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1077818/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n大きめ襟×キラキラビジューで魅せる♪ 着るだけで映える、トレンド感抜群の主役級ニット。\n温かみのあるケーブル編みに、 散りばめられたビジューがきらめく華やかな1枚です。\n大きめの襟が顔まわりをパッと明るく見せ、小顔効果も抜群！\nトレンド感あふれるショート丈×ペプラムシルエットで、 自然と視線が上がりスタイルアップ効果も◎ フロントと袖にはビジューをあしらいつつ、 背中はすっきりシンプルに仕上げているので アウターも羽織りやすくデイリーに活躍します。\n\n【スタイリング】\nミニボトム×ロングブーツと合わせるのがおすすめ！\nショート丈なので脚長効果が際立ったスタイル盛れコーデに♪",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

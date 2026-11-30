@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/681288/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "簡単にテーブルウェアを夏仕様に モザイク状に花柄をカピスで表現したコースター。\n周りをラタンにしたことでアジアンテイストな印象をもたらします。\n涼し気な印象があるので、夏のテーブルコーディネートにもぴったりです。\n■原産国：ベトナム\n※サイズや仕上がりに個体差がございます。\n\nコースター ラタン カピス 夏 アジアン 雑貨",
+    "detail_source": "jsonld"
   }
 }

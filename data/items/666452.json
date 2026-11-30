@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/666452/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "飾る場所を選ばない、シンプルなグリーンポット。\nコンパクトで扱いやすいサイズ感です。\nお好みのグリーンを合わせて、暮らしの中に気軽に取り入れられます。\n北欧、和モダン、ミニマルなインテリアにも自然に調和する、落ち着きのある色合いです。\n\n※製品の特性上個々にデザインの見え方が異なります。\n※寸法・色のばらつき、色・釉薬のムラ、細かな擦れやキズ、穴・突起・黒点、多少のがたつきや歪みが見られます。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/804215/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さびにくく、傷つきにくい、長く使えるステンレス素材 様々なモチーフが散りばめられた大人可愛いネックレス。\n首元のさりげないアクセントにおすすめのアイテムです。\nシーズン問わず、幅広いスタイリングに合わせていただけます。\n\nアクセサリー ネックレス ステンレス",
+    "detail_source": "jsonld"
   }
 }

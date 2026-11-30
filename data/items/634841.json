@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/634841/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "リサイクルウッドを使用した、環境にやさしい日本製のエコソーサー。\n木材ならではの香りや風合いをお楽しみいただけます。\n別売りのエコポットと一緒にお使いいただくのはもちろん、小物入れとしても◎\n\n※リサイクル原料を使用しているため、色の濃淡・シミ・ムラなどの個体差がございます。予めご了承くださいませ。\n▼一緒にお使いいただけるポットはこちら\n・エコポットカット(S) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・エコポットカット(M) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

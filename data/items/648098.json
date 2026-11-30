@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/648098/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\nお腹のポケットに収納可能な、ポケッタブル仕様のレインコート。\n軽い雨をはじきやすい、はっ水生地を使用しています。\nフード付きなのも嬉しいポイント。\n\n【収納方法】\n背中のポケットサイズに合わせて畳み、ポケットを裏返すことで中に収納することができます。",
+    "detail_source": "jsonld"
   }
 }

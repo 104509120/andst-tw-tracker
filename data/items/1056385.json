@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1056385/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "鹿児島発ソフビフィギュアシリーズ「FLAVORS」とニコアンドがコラボレーション！\n「FLAVORS」のキャラクターが、可愛いカレンダーになって登場！\nボリューミーなハンバーガーやスイーツのダイカットデザインが目を引く一冊。\nカラフルな仕上がりで、見るたびに楽しい気分にしてくれそうです。\n■2027年1月始まり ■日曜始まり\n【FLAVORS】コラボアイテムはこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 マンスリー カレンダー インテリア ハンバーガー ドーナツ ソフトクリーム 卓上カレンダー",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

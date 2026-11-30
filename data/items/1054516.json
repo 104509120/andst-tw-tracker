@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054516/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "風合いを楽しむ大人なミリタリーヘンリーネックTシャツ\n\n・素材/機能 肉厚な天竺を使用した製品染めTシャツ。\n・デザイン オーセンティックなミリタリーアイテムからインスピレーションを受けたヘンリーネック。\nゆったりとしたボクシーなシルエットで、胸元には刺繍を施しています。\n\n・お勧めスタイリング クリーンデニムシリーズのセットアップのインナーに最適です。\n綺麗な素材のパンツと大人っぽく合わせるのが最もおすすめです。",
+    "detail_source": "jsonld"
   }
 }

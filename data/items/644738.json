@@ -20,7 +20,13 @@
   "max_price": 990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644738/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ナチュラルな質感が魅力のキャップ。\n太陽光線中の紫外線を通しにくくする「UVプロテクト」機能付き。\n普段使いからレジャー、旅行まで、日差しが気になる季節の紫外線対策に大活躍します。\nサイドにあしらわれた小さなゴールドのロゴプレートがさりげないアクセントに。\nスポーティーになりすぎず、上品な抜け感をプラスしてくれるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

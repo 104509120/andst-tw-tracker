@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/896432/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "色落ちを気にせずキレイが続く\n\n・素材/機能 マシンウォッシャブル イージーケア ストレッチ 軽量 GLOBAL WORK定番のURBAN DENIM AIRを使用しています。\n色落ちしないキレイなデニム素材を夏用に軽く仕上げました。\n・デザイン オーセンティックなペインターパンツです。\nトレンドのワイドストレートシルエットになっています。\nステッチ配色は88です。\n濃色にはスプラッシュペイントのデザインを施しています。\n\n・おすすめスタイリング 同シリーズ同素材のセットアップがオススメです。\n今季は同シリーズにキャップもあります。\nインナーはTシャツで軽く合わせるのがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

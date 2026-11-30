@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1074732/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 綿100%の8ウェルコーデュロイを使用しています。\n太過ぎず程よい肉感と暖かみのある立体的な表情が魅力的です。\n穿き込むほどに馴染んでくる素材です。\nコーデュロイならではの柔らかな風合いと光沢感が秋冬らしい季節感をプラスしてくれます。\n\n■デザイン ミニマルなデザインですっきりとした印象に仕上げたカバーオール型のジャケットです。\nゆとりを持たせたリラックス感のあるシルエットで、大きめの腰ポケットがアクセントになっています。\n洗練されたカジュアルスタイルにおすすめの一着です。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

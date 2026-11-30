@@ -23,8 +23,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1063384/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "いつものスタイリングをワンランクアップ★ トレンド感抜群のレースエプロン\n\nシンプルスタイルにプラスするだけで、今年らしいスタイルが完成します。\nクラフト感のあるレースが、甘すぎず◎",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-25",

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074232/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 大人気のお姉さん見えTシャツがロンTで登場。\nフロントにデザインされた高見えする刺繍ロゴと 囲むように配置されたラインストーンが動くたびきらきらカワイイ。\n◆素材 さらっと着心地の良い素材。\n◆サイズ感 ジャスト\n\n◆スタイリング ミニ丈のフリルスカートやプリーツスカート、 ショートパンツと合わせてコンパクトにまとめる、 お姉さんっぽさも合わさったGIRLYコーデや、 ワイドなデニムパンツやスウェットパンツと合わせて、 ラフに決めてもこなれ感が出てカワイイ。\nサイドリボンのボトムスや、ドットやチェック、花柄などの 柄アイテムと合わせてもトレンド感が出ます。",
+    "detail_source": "jsonld"
   }
 }

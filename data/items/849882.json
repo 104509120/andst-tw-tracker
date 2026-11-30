@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/849882/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着心地爽やかな速乾ドライ機能付きの一着\n\n・素材/機能 速乾ドライ 速乾ドライ機能生地に特殊なシルケット加工を施すことで、 綿混素材にシルクのような美しい光沢や風合いに加えて 肌ざわりもしなやかな1ランク上の上質素材シリーズです。\n・デザイン グラフィックテーマはNot all answers need a destination. 全ての答えに到着点は必要じゃないというメッセージを込めています。\n\n・おすすめスタイリング きれいめなボトムやジャケットを ややカジュアルダウンさせる着こなしがおすすめです。\n程よい主張のあるロゴでカジュアルボトムとも相性が良いです。\nリッチクリーンシリーズ一覧はこちら リッチクリーンシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   }
 }

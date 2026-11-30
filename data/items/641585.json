@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/641585/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "TOOLS FOR ENJOYING OUTINGS ～外出を楽しむためのツール～\n\n日常のちょっとした外出から、本格的なトラベルシーンまで活躍するトートバッグ。\n通気性の良い上質なメッシュ素材で、軽量とタフさを両立。\n着替えやシューズ等もまとめて入る、収納力も魅力です。\nユニセックスでお使いいただけるシンプルなカラー展開。\nアクセントカラーのパイピング加工がスタイリングのアクセントになるアイテムです。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

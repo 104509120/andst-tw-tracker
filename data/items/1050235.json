@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1050235/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "程よく力を抜きつつ、品はよく ワンタックと落ち感のある生地に品の良さを漂わせるテーパードパンツ\n\n【DESIGN／DETAIL】\n太もも周りにゆとりを持たせ、裾先に向かってやや細くなるワイドテーパードシルエット。\n伸縮性があり、ゆったりとしている生地感のなので、歩く、かがむなどの動きもストレスフリーに。\nウエストゴム＋内紐で着脱も簡単に。\n裾のドローコードでシルエットの変化も可能です。\n【SET-UP AVAILABLE】\n品名：[NUMERALS]EASY CARE SINGLE TAILORED JACKET 品番：1050113 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【FABRIC】\n厚手のツイル織りによる適度なハリと立体感で、仕立て映えする上質な見た目を作ります。\n防しわ機能により長時間の着用でもシワにならず、ストレッチもあり快適に着用いただけます。\n【BENEFIT】\nNo.4 EASY CARE｜負担が少ない\n\n【NUMERALS】\n都市生活をより快適に、スマートに楽しむためのブランド「NUMERALS」。\n洗練されたデザインと日常を快適にする機能を融合したアパレルやグッズを展開しています。\n私たちがデザインするのは、機能そのものではなく、都市生活を心地よくする体験。\n「快適さ」「自由さ」といった日常で感じる価値を“数字”をアイコンに表現しています。\n都市生活をもっと自由に、もっと快適にするライフスタイルを提案します。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/637599/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "夏の冷房対策にもおすすめ！\nこの時期に嬉しいシャツ素材のブルゾン\n\n【素材】\n柔らかい綿100%の生地を使用。\nトレンドのドットプリントと無地のアソート展開です。\n【デザイン】\nこの時期に嬉しい冷房対策にもおすすめなシャツ素材のブルゾン。\nファスナーやスナップ、裾のコードが付いた本格的なブルゾン仕様◎ 着丈はやや短め丈なので、裾からインナーをのぞかせたりとレイヤードスタイルもお楽しみいただけます。\nアウター ブルゾン ドット\n\n【スタイリング】\n短丈なのでバランスを取りやすい一着。\nパンツ合わせの思いきりカジュアルな着こなしはもちろん、スカート合わせの甘辛コーデもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

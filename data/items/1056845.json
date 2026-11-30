@@ -19,8 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1056845/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "高級感たっぷりのイヤーマフ。\n内側は毛足が長めのボアで付け心地もバツグンです。\nサイドのtwinRのロゴ刺繍がワンポイントに！\n頭にフィットするので、しっかり耳周りを防寒してくれます。\n首から掛けたり、BAGに付けておくのもカワイイ。\n\n素材：ファー:ポリエステル100% フェイクスエード部分:ポリエステル ポリウレタン",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

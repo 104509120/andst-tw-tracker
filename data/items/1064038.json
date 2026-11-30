@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1064038/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "手軽に可愛くヘアアレンジ もこもこ素材がこれからの季節にぴったりなヘアピンセット。\n前髪やサイドなど、幅広いスタイリングのアクセントにぴったり！\nぱちっと留めるだけの手軽さで、忙しい朝やアレンジが苦手な方にもおすすめです。\n\nアクセサリー ヘアピン パッチンピン ボア モコモコ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

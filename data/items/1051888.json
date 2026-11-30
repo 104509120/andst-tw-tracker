@@ -19,8 +19,14 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051888/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "リバーシブルで多彩な巻き方を楽しめるストール\n\n・素材/機能 静電気軽減 マシンウォッシャブル\n・デザイン 防寒だけではなく、暗くなりがちな冬のコーディネートを明るくしてくれるストールです。\nリバーシブル仕様になっているため、巻き方や折る位置によって見え方が変わり、 1本でさまざまなスタイリングを楽しめます。\n乾燥する秋冬に嬉しい静電気軽減の加工・仕様が施されており、着脱時のパチパチ感が気になりにくく ストレスフリーで快適な着用感です。\n・おすすめスタイリング デイリーのカジュアルスタイルから、 通勤通学のきれいめコーデまで幅広く活躍する万能アイテムです。\n通勤 通学 プレゼント デイリー使い 旅行 お出かけ リバーシブル",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

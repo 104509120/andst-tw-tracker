@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1043641/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "すっきりとしたラインがポイントのタックスカーチョ\n\n【素材】\n柔らかいながら、程よくハリのある綿ツイル素材を使用。\n【デザイン】\n前面にタックを規則的に配し、腰回りは中縫いでスッキリと仕上げたデザインがポイントのスカーチョ。\n後ろゴムで着脱がしやすく、スカートの様に見えるたっぷりとした裾巾で残暑も涼しく着用できるボトムです。\nボトム パンツ フレア スカーチョ タック ワイド\n\n【スタイリング】\n半端丈なので低身長さんも挑戦しやすく、秋を先取りしたブーツを合わせたスタイリングがおすすめです。",
+    "detail_source": "jsonld"
   }
 }

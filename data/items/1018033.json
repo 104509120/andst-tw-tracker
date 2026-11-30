@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1018033/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "優しい彩で毎日使いたくなる波佐見焼茶碗 ぽこぽことしたドット柄がかわいいお茶碗。\n伝統のある波佐見焼の気品を纏いながらも、現代のライフスタイルにピッタリなデザインに仕上がりました。\n色違いで揃えてご家族でお使いいただくのもおすすめです。\n■電子レンジ、食洗機、オーブン：不可 ■原産国：日本\n※本製品は一点ずつ仕上がりに個体差がございます。\n\n波佐見焼 茶碗 波佐見焼 ギフト ドット",
+    "detail_source": "jsonld"
   }
 }

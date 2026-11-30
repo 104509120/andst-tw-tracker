@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911210/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "着脱簡単なお洒落見えネックレス。\nシルバーカラーをベースに、パールやクリアビーズ、 大人可愛いハートとリボンのチャームを贅沢にあしらった、 ワイヤーにビーズやパーツが飾られたデザイン。\nカジュアルにもキレイめにも合わせやすいITEMです。",
+    "detail_source": "jsonld"
   }
 }

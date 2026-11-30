@@ -30,7 +30,13 @@
     "pct": 40.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/575345/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "重厚感のある落ち着いたカラーと、窯変と呼ばれる変化のある釉薬仕上げのカップ&ソーサー。\nカップとお皿の単品ごとにもお使いいただけ、パンとコーヒー、ケーキと紅茶などティータイムを楽しめるアイテムです。\n箱入りなのでギフトにもピッタリ。\n\n■容量：190ml ■食洗機：可 ■電子レンジ：可 ■オーブン、IH、直火：不可\n※製品の特性上、個々にデザインの見え方が異なります。寸法・色のばらつき、色・釉薬のムラ、細かな擦れやキズ、穴・突起・ 黒点、多少のがたつきや歪みが見られます。",
+    "detail_source": "jsonld"
   }
 }

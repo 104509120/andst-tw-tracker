@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1064062/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ルーズに着こなすミリタリーテイストフーディ\n\n【デザイン】\n・フード周りは切りっぱなしデザインにし、ミリタリーライクな太めの綿テープを使用。\n・汎用性の高い無地と、トレンド感のあるウッドカモ柄の2色展開。\n・一枚着はもちろん、寒い時期はインナーとしても使いやすい一枚です。\n【素材】\n・綿100％の天竺生地を使用した、柔らかく軽やかな素材感。\n・程よい厚みなので、春秋は一枚着で、冬はインナーとして活躍します。\n【シルエット】\n・腕周り、身幅にゆとりを持たせたビッグシルエット。\n\n【コーディネート】\n・ペインタ―デニムにスニーカーやブーツを合わせて、男らしいワークスタイルに。\n▽おすすめの合わせアイテム▽ 品名：Painter Denim Pants [niko and ...JEANS 26AW] 品番：828084 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NATOKii(ネイトゥーキー)】\nヨーロッパやアメリカの雰囲気を感じるWORK、TRAD、MILITARYのアイテムを〈niko and ...〉らしく仕上げたコレクションです。\n【NA TO Kii 26AW】その他のラインナップはこちら！\nアプリ版はこちら ブラウザ版はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

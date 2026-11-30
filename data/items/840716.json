@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/840716/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "夏から秋口までの羽織りにピッタリ♪ サラッとした生地が魅力のジャケット\n\n■Design 夏のカジュアルスタイルに合わせたい綺麗めジャケットが登場♪ 程よくゆったり着用できるサイズ感で、Tシャツやタンクトップなど、幅広いインナーの上に羽織りやすいところが◎ サラッとした肌触りで、暑い季節も肌に張り付きにくく、快適に過ごせます。\n軽い冷房対策や、秋口までの羽織りとして長く活躍します。\n■Material 細番手のTR素材を使用した、高級感のある素材が魅力です。\nシャリ感のある生地で、暑い季節も快適にすごせるところが◎ ■Styling チャックパンツやスウェットパンツのようなカジュアルボトムと合わせたスタイルがオススメです。\nナロースカートやワンピースのような女性らしいアイテムとも好相性です。",
+    "detail_source": "jsonld"
   }
 }

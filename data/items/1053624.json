@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1053624/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "幾何学模様が織りなす、大人の甘さ トレンドのレース素材を使用した、モダンで洗練された印象のピアスです。\n幾何学的な模様が甘くなりすぎず、大人っぽく洗練されたスタイルを演出します。\n大ぶりながらもレースならではの軽やかさと透け感があり、顔まわりを華やかに。\nデイリー使いはもちろん、ちょっとしたお出かけやパーティーシーンまで幅広く活躍するアイテムです。\n\nレース ピアス 幾何学 ナチュラル",
+    "detail_source": "jsonld"
   }
 }

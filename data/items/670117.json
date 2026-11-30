@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/670117/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "生活感をなくして洗礼されたデザインに グレーの透明ペット素材のディスペンサーボトルの2本セット。\n市販のシャンプーやリンスを入れれば、生活感が無くなりエコかつおしゃれな空間に変更できます。\nボトルを区別するためのシールも付き。\n■容量：700ml ■原産国：中国 [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nアクセントカラーを使ったカジュアルなシリーズを展開します。\n※内側の撥水加工は、使用と共に効果が薄れることがあります。\n\nボトル ディスペンサー バス シャンプーボトル HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
   }
 }

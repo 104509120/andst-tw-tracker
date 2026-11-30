@@ -23,8 +23,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1074061/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ 適度な肉感でふくらみがあり、柔らかな風合いが特徴の裏毛を使用しています。\n■デザイン■ 配色のフェイクレイヤードデザインがポイントで、ネックは広めにしてオフショルでも着用ができます。\n抜け感がありカジュアル過ぎない印象です。\n1枚で簡単に今年らしいスタイリングが叶うアイテムです！\n\n■スタイリング■ パンツ、スカートどちらとも相性よく着ていただけます。\nパンツを合わせてカジュアルに着こなしたり、タイトスカートやボリュームスカートを合わせたフェミニンな着こなしも◎ 着丈が短めなのでボリュームのあるボトムともバランスよく着ていただけるアイテムです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-25",

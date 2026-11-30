@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000079/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "開けるとミラー付きアクセサリー収納ケース 魔法の天使クリィミーマミ×studio CLIPのコラボからアクセサリーBOXが登場！\n蓋にマミのイラストがプリントされており、チャームになった『魔法のステッキ』がワンポイントとして付いています。\nBOXには仕切りがあるので、種類別で小分けに収納可能。\n開けるとミラーが付いており、その場でアクセを着用することが出来ます◎ ドレッサーやお気に入りの場所に飾るように置きたい、乙女心くすぐるアイテムです。\n■原産国：中国 (C)ぴえろ\n\nクリィミーマミ― アクセ 小物 収納 BOX ケース 魔法のステッキ",
+    "detail_source": "jsonld"
   }
 }

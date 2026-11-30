@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1044026/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ 見た目はスタイリッシュなブーツでありながら、履き心地はスニーカーのように快適。\n歩きやすさとクッション性を両立しました。\n足首にほどよくフィットするストレッチ素材で、足元をすっきり華奢に見せてくれます。\n脱ぎ履きもスムーズ！つま先の裏に消臭抗菌テープが入っています。",
+    "detail_source": "jsonld"
   }
 }

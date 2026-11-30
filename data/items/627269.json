@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 38,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/627269/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "しのぎ模様がアクセントになったミニボウル。\n副菜や漬物の盛り付けやデザートなど色んな料理に活用いただけます。\n\n■容量：150ml ■食洗機：可 ■電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。ご使用にあたり問題はございません。\n▼サイズ違いの商品はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

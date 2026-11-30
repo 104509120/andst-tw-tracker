@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066942/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お手入れが楽になる機能満載、乾きやすいスウェットシリーズ\n\n・機能 イージードライ 洗濯後乾きやすい しわになりにくい ヨレにくい首まわり\n・デザイン 人気の乾きやすい裏毛スウェットに、コンパクトボディが登場。\n上半身をすっきり見せ、スタイリッシュな印象のスタイリングに仕上がります。\n・おすすめスタイリング マニッシュなパンツやスッキリとしたラインのスカートとのシンプルコーデがおすすめです。\n上半身がコンパクトなので、ボリュームのあるパンツとの相性がバツグンです。\n短丈 クロップド プリント 刺繍 フォト カラバリ トレーナー",
+    "detail_source": "jsonld"
   }
 }

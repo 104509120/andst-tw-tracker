@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/669376/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルで生活に馴染むデザイン HOUSEHOLD GOODSの新定番シリーズから、ソープディッシュが登場。\nシンプルなデザインでどんなテイストのお部屋にも合うデザインにしました。\nうがい用のコップや歯ブラシ縦としても◎ シリーズで揃えて使うと更に統一感が出ておすすめです。\nソープディッシュ ディスペンサー ■原産国：中国 [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nアクセントカラーを使ったカジュアルなシリーズを展開します。\n※本製品は、一点ずつ仕上がりに個体差がございます。\n※黒点やピンホールが見られる場合がございます。素材の特性としてご理解ください。\n\nHOUSEHOLD GOODS ソープディッシュ",
+    "detail_source": "jsonld"
   }
 }

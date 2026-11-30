@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/779733/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "P-kies Familyとニコアンドのコラボアイテムが登場！\n見ているだけでハッピーな気分になれそうな、ガチャピン・ムック、Pちゃんのダイカットクッション。\n裏面も可愛い仕上がりで、遊び心が詰まった一品です。\nガチャピン・ムックがビリーのキャップを被っているのが、ニコアンドとのコラボならではのポイント。\nインテリアのアクセントにおすすめです。\n【P-kies Family】コラボアイテム一覧はこちら >>アプリ版 >>ブラウザ版 ■P-kies Family 世代を超えて愛される『ポンキッキーズ』より、ガチャピン・ムック、そしてPちゃん・アルファベッツたちがniko and ...に集結。さらにniko and ...のオリジナルキャラクター・ビリーも加わり、夢の共演が実現しました。本企画のために描き下ろしたスポーツイラストも取り入れ、懐かしくも新しい世界観を詰め込んだ、唯一無二のコラボレーションです。\n\nP-kies Family コラボ ポンキッキーズ ガチャピン ムック Pちゃん アルファベッツ クッション インテリア",
+    "detail_source": "jsonld"
   }
 }

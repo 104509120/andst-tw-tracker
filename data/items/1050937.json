@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1050937/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "異素材ミックスで魅せる。ニュアンス色がこなれるショートネックレス。\n\n・デザイン・こだわりポイント 異素材風のビーズを組み合わせた、表情豊かなショートネックレス。\nニュアンス感のあるこなれた配色とほどよいボリューム感が、首元に上品なアクセントを添えてくれます。\nTシャツやシャツ、ワンピースなどのシンプルなスタイリングにサッと合わせるだけで、一気に今っぽく垢抜けた印象に。\nいつものコーディネートをワンランク格上げしてくれる、この時期重宝する万能アイテムです。\nネックレス プレゼント ワンポイント トレンド",
+    "detail_source": "jsonld"
   }
 }

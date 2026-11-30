@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911179/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カスタム可能なチェーンブレスレット。\nおおきめチェーンで、接続部分はTバー×ハートのデザインで 着脱カンタン、見た目もカワイイアイテム。\nこのブレスレットを付けるだけでトレンド感たっぷりに◎ お気に入りのチャームを組み合わせて、 自分だけのブレスレットにしてね。\n\n◆カスタム用チャーム ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら ◆ベースアイテムにつけて自由にカスタム！\n＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

@@ -23,8 +23,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056144/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ふわっと広がる、 着るだけで主役になれるボレロ。\n■素材■ 汗っかきなお子様や敏感肌のお子様でも安心。\nチクチクせず、通気性・吸水性にも優れています。\n■デザイン■ 袖口にもギャザーを寄せた、ボリューム感のある袖デザインが、腕を可愛らしく見せてくれます。\n衿から裾、袖口まで贅沢にあしらわれたフリルが、顔まわりを華やかに。\nワンピースやボトムのウエスト位置を邪魔しない、スッキリとした丈感。\n\n■スタイリング■ カジュアルなトップスやボトムに羽織ると 可愛らしさがプラス！\nコーディネートのアクセントになりオススメです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

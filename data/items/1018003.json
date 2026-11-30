@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1018003/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "体にフィットして長時間持っても疲れにくいバッグ\n\n･素材/機能 撥水機能 軽量 チャーム付き ･デザイン 中綿入りでふっくら軽やかなボディバッグです。\n柔らかな持ち心地で長時間でも負担になりにくくノンストレスなバッグ。\nパラコードチャームは取り外し可能で、Dカンにはお気に入りのチャームが付けられます。\n男女兼用で、飽きのこないデザインでオールシーズン使用可能です。\nデイリー使いからトラベルまで、撥水機能つきでお天気も気にせずコーデに合わせることが出来るのも魅力的。\n通勤 通学 旅行 お出かけ デイリー使い テーマパーク 撥水",
+    "detail_source": "jsonld"
   }
 }

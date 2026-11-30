@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/637801/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日もHAPPYに過ごせるコンパクトな折り畳み傘。\n晴雨兼用で使える折り畳み傘。\n紫外線遮蔽率99.8％以上 遮光、遮熱で晴れの日の出番も多いはず！\nロゴはリフレクター仕様なので、雨の日の暗い道でも安心。\nシンプルで長くお使いいただけるデザイン。\n外袋は巾着タイプなので サッと畳んで入れやすく使い勝手もバッチリ！\n小さめなのに機能性バッチリなので、 バッグにマストで入れておきたいアイテムです！\n\n学校でも放課後も大活躍！レピピのSCHOOLグッズ ■アプリでご覧の方はこちら ■ブラウザでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

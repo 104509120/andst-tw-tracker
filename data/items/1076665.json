@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1076665/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン フロントのプリントデザインがインパクト大なチェックシャツ。\nサイドはシャーリングになっていて、合わせるボトムスやコーデ、 シーンによってシルエットを変えて着用いただけます。\n◆素材 シワになりにくいしっかりとしたシャツ。\n◆サイズ感 ゆったりジャストコンパクト\n\n◆スタイリング 前を閉めてそのままでも、キャミソールやタンクトップ合わせで ボタンを開けた着こなしもカワイイ。\nホックデニムパンツやカーブデニムパンツ、スウェットパンツ合わせで カジュアルなコーデがオススメ。\nプリーツスカート×ボリューム感のあるブーツ合わせも◎",
+    "detail_source": "jsonld"
   }
 }

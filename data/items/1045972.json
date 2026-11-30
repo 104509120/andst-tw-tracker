@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1045972/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "表と裏で異なるカラーを楽しめる、表情豊かな2WAYリバーシブルマフラー。\n首元にサッと巻くだけで表裏の配色がちらりと覗き、シンプルになりがちなスタイリングにこなれたアクセントをプラスします。\n巻き方次第で雰囲気を自在に変えられるため、その日の気分やコーディネートに合わせて幅広く活躍します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

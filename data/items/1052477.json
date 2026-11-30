@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052477/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ツヤを抑えたクラフト感が魅力。大人のニュアンスアクセ 表面に叩き加工を施し、ツヤ感を絶妙に抑えたサークルプレートネックレス。\nピカピカしすぎないマットでクラフト感のある風合いが、首元にさりげないニュアンスと温かみをプラスしてくれます。\n華奢なチェーンと小ぶりなプレートの組み合わせで主張しすぎず、カットソーやニット、シャツなどどんなトップスにも相性抜群。\nギラつきがないためカジュアルからきれいめまでデイリーに使いやすく、手持ちのアクセサリーとの重ね付けも楽しめる万能アイテムです。\n\nプレート ネックレス シンプル",
+    "detail_source": "jsonld"
   }
 }

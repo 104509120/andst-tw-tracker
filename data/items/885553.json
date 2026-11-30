@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/885553/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ヴィンテージライクな雰囲気たっぷりのウエスタンブーツ。\n小さなスタッズがさり気なくアクセントに。\n太めのヒールデザインなので歩きやすく、長時間の着用も安心です◎ 膝下までカバーするデザインで脚長効果抜群！\nウエスタンテイストを取り入れた、 ストリートギャルスタイルにぴったりなITEM。\nソックスをチラ見せする履きこなしがカワイイ。",
+    "detail_source": "jsonld"
   }
 }

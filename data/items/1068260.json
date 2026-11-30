@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1068260/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ベロア×ドットが愛らしいお得なシュシュ2個セット あたたかみのある秋冬らしいベロア素材に、大人可愛いドット柄をあしらったリッチな質感のシュシュです。\nデイリー使いに便利なシンプルな無地シュシュが一緒になった、着回し力抜群の嬉しい2個セットでお届けします。\n光沢感のある上品なベロア地は、さっと結ぶだけでいつものポニーテールやお団子ヘアを季節感たっぷりのスタイルへチェンジ。\nその日の気分やコーデに合わせて柄物・無地を選んだり、2個重ねてボリュームを出したアレンジを楽しむのもおすすめです。\n\nシュシュ ベロア ドット",
+    "detail_source": "jsonld"
   }
 }

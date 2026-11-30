@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056249/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ひとクセあるシルエットで、いつものコーデを格上げ。\n■デザイン/スタイリング■ 丸みのある立体的な「コクーンシルエット」が目を引く、デザイン性の高いデニムパンツ。\n裾に向かって緩やかに細くなるデザインは、履くだけでおしゃれな抜け感を演出します。\nバイカラータイプは大胆な切り替えがアクセントになり、こなれた印象に。\nクラッシュ加工タイプは、ハードになりすぎない絶妙なユーズド感が魅力です。\nいつものTシャツやニットに合わせるだけで、ワンランク上のキッズコーデが完成します。\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

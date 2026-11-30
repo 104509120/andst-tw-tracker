@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1066191/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レトロポップなカラーボーダーロンT ■デザイン■ 90'sテイストが漂うマルチボーダーロングTシャツ。\n胸元には、ひょっこりと顔を覗かせるレトロなキャラクティーのグラフィックをさりげなく配置。\n主張しすぎないワンポイントデザインが、マルチボーダー柄をおしゃれに引き立てます。\nサイドスリット入りで抜け感をプラスし、動きやすさも◎！\n計算された絶妙な柄ピッチとノスタルジックな配色が、古着のような味わいの1枚です。\n\n■スタイリング■ 1枚での着用はもちろん、アウターやサロペットのインナーとしても映え、 パンツやスカートにも合う万能アイテムです。\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

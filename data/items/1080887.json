@@ -23,8 +23,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1080887/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【ポイント】\n１．デザイン 華やかなチュールが目を惹く、一枚で着映えするニット♪ デコルテが開くデザインなのでチュールでボリュームがあってもすっきり着こなせます。\n２．スタイルアップ ワンショルダーにもできるので肩回りのボリュームが気になる場合は着方を変えて楽しむことも◎\n\n【スタイリング】\nコンパクトなミニボトムを合わせるとトップスとのバランスが良く、全身のスタイルがすっきりと見えます。\nぷりっとしたミニボトム合わせでトレンド感たっぷりの甘めスタイルが完成！\nデニム×チュールで甘すぎない大人の抜け感あるコーデもおすすめ◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

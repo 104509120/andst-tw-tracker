@@ -31,8 +31,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1077203/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン 後ろ姿もカワイイ、ワッペンデザインが目を惹くワンピース。\nフロントの胸元にあるワンポイントに加えて バックには存在感バツグンのマルチワッペン＆グラフィックがデザインされていて 着るだけでどこから見てもカワイイ◎ ゆるっとしたシルエットで華奢見えします。\n◆素材 しっかりとしたスウェット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング ショーパン合わせで1枚風で着用がオススメ。\nニーハイやハイソックス、ルーズソックス、クルーソックスなどに レースアップブーツやエンジニアブーツ、厚底のスニーカー合わせが◎",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-27",

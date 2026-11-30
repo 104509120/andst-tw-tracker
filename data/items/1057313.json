@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1057313/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "表と裏で異なるカラーを楽しめる、着回し力抜群のリバーシブル仕様のニットワッチ。\n折り返し部分から覗く配色デザインがスタイリングのさりげないアクセントになり、気分やコーディネートに合わせて表情を変えられます。\n締め付け感の少ないやわらかな被り心地で頭を優しく包み込み、秋冬のデイリーなお出かけから防寒対策まで幅広く活躍します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

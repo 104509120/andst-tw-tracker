@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/818135/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン もちもちでとっても気持ち良い、 毎日着たくなっちゃうニットの合わせやすいカーディガン。\n胸元のtwinRロゴデザインがコーデのアクセントに。\nドロップショルダーのシルエットでリラックスした着心地に。\nお袖と裾部分はリブになっているのもポイント◎ ◆素材 もちもちで着心地の良いニット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング カジュアルやGIRLY、フォーマルまで着まわせる優秀アイテム。\nインナーにはロンTやシャツなど合わせるのがオススメ。\nシンプルなデザインなので、ドットやチェックなどの柄物アイテムとも 相性バツグンでカワイイ着こなしに！",
+    "detail_source": "jsonld"
   }
 }

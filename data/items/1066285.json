@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1066285/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n表面感のあるジャガード素材を使用した キルティングショルダーバッグ。\nくしゅくしゅのショルダーストラップと サイドのドロストリボンで旬顔に◎ シンプルなスタイリングに投入するだけで 一気に垢抜けた印象に仕上げてくれるアイテムです。",
+    "detail_source": "jsonld"
   }
 }

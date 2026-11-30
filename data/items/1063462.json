@@ -23,8 +23,15 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063462/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "上質なウール調素材で魅せるきれいめ羽織り\n・素材/機能\nマシンウォッシャブル\nイージーケア\nシワ防止\nポリエステル100%でありながら、\n梳毛ウールのような上品な質感と\n杢調の深みある表情がある素材を使用。\n自宅で洗えてシワになりにくいイージーケア性を備え、\nデイリーに使えます。\n・デザイン\nゆったりとしたフィット感で、\n裾のゴムによりほんのり丸みを帯びた\nシルエットのショート丈ブルゾン。\nフロントのファスナーと、\nフラップ付きパッチポケット、\n配色ステッチが程よいカジュアルアクセントになっています。\n・おすすめスタイリング\nカジュアルアイテムと相性の良いブルゾンです。\n\n素材：ポリエステル99% ポリウレタン1%\n洗濯表示：モカ52で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

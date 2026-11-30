@@ -19,8 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1063746/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "秋冬シーズンに大活躍するフライトキャップ。\nイヤーフラップ部分はもこもこのフェイクファー素材で、\n見た目のかわいさも寒さ対策も叶う優秀アイテム。\nフロント部分にはtwinRのロゴ刺繍入りです。\nボリューム感があるので被るだけで自然に小顔見えも◎\n夏でも小物から季節を先取りするのもおすすめ！\n半袖のスタイリングに、ブーツとこのキャップで\nごつめに盛ると、最旬のコーディネートに◎\n\n素材：本体：コットン100％／ファー：ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

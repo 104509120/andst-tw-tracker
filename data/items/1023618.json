@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1023618/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "羽織って、巻いて。1枚で表情が変わる万能レースケープ ナチュラルな風合いと程よい透け感が魅力のレース生地を使用したマルチケープです。\n肩にさらりと羽織ってショールとしてはもちろん、リボンを後ろで結べば軽やかな袖ボレロ風に、 腰に巻けばコーディネートのアクセントになるオーバースカート風としても楽しめる優秀アイテム。\n着こなしに合わせてアレンジ自在で、いつものスタイリングに涼しげで華やかなプラスワンを叶えてくれます。\n\nレース ケープ マルチ ナチュラル スカート風 ショール スカーフ 肩掛け 腰巻",
+    "detail_source": "jsonld"
   }
 }

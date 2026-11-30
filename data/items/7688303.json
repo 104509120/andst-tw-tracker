@@ -30,7 +30,8 @@
     "pct": 29.4
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "not_found",
+    "resolver_version": 2
   }
 }

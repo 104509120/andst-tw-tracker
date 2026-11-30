@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045747/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "風を通さずしっかり暖かい、ふわもこブルゾン\n\n・機能 マシンウォッシャブル 防風 透湿 生地の織り目から風を通しにくくする防風裏地を使用しているため、従来の製品よりも冷たい外気から身体を守る効果があります。\n・デザイン 毎年大人気のファージップパーカーです。\n柔らかく密度の高いフェイクファーを使っており、肌触りがバツグン。\n少し大きめのフードが首元をしっかりカバーしてくれるのもポイント。\nゆったりめのデザインなので、中に着るインナーを選ばずラクに羽織れる万能な一着です。",
+    "detail_source": "jsonld"
   }
 }

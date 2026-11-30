@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1068093/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "愛らしい動物柄が目を引くジャカードニット\n\n・素材/機能 ストレッチ マシンウォッシャブル 静電防止 ストレッチ性があるもちっとする軽い素材です。\n・デザイン 動物のグラフィックをニットジャカードで表現したことがポイントです。\n少しヴィンテージっぽい雰囲気をニットで出しました。\n・おすすめスタイリング カジュアルにデニム合わせがおすすめ。\nカジュアル 秋 冬 お出かけ 旅行 通学",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1045809/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nフェミニンな小花柄をベースに 愛らしいサンリオキャラクターズをちりばめた 心トキメクデザイン。\nアクセントになった胸元のワッペンもおすすめポイント！\nさらっとした素材感で着心地がよく、 おうち時間もとびきり可愛くなれるルームウェアです。\n\n◆サンリオキャラクターズコラボについて \"\"サンリオキャラクターズと一緒にPlay fashion!” 第8弾は『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
   }
 }

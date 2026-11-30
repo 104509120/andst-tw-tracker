@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1049075/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "テクニック不要で後ろ姿映え！ラメベロアのボリュームヘアカフ。\n\n・デザイン・こだわりポイント さりげないラメ感が華やかさをプラスする、上品なベロア生地を使用したヘアカフ（パチンと留めるタイプ）。\nふんわりとした存在感のあるボリュームシルエットが、シンプルなまとめ髪をおしゃれなアクセントへと導きます。\n結んだヘアゴムにカフをひっかけてパチンと閉じるだけの簡単装着。\nテクニックいらずで、後ろ姿をぱっと華やかに見せてくれる優秀ヘアアクセサリーです。\nヘアアクセ プレゼント 秋 冬 ベロア シンプル きれいめ",
+    "detail_source": "jsonld"
   }
 }

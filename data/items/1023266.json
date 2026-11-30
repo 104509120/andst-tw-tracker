@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1023266/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "天気を気にせず毎日履ける高機能ローファー\n\n・機能 晴雨兼用 撥水 抗菌防臭 特殊な加工により3cm3時間の浸水に耐えられる防水機能付き 完全防水ではありません。\n・デザイン 高機能で毎日はける、相棒ローファー。\nベーシックなコインデザインにボリュームのあるタンクソールがポイント。\n無駄のないシンプルなデザインで汎用性が高く、洗練された印象です。\n厚底なのに驚きの屈曲性。\nボリュームのある見た目に反し、優れた屈曲性で足に負担がかかりにくいのも嬉しいポイントです。\nしなやかな履き心地でかかと抜けを防止します。\n通勤 通学 雨 梅雨 デイリー お出かけ 旅行 プラット 旅行 歩きやすい",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1043534/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\n程よいシアー感とシャリみのあるリネン混素材を使用しています。\n【デザイン】\n剥ぎ目のないティアードが素敵なニットチュニックアイテム。\n緩やかに広がるデザインが甘すぎず大人な印象を演出してくれます。\nヒップが隠れるチュニック丈で安心感もカバー。\n品のあるデザインでおでかけや学校行事にもおすすめです。\n\n【スタイリング】\nフレアシルエットデザインなので、合わせるボトムはストレートなラインか、 トレンドのカーブボトムがおすすめ。\n今年気になるクロップド丈合わせも新鮮なバランスでおしゃれに決まります。",
+    "detail_source": "jsonld"
   }
 }

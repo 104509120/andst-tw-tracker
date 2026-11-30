@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1079160/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "LOWRYS FARM STAFFPRODUCE more+me 人気スタッフayanoがプロデュースする 「もっと私らしく自分が主役になれる服」\n\nニット部分には太番手の膨らみのある綿混素材を使用してざっくりと仕上げています。\n取り外し可能な衿部分には布帛生地を使用しており、 無地は絞感がある素材でｶｼﾞｭｱﾙﾗｲｸな素材を、ドットはすっきりとした合繊素材を使用しています。\nとにかく着痩せシルエットにこだわりました！\nVネックに大きめフリルで顔周りスッキリ、肩落ちのデザインで華奢見え ゆったりなコクーンシルエットが体型をしっかりカバーしてくれる フリルは取り外し可能と機能性も抜群です◎ 年齢や体型、パーソナルカラーに囚われずに着てほしい！オシャレを楽しんでほしい！\nそんな気持ちをこの1着に込めました",
+    "detail_source": "jsonld"
   }
 }

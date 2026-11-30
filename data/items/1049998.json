@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1049998/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "軽やかにかぶれて、さりげなく惹きつける。立体刺繍の総柄キャップ\n\n【素材】\n薄手のコットンキャンバス生地を使用。\nしっかりとした風合いを残しつつ、軽やかで快適なかぶり心地に仕上げています。\n【デザイン】\nクラウンからつば部分にかけて、ぷっくりとした立体感のある小さな刺繍柄を散りばめました。\nさりげない遊び心が光る総柄デザインです。\n\n【スタイリング】\nシンプルなTシャツやスウェットに合わせるだけで、コーデの程よいアクセントに。\nデイリーのカジュアルスタイルに自然と馴染みます。",
+    "detail_source": "jsonld"
   }
 }

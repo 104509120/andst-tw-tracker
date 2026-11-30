@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/910565/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さらっと軽い肌触りで真夏の色々なカバーに\n\n・機能 マシンウォッシャブル\n・デザイン 表側に光沢感のあるLEVITA、裏側にドライタッチなハイツイストのコットンを使用したカーディガン。\n夏場も着やすいさらっとした肌ざわりです。\n光にあたるとわずかに輝く繊細なラメ入り。\n適度なハリ感があり身体のラインを拾いにくいのが、薄着の季節に嬉しいポイントです。\n・おすすめスタイリング 配色デザインを生かして、袖口をロールアップして着るのがおすすめ。\nポケット付きでジャケットライクに着用でき、一枚で着映えします。\n羽織 ハオリ バイカラー コンビ 半端袖 通勤 オフィス 仕事 冷房対策 日焼け 体型カバー",
+    "detail_source": "jsonld"
   }
 }

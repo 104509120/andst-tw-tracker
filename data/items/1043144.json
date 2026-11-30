@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1043144/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "透け感のある素材で暑い時期のレイヤードも◎ 腰回りが隠れるレースキャミ\n\n■Design ポイントでレースを施した、大人が楽しめる甘めレイヤードアイテム。\nゆったりとした着丈で、大きめのTシャツの上にも重ねやすいところが◎ 落ち感があるので、着膨れしにくく、スッキリと着用いただけます。\n肩紐の部分はアジャスターが付いているので、長さを調整できるところも嬉しいポイント♪ ■Material 柔らかく、肌触りの良いチュール素材を使用。\n薄手なので、暑い季節も快適に過ごせます。\n■Styling タンクトップやノースリーブトップス、半袖Tシャツに合わせたスタイルがオススメです。\nカジュアルボトムと合わせると今年らしく仕上がります。",
+    "detail_source": "jsonld"
   }
 }

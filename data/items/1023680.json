@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1023680/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルで使い勝手のいい2027年版ダイアリー シンプルなグラフィックデザインが老若男女問わず使える、ネーエダイアリー。\nウィークリーなしのマンスリータイプで薄くて嵩張らず、持ち運びに便利なコンパクトサイズ。\n鞄の中から見つけやすい鮮やかなブルーとシルバーの2色展開です。\n■2026年10月始まり ■月曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 スケジュール帳 マンスリー 手帳 ノート",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

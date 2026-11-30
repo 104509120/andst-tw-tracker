@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1055851/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ウール糸の編みでほど良いダレ感がある糸で着やすい肌触りの素材。\n■デザイン■ シャツ、カットソーなど様々なインナーに合わせやすい 着丈、肩幅、バスト感の程よいデザインのベストです。\n\n■スタイリング■ ハイネックとジップがおしゃれ見えするディティールです。\n太めのパンツやハーフパンツとも相性がよく 半袖と合わせたスタイリングもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

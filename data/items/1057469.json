@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1057469/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "今シーズンのアイコンとなるカモフラ柄をプリント\n【デザイン】\n・ハンティングテイストをベースに、存在感のあるカモ柄をプリントし、ツバは敢えて無地の切り替えに。\n・フロントには、蛍光色が目を惹くブランドロゴの刺繍をあしらいました。\n・後ろのベルトで調整が可能です。\n【素材】\n・綿100％を使用したツイル生地を使用。\n・しっかりとした生地感ながら柔らかな風合いです。\n【NATOKii(ネイトゥーキー)】\nヨーロッパやアメリカの雰囲気を感じるWORK、TRAD、MILITARYのアイテムを〈niko and ...〉らしく仕上げたコレクションです。\n【NA TO Kii 26AW】その他のラインナップはこちら！\nアプリ版はこちら ブラウザ版はこちら\n\n帽子 ヘッドウェア カモフラ",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

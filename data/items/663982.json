@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/663982/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "リボンとビジューを組み合わせたネックレス。\n小ぶりなデザインで、オンオフ問わずにお使いいただけます。\n留め具はマグネット式で、着脱も楽にできるのが嬉しいポイント。",
+    "detail_source": "jsonld"
   }
 }

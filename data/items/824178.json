@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/824178/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ レーヨン、ナイロン、ポリエステル素材でもちっとした着心地の伸縮性の良い糸です。\n■デザイン■ 主張し過ぎないカジュアルな見え方の細ケーブル柄です。\nデザインは衿付きボタンカーディガン。同じ素材と同じ柄でキャミデザインもあります。\nカーディガンとしても着やすいボディ感とレングスで設定しています。\n同素材のキャミとSETがおすすめ！\n\n■スタイリング■ デニムでも合わせやすいカジュアルなスタイリングが可能です。\nロング丈のスカートにケーブルインナーとカーディガンを羽織れば大人なスタイリングも可能になる1枚です。",
+    "detail_source": "jsonld"
   }
 }

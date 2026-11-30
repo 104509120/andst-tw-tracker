@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1023260/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■point 90年代に流行したプリントTを現代的にアレンジ。\n背面にはそれぞれの印象的な場面をプリントし、アスカとレイは英訳した台詞を配置。\nフロントは胸元の刺繍で、シンプルかつ上品な印象に。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1068042/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "一枚で決まる大人可愛いデザイン 丈感やシルエットのアレンジも楽しめるブラウス\n\n【素材】\nナチュラルな表面感が特徴のコットン素材を使用。\n着心地の良さも◎\n【デザイン】\nセーラー風のワイドカラーが目をひくブラウス。\nお袖のフリルデザインもポイントで、一枚でしっかり決まる大人可愛いデザインです。\nウエストはお好みで絞れるので、丈感やシルエットのアレンジもお楽しみいただけます。\n\n【スタイリング】\nウエストをキュッと絞ってパンツと合わせていただくのがおすすめ。\n甘めな印象がありますが、デニムやチノパンなどカジュアルなアイテムとの合わせも◎",
+    "detail_source": "jsonld"
   }
 }

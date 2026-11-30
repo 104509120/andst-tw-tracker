@@ -19,8 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1074919/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "トレンド感たっぷりの2WAY仕様のBAG。\nショルダー部分は長さ調節が可能なので、\nコーデやシーンによってお好みのシルエットで使えます◎\nフロント部分のポケットにはハトメと\ntwinRのロゴ刺繍がデザインされていてかわいい。\n\n素材：本体：合成皮革 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

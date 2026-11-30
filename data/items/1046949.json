@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1046949/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n繊細なチュール素材を使用した、フェミニンムードたっぷりのトップス。\n肩のリボンデザインが華やかなアクセントになり、顔まわりまでかわいく見せてくれます！\n同素材のスカートと合わせれば、ワンピース風に着こなせるセットアップ仕様もポイント◎ ギャザーをたっぷり入れたデザインで、1枚でも着映えするアイテムに仕上げました。\n\n【スタイリング】\n「アソートフリルチュールロングスカート 1046992」 とセットアップでスタイリング可能！",
+    "detail_source": "jsonld"
   }
 }

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1051049/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ カジュアルなトートバッグです。\n配色デザインがポイント。\nポケットがたくさん付いており、小物の収納に便利です。\nショルダーが付いているので肩掛けや斜めがけも可能。\n500mlペットボトルや折り畳み傘など必要な物がしっかり入ります。\nカジュアルなお出かけスタイルにぴったりです。\nこちらの商品は撥水加工を施しております。",
+    "detail_source": "jsonld"
   }
 }

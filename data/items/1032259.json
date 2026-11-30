@@ -19,8 +19,14 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1032259/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "抗菌防臭機能付き 毎年大好評！トレンドに左右されない定番ベレー 暖かみのあるウール素材を使用したベーシックなベレー帽。\nいつものスタイルにプラスするだけで、秋冬らしい季節感とこなれ感を演出できるアイテムです。\nふっくらとした立体的なシルエットは被りやすく、ベレー帽初心者の方にもおすすめ。\nモノトーンカラーから差し色になる鮮やかなカラーまで、お好みに合わせてコーディネートを楽しんでください。\n■DEODORANT（抗菌防臭） 汗帯に細菌の増殖を抑え、臭いの発生を抑制する加工をしています。\n\nベレー帽 ウール 羊毛 抗菌防臭 デオドラント",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

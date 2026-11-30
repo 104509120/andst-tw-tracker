@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/999585/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ディレクター金原広和さんとのコラボレーション企画！\n一枚で着映えする華やかなブラウス\n\n【素材】\n軽やかで繊細なインドコットンボイルを使用。\n柔らかな風合いも特徴です。\n【デザイン】\n一枚でコーデの主役になる華やかなブラウス。\nフリル、ドット、レースを組み合わせた贅沢なデザインで、よりキャッチーなデザインに仕上がりに。\nブラウスとしてはもちろん、前開き仕様なので幅広い着こなしをお楽しみいただけます。\nトップス シャツ ブラウス レース ドット フリル\n\n【スタイリング】\nデニムパンツやストレートパンツなど、パンツ合わせがおすすめです。\n羽織としてもお使いいただけるので、キャミワンピースやタンクトップなどに羽織っていただくのも◎\n【金原広和】\n静岡県出身。\n「INDIA IS BEAUTIFUL」、「crinkle crinkle crinkle」ディレクター。\n大学卒業後、テキスタイルデザイン会社にて企画営業に従事し、コレクションやメゾンブランド、セレクトショップを担当。\n21年に「INDIA IS BEAUTIFUL」、23年に「crinkle crinkle crinkle」をスタートさせ、ブランドのディレクターとデザイナーを兼任している。\nInstagram @kin.summer.summer 『Kin.』のアイテム一覧はこちら ブラウザ版＞＞＞ アプリ版＞＞＞",
+    "detail_source": "jsonld"
   }
 }

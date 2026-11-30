@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/674429/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "見た目も涼し気なメッシュポーチ PVC素材でお作りした大容量横長ポーチ。\nマチがあるので、コスメやトラベル用の化粧水、ボディシートなどがたっぷり入ります。\nチェック模様でマットな質感がおしゃれ見え。\nほど良く透け感があるので、中身が分かりやすいのも使いやすポイントです◎ 水にも強いので夏のレジャーシーンや、洗面所でのご使用も安心です。\n■洗濯：不可 ■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\n※素材の特性上、印刷物や皮革、ビニール等との密着により色が移ることがあります。\n\nPVC ポーチ コスメ レジャー チェック",
+    "detail_source": "jsonld"
   }
 }

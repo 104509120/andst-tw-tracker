@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/665861/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "合わせてつけるとカワイイ！ファーチャームはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら\n\nスポーティーもカワイイも叶う、丈夫で軽いナップサック。\nサイドメッシュ×ドローコードのポケットで収納力バツグンアイテム。\n巾着タイプで荷物の出し入れがしやすいデザインです。\n背中側には鍵やリップなどの小物が入れられる、便利なZIPポケット付き！\nメッシュ部分には缶バッジをつけてデコるとカワイイ。\nチャームやキーホルダーが付けられる便利なDカン付きです。\nフロント部分のレピピロゴタグがワンポイントに。\nシーンを選ばず使いやすいモノトーン、 個性派にぴったりなトレンドの星柄の展開です。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/870537/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロントのメタルチャイナパーツがポイントのチェーンビスチェ\n\npoint □細めチェーンとボールチェーンを組み合わせて作成し、シンプルなコーディネートに映えるデザイン □首元、バックチェーンでサイズ調節可能で、細身からオーバーなトップスに合わせやすい □メタルパーツがフロントについている為、コーディネートのポイントに styling 夏のTシャツコーディネートのアクセントに着けるといつもと違う印象に◎ ワンピースに合わせるのも可愛く、お呼ばれなどにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

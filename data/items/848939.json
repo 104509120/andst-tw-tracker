@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/848939/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン レピピで大人気のAcid加工×「ハローキティ」が登場。\nオフショルデザインでこなれ感のある着こなしに。\nハートにちょこんといる「ハローキティ」がインパクト大でカワイイ。\nルーズなサイズ感×オフショルなので着るだけで 体系カバー＆細見えが叶う優秀トップスです◎ 太めリブでだらしない印象にならずに着用いただけます。\n・オフホワイト×ブルー\n・acidブラック×ピンク\n・サックスブルー×レッド あまめ好きな子もカッコよく決めたい子にも着やすい3色展開です。\n◆素材 柔らかくてしっかりとした素材。\n◆サイズ感 ゆったり\n\n◆スタイリング フリルスカートやショートパンツにウエスト部分をベルトで マークする、トレンド見えのコーデがオススメ。\nデコルテ周りが空いているので、ネックレスを合わせたり、 ヘアアレンジやヘアアクセ、キャップなどでお顔周りを盛るのがカワイイ！\nホックデニムパンツやスウェットパンツ合わせで ゆるっとカジュアルなコーデも。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第7弾は『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_source": "jsonld"
   }
 }

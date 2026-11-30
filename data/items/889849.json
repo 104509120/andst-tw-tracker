@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/889849/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "存在感抜群のメタルパーツチャーム\n\n・デザイン 存在感抜群のメタルパーツを組み合わせた、アクセ感覚で楽しめるキーリングチャームです。\nボリューム感のあるデザインで、バッグやパンツのベルトループに付けるだけでコーデのポイントになります。\nキーリングとしての実用性はもちろん、チャーム使いで旬なスタイルを演出できるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

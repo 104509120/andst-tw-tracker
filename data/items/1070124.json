@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1070124/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 レーヨン混ならではのなめらかな風合いと、きれいなドレープ感が特徴のTR素材。\nさらりとした肌触りで着心地も良く、カジュアルながら上品に着こなせる一枚に仕上げました。\n\n■スタイリング ワードローブに欠かせないベーシックなインナータートル。\nなめらかなTR素材が心地よく身体に馴染み、一枚着としてはもちろん、シャツやスウェット、アウターとのレイヤードにも活躍。\n着回し力の高い万能アイテムです。",
+    "detail_source": "jsonld"
   }
 }

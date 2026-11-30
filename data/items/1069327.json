@@ -30,7 +30,13 @@
     "pct": 23.3
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1069327/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n「今日スタイルいいね！」って褒められる、 細見えシルエットにこだわったフレアスラックスパンツ。\n計算された絶妙なフレアシルエットは 太ももまわりのコンプレックスをカバーしながら 膝下を長く見せる脚長効果を発揮します。\n着回し万能なうえ、履いた瞬間に理想の美脚ラインが完成する おすすめのアイテムです。\n\n【スタイリング】\nきれいめトップスを合わせれば上品でこなれ感のある 大人スタイルに◎ 通勤・通学スタイルにもおすすめです。\nカットソーやチェックシャツを合わせた休日コーデにも◎",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052085/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nリラックスタイムもちょっとしたお出かけも可愛く彩る ロングワンピース。\nコラボレーション限定のキュートなリボン柄と、 インナーフリーで過ごせる快適さが魅力の一枚です。\nバックの身頃部分は幅広のシャーリングゴム仕様になっており、 バスト周りに程よくフィットしながらスタイルアップを叶えます。\n\n【スタイリング】\nルームウェアとしてはもちろん、カーデをプラスしてお出掛けシーンにも◎ 同素材を使用した「ピコレースシュシュ 1052091」と セットでスタイリングするのもおすすめ！",
+    "detail_source": "jsonld"
   }
 }

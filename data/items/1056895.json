@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1056895/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ドレープ感と肌触りのなめらかさが特徴の素材です。\nポリウレタン入りで伸縮性も兼ね備えており 楽に穿けるアイテムです。\n■デザイン■ 柔らかな落ち感のあるカット素材を使用した、穿き心地の良いギャザーパンツ。\nウエストのギャザーが程よいボリュームを出し、リラックス感がありながらも女性らしい綺麗なシルエットを出してくれます。\n\n■スタイリング■ シンプルなTシャツと合わせて、抜け感のあるカジュアルスタイルに。\nトップスをコンパクトにまとめると、ギャザーシルエットが引き立ちバランス良く着こなせます。\n無地バージョンはこちら▽ カットギャザーイージーパンツ",
+    "detail_source": "jsonld"
   }
 }

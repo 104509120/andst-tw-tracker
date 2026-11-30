@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1063807/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "暑い季節でも着やすい薄手のガーゼ素材♪ 1枚でサマになるドロストブラウス\n\n■Design 前後2WAYで着用可能なブラウス。\n1枚着としてはもちろん、ボタン部分をフロントにすることで、羽織としても◎ 夏の日除けや冷房対策としても活躍します。\nシンプルながらもクシュっとしたギャザーデザインがポイントに♪ 首元の紐は取り外し可能で、首に巻き付けたり、結んだり垂らしたりと、アレンジできます。\n■Material 柔らかい薄手のガーゼ素材で、着心地抜群♪ 程よく通気性があるので暑い季節も快適に過ごせます。\n■Styling ワークパンツやデニムのようなカジュアルボトムと合わせたスタイリングがオススメです。\nカップ付きキャミやタンクトップに羽織るスタイルも◎",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/911912/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "可愛くて便利な持ち運びアイテム イヤホンや充電ケーブルをまとめられるコードホルダー。\nギンガムチェックにリボンをあしらったガーリーなデザインで可愛く持ち運びができます♪ チャームになっているのでバッグやベルトループにつけるのも◎ ▼新作＆おすすめアイテムを紹介しています！▼ >>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand スタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う セルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが 毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\n■衣装協力：Heather >>公式WEBサイト\n\ntiny tiny ティニーティニー チャーム キーホルダー カスタム デコレーション コードホルダー ギンガムチェック リボン",
+    "detail_source": "jsonld"
   }
 }

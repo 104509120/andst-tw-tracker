@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1051887/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\nトレンドのバルーンシルエットが目を惹く、主役級ミニスカート。\nふんわりとした立体感のあるバルーンシルエットが、コーデをぐっと旬な印象に。\nスカートの内側は安心感のあるパンツ仕様で、 裾からちらりとのぞく繊細なレースがHeatherらしいフェミニンなアクセントをプラスしてくれます。\nウエストはすっきりとしたシルエットで、メリハリのあるスタイルアップ効果も◎ 気になる太もも周りを自然にカバーしながら、バランスよく着こなせます。\n\n【スタイリング】\nコンパクトトップスを合わせたトレンドライクなスタイリングはもちろん、 スウェットやTシャツを合わせたカジュアルミックスコーデにもおすすめのアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

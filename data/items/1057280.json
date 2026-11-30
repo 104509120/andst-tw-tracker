@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1057280/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎日使いに最適な軽量フラップショルダーバッグです。\n休日のお出かけ、旅行のサブバッグ、アクティブなアウトドアやフェスなどにも便利です。\n\n【素材】\n・表地・裏地ともに、軽くて丈夫なポリエステル素材を使用しています。\n・スマートフォンやガジェット類などを入れた際も安心感があります。\n【デザイン】\n・太めのショルダーストラップを採用しており、肩への負担を軽減しながら体にスマートにフィットします。\n・カジュアルなスタイリングから綺麗め・モードな服装まで万能にマッチします。",
+    "detail_source": "jsonld"
   }
 }

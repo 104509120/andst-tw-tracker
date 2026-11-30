@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1076083/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "もちっと軽い着心地の動物柄ニット\n\n・機能 マシンウォッシャブル 静電防止 ストレッチ性があるもちっとする軽い素材です。\n・デザイン 動物のグラフィックをニットジャガードで表現しました。\nグラフィック部分は毛足のある糸を使用しており、動物のモフモフ感が表現されています。\n\n・おすすめスタイリング デニムボトムとの相性が抜群です。",
+    "detail_source": "jsonld"
   }
 }

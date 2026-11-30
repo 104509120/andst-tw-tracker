@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1066852/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レースをデイリーに\n\n・デザイン 一枚で華やかな裾レースシャツ。\nシャツにレースの異素材組み合わせが、着こなしにセンスの光るアクセントを効かせてくれます。\nややオーバーサイズのシルエットでこなれ感を演出。\n着丈違いのレギュラーとショートの2サイズ展開。\n好みの着こなしや体型に合わせて選べます。\n・おすすめスタイリング 上からニットやスウェットを重ねて、裾からレースを覗かせるレイヤードスタイルがおすすめ。\nシンプルなボトムスに合わせるだけで、手軽にスタイリングがきまります。\nレイヤード 重ね着 チラ見せ ピンスト チェック ドッキング 着映え 羽織 ハオリ",
+    "detail_source": "jsonld"
   }
 }

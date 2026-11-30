@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1052092/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n繊細なレースにビジューディテールを散りばめた、華やかなフェミニンカットソー。\n軽やかなシアーレース素材を贅沢に使用し、女性らしい抜け感を演出。\n顔まわりを華やかに彩るボリュームフリルが、コーデの主役になるデザインです。\nレース全体にあしらった繊細なビジューが、動くたびにさりげなくきらめき、上品な華やかさをプラス。\n胸元の華奢なリボンもアクセントになり、Heatherらしいフェミニンムードを引き立てます。\n\n【スタイリング】\nデニムでカジュアルに着こなすのはもちろん、ミニボトムやスカートを合わせたガーリーなスタイリングにもぴったり。\n1枚で着映えが叶う主役アイテムです。",
+    "detail_source": "jsonld"
   }
 }

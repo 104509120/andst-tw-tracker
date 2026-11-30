@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/910852/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンド感たっぷり、どんなコーデにも合わせやすい優秀バッグ。\n肩掛けと手持ちでお使いいただける、便利な2WAY仕様。\nショルダー部分の長さを変えるだけで フロント、サイド、内側にもポケット付きなので、 ごちゃ付かずに細かいITEMも収納できます。\nフロントポケット部分のRがtwinになった、レピピロゴの型押しが 主張しすぎずワンポイントに。\nコンパクトなシルエットですが、500mlのペットボトルも入るので 1日お出かけや遠出にもピッタリなサイズ感。\n万能に使えるブラック、あまめコーデや差し色にぴったりなピンク、 こなれ感たっぷりのブラウン 3色展開です。",
+    "detail_source": "jsonld"
   }
 }

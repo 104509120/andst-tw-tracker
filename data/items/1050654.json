@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1050654/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\n1枚で着映えする、フェミニンムードたっぷりのカットソー。\nボレロカーデとキャミチュニックがセットになったアイテムです。\nすっきりとしたシルエットでスタイルアップ効果も◎ 胸元のリボンがさりげないアクセントになり、トレンド感のあるガーリーな印象に仕上げました。\n裾に向かってふんわり広がるフィット&フレアシルエットで、女性らしいシルエットを演出。\n\n【スタイリング】\nショートパンツやミニスカートはもちろん、 フレアパンツやデニムパンツとのバランスも◎",
+    "detail_source": "jsonld"
   }
 }

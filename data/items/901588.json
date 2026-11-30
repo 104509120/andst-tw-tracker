@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/901588/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "夏でも軽いキレイ見えデニムブルゾン\n\n・素材/機能 マシンウォッシャブル イージーケア ストレッチ 軽量 GLOBAL WORK定番のURBAN DENIM AIRを使用。\n色落ちしないキレイなデニム素材を夏用に軽く仕上げた。\n・デザイン 襟がコーデュロイのワークジャケット風ブルゾン。\nトレンドのショート丈のボックスシルエット。\n裾にワンポイント刺繍。\n\n・おすすめスタイリング 同シリーズ同素材のセットアップがおすすめ。\n今季は同シリーズにキャップもあり。インナーはTシャツで軽く。\nクリーンデニム/カーゴパンツ/897466 クリーンデニム/ペインターパンツ/896432 クリーンデニムシリーズ一覧はこちら クリーンデニムシリーズ一覧 アプリの方はこちら",
+    "detail_source": "jsonld"
   }
 }

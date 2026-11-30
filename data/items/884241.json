@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/884241/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "EC・海外店舗・一部店舗限定 コレクションデザイナー津森千里さんとの コラボアイテムが登場！\nアニマル柄レースが目をひくモチーフTシャツ\n\n【素材】\nやや綺麗目な表面感の天竺を使用。\n津森千里さんのアイコンでもあるアニマル柄レースを胸元にあしらっています。\n【デザイン】\nコレクションデザイナー津森千里さんとの初のコラボアイテムが登場！\ntsumori chisatoアーカイブの中からstudio CLIPのために選んでいただいたモチーフを使用した特別な一着。\nきちんと感のあるTシャツなので、お出かけ着としても活躍します。\n\n【スタイリング】\nカジュアルにデニムパンツやチノパン合わせはもちろん、イージーパンツやワイドパンツとも好相性◎ フレアスカートやIラインスカートと合わせた女性らしい着こなしも素敵です。\n【tsumori chisato】\nデザイナーの津森千里が1990年に設立。\n1999年にはパリのマレ地区に海外1号店をオープンさせ、国内外にファンを持つ。\n2002年に第20回毎日ファッション大賞の大賞を受賞し、翌年からパリでコレクションを発表。\n2018年には書籍「TSUMORI CHISATO」を刊行したほか、初の展覧会「WAKU WORK 津森千里の仕事展」を開催した。\n2022年に、東京 表参道にTC HOUSEオープン 2025年、TSUMORI CHISATO ブランド35周年を記念し楽天ファッションウィークTOKYOに参加。\nアーカイブ展(渋谷ヒカリエ)とランウェイショー(TC House)を発表。",
+    "detail_source": "jsonld"
+  }
 }

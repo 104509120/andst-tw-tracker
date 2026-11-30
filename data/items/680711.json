@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/680711/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ちょっとしたまとめ髪も気分の上がるヘアアクセ コットン素材を使用したボリューム感たっぷりのシュシュ。\n大人可愛いさりげないハートデザインとパステルカラーの配色で、いつものアップヘアに合わせるだけで華やかな印象に仕上がります♪ カジュアルからガーリーまで、幅広いコーディネートに合わせていただけます。\n▼新作＆おすすめアイテムを紹介しています！▼ >>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand スタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う セルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが 毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\n\ntiny tiny ティニーティニー ヘアアクセサリー シュシュ ハート 配色",
+    "detail_source": "jsonld"
   }
 }

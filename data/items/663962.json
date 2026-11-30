@@ -19,16 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663962/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ビジューのハートモチーフがポイントのイヤーカフ。\nパールとの組み合わせがかわいらしいアイテムです。",
-    "detail_zh": "耳骨夾飾有寶石心形圖案。\n這件單品與珍珠結合看起來很可愛。",
+    "detail_ja": "ビジューのハートモチーフがポイントのイヤーカフ。\nパールとの組み合わせがかわいらしいアイテムです。\n\n素材：合金 プラスチック ガラス",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が可愛いデザインを評価しています。シンプルでありながら豪華に見える点が好評で、顔の印象を華やかにする効果があると感じる方もいらっしゃいます。低価格で購入できるため、コストパフォーマンスが良いと感じる方が多いです。また、色々なファッションに合わせやすいという意見も多数見受けられます。特にピンクゴールドやシルバーの色合いが人気で、フィット感や着け心地の良さも評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": null
 }

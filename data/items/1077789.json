@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1077789/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン 抽象的なモチーフを大胆に配した、存在感のあるグラフィックTシャツ。\n一見アートピースのようなデザインながら、余白を活かした構成でスタイリングに自然に馴染む一枚です。\nフロントはミニマルに、バックスタイルでしっかりと個性を主張。\nユニセックスで着用でき、デニムからスラックスまで幅広いコーディネートに対応します。\n\n■スタイリング ロングスリーブは、全面にアートがプリントされたデザインなので ボトムにインしたり、カーディガンなどのインナーにもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

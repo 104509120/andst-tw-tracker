@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054508/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "UVカット/遮熱機能付き\n\n・機能 UVカット 遮熱\n・デザイン トレンド感あふれるフード付きシャツです。\n軽やかな薄手の素材感とゆとりのあるシルエットで、ラフにサッと羽織っていただけます。\nもたつきにくい薄手素材のため、寒暖差のある季節のレイヤードスタイルにも最適。天候が変わりやすい日の羽織りとしても頼れる、万能な一着です。\n\n・おすすめスタイリング 羽織として、合わせるボトムを選ばずスタイリングできます。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1017632/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "うねうねとした、ウェーブデザインがかわいい、iPhoneケース。\n指にフィットして持ちやすいのもポイントです。\n背面は透明なので、ステッカーなどを挟んで、オリジナルデザインをお楽しみいただけます。\n便利なストラップホール付き。\n涼しげなクリアのデザインは、中にステッカー等を入れることも出来ます。\nボタンやカメラ周りもしっかりと保護してくれます。\n\n※ご購入の際は、対応サイズをご確認ください。\n■対応サイズ：iPhone16/17 ▼サイズ違いの[iPhone13/14/15]はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

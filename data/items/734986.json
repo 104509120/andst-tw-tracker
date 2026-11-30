@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/734986/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シワになりにくくお手入れ簡単な羽織り\n\n・素材/機能 シワ防止 マシンウォッシャブル 2WAYストレッチ 吸水速乾 「伸びる」「柔らかい」「形態回復」など様々な特長がある高機能な繊維SOLOTEX(R)を一部使用しています。\nご自宅で簡単にお手入れができ、ソフトな肌触りで動きやすく、快適な着心地です。\n・デザイン 軽やかな一枚仕立てのシャツブルゾンです。\nゆったりとしたフィットで、羽織にも最適なアイテムです。\nフロントにパッチポケットが付いたシンプルなデザインです。\n\n・お勧めスタイリング ボトムスは同素材のSOLOTEX(R)お手入れらくらく/イージーとの合わせがオススメです。\nSOLOTEX/オテラクイージーパンツ/734129 アプリの方はこちら SOLOTEX/オテラクイージーパンツ/734129",
+    "detail_source": "jsonld"
   }
 }

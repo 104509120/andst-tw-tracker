@@ -20,15 +20,14 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663511/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "フラワーモチーフとパールを組み合わせたピアス。\n小ぶりなサイズ感で、シーンを問わずにお使いいただけるアイテムです。",
-    "detail_zh": "結合花朵圖案和珍珠的耳環。\n由於體積小，因此是無論什麼場合都可以使用的物品。",
+    "status": "ok",
+    "detail_ja": "フラワーモチーフとパールを組み合わせたピアス。\n小ぶりなサイズ感で、シーンを問わずにお使いいただけるアイテムです。\n\n素材：合金 ガラス プラスチック ポスト:チタン",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

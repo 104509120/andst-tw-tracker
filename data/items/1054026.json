@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054026/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 程よいハリ感と心地よい肌触りで、ポリエステルの機能性も兼ね備えた素材です。\nシワにもになりにくく、サラッとした軽い着心地で高級感のある一枚です。\n■デザイン 一枚着でも様になる程よくゆとりを持たせたサイズ感。\nルーズなシルエットで、トレンドに左右されず幅広いコーディネートに合わせられ ロングシーズン着用できる一着です。\n裾に配したピスネームが程よくアクセントになります。",
+    "detail_source": "jsonld"
   }
 }

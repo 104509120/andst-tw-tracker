@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657442/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "扱いやすいコンパクトなサイズのフォームローラー。\n3種の凸凹が全身の気になる部分にアプローチします。\n腕やふくらはぎなど細かい部位にもフィットするサイズ感です。\n収納しやすく、初心者でも使いやすいので、日常的なセルフケアアイテムとして最適です。\n\n▼その他、フィットネスグッズのランナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

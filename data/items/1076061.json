@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1076061/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ アクリルのロービング糸でゆるく編んだ凹凸のある地柄のニットカーディガンです。\nロービング独特の糸と編み柄がポイントです。\n■デザイン■ 前後2WAY仕様で着れるカーディガン。\n着丈もざっくりと着れる可愛い印象の1枚！\n\n■スタイリング■ 表面感のあるざっくり羽織りは着丈も長すぎないレングスなので 太めパンツを合わせてバランスよくスタイリングするのがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

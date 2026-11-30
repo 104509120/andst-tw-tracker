@@ -23,8 +23,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1094858/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "トレンドのパワショルデザインがポイント★ 秋スタイルの主役にピッタリなチェックプルオーバー\n\n■Design トレンドのパワーショルダーで、メリハリのあるシルエットのトップス。\n1枚でスタイリングの主役になるチェック柄が魅力♪ バックやサイドにジップを施すことで、着脱しやすいところも◎ ■Material 綿を使用した柔らかい生地で着心地が良いところが◎ 表面は微起毛で、シーズンムードを盛り上げてくれます。\n落ち感のある生地で、肩のボリュームが出すぎないところも嬉しいポイントです。\n■Styling 固めの素材のボトム合わせがオススメです。\n着丈が長すぎないのでワイドボトムとの合わせも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-25",

@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1063928/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nほのかな透け感×洗練フリルで魅せる♪ シアーベロア素材の大人映えカットソー。\n重くなりがちなベロアをシアーな質感に落とし込むことで、 ヘルシーな肌見せと華やかさを両立しました。\n胸元には旬なニュアンスを添えるリボンのディテールをプラス。\nウエストラインにコントラストをつけることで メリハリのある美しいシルエットを演出してくれるアイテムです。\n\n【スタイリング】\nミニスカートやショートパンツと合わせて旬の大人可愛いスタイリングに◎ デニムなどのフルレングスのボトムスを合わせても重たくならず、 上品な甘辛ミックススタイルが完成します。",
+    "detail_source": "jsonld"
   }
 }

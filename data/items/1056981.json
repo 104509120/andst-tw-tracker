@@ -30,7 +30,13 @@
     "pct": 28.6
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1056981/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "スタイリングにプラスワン♪ アイウェアを持ち歩けるネックレス\n\nアイウェアをひっかけても、かけなくても、付けるだけでアクセントになるアイテム。\nシンプルなデザインで、いつものスタイルにプラスワンしやすいところが嬉しいポイント♪ 甘めスタイルの外しアイテムとしてもオススメです。",
+    "detail_source": "jsonld"
   }
 }

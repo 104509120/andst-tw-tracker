@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1061833/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ハート型のパールがあしらわれたCUTEなチェーンベルト。\nミニワンピース、ルーズなTシャツなどいつものコーデの上から ウエストにゆるっと付けるだけでこなれ感たっぷりな着こなしに。\nウエストポーチやポケットベルト、レースベルトと重ね付けしたり、 2.3個をじゃら付けするのもとってもカワイイ。",
+    "detail_source": "jsonld"
   }
 }

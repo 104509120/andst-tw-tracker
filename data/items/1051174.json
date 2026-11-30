@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1051174/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "毎年大人気のレースアップブーツがバージョンアップして再登場！\n足先のおでこに丸みが出てボリューム感UP。\n軽量で履きやすい。\n厚底ソールでトレンドコーデ＆スタイルアップが叶います。\n安定感のあるソールなので安心感のあるデザイン。\n内側にZIPの付いた仕様で着脱も楽ちんです◎ インヒールが2cm入っているので、 さりげなく、でも確実に足の長さが盛れる！\n1足あるだけであまめもCOOLもカジュアルも、どんなコーデにも合わせられる マストバイな優秀アイテムです。\n\n選べる3足1200円(税込)！コーデに合わせやすいソックスはこちら★ ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

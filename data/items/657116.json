@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657116/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フライパンをキズつけにくいシリコーン製のターナー。\n平らな面でも具材がすくいやすい形状なので、鍋の底の煮汁やスープも残さずすくえます。\n横置きした時に先端が浮くような設計で、衛生的です。\nUV照射加工により、ほこりが付きにくいのも他にはなく、嬉しいポイント。\n\n■食洗機：可 ■電子レンジ、オーブン、IH、直火：不可",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/249960/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "雨の日にも日差しの強い晴れの日にも活躍\n\n【素材/機能】\n内側のPUコーティングにより、 検査基準最高値の紫外線遮蔽率と遮光率、高い遮熱性を実現\n【デザイン】\nさらに「傘の耐久性」を底上げする 受骨のポリカーボネート素材とグラつかないシャフトで 強い風にも耐える。\n耐水圧性能で雨の日でもさせる晴雨兼用傘 太陽・雨・風への対策が万全な全天候型の傘。",
+    "detail_source": "jsonld"
   }
 }

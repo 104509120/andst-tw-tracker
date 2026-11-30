@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/669299/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "はにかむピクルスがかわいいハンドタオル ハンギング用のループが付いたプリントタオル。\nシャーリング加工をほどこしたベルベットのような手触りのタオルに、はにかむピクルスをプリントしました。\nピクルスのやわらかい雰囲気に合わせて、手でカットしたようなゆらぎのある楕円に。\n洗面所やキッチンに掛けてお使いいただくのがおすすめです。\n■原産国：ベトナム\n※洗濯で若干縮むことがあります。\n※濃色は色落ちすることがあります。\n【pickles the frog】\nかえるのピクルスこと、pickles the frogは1994年に雑貨系ぬいぐるみとして誕生しました。\nやわらかい手触りと上目遣いの大きな瞳に癒される！と 発売当時から多くのみなさまにかわいがられてます。\n〈かえるのピクルス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)1994 NAKAJIMA CORPORATION\n\nかえるのピクルス タオル キャラクター ハンギング",
+    "detail_source": "jsonld"
   }
 }

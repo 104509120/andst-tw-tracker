@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1050941/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "甘くなりすぎない大人ハート。胸元を華やぐビーズ編みネックレス。\n\n・デザイン・こだわりポイント 小さなメタルビーズを細かく編み込んだ、存在感抜群のロングネックレス。\n立体感のあるぷっくりとしたハートモチーフが、胸元に華やかさと程よいボリューム感をプラスしてくれます。\nスタイリングのアクセントになるロングタイプで、縱ラインを強調してスッキリ見せてくれる効果も。\nシンプルなTシャツスタイルから、甘さを抑えた大人の綺麗めコーディネートまで、幅広く活躍する万能ワンポイントアイテムです。\nトレンド ワンポイント プレゼント",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1068935/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■デザイン■ ワンショルダー、斜めがけ、リュックと3WAYの使い方ができるバッグです。\n生地は柔らかな、くったり感が可愛いフェイクレザー。\nポケットがたくさん付いているので、小物の収納も便利です。\n500mlペットボトルはもちろん、A4サイズも入るので通勤通学にも使えます。\nベーシックなので幅広いコーデと合わせられます。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652816/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "暑い日に帽子の中に入れるとひんやり快適に過ごすことができる、ヘッド用の保冷剤。\n冷凍庫で冷やし、繰り返しご使用いただけます。\n\n【使用方法】\n平らな状態にして冷凍庫で約2時間冷やしてから使用してください。\n布などで包んでから帽子に入れて使用してください。",
+    "detail_source": "jsonld"
   }
 }

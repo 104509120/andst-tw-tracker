@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051166/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚でレイヤードスタイルが完成\n\n・機能 イージーケア・速乾ドライ機能付きで、洗濯後のケアがラクにできます。\n表面の細かい凹凸により、のっぺりせずに一枚でサマになり、程よいハリ感と滑らかな肌触りが特徴の素材です。\n・デザイン Tシャツの上に重ね着をしたような、1枚でレイヤードスタイルが完成するデザインです。\nこだわりの染め方で表現した、クリーンな杢調カラーが特徴です。\n・お勧めスタイリング クリーンカジュアルテイストには、きれいめボトムスとのスタイリングや、セットアップスタイルのインナー使いにもおすすめの汎用性の高いアイテムです。",
+    "detail_source": "jsonld"
   }
 }

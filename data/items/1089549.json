@@ -19,8 +19,14 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1089549/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "1枚でも羽織りでも着用可能 ペプラムデザインがポイントのカーディガン\n\n■Design ペプラムデザインが女性らしく見せてくれるカーディガン。\n1枚ではもちろん、カットソーやシャツとのレイヤードや、 羽織りとしても着用いただける万能アイテムです。\n■Material チクチク感のないアクリル100%ニット。\nMIXカラーになっていて1枚でオシャレに着こなせるアイテムです。\n■Styling デニムなどのカジュアルボトムとのスタイリングがオススメです。\nナロースカートと合わせて、女性らしいスタイリングも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

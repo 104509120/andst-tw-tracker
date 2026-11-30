@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1044969/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "これひとつでお出かけOK！\nお洒落に差がつく万能モバイルショルダー 今季大注目のモバイルショルダーが登場！\nシンプルな本体に、取り外し可能なミニポーチとコードチャームがセットになったお洒落度抜群のアイテムです。\nポーチには鍵やリップなどの小物がしっかり収まり、コードは服装に合わせて長さ調節が可能。\nお好みのケースに使える透明ストラップシート付きで、機能性もばっちりです。\n自分用にはもちろん、ギフトにもおすすめです！\n\n#スマホショルダー #スマホストラップ #モバイルショルダー #モバイルストラップ #モバイルグッズ #スマホグッズ #ショルダーストラップ",
+    "detail_source": "jsonld"
   }
 }

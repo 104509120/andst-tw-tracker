@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/910913/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "汗や水に強く傷つきにくい、ステンレスチェーンネックレス\n\n毎日のお洒落に気兼ねなく取り入れられる、ステンレス素材のカットチェーンネックレス。\nステンレス素材は水や汗にも強く、錆びたり変色したりしにくい特性を持っているため、汗ばむ夏の時期やアクティブなお出かけにも◎ どんなスタイリングにも馴染むシンプルなデザインは、単体で付けるのはもちろん、お手持ちのネックレスと重ね付けしたりとマルチに大活躍します。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/801855/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "メリージェーンデザインのスニーカー。\nクラシカルでフェミニンな印象に、スニーカーのカジュアルさをプラスしたアイテムです。\n甘すぎないので、スカートやワンピースはもちろん、デニム合わせも◎ 落ち着いた印象のスエード調素材をメインに、ストラップや縁にはフェイクレザーを使用。\n靴下との相性も良く、オールシーズ活躍します。",
+    "detail_source": "jsonld"
   }
 }

@@ -19,16 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1051735/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ストーンのついたイヤリング。\nシンプルながらも華やかな印象に仕上げてくれます。",
-    "detail_zh": "帶有寶石的耳環。\n給人一種簡單又華麗的印象。",
+    "detail_ja": "ストーンのついたイヤリング。\nシンプルながらも華やかな印象に仕上げてくれます。\n\n素材：合金 ガラス 止め具：合金",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   },
   "last_drop": null
 }

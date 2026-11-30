@@ -19,8 +19,14 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1074741/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材 綿100%の8ウェルコーデュロイを使用しています。\n太過ぎず程よい肉感と暖かみのある立体的な表情が魅力的です。\n穿き込むほどに馴染んでくる素材です。\nコーデュロイならではの柔らかな風合いと光沢感が秋冬らしい季節感をプラスしてくれます。\n\n■デザイン 太畝のコーデュロイの素材感に合わせ、ストレートに落ちるワイドシルエットに仕上げたコーデュロイパンツになります。\nベルトの両脇のゴム仕様やウエストのドローコード仕様になっているので、 調整が簡単で 自分のサイズに合わせられイージーな履き心地のパンツです。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

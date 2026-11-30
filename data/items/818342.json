@@ -23,8 +23,14 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/818342/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "◆デザイン コーデの主役になるめろきゅんニット。\n大きめロゴが目を惹く4種類のデザイン。\nもちもちな肌触り、カラバリ豊富で普段使いもお出かけにも。\n裾、お袖はリブ仕様なのでだらしなくなりずらい◎ 程よいサイズ感でどんなアイテムとも合わせやすい！\n◆素材 もちもちで着心地の良いニット素材。\nマシンウォッシャブル対応なので、おうちの洗濯機で洗えます◎ ◆サイズ感 ゆったりジャスト\n\n◆スタイリング デニムパンツやデニムスカート、スウェットやフリルショーパン、 レオパード柄やカモフラ柄、チェック柄など どんなボトムスとも相性バツグン！\nトップスで使われているカラーをルーズソックスやヘアアクセ、 バッグなどの小物で取り入れるとよりお洒落さん見えします。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

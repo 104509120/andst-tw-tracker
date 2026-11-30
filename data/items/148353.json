@@ -23,8 +23,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/148353/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シンプルなボトム合わせに。\n1枚で華やぐ大人フェミニンカーディガン\n\n【素材】\n肌なじみの良いソフトな綿タッチ風合いが着心地の良くクリーンな印象を与える素材を使用。\n【デザイン】\n12ゲージで作成された裾フリルがポイントのリブニットカーディガン。\nポイントの裾フリルはシアー感のある素材を使用し、フェミニンになり過ぎない控えめな見え方が◎ ダブルフロント仕様でマルチなコーデが楽しめる1枚です。\nトップス カーディガン フリル リブ\n\n【スタイリング】\nデニムなどのカジュアルパンツ合わせの甘辛MIXコーデがおすすめです。",
+    "detail_source": "jsonld"
   },
   "last_drop": {
     "date": "2026-11-26",

@@ -19,8 +19,14 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1080716/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "シャープで立体的なコーナーカッティングデザインが特徴的な、アクティブシーンに最適なウエストポーチ。\nウエストバッグとしての着用はもちろん、胸元や背中に斜め掛けしてもフィットするスタイリッシュなシルエットです。\nスマホやミニ財布、鍵などの必需品をすっきりと収納でき、身軽に動きたいタウンユースからフェス、アウトドアまで幅広く活躍します。",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

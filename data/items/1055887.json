@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1055887/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さりげないロゴデザインが使いやすい万能Tシャツ\n\n■DETAIL フロントとバックにそれぞれ異なるデザインのロゴを施したTシャツ。\nシンプルながらもコーデのワンポイントになるアイテムです。\n■SILHOUETTE ややショート丈でバランスのとりやすいサイズ感。\nどんなコーデにも合わせやすいベーシックなシルエットです。\n■FABRIC 綿100%で吸湿性が高くさらっとした着心地です。\n繊維が丈夫でお手入れがしやすいのも魅力です。\n■STYLING シンプルなデザインできれいめにもカジュアルにもお使いいただけます。\n長すぎない程よい丈感なのでインでもアウトでもきまります。\n太めのデニムと合わせたストリートスタイルもおすすめです。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
+    "detail_source": "jsonld"
   }
 }

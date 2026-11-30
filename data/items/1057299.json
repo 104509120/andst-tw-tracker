@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1057299/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "メンズのカジュアルスタイルに男らしさと洒落感をプラスするフライトハット。\n本格的な寒さ対策が必要なアクティブなシーンでも大活躍する万能なハットです。",
+    "detail_source": "jsonld"
   }
 }

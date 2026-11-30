@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1023258/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "小物の収納に困らない機能派ミニバッグ\n\n・素材/機能 スエードPU 合成皮革\n・デザイン 本革に近い上品な質感の合成皮革を使用した巾着ショルダーバッグです。\nフロントのファスナーポケットの他に内ポケットもついているので小物の収納にも便利な作りになっています。\n\n・おすすめスタイリング 小ぶりなサイズ感なので冬コーディネートのアクセントとしてもお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/632933/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "320mlの容量のミスト霧吹き。\n細かなミストが噴射できるため、植物への葉水などに大活躍。\n使いやすいスプレーなので、入り組んだ葉っぱの隙間などにも小回りがきき、使い勝手がとてもよいアイテム。",
+    "detail_source": "jsonld"
   }
 }

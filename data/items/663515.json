@@ -20,15 +20,14 @@
   "max_price": 290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/663515/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "フープデザインのピアス10点セット。\n先端にボールデザインをあしらったりと、シンプルながらも存在感のあるアイテムです。",
-    "detail_zh": "一組 10 枚耳環，採用圈形設計。\n前端採用球狀設計，簡單卻有強烈的存在感。",
+    "status": "ok",
+    "detail_ja": "フープデザインのピアス10点セット。\n先端にボールデザインをあしらったりと、シンプルながらも存在感のあるアイテムです。\n\n素材：鉄 ポスト:ステンレス",
     "translator": "gtx",
-    "detail_source": "jsonld"
+    "detail_source": "rendered"
   }
 }

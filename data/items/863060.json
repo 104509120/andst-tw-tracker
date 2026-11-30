@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/863060/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "バランスのとりやすいショート丈 素材感が可愛いショートボアベスト\n\n【素材】\n小さめのくるくるとしたふんわり感が可愛いファーを使用。\nやわらかな着心地も特徴です。\n【デザイン】\nふんわり感が可愛いショートベスト。\n一番上にスナップ釦が付いており、閉めたり羽織ったりとスタイリングの幅が広がる一着。\nゆとりがありながらもコンパクトな着丈となっており、長めのトップスやチュニックともバランスが取りやすいのも嬉しいポイントです。\nベスト ジレ ボア\n\n【スタイリング】\nワイドパンツやデニムなどにスウェットやロンTと合わせたカジュアルなスタイリングにプラスしていただくのがおすすめ。\n思いきりレディライクなチュニックやワンピースと合わせていただくのも◎",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

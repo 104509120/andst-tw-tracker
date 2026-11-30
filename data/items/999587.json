@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/999587/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ディレクター金原広和さんとのコラボレーション企画！\nいつものスタイリングにプラスしたいキャミチュニック\n\n【素材】\n軽やかで繊細なインドコットンボイルを使用。\n柔らかい風合いも特徴です。\n【デザイン】\n着映えするボリューム感が可愛いキャミチュニック。\n大きさの違うドットをパッチワークした新鮮なデザインがポイントです。\n肩紐の結ぶ位置を変えることで長さ調節も可能◎ いつものコーデにプラスするだけで今年らしいスタイリングが完成します。\nトップス キャミ キャミソール ドット チュニック\n\n【スタイリング】\nTシャツとパンツのシンプルなコーデにレイヤードして、トレンド感のある着こなしに。\nタンクトップ合わせのヘルシーな着こなしも素敵です。\nまた、ニットカーデとも相性が良いので通年通して長くご着用いただけます。\n【金原広和】\n静岡県出身。\n「INDIA IS BEAUTIFUL」、「crinkle crinkle crinkle」ディレクター。\n大学卒業後、テキスタイルデザイン会社にて企画営業に従事し、コレクションやメゾンブランド、セレクトショップを担当。\n21年に「INDIA IS BEAUTIFUL」、23年に「crinkle crinkle crinkle」をスタートさせ、ブランドのディレクターとデザイナーを兼任している。\nInstagram @kin.summer.summer 『Kin.』のアイテム一覧はこちら ブラウザ版＞＞＞ アプリ版＞＞＞",
+    "detail_source": "jsonld"
   }
 }

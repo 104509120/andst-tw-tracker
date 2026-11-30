@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1017800/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ミニマルなデザインと高い実用性を兼ね備えたショルダーバッグです。\nデイリーユースからアクティブな休日のお出かけまで幅広く活躍します。\n必要な荷物をスマートに持ち運べるちょうどいいサイズ感に仕上げました。\n\n【素材】\n・表側、裏側、ポケット部分すべてにポリエステル100%を採用しています。\n・軽さと耐久性を両立し、アクティブなシーンでも気兼ねなく使えます。\n【デザイン】\n・無駄を削ぎ落としたソリッドなルックスで、大人のメンズカジュアルに馴染みます。\n・チャコールとブラックの落ち着いたカラー展開で、どんな服にも合わせやすいです。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1069211/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "■素材■ ウォーム感あるウール混のミドルゲージニット。\n■デザイン■ 襟とボディ同じ糸で色は配色しています。\n抜け感出す寸法設定の為、真面目にならない抜け感ある雰囲気が出せます。\n襟とボディの配色、ボタンの配色、抜け感あるパターンと こだわりのある１枚になっています。\n\n■スタイリング■ 可愛らしい印象のフリルは甘くなり過ぎない様なボトムがおすすめです。\nデニムパンツにスニーカー合わせのトップスとボトムで印象を変えたスタイリングもおすすめ。\nハーフパンツを合わせたスタイリングにローファーなどもトレンドです。",
+    "detail_source": "jsonld"
   }
 }

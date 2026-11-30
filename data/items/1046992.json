@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1046992/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nふんわりとしたフリルチュールが目を引く、華やかなティアードスカート。\n動くたびに揺れる軽やかなシルエットで、コーデをぐっとフェミニンな印象に仕上げてくれます！\n同素材のトップスと合わせれば、ワンピース風に着こなせるセットアップ仕様もポイント◎ 甘めトップスはもちろん、あえてカジュアルアイテムと合わせたMIXスタイルもおすすめです♪\n\n【スタイリング】\n「アソートリボンチュールキャミ 1046949」 とセットアップでスタイリング可能！",
+    "detail_source": "jsonld"
   }
 }

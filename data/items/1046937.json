@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1046937/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気の配色トップスから、レプクル素材バージョンが登場\n\n【デザイン】\n暑い夏にも涼しく着れるレプクル素材を使用した配色プルオーバーです。\n人気のブラック×グリーンの配色の他に、ピンクやブラウンなどのトレンドカラーを採用しました！\n裾を絞ってシルエットの変化を楽しんだり、ポケットもついていてアクセントも◎\n【スタイリング】\n・デニムパンツと合わせたカジュアルスタイルがおすすめです。\n・イージーパンツやワイドパンツと合わせるのも◎",
+    "detail_source": "jsonld"
+  }
 }

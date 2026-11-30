@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051680/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "羽織るだけで可愛く決まる\n\n・機能 アンチピリング 2WAYストレッチ イージーケア 静電気軽減 遮熱\n・デザイン きれいな表面感の素材を使用したデザインアソートジップパーカーです。\n杢グレー12のみレースディテールで今っぽさと甘さをプラスしています。\nチャコール19とモカ56は胸のシルバープレートがアクセントになっています。\n内側がサラッとした肌触りのため着心地がよく、季節の変わり目に重宝します。\n\n・おすすめスタイリング ワイドデニムやリボンカーゴなどのフルレングスボトムとの相性が抜群です。\nふんわりとしたかわいいシルエットのため、着るだけでおしゃれ度がアップします。",
+    "detail_source": "jsonld"
   }
 }

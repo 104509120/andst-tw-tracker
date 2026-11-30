@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/676388/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "オーバルモチーフのヘアカフ。\n表面の加工感が大人っぽい印象のアイテムです。\n結んだ髪につけるだけで、簡単にヘアアレンジが完成します。",
+    "detail_source": "jsonld"
   }
 }

@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/638000/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "テーブルを華やかにアップデート 鮮やかなチェック柄が目を引くオーバル型のランチョンマット。\n敷くだけでテーブルのイメージチェンジにもなり、 料理をより華やかに見せてくれます。\nお料理以外にも、お気に入りのインテリアの下に敷いても◎ 爽やかなチェックは、夏のテーブルコーディネートにぴったりです。\n■洗濯：可(洗濯ネット推奨) ■原産国：インド\n※手織りのためサイズには多少個体差がございます。\n※この製品は、結び目や糸の飛び出しが見られることがございますが、製品の特性としてご理解ください。\n\nテーブルコーディネート ランチョンマット チェック",
+    "detail_source": "jsonld"
   }
 }

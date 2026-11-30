@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045674/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "とにかく軽くて機能的、スペ軽シリーズ\n\n・素材/機能 合成皮革 軽量 A4サイズ対応\n・デザイン サイドに結んだリボンがポイントのトートバッグ。\nシンプルデザインにベーシックカラー、結び方を工夫したリボンで、大人っぽく使えます。\n口元にファスナー付きで安心。\n細めの丸ハンドルで、モード系、かわいい系、どちらのスタイルにも合わせやすいです。\n口の大きいA4対応サイズで、お出かけから通勤通学まで様々なシーンで活躍します。\nリボン PC パソコン オフィス 仕事 お出かけ 新生活",
+    "detail_source": "jsonld"
   }
 }

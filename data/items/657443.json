@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657443/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バッグにも入る超コンパクトサイズのフォームローラー。\n3種の凸凹が全身の気になる部分にアプローチします。\n持ち運びに便利で、どこでも気軽に「ながら」ケアができるアイテム。\n足裏や肩まわりなど気になる部位にピンポイントでアプローチでき、短時間でもしっかりとしたケアができます。\n\n▼その他、フィットネスグッズのランナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

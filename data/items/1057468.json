@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1057468/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "大人可愛いフワフワバラクラバ。\n首元を優しく暖かく包み込み、冬のお出かけを快適でお洒落に彩ります。",
+    "detail_source": "jsonld"
   }
 }

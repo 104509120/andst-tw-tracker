@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1045672/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "とにかく軽くて機能的、スペ軽シリーズ\n\n・素材/機能 合成皮革 2WAY 軽量 A4サイズ対応\n・デザイン ヴィンテージな雰囲気のツヤと深みのある素材に、クラシックなバックルを効かせたA4トート。\n口元にファスナー付きの安心設計。\n荷物の量に合わせて、口元を畳んでカブセのようにもデザインを変えられる2WAY仕様。\n外側ポケットはアクセントになり、マグネット付きでさっと取り出したいスマホなどの収納も安心です。\n・おすすめスタイリング クラシックな作りなので、シンプルな通勤通学スタイルにマッチします。\nスタイリングによってはY2Kっぽく仕上げるのもおすすめ。\n光沢 艶 仕事 オフィス 新生活 大容量 PC パソコン",
+    "detail_source": "jsonld"
   }
 }

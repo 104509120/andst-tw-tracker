@@ -20,7 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-01",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052430/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "【素材】\nコットン100%のナチュラルなカラミ素材を使用。\n細かなメッシュで風通しが良く、肌に張り付かずさらりとした着心地を感じられます。\n【デザイン】\nトレンドのハーフパンツ。膝が隠れる着丈に設定しました。\nダークチェックでカジュアル過ぎず、大人の方でもチャレンジしやすいデザインになっています。\nウエストゴムでリラックス感のある穿着心地は、安心感もありいつも履きたくなるアイテムです。\n\n【スタイリング】\n脚を出すことに抵抗がある方は、ゆったりレギンスやブーツ合わせがおすすめです。\nまた同素材のジャケットとセットアップでも楽しめます。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/684704/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びに便利なカラビナ付きポーチ ウシシとねえねえがワンポイントで付いた円形のポーチ。\nカラビナでバッグに装着すれば、持ち運びにもとっても便利。\nまた、バッグの中で迷子になることもなく使いたいときにパッとすぐに取り出すことも出来ます。\nコスメ類やイヤホンなど可愛く収納できるアイテムです。\n■原産国：中国\n※濃色は特に湿った状態で色落ちすることがあります。商品との組み合わせにご注意ください。\n〈ぽっこし全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞ (C)KENELEPHANT\n\nぽっこし ウシシ ねえねえ ポーチ カラビナ",
+    "detail_source": "jsonld"
+  }
 }

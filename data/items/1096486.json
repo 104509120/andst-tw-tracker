@@ -20,14 +20,13 @@
   "max_price": 2490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-01",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1096486/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "秋冬にぴったりなFボアライニングのレースアップブーツです。\n柔らかくて屈曲性があり、撥水加工が施されていて機能性もばっちり！\nフェイクレザーBLACKと、フェイクスエードBEIGEの２色展開です。\n【機能】\n■甲材に水をはじきやすい加工を施しています。\n（雨の中でのご使用は、縫い目等の部分から浸水することがあります。使用により徐々に効果がなくなります。） ■消臭・抗菌防臭機能のあるテープをつま先裏地に付随しております。\n■ボリュームのあるインソールを使用しておりサポート感のある柔らかい足あたりです。\n■甲材、裏材に柔らかい素材を使用し優しい履き心地です。\n■裏材とインソールに起毛素材を使用しており、あたたかい履き心地です。",
-    "detail_zh": "These lace-up boots with F-boa lining are perfect for fall and winter.\nIt's soft, flexible, water-repellent, and highly functional!\nAvailable in two colors: faux leather BLACK and faux suede BEIGE.\n[功能]\n■The upper material has been treated to easily repel water.\n（如果在雨中使用，水可能會從接縫等滲入。隨著使用，效果會逐漸消失。） ■腳趾內襯上貼有具有除臭、抗菌和除臭功能的膠帶。\n■Uses a voluminous insole for a soft and supportive feel.\n■The upper and lining are made of soft material for a gentle feel.\n■The lining and insole are made of brushed material for a warm and comfortable feel.",
+    "detail_ja": "秋冬にぴったりなFボアライニングのレースアップブーツです。\n柔らかくて屈曲性があり、撥水加工が施されていて機能性もばっちり！\nフェイクレザーBLACKと、フェイクスエードBEIGEの２色展開です。\n【機能】\n■甲材に水をはじきやすい加工を施しています。\n（雨の中でのご使用は、縫い目等の部分から浸水することがあります。使用により徐々に効果がなくなります。） ■消臭・抗菌防臭機能のあるテープをつま先裏地に付随しております。\n■ボリュームのあるインソールを使用しておりサポート感のある柔らかい足あたりです。\n■甲材、裏材に柔らかい素材を使用し優しい履き心地です。\n■裏材とインソールに起毛素材を使用しており、あたたかい履き心地です。\n\n素材：【合皮/ブラック19】 甲材:合成皮革 底材:合成底 【Fスウェード/ベージュ55】 甲材:ポリエステル 底材:合成底",
     "translator": "gtx",
     "detail_source": "jsonld"
   }
