@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/131294/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シンプルなメタル素材のイヤーカフ。\n変形ラインがポイントで、クールなデザインのアイテムです。\n\n素材：合金",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方がシンプルで使いやすいデザインを評価しており、特にお手頃価格で可愛さや存在感がある点が好評です。耳へのフィット感が良く、着け心地が快適であることが多くのレビューで言及されています。また、外れにくく、長時間つけても痛くならないという意見も多く、初めてのイヤーカフとしても安心して使用できるとの声が多数あります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

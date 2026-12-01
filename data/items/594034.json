@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/594034/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ーLAKOLE MEN'S NEW STYLEー トレンド感のあるデザインと質にこだわったNEW ITEM 加工感のあるボディに切替デザインが特徴的なジップパーカー。\n身幅にゆとりのあるボックスシルエットで1枚でサマになるアイテム。\n柔らかい生地で肌触りも良く着心地が良いです。\nダブルジップ仕様で開け具合を調整してスタイリングのアレンジがしやすいのもポイント。\n▼LAKOLE MEN’S NEW STYLEアイテムはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

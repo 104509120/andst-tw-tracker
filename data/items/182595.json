@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/182595/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "すりガラスのボトルで、清潔感のある印象のリードディフューザー。\n爽やかな香りの、3タイプからお選びいただけます。\nギフトにもオススメなパッケージデザインに仕上げています。\n\n【内容量】\n100ml\n【使用方法】\nボトルの蓋をはずし、付属のリードスティックを挿してご使用ください。\n本数によって、香りの強さを調節いただけます。\n【香りイメージ】\n■JUICY FRUITS/ジューシーフルーツ みずみずしい果実や野菜をイメージした軽やかな香り ■FRESH CURRANT/フレッシュカレント 甘酸っぱい赤スグリの香りをベースにしたフレッシュな香り ■ORIENTAL WOOD/オリエンタルウッド オリエンタルな雰囲気のある、スモーキーな香り ▼同シリーズの香り違いのアイテムはコチラ\n・Frostディフューザー[ホワイトモス] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

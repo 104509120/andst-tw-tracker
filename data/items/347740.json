@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/347740/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "伝統的な「削り」と「塗り」で生産された、日本製の天然木箸。\nニュアンスカラーで、和・洋の食卓どちらにも合わせやすいカラー展開です。\n麺類などもつかみやすいよう、箸先は四角にけずられています。\n\n■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可",
+    "detail_source": "jsonld"
+  }
 }

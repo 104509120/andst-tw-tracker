@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/968028/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "IHにも対応しており、全ての熱源でご使用いただける、天ぷら鍋。\n少ない油で揚げ物ができ、少量を調理する際に便利なアイテムです。\n\n■容量：1600ml ■食洗機：不可 ■電子レンジ・オーブン：不可 ■IH・直火：可",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/276034/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "差し込みベルトデザインの三つ折り財布。\n丸みのある女性らしいデザインに仕上げています。\nコインケースはオープン仕様で、出し入れもラクチン。\nシンプルなスムースとシボ感のあるシュリンク、型押しデザインの3タイプをご用意しました。",
+    "detail_source": "jsonld"
+  }
 }

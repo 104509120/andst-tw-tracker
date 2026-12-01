@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/969181/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "思わず眺めたくなるお洒落なデザインと、天然木ならではの温かみが魅力的なシェーカーボックス。\n蓋が付いているので、収納するものをしっかりと隠すことが出来ます。\nハンドクリームや消毒液、ハンカチなど毎日使うものや、お出かけの際に必要なものを収納するのに最適。",
+    "detail_source": "jsonld"
+  }
 }

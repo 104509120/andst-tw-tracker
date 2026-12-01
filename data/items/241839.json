@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/241839/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "抗菌防臭加工付き 定番人気のカラーキャップ 風合いのあるオーガニックコットンを使用したniko and ...定番人気のカジュアルキャップ。\n刺繍ロゴや配色がリニューアルして登場！\n主張しすぎないデザインで、さりげないアクセントにぴったり！\nオールシーズンで幅広いスタイリングに合わせていただけます。\n■DEODORANT（抗菌防臭） 汗帯に細菌の増殖を抑え、臭いの発生を抑制する加工をしています。\n\n帽子 キャップ ロゴキャップ ユニセックス オーガニックコットン 抗菌防臭 デオドラント",
+    "detail_source": "jsonld"
+  }
 }

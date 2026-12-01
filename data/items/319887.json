@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/319887/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "レトロなムードが可愛い配色時計 お部屋のアクセントにぴったりな、ニコアンドオリジナルデザインの時計。\n置き時計にも、掛け時計にもできる2way仕様なので、シーンに合わせて使えます。\n丸みのある数字と配色がかわいらしく、視認性も抜群。\nベージュとブルーの2色展開で、お好みのカラーを選んでいただけます。\n秒針は静穏になっており、カチコチ音がしないので寝室にもぴったり。\n新生活のお供や気分転換、ギフトにもオススメです。\n■アラーム機能付き ■単三電池×1本（別売り）\n\nインテリア 新生活 置き時計 ギフト 目覚まし時計 静音",
+    "detail_source": "jsonld"
+  }
 }

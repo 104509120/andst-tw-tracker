@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/147803/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "縁起がよく持ちやすい八角形のお箸 春を雰囲気を感じるパステルカラーにゆるやかな格子柄を デザインしました。\n4色のカラー展開で、ご家族で色分けしてお使いいただけます。\n箸先には滑り止め付き。食洗器にも対応しています。\n■食洗器：可 ■電子レンジ：不可 ■原産国：日本\n\n箸 和柄 食洗器対応 日本製",
+    "detail_source": "jsonld"
+  }
 }

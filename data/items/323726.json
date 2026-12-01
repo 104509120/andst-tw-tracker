@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/323726/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オリジナルロゴ刺繍のデザインがポイントの定番トートバッグ！\n\n■デザイン■ オリジナルロゴ刺繍のデザインがポイントのトートバッグ。\nメイン使いはもちろんブバッグとしても便利なアイテム。\nしっかりとマチがあるので収納力も抜群！\nシーズンレスで使いやすくひとつあると便利なオススメバックです。\n\n【バックの容量参考】\n・携帯\n・長財布収納可能\n・500mlのペットボトル 旅行にも便利！な大きいサイズも今年はWEB限定でご用意！ＬＦＢＡＳＩＣＢＩＣＴＯＴＥはこちらから",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/587655/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...の新たなバスシリーズ『バブリングバブル』 バスタイムが楽しくなるアイテムが登場！\nカラフルでPOPなカラーリングとオリジナルのロゴが目を惹くスパバッグ。\nサウナや温泉・ジムなどに、手荷物を1つにまとめれる持ち運びに便利なアイテムです。\nサイドがメッシュ素材なので通気性もよく、水濡れに強い素材なので濡れても安心！\n旅行用のお風呂グッズやスキンケアをまとめてパッキングするのもオススメ◎ ぜひ同じシリーズアイテムと一緒にお使い頂き、楽しいバスタイムをお過ごしください！\n【Bubbling BUBBLE（バブリングバブル）】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【Bubbling BUBBLE（バブリングバブル）】\n石鹸の泡ってなんか幸せな気持ちにさせてくれて気分をリフレッシュさせてくれる。泡のようにライフスタイルも無限大で自分色にしてほしい。Bubbling bubbleはそれぞれのバスタイムをPOPでカラフルに彩るバスシリーズです。\n\nBubbling BUBBLE バブリングバブル オリジナル サウナ 温泉 スパ バッグ トラベル",
+    "detail_source": "jsonld"
+  }
 }

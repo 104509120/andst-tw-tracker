@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/291439/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "Mサイズはフリーサイズ、Lサイズはウエストはそのままにやや長めの着丈で。\nお好みの丈感で楽しめるアイテムに仕上げたすっきりとしたナローシルエットのスカート。\n細身のシルエットでも伸縮性のある素材感で、後ろにスリットもデザインされているので窮屈さなく着用いただける1枚です。\nウエストにはゴムを使用しているので着脱しやすさもポイントです。\n【素材】\nシャリっとした感触が特徴のジョーゼット素材。\n\n【スタイリング】\nオーバーサイズトップスとの相性〇 カジュアルアイテムと合わせても上品な雰囲気をプラスできます。",
+    "detail_source": "jsonld"
+  }
 }

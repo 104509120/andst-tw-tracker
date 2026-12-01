@@ -28,5 +28,15 @@
     "to": 623,
     "amount": 267,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/880816/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "砥部焼の中でも女性らしい繊細なデザインが特徴の窯元[すこし屋]さんの器。\nさらりとした手触りのマットな質感と、ぽってりとした丸いフォルムが可愛らしい印象です。\n砥部焼は愛媛県砥部町で作られている人気の焼き物で、今回は特別に作っていただいたstudio CLIPオリジナル。\n柄はひとつひとつ職人の手で描かれ、丁寧に作られています。裏面にはコラボロゴ入りです。\n■日本製",
+    "detail_source": "jsonld"
   }
 }

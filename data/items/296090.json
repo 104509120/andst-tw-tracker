@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/296090/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ニコアンドで始めるお花のある生活 置くだけでサマになるガラス製のフラワーベース。\nデコボコ感のある味わいのある仕上がりに。\nフェイクグリーンやドライフワラーにもオススメです。\n\nフラワーベース 花瓶 インテリア グリーン 植物",
+    "detail_source": "jsonld"
+  }
 }

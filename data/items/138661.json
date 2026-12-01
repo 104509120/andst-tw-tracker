@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/138661/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フロントにポケット配置した、キャンバス地のトートバック。\nポケット部分はフェイクレザー素材を使用しているため、スタイルを選ばずご使用いただけます。\n\n【素材】\n・ナチュラルな風合いのキャンバス素材。\n・しなやかで程よい厚みのある生地。\n【デザイン】\n・A4サイズ収納。\n・500mlペットボトルが入るサイズ。\n・フェイクレザーとのコンビできれい目な雰囲気に。\n・カジュアルにもきれい目にも合わせやすく、スッキリしたミニマルなデザイン。\n・イヤホンや鍵などの細かい荷物を整理しやすい内ポケット付。",
+    "detail_source": "jsonld"
+  }
 }

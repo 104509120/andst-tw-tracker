@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/580214/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "楽チンなのに体型カバーも叶う デイリー使いにおすすめなニットチュニック\n\n【素材】\n膨らみのあるあるキー素材を使用。\n温かみがあり、ふっくらとした優しい印象です。\n【デザイン】\n12ゲージで作成された配色カノコ柄のニットチュニック。\nゲージを上げることでチュニック丈でも軽い仕上がりに。\n腰回りやお尻をすっぽりと隠す安心丈で、楽な着心地なのも嬉しいポイントです。\nトップス ニット 鹿の子 チュニック\n\n【スタイリング】\nパンツを合わせることで、デイリーに活躍するカジュアルコーデに。\n薄手のインナーをレイヤードしても◎",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 693,
     "amount": 297,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/117655/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ゆらぎのあるガラスを使用した水耕栽培仕様のフラワーベース。\n中身がゆらゆらとして見える、雰囲気のあるガラスが魅力です。\n内皿を外して花瓶としても使用いただけます。",
+    "detail_source": "jsonld"
   }
 }

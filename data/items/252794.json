@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/252794/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "真空二重構造で、冷たい飲み物も温かい飲み物も、しっかり適温キープするステンレスマグカップ。\n温かい飲み物が冷めにくい蓋つきです。\n開閉がなめらかで、蓋を締めたときに中身が飛び散りにくいグリップスライドを採用。\nパーツが分解できて洗いやすいのも嬉しいポイント。\n\n■容量：390ml ■耐熱温度：100℃ ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 >>>取り扱い説明書はコチラ",
+    "detail_source": "jsonld"
+  }
 }

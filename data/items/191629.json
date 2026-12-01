@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/191629/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "4つのステップで爪の表面を整える、爪磨き。\n順番に磨いていくことで、ツヤツヤの素爪になります。\n\n【ご使用方法】\n1.ホワイトの面 爪の長さ、形を整えます。\n2.薄いグレーの面 爪表面の凹凸を整えます。\n3.濃いグレーの面 表面を滑らかにします。\n4.ロゴのある面 仕上げに表面を磨きます。\n▼ネイルグッズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

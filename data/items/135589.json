@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/135589/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カレーやスープがすくいやすい形状の深プレート。\nグッドデザイン賞を受賞した器で、少し深さがある使い勝手の よいサイズはパスタやサラダにも様々なシーン活躍します。\nリムがあるので、あたたかいメニューを盛り付けた時にも リムをつかめば持ちやすいところも使いやすいポイント。\n和食にも洋食にもどんな料理にも似合う使いやすい器です。\n\n・電子レンジ、食洗機：可、オーブン：不可\n・原産国：日本\n※商品はひとつひとつ焼き上がりが異なりますが、斑点や色のムラ、濃淡などは趣のある風合いであり、焼き物の特性としてご了承ください。",
+    "detail_source": "jsonld"
+  }
 }

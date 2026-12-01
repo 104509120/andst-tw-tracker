@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/138249/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\n\n2点セットのコースター。\nグラスやマグを置いて使うのにちょうど良いサイズ感です。\nプチプラなのでギフトにもおすすめ。\n■耐熱温度：80℃ ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

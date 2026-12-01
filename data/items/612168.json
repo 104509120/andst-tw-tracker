@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/612168/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いちご新聞のデザインでキャラクターの顔をシリコン素材で製作したリップキャップ。\nオリジナルのクリアスティックもセットになっているので、 キーホルダーとしてもリップキャップとしても活躍するアイテムです。\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661\n\n素材：樹脂、鉄",
+    "translator": "gtx",
+    "detail_source": "jsonld",
+    "review_ja": "良い点\n多くの方が、可愛さを強調しており、特にキャラクターのデザインが魅力的だと感じています。リップキャップとしての機能性も評価されており、バッグの中でリップが迷子になりにくい点が好評です。手にしっくりくる素材感や、存在感のあるデザインが高く評価されています。また、リップ以外にもアトマイザーやチャームとしての活用法があることも喜ばれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

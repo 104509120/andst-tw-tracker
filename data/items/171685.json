@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/171685/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "『毎日のお掃除に、お洗濯に、お片付け。いつもの時間をハッピーに。』\n\n清潔感のあるホワイトカラーのシンプルで使いやすい救急箱です。\nお薬などを入れておくだけでなく、裁縫道具を入れたり、小物入れとしても活躍します。\nウッドとホワイトカラーのスチールの組み合わせで、ナチュラルで清潔感のあるデザインです。\nHOUSE HOLD GOODSシリーズのリビング収納アイテムです。\n\n[HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使えるシリーズ感にこだわりました。",
+    "detail_source": "jsonld"
+  }
 }

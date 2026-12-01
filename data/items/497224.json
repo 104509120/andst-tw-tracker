@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/497224/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いろんなポーズが可愛いクマの箸置き 木彫りで作ったstudio CLIPオリジナルの箸置き。\n立ったり寝たり…いろいろなクマの可愛い仕草を表現しました。\n箸置き以外にも、小さなオブジェとして飾っても◎ ご家族間でモチーフ違いで並べれば、賑やかな食卓になりおすすめです。\n■原産国：中国\n\nクマ 木彫り 箸置き テーブルウェア",
+    "detail_source": "jsonld"
+  }
 }

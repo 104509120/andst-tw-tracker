@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/269024/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ニューヨーク発祥の老舗テーブルウエアブランド エッジの効いたユニークなデザインが魅力 犬好きにオススメなFISHS EDDYのキャンバス地ペンケース。\nカラフルな犬たちと配色のファスナーが目を引く、キュートで大人も持ちやすい絵柄です。\nバッグにも入れやすく、マルチに使えるマチの無いシンプルなデザイン。\nぜひシリーズのグッズと揃えてお使いください。\n＞＞【FISHS EDDY】インスタアカウントはこちら\n【FISHS EDDY(フィッシュエディ)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【FISHS EDDY(フィッシュエディ)】\n1986年、アメリカ・ニューヨークで創業された食器＆テーブルウエアブランド。\nニューヨークの街並みや名所をモチーフにしたアイテムをはじめ、個性的なデザインを中心に、 アメリカンヴィンテージ風の食器や、POPでウイットに富んだデザインを起用したユーモラスな食器を取りそろえる。\n\nFISHS EDDY フィッシュエディ ステーショナリー ペンケース 犬 ドッグ 総柄",
+    "detail_source": "jsonld"
+  }
 }

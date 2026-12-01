@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/130519/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "選ぶのが楽しいプチプラセット☆\n\nコスパ◎なヘアゴムセット。\n華奢なリボンから、上品なパール・ポイントになるガラスなど様々なデザインでご用意。\nどれも使いやすいカラーです。\nご家族やお友達とのシェアもおススメ。",
+    "detail_source": "jsonld"
+  }
 }

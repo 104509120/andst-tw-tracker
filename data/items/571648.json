@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/571648/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽くて暖かいエアマール素材のフードコート\n\n撥水加工を施しているので雨や雪にも強いアウターです！\n寒い季節に重宝するアウターなので、この冬にぴったり！\n女の子はスカート合わせのスタイリング、男の子はスウェットパンツなどのスタイリングがおすすめです！\nまた親子コーデもお楽しみいただけます♪\n【大人サイズはこちら】\n☆523887\n【撥水加工付き】エアサーマルマルチWAYロングコート→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

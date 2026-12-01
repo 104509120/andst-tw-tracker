@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/570837/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "『LAKOLEオリジナルのお花イラストなどを用いた、フラワーシリーズ』 おうちの中でもおでかけをする時でも、毎日が楽しくなるようなカラーやデザインで生活を彩るグッズを取りそろえました。\n\n優しいミルキーカラーのフラワーベース。\nカラフルな色合いと可愛らしいフォルムが、お部屋のインテリアのアクセントになります。\n\n■内容量：270ml\n※安定した水平な場所でご使用ください。\n※強い衝撃を与えないでください。\n※直射日光の当たる場所や、火気の近くで使用しないでください。\n※花器以外の用途では使用しないでください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

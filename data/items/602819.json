@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/602819/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いちご新聞のデザインのトイキーホルダー。\n大き過ぎず、ちょうど良いサイズ感が特徴のぬいぐるみキーホルダーです。\nキーホルダーの金具部分が取り外し可能な仕様になっているので、ぬいぐるみとしても使えます。\nいちご新聞それぞれのステッカータグが付いているのも嬉しいポイントです。\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "jsonld",
+    "review_ja": "良い点\n多くの方が可愛さやサイズ感に満足しており、特にバッグに付けやすい点が好評です。プレゼントとしても喜ばれることが多く、デザインの多様性が魅力とされています。再販を希望する声も多く、人気の高さが伺えます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

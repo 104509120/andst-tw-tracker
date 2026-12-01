@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/322585/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ユニークな箸置きをお探しの方にオススメ！\n麻雀パイをモチーフにデザインされた、遊び心のある箸置き。\nインパクト抜群のアイテムなので、お食事の際に話題のネタになるかも！\n麻雀好きさんへのプチギフトにもおすすめです。\n\nオリジナル チュン カトラリーレスト イーソウ 箸置き ウーピン 麻雀牌 テーブルウェア",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/986000/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フレームの中にドライフラワーを閉じ込めたフォトフレーム。\n透明の樹脂を使用することでよりお花に存在感を与え、 ピンクとパープルのお花を使い、大人っぽく仕上げました。\nお花好きの人へのプレゼントにもおすすめです。\nこちらのフォトフレームは、置き掛けで飾っていただけます。\n\n※本製品はハンドメイドで天然素材を配置し樹脂を流し込んでおりますので、隙間に空気の気泡が入ったり、位置や色など、製品ひとつひとつに個体差がございます。また、花びら・植物などのかけらもデザインの一部で不良品ではございません。",
+    "detail_source": "jsonld"
+  }
 }

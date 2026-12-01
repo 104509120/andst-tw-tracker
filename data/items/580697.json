@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/580697/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デザイン性と機能性を兼ね備えたクオリティの高い一足\n\n■ポイント 上品な光沢と柔らかな履き心地、取り扱いの簡単さが特徴のシンセティックレザーを使用した、RAGEBLUEの人気定番シューズです。\nプレーントゥ/モカシン/コインローファーといった3種類のデザインをご用意しているので、スタイルに合わせてお好みをお選びいただけます。\nさらに、存在感のあるラギッドソールをベースに、RAGEBLUEにしかないオリジナルの型となるソールを開発。\n耐久性や耐摩耗性に優れ、グリップ力が高いラバー素材を使用しているので、長く愛用いただけるのも魅力のひとつです。\nタッセルローファー04は、タッセルを外して、コインローファーとしても使える2WAY仕様になっています。\n\n====== ■参考サイズ S：25.5~26cm M：26.5~27cm L：27.5~28cm ======",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 396,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/575282/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "生地と同色のロゴ刺繍を施したバケットハット。\nロゴがさりげなく、大人っぽい印象のアイテムです。\nカジュアルにもクリーンにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

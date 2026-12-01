@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/124586/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ウッドとアイアンの異素材を組み合わせたベンチハンガー。\nベンチとハンガーが一体になった家具で、玄関先に置いて靴を履く時の腰かけとして使用したり、バー部分にはハーフコートなどのアウターをかけたり、ストールやマフラー、帽子やバッグなど、よく身に着けるお気に入りの装飾小物をかけておくにも便利です。\n座面下にはパイプ棚を取り付け、靴やシューズケア類、ルームシュールなどを置いたりと様々な収納が可能。\nS字フック×3点が付属しています。\n・座面の高さ：42cm\n・耐荷重/バー：約5kg、座面：約80kg\n※使用環境によりガタツキが生じる場合がございます。脚の隙間が生じる部分に付属のフェルトを貼り付け調節してください。",
+    "detail_source": "jsonld"
+  }
 }

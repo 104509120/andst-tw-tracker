@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/985541/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然素材の柳で作った持ち手付きバスケット。\nどこか懐かしいような素朴なあたたかみがあり、横長のスマートな形は置いても圧迫感がなく、縦にしてちょっとしたデッドスペースにも収まります。\n\n※天然素材を使用しているため、色味やサイズ、形状などの仕上がりに個体差があります。製品の特性としてご理解ください。",
+    "detail_source": "jsonld"
+  }
 }

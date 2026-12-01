@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/286543/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いびつなフチでクラフト感のある、日本製美濃焼きのお皿。\n深さがありスープやフルーツ、さまざま用途に使えて便利なアイテム。\n薄めのつくりで、軽量なのも嬉しいポイント。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※こちらの商品は、色むら、釉だれなど個々の質感に差が生じる場合がございます。\nご使用に際しては問題ございませんので、予めご了承ください。\n▼Mサイズはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176835/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "転がりにくい角型形状の、シリコン製菜箸。\n持ち手の部分は丸型にすることで、手にフィットして扱いやすい形状に仕上げました。\n\n■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可 ■耐熱温度：230℃(表面：シリコーンゴム)",
+    "detail_source": "jsonld"
   }
 }

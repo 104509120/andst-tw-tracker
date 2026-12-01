@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/494534/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "1枚でトレンド感。着るだけで洒落るベロアTEE ■素材特性 肌触りが気持ちいいベロア生地で作られています。\n■デザイン 動くたびに表情を変える、上品なツヤと光沢感が新鮮なベロア素材のTEEブラウス。\nいつものトップスと差し替えるだけで今っぽい雰囲気のスタイリングに。\nカラーは着回しやすいチャコールとブラウンの2色展開。\n大人カジュアルなスタイリングにもぴったりな1枚です！\n■おすすめスタイリング デニムやスラックスに合わせた大人カジュアルスタイルや、ビスチェを重ねた旬なレイヤードコーデもおすすめです◎\n\nトップス ベロア TEE ブラウス",
+    "detail_source": "jsonld"
+  }
 }

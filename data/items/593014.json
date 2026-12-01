@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/593014/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "使い勝手の良いコースター studio CLIPで人気のフラワードット柄を使用したコースター。\nコットン生地にラミネート加工を施しました。\nラミネート加工をすることで生地に水が染み込みにくく、 食べこぼしても布巾でさっと拭くことで汚れを落としてくれます♪ 和洋選ばず使い勝手の良い便利な一枚です。\n同じ生地を使用したランチョンマットもございます。\n揃えて使用するのもおすすめです。\nランチョンマットはこちら＞＞ ■原産国：日本 ■仕様：洗濯不可（ラミネート加工のため）\n※生地裁断のため、柄の出かたはアソートになります。\n\nボタニカル コースター フラワードット 日本製",
+    "detail_source": "jsonld"
+  }
 }

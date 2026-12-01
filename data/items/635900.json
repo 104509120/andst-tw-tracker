@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/635900/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ｰｰｰ\n■ポイント\n安心のステンレス素材で仕上げたデザインバングルが登場。\n程よい光沢のあるシルバーバングルは、コーディネートをより上品で洗練された印象に。\nシンプルなデザイン性で仕上げましたので、様々なスタイリングに合わせやすくなっています。\nベロア調の高級感溢れる黒巾着袋も付属しているので、ギフトやプレゼントにもおすすめです。\n\n素材：本体：ステンレス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

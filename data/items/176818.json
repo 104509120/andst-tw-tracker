@@ -28,5 +28,15 @@
     "to": 133,
     "amount": 57,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176818/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽くて使いやすい、フライ返し。\n\nナイロン製のため、フライパンや鍋を傷つけにくいのも、うれしいポイント。\n裏側に突起があるので、先端を付けることなく、横置きすることが可能。\n調理中に一時的に置きたいときに、便利です。\n■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可 ■耐熱温度：220℃",
+    "detail_source": "jsonld"
   }
 }

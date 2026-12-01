@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 78,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/601593/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなデザインでデスクやどんな場所にもあうスタンドカレンダー。\n使用月に合わせて、曜日が記載されているプレートを移動させることで、通年お使いいただけます。\n\n※製品の特性上、毎月31日まで表示されます。",
+    "detail_source": "jsonld"
   }
 }

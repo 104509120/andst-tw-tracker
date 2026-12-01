@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/494037/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デコルテラインを涼やかに演出 涼し気なビーズが夏スタイルにぴったりのチョーカー。\n選ぶのも楽しいアソートデザインで、デコルテラインに爽やかな印象をプラスします。\nTシャツ＋デニムやワンピースなど、シンプルコーデのアクセントにもおすすめです。\n\nアクセサリー ネックレス チョーカー ビーズ",
+    "detail_source": "jsonld"
+  }
 }

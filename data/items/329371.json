@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/329371/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日本製のシンプルな長角型の小皿。\n少し深さがあるので醤油皿としてぴったりな形状です。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※生産工程上、色ムラなど多少の個体差があります。",
+    "detail_source": "jsonld"
+  }
 }

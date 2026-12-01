@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/598962/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トップスにもボトムにもレイヤード可能♪ 今年らしいスタイリングに仕上がるバルーンキャミ\n\n■Design ふんわりとした立体的なバルーンシルエットがトレンド感抜群のアイテム。\n裾にはドローコードが付いているので、絞ることでシルエットの調節が可能♪ キャミソールとしてトップスに重ねるスタイルはもちろん、紐をしまってバルーンスカートのようにボトムに重ねるスタイルも楽しめます。\n■Material ハリがある素材を使用しているので、ふんわりとしたシルエットでも甘い印象になりすぎず、カジュアルスタイルにも馴染みます。\n上部はゴム仕様で、伸縮性があるので、幅広いアイテムに重ねやすいところが◎ ■Styling シャツやカットソー、スウェットに重ねるスタイルがオススメです。\nデニムの上に重ねた、ボトムレイヤードスタイルも今年らしく◎",
+    "detail_source": "jsonld"
+  }
 }

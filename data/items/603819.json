@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/603819/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ロングシーズン使える！\nどんなコーデもオシャレに見せるロゴプリントニット\n\n■Design ルーズなシルエットが可愛いロゴデザインが特徴のニットプルオーバー。\nヴィンテージライクな色落ち加工がJEANASISらしさを表現しています。\n腰周りをすっぽりと覆うゆったりとしたサイズ感なので体系カバーにも★ 袖にもボリュームを持たせているので女性らしさが出るのもポイント◎ ■Material 綿100%なのでニットでも厚すぎず秋口から長い期間着用できるアイテム。\nニット特有のチクチク感が少なく、ストレスフリーな着心地です。\n■Styling ゆったりしたデザインなのでスリムなシルエットのパンツやスカートとの相性◎ トレンドの柄ボトムスと合わせると今年らしいスタイリングが完成します。\n※本製品は生産の過程で加工の風合い・色味に個体差が生じます。\nレイヤードインナーシリーズはこちら",
+    "detail_source": "jsonld"
+  }
 }

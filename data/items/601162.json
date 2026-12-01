@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/601162/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIMで人気の「満たされニット」のニットプルオーバー\n\nマタニティと同じデザインのニットなので、お揃いコーデも楽しめる1枚です！\n暖かく柔らかい素材なのでチクチクしにくく、お子様にも優しいニットになっています。\n丈は少し短くなっているのでユニセックスで着用しやすいです。\n【マタニティアイテムはこちら】\n☆601133\n【産前・産後対応】マタニティ／ハーフZIPロゴニットチュニック→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

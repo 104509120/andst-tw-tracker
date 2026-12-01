@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/572202/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ルーズ感を出したシルエットが新鮮な一着 カジュアルから綺麗めまで幅広い着こなしにおすすめなストレートパンツ\n\n【素材】\n秋らしいコーデュロイを使用。\n軽く柔らかな風合いの素材感です。\n【デザイン】\nルーズなシルエットが新鮮なストレートパンツ。\n股上を少し長めに設定し、腰回りはすっきりとしたデザイン。\nカジュアルすぎず、脚を長く見せてくれるので綺麗めな着こなしとも好相性です。\nボトム パンツ ストレート イージーパンツ\n\n【スタイリング】\nシャツやスウェット、ニットを合わせたカジュアルな着こなしがおすすめ。\nブラウスやフリルトップスなど女性らしいアイテムとの合わせも素敵に決まります。",
+    "detail_source": "jsonld"
+  }
 }

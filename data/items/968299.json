@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/968299/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなデザインの、日本製美濃焼きシリーズ。\n大人気のシリーズに、小鉢が登場しました。\nどんな食卓にも合わせやすい、豊富なカラーバリエーションをご用意しました。\nリーズナブルなお値段ながら、雰囲気のある質感の釉薬を使用しており、カラーによる違いもお楽しみいただけます。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可 ▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

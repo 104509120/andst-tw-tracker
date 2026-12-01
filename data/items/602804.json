@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/602804/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "綿素材に「mojojojo」のフェイスの刺繍デザインを施したカンバッジミラー。\n薄くて軽量なので、ポーチやミニバッグに収納しやすいアイテムです。\nコラボアイテムのキンチャクポーチとセット使いも可愛くておすすめです。\n■mojojojo（モジョジョジョ）について ぬいぐるみ作家の尾崎歩美さんが展開するぬいぐるみ・雑貨ブランドです。一つひとつ手縫いで作られるぬいぐるみには、独特の表情と素朴な温かみがあり、多くのファンに支持されています。2024年7月にカプセルトイとして発売されたフィギュアマスコットが「ゆるくてかわいい」とSNSを中心に話題となり、Instagramのフォロワー数は9万人を超え、グッズも完売が続出している注目ブランドです。",
+    "detail_source": "jsonld"
+  }
 }

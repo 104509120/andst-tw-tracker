@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/598024/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "細かいもの、まとめてスッキリ！\n仕分け上手なダブルジップポーチ カバンの中の小物をすっきりまとめられる、便利なダブルジップポーチ。\nファスナーが2つ付いているので、カードや鍵、リップや目薬などを仕分けて収納できます。\n軽くて丈夫なナイロン素材で、普段使いはもちろん旅行やフェスにもぴったり◎ カラフルな配色がポイントで、ユニセックスでお使いいただけます。\n\nファスナー ポーチ カラフル ストラップ ニコロゴ スマホショルダー ストラップ付き 小物収納 プレゼント ユニセックス",
+    "detail_source": "jsonld"
+  }
 }

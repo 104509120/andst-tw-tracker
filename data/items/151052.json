@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/151052/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クッション性とデザイン性を兼ねそなえた、キルティングシリーズ。\n自立するスクエア型のポーチ。\n\n口が大きく開くので、中身が見やすく出し入れしやすいのがポイント。\nポケットや仕切りが充実しているので、細かいアイテムの整理も楽ちんです。\nガジェットケースやコスメ収納として、デスクや洗面所に置いても使いやすいデザインに仕上げました。\n▼その他、キルティングシリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

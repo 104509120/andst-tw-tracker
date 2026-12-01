@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/497752/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "リボンモチーフのピアス。\nビジューをあしらった可愛らしいデザインです。\n\n素材：合金 プラスチック ガラス ポスト：チタン",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が職場用にあまり大きくなく華美すぎないデザインを求めており、理想通りのサイズ感や可愛さに満足されています。リボンの形がはっきりしている点や、キラキラとした印象が好評です。プチサイズながらも存在感があり、愛用する方が多数いらっしゃいます。お値段についてもお得感を感じている方が多く、コストパフォーマンスが良いとされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

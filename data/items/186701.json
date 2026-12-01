@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 78,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/186701/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "サッと着脱しやすい、前あきタイプのスリッパ。\nソール部分はクッション性と厚みがあり、長時間履いていても足が疲れにくい形状に仕上げています。\n細身のシルエットなので、室内でもすっきりとした足元でお過ごしいただけます。",
+    "detail_source": "jsonld"
   }
 }

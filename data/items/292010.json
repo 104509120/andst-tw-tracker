@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/292010/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "PC周りのケーブル類やモバイルアクセサリーの収納に！\nドット見えするミニペイズリー柄デザインのポーチ。\n小物類をすっきり収納できるように様々の種類のポケットがあり、 メイクポーチとしても、普段使いする身の周りの小物類の収納にも。\n内生地を色を変えて、収納物を見やすい色使いにしています。\n\nポーチ ペイズリー",
+    "detail_source": "jsonld"
+  }
 }

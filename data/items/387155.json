@@ -18,5 +18,15 @@
   "first_seen": "2026-11-25",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/387155/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ヴィンテージライクなインテリアアイテム◎ 味わい深い風合いのカウベルを6つ繋げたインテリアオブジェ。\n窓辺に吊るしたり、壁に掛けたりするだけで、空間にヴィンテージな雰囲気をプラスしてくれます。\nウッドやアイアン、ドライフラワーなど、異素材との組み合わせも相性抜群◎ お部屋のアクセントとしておすすめです。\n\nインテリア ヴィンテージ ベル",
+    "detail_source": "jsonld"
+  }
 }

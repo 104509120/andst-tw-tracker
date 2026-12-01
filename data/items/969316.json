@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/969316/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち手は持ちやすい八角、箸先は掴みやすい先角の形状を採用し、使いやすさを追求したお箸。\n手の大きさに合わせて、3サイズをご用意しました。\nご家族で揃えてお使いいただけます。\n\n■食洗機：可",
+    "detail_source": "jsonld"
+  }
 }

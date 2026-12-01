@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/326338/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 毎年大人気の撥水パンツが登場。\nサイドのパイピングデザイン、 裾のラバーパッチがアクセントに。\nウエストはゴム＋紐の安心仕様。\n裏地付きで透けにくいのもウレシイポイント。\nとっても軽くてはきやすく、涼しく着用できます。\nカラーも豊富でコーデで自分好みを見つけてね！\n◆素材 夏のレジャーに大活躍の撥水加工が施されたナイロン素材。\nハリ感がありますが気軽にはきやすい軽い生地です。\n\n◆スタイリング Tシャツと合わせるスポーティースタイルや、 シャツ、羽織りと合わせるカジュアルスタイルがおすすめ。\nあえてルーズなアイテムと合わせて裾からパンツをチラ見せさせるのもGOOD。\nコーデの主役になること間違いなしです！\n◆商品仕様 ウエストゴム：あり アジャスター：なし（ひもあり） ファスナー：なし",
+    "detail_source": "jsonld"
+  }
 }

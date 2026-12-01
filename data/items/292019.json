@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/292019/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "eneral Purpose Case Mini： 楽しみ方色々、手のひらサイズのちょこっと収納ケース nahe定番のジェネラルパーパスケースの見た目そのままに、 ぎゅっとサイズダウンしてポールチェーンを付けました。\n手のひらに収まるほどのキーホルダーサイズで、鞄やポーチ などにくっ付けて楽しめます。\n小銭やアクセサリー、薬などのこまごました小物の収納に。\n透明の窓から中身が見えるのでサッと使いたい時に迷いません。\nちなみに裏面にもポケット付きです。\n\nパスケース キーホルダー nahe ネーエ",
+    "detail_source": "jsonld"
+  }
 }

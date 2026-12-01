@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/591510/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お出かけにピッタリなミニトートバッグ。\n大人っぽいレピピロゴデザイン＋甘めフリルデザインがポイントに。\nショルダー付で斜めがけや肩掛けも◎ マチがしっかりあるので、 500mlのペットボトルも、お財布やポーチなどもしっかり入るサイズ感です！\n推し活やライブ参戦にも。",
+    "detail_source": "jsonld"
+  }
 }

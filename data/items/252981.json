@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/252981/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手軽に、キブンは町中華 レトロ可愛いニコアンドの中華食器シリーズ niko and ...からオリジナルの中華食器シリーズが登場！\n丼物やラーメンなどの中華料理に欠かせないレンゲ。\nさりげないラーメンとチャーハンのイラストと「にこあんど」のロゴがポイント◎ おうちで中国料理店のようなテーブルコーディネートが楽しめます。\nぜひシリーズの食器と揃えてお使いください。\n■電子レンジ：可 ■食器洗浄機：可 ■オーブン：不可 オリジナル中華食器シリーズはこちらをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\n中華食器シリーズ 中華食器 食器 レンゲ スプーン 町中華 食器 蓮華",
+    "detail_source": "jsonld"
+  }
 }

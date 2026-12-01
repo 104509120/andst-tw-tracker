@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/143609/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日本製の美濃焼き茶碗。\nお手頃価格なので複数揃えて、ご家族や来客用としてもおすすめです。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※生産工程上、釉薬のムラなど多少の個体差があります。\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

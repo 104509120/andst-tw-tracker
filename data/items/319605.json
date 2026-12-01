@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/319605/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "パッと目を引く明るいポーチ インドのカラフルなブロックプリントが目を引くポーチ。\nポップな配色なので持つだけでテンションが上がります。\n横長形状でたっぷりサイズ感なので、日焼け止めやスプレー類などの持ち運びにも◎ 内側には嬉しいポケット付きです♪ ■原産国：インド\n※インドの伝統的なプリント工法で、手作業で1色ずつ色を重ねて柄を作っています。\nプリントの擦れは職人による手仕事ですので、味としてお楽しみください。\n\nポーチ 収納 小物収納 ブロックプリント",
+    "detail_source": "jsonld"
+  }
 }

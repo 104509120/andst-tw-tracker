@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/145488/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ミニショルダーとスクエア型のポーチがセットになったバッグ。\nポーチは取り外し可能でお好きな位置に付け替えられ、他のバッグに付け替えて使うことも可能です。\n小さいながらメイン荷室とフロントポケットがあるので小物を分けて入れられます。",
+    "detail_source": "jsonld"
+  }
 }

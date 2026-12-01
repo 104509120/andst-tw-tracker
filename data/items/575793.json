@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/575793/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "低身長さん、高身長さんにもおすすめ！\nWEB限定サイズが登場♪\n【デザイン】\n驚きの伸縮性で履いた人を虜にする大人気アイテム 「820141 ISKOスキニー」の素材を使用。\n秋冬の注目アイテム、フレアデニムが登場です。\nストレッチ性があるので身体にぴたっと寄り添い、 美脚見えする計算されたフレアシルエットは 愛されアイテムになること間違いなし！\n\n【スタイリング】\nハイウエストデザインなので、コンパクトなトップスとも 相性抜群です。\nワンピースとのレイヤードコーデもすっきりと合わせていただけます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/606833/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びに便利なコンパクトミラー。\nふわふわモコモコのクマとハートのデザインで 使うたびに癒されそう◎ 通常のミラーと、拡大鏡のミラーの2面タイプで使いやすさも抜群。\nお友達とお揃いやプレゼントにもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/856508/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然木の風合いが魅力◎ 天然木の素材感を生かした、niko and ...オリジナルボードのLサイズ。\n一点一点形や色味に個性があり、また使うほどに馴染み、風合いが変化していくのが楽しめます。\nアメリカンダイナーをイメージした、ちょっとレトロなムードが今っぽいアイテム。\nサイズ違いもございます◎ ☆[GLORIOUS DINER]マボガニーボードM ＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\n天然木 アメリカンダイナー レトロ ボード インテリア",
+    "detail_source": "jsonld"
+  }
 }

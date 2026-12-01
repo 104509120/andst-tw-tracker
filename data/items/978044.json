@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/978044/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ガラスにブラス素材の蓋を組み合わせたキャニスター。\nどちらの素材も凸凹としたハンドメイドの風合いが魅力のハンマートン仕上げです。\nブラスは無塗装仕上げのため、経年変化もお楽しみいただけます。\n\n※ブラスは柔らかく変形しやすいため、歪みがある商品があります。ご了承ください。\n※ハンドメイド製品のため、個体差があります。\n製品の特性としてご理解ください。",
+    "detail_source": "jsonld"
+  }
 }

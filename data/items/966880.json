@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/966880/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マットで重厚感のある陶器ボトルのリードディフューザー。\nシックな色展開で、どんなインテリアにも馴染みます。\nご使用後はフラワーベースとして使うのもおすすめ。\n\n■内容量：100ml\n【使用方法】\n陶器へ液体を入れ、付属のリードスティックを挿してご使用ください。\n本数によって、香りの強さを調整いただけます。\n【香りイメージ】\n■Spicy Flora/スパイシーフローラ 甘さの中にスパイシーさを感じる落ち着く香り。\n■Luck Flower/ラックフラワー 上品でやわらかな新緑の香り。\n■Modern Mandarin/モダンマンダリン ライムの中に刺激的なバジルを香り感じるモダンな香り。",
+    "detail_source": "jsonld"
+  }
 }

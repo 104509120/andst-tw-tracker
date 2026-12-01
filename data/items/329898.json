@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/329898/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "集めたくなるデザインマグ 毎年人気のデザインマグから秋冬バージョンが登場しました。\n今回は、今までにない大き目の大人っぽい柄もお作りしております。\nつい集めたくなるかわいいデザインは、ギフトとしてもおすすめです。\n■食洗器、電子レンジ：可 ■オーブン：不可 ■原産国：中国\n※手作業で仕上げているため、色むらがでてしまいますが商品の特性としてご理解下さい。\n\nマグカップ コップ ギフト",
+    "detail_source": "jsonld"
+  }
 }

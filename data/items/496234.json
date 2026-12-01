@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/496234/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "2連風モチーフのヘアカフ。\n上品な印象で、オンオフ問わずにお使いいただけます。\n\n素材：合金 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方がデザインや色合いを気に入っており、特に可愛らしさやおしゃれさが評価されています。シンプルで使いやすく、どんなコーディネートにも合わせやすいとの声が多数寄せられています。オフィスや日常のアクセントとして重宝されており、忙しい時にも簡単に使用できる点が好評です。手頃な価格で高見えするため、コストパフォーマンスが良いと感じる方も多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

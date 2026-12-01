@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/602199/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "目をひく新鮮なドッキングデザイン 存在感のあるドッキングニットプルオーバー\n\n【素材】\n綿ポリエステルの軽い裏毛とニットをドッキング。\nチクチクせず着心地が良いのも特徴です。\n【デザイン】\nお袖と襟をニットで作り、カットソーと合わせたデザイン。\nニット部分とカットソー部分がやや微配色になっており、抜け感のある仕上がりに。\nトレンドのフリンジが施されたお袖で季節感も感じられる一枚です。\n\n【スタイリング】\nゆったりシルエットなので、シンプルにパンツやナロースカートなどと合わせていただくのがおすすめ。\nインにシャツをレイヤードした着こなしも◎",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/994619/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大きめの刺繍デザインがかわいい、ハンドタオル。\nふんわり肌触りの良い、パイル生地を使用しています。\n吸収性もよく、日常使いにぴったりのアイテムです。\n同デザインのミラーと一緒にギフトにもおすすめ。\n\n▼同デザインのミラーはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/574895/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "微光沢できめ細かなフェイクレザーを使用したショルダーバッグ\n\n【デザイン】\nフラップ＋ファスナーの2重構造。ファスナーは開けたままでもフラップがあるので安心。\nやや太めのベルトでマニッシュな印象にも。\nベルトが固定されていないので、ボディバッグとして体型にフィットしやすく仕上げました。\nコンパクトながら500mlペットボトルの収納可。\n【スタイリング】\nジャケット合わせで辛めに。\nシンプルコーデに斜め掛けでプラスすればスタイリングのポイントに。\n※フェイクレザー×ナイロン10(新色)、コンビカーキ70(新色)はフラップ部分がフェイクレザー、ボディ部分がナイロン素材となります。",
+    "detail_source": "jsonld"
+  }
 }

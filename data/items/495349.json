@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/495349/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n傘の目印になるアンブレラストッパー。\nお手持ちの傘の柄に簡単に取り付け可能。\nテーブルなどに傘を置く際、滑り落ちにくくなります。\n\n※柄の直径は15～20mmに対応しています。\n※傘の柄の素材や形状によっては取り付けが困難な場合がございます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/972489/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トイレットペーパーを保管できる、ストッカー。\n12ロールがそのまま収納できます。\n\n持ち手付きなので、買い物後の持ち運びもラクチン。\nトイレットペーパーだけでなく、新聞などの古紙の保管や、お子様のおもちゃなどの収納としてもお使いいただけます。\n※通常のトイレットペーパーロール(紙幅11.5cm×巻き取り径12cm)をご使用いただく想定の商品です。異なるサイズのものをご使用される場合は、収納可能数が変わります。予めご了承ください。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/343135/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "閉じたときに自立してくれる カワイイ＆便利なアニマル傘 可愛くて便利なアニマルモチーフの雨傘。\n柄の部分は見ているだけで和みそうなアニマルのデザイン。\n先端にスタンドが付いているので、閉じたときは自立してくれます。\n雨の日のお出かけも楽しい気分になれそうな、自慢したくなるアイテムです。\n\n傘 長傘 アンブレラ オウム アニマル 鳥",
+    "detail_source": "jsonld"
+  }
 }

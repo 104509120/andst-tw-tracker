@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/451935/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n表生地が撥水加工された折り畳み傘ケース。\nペットボトルも収納できる、便利なアイテムです。\n内側はマイクロファイバー生地なので、濡れたまま傘を収納可能。\nボタン付きループベルトがあるのでバッグなどに装着できます。\n使わないときはくるくるまとめてコンパクトに持ち運べるのも嬉しいポイント。\n\n※完全防水ではありません。使用後はよく乾燥させてください。",
+    "detail_source": "jsonld"
+  }
 }

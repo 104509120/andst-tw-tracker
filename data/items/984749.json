@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/984749/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オイルやビネガーがおいしいまま保存できるボトル。\n調理中に片手で注ぐことができるのも、嬉しいポイントです。\n液だれしにくい注ぎ口で、快適にご使用いただけます。\nクリアガラスに目盛り付きのシンプルなデザイン。\nハーブのオイル漬けなど、作り置き調味料を作って置いておくだけで、キッチンや食卓が映えるアイテムです。\n\n■容量：300ml",
+    "detail_source": "jsonld"
+  }
 }

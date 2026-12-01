@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/579566/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン ストリートな雰囲気のハーフパンツ。\n少し長めのルーズな着丈でトレンド感のあるシルエットに。\n筋入りの加工感でヴィンテージ感あふれるデザイン。\nウエストの後ろ部分はゴムでより履きやすい仕様。\nアジャスター付きででサイズ調節も可能です◎ ◆素材 ロングシーズン着用いただけるデニム素材。\n\n◆スタイリング コンパクトトップスと合わせるのが今季のトレンドスタイル。\nキャミ×シャツ合わせもカジュアルに決まります。\nあえてルーズTシャツと合わせるユルずるスタイルも◎ 足元はサンダルやスニーカーでボリューム感を出すとよりスタイルアップが叶います！\n◆商品仕様 ウエストゴム：あり（うしろ） アジャスター：あり ファスナー：あり",
+    "detail_source": "jsonld"
+  }
 }

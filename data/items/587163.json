@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/587163/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気アウトドアシリーズから実用的なリールカラビナが登場！\nCITY CREEKのロゴがアクセントになった、リール付きのカラビナ。\nカギやカードケースを取り付けたまま、リールを伸ばしてスマートに使える便利アイテムです。\nアウトドアギアらしいタフなデザインで、バッグやベルトループにも簡単に装着可能。\nブラックとカーキの2カラー展開で、スタイルに合わせて選べます。\n日常使いからキャンプやフェスまで、幅広いシーンで頼れるツールです。\n【CITY CREEK(シティクリーク)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK(シティクリーク)】\n意味は「CITY＝街」、「CREEK＝小川」。\n都会と自然をつなぐ小川（クリーク）のように、フィールドだけでなく室内での使用も想定して誕生した niko and ...オリジナルのアウトドアファニチャー＆ツールシリーズです。\n\nCITY CREEK シティクリーク カギ キーホルダー カードケース カラビナ リール",
+    "detail_source": "jsonld"
+  }
 }

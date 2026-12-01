@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/983815/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ストラップ穴がないタイプのスマートフォンケースにも取り付けが可能なストラップ。\nアタッチメント部品はクリア仕様になっているので、クリアケースと合わせても外観の邪魔をしません。\nストラップは長さ調節が可能なので、首かけや肩掛けなど、お好みの長さでお使いいただけます。\nユニセックスでお使いいただくのもおすすめです。\n\n【使用方法】\n1.スマホケースの内側にアタッチメント部分をセットし、内側の穴からリングを出します。\n2.その上からスマホを装着し、ストラップをつければ完了です。",
+    "detail_source": "jsonld"
+  }
 }

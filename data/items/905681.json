@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/905681/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マイクロファイバー素材のぞうきん3枚セット。\n極細繊維が汚れやホコリをふき取ります。\n吸水速乾性に優れているので水気もサッと吸収し、洗った後も乾きが速いので、日々のお掃除に重宝します。\nフロアワイパーへの取り付けにも、ちょうど良いサイズ。\n\n▼一緒にお使いいただけるフロアワイパーはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

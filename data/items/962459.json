@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/962459/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ラコレのキッチンワイヤー収納シリーズ。\nコンパクトながらも収納力がある、まな板&なべ蓋スタンド。\n浮かせて立てられるので、清潔に収納できます。\nワイヤーにはさりげなくロゴをあしらい、インテリアに馴染みやすいのも嬉しいポイント。\n同シリーズで揃えてお使いいただくと、統一感が出てオススメです。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

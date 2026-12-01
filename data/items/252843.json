@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/252843/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "NUMERALSから使い勝手の良いポーチが登場\n【Specs】\n・容量：約3リットル\n・重さ： 約60グラム\n・開口部： スナップボタン\n・内装ポケット×1\n【Design／Detail】\n・NUMERALSらしい、シンプルで細部までこだわった、持ち出しやすいハンドル付きポーチ。\n・普段使いはもちろん、スポーツやキャンプ、旅行などシーンを問わずマルチに使える万能ポーチ。\n・しっかりとマチのあるデザインで見た目以上に沢山入る収納力が魅力。\n・耐久性のあるポリエステル100％で軽く、尚且つ丈夫に使えるのがうれしいポイント。\n▽Other size Item▽ 品名：【NUMERALS】マルチケースS 品番：252856 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：【NUMERALS】マルチケースＬ 品番：252959 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ ポーチ バッグ トラベル 旅行",
+    "detail_source": "jsonld"
+  }
 }

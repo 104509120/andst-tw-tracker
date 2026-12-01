@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/284115/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運び便利な縦型ショルダーバッグ。\n荷物を仕分けしやすい外ポケット、内ポケット付き。\nショルダー紐はアジャスター付きで、長さ調節が可能です。\nミニハンディファンやスマホなど、ちょっとしたお出かけにおすすめのサイズ感。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

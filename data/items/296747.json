@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/296747/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "機能性抜群のガチャベルト ▼ポイント\n・肉厚ながらも馴染みやすい生地のロングガチャベルト。\n・簡単にサイズ調節可能\n・程よく垂らせる長さがスタイリングのアクセント\n・１つ持っていればシーズンレスで活躍\n・ビビットカラーからナチュラルカラーまで豊富なカラー展開 ▽おすすめの他のベルト▽ 品名：レザーロングチェーンベルト 品番：323563 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック niko and ... mens 最新アイテムはここからCHECK アプリ版はこちら ブラウザ版はこちら\n\nベルト GIベルト ガチャベルト",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/327864/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "防水性のあるターポリン生地を使用した、水を入れて持ち運べるウォータージャグ。\nバケツとしてや、アウトドアでちょっと手を洗いたい時などにも便利。\nレジャー以外にも防災グッズとしてもおすすめのアイテムです。\n\n■容量：約10L ■手洗い：不可 ■洗濯機：不可 ■乾燥機：不可\n【お手入れ方法】\nよく絞った布で軽くふいてください。\n※飲料水用としては使用しないでください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

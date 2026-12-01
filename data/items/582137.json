@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/582137/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "穿き心地抜群のフレアパンツ\n\n【デザイン】\nストレッチが良く効いたフレアパンツです。\nピンタック入りなのでスタイルアップ効果も抜群！\nお腹の大きさに応じて調整ができるので産前・産後着用可能です。\nお仕事シーンでも活躍してくれます！\n【スタイリング】\n・布帛素材のトップスと合わせるのがおすすめです。\n・タンクトップ×カーディガンの合わせも◎",
+    "detail_source": "jsonld"
+  }
 }

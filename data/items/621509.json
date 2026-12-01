@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/621509/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン そのままでも、レイヤードでもお使いいただけるトップス。\n裾はフリル仕様で、レイヤードしたときに超カワイイ♪ 胸元にはレピピのシンプルなワンポイントロゴ入りです。\n一枚持っておくととっても便利なアイテム。\n◆素材 温かい吸湿発熱素材。\n\n◆スタイリング ニットやスウェットなどの下に着てレイヤードするのがオススメ。\nZIPパーカーからのチラ見せもKAWAII。\nトップスの丈によってフリルの見え具合も変わるので、合わせ次第で 雰囲気を変えて着用いただけます。\nボトムスはスウェットパンツを合わせるのが今っぽい。\nもちろん、デニムワイドパンツやフレアパンツとも相性バツグンです◎",
+    "detail_source": "jsonld"
+  }
 }

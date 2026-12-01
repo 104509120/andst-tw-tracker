@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/131510/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "細かく入った削ぎ模様が特徴の、美濃焼テーブルウェア『KACHO-SEN/華蝶扇(かちょうせん)』シリーズ。\n質感がそれぞれ異なるシックなカラー展開で、リニューアルしました。\nLサイズのプレートは、お肉やお魚などの一品料理の盛り付けにおすすめです。\n\n■食洗機：可 ■電子レンジ：可 オーブン・IH・直火：不可\n※釉薬の風合いに個体差が出る場合がございます。予めご了承ください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

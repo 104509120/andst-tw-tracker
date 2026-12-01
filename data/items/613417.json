@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/613417/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いちご新聞のデザインをプリントしたシンプルなミニミラー。\n蓋部分と土台部分で配色になっているのもデザインポイントです。\nポーチや、ミニバッグに入るコンパクトなサイズ感なのでお出かけの際に持ち運びしやすいアイテムです。\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661\n\n素材：樹脂、ガラス",
+    "translator": "gtx",
+    "detail_source": "jsonld",
+    "review_ja": "良い点\n多くの方が、サイズ感やデザインに満足されており、特に持ち運びやすさが好評です。可愛いデザインが魅力で、ポーチやバッグに入れて使うのにちょうど良いとの意見が多数あります。また、レトロなデザインや特定のキャラクターに対する愛着から購入される方が多く、商品に対する満足感が高いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 245,
     "amount": 98,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/124642/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LAKOLEオリジナル美容機器シリーズ 眉毛や産毛の処理に便利なポイントシェイバー。\n小さめのヘッドで、口元や目元などピンポイントでお使いいただけます。\n\n【使い方】\n電源をONするだけの簡単操作。\n取り外し可能なコーム付きです。\n■付属品：コーム×2、お手入れ用ブラシ ■対応電池：単4形アルカリ乾電池×1(別売り) ▼オリジナル美容機器のラインナップはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

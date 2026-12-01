@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/616448/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ 汗や水に強いステンレス素材のネックレス パール使いのアソートデザインでご用意しました。\nつけるだけでぐっと華やかになるパールネックレスは、 普段使いはもちろん、パーティシーンなどにも活躍します。",
+    "detail_source": "jsonld"
+  }
 }

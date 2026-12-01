@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 276,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/498085/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "チョコレートモチーフがポイントのバッグチャーム。\n落ち着いた色味で、合わせやすいアイテムです。\nバッグはもちろん、ポーチやベルトループにつけるのもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

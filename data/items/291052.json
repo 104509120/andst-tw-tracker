@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 38,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/291052/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お弁当包みやランチョンマットとして使えるランチクロス。\nユニセックスでお使いいただけるカラーとデザインです。\n同シリーズのランチボックスやお箸とお揃いにするのもおすすめ。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

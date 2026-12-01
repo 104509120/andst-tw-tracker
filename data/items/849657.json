@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/849657/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インテリアとしても可愛い niko and ...オリジナルのシックなガラスジャグ。\nシンプルながらお洒落な雰囲気で、飽きの来ないアイテムです。\nアイスコーヒーやお茶、フレーバーウォーターなどを入れるだけで、手軽にカフェ気分が楽しめます。\n●電子レンジ・食洗機：不可 ●容量：1.2L\n\nウォーターピッチャー ウォーターポット 水入れ 水差し 花瓶 フラワーベース",
+    "detail_source": "jsonld"
+  }
 }

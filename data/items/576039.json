@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/576039/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "これ一つでたっぷり収納 リングやピアス、ブレスレットなどを小分けに収納できるアクセサリーケース。\n蓋にはミラーがついているためその場で鏡を見ながら着けることが出来ます。\nインテリアの一部になるようなおしゃれなイエローと あたたかみのあるファブリックが可愛いデザインです。\n■原産国：中国\n※装飾部分を引っ張って開閉するのはお控えください。\n\nポーチ 収納 アクセサリーケース",
+    "detail_source": "jsonld"
+  }
 }

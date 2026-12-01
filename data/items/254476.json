@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/254476/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "あたたかみのあるマグカップ 瀬戸焼の白峰園さんのミニマグカップ。\n手作業ならではの温かみがあり、日常使いにちょうど良いデザイン。\n同シリーズのマグやプレートもございますので、セットで使うと統一感が出ます。\n贈り物としてもおススメです。\n■電子レンジ・食洗器：可 ■オーブン：不可 ■容量：350ml ■原産国：日本\n※1点ずつ仕上がりに個体差がございます。色ムラについては、製品の特性としてお楽しみください。\n\nマグカップ コップ 食器 ギフト",
+    "detail_source": "jsonld"
+  }
 }

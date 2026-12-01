@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/598966/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シルクのような滑らかな肌触りがポイント\n\n■ポイント シルクのような滑らかな付け心地が特徴のチェック柄マフラーです。\nアクリル糸で編み立てることで、チクチク感がなく、気持ちの良い肌触りに仕上がりました。\nベーシックサイズのマフラーなので収納がしやすく、通勤や通学など普段使いもしやすいです。\nベーシックなモノトーンやブラックウォッチに加えて、今年は映えるレッドカーもご用意しています。",
+    "detail_source": "jsonld"
+  }
 }

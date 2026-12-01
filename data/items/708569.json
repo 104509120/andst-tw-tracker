@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/708569/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "おヒゲがトレードマーク！\nフッと笑顔になるインテリアアイテム niko and...オリジナルの、遊び心のあるメガネスタンド。\n置くメガネのデザインによって、様々な雰囲気を楽しめます。\nメガネスタンドとしてだけでなく、オブジェとしても◎ 天然木を使用した雰囲気のあるアイテム。ギフト用にもオススメです。\n\n眼鏡 サングラス メガネスタンド 天然木 インテリア おひげ ギフト",
+    "detail_source": "jsonld"
+  }
 }

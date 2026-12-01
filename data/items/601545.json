@@ -28,5 +28,15 @@
     "to": 623,
     "amount": 267,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/601545/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "PUDDING BEFORE DINNER グロッサリートートバッグ 大きめのサイズでお作りしたオリジナルトートバッグが登場！\n赤と青のパキッとしたカラーを取り入れることで、コーディネートのアクセントに♪ マチ付きでたっぷり収納できるのでお買い物した食材をしっかり入れることが出来ます。\nまた、手で持っても地面につきにくい長さにしたのも使いやすさのポイントに。\n男女共に使えるデザインなので、家族で共有してお使いいただけるアイテムです。\n■原産国：中国\n\nトートバッグ エコバッグ ギフト プレゼント PUDDING BEFORE DINNER",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/602524/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "厚底で脚長効果バツグンのマニッシュシューズ。\nブラックエナメルとブラックの２種類で 履くだけでこなれたオシャレな印象に。\nガーリーコーデやおとなっぽコーデなどの普段使いはもちろん、 卒業式などのオケージョンにも大活躍します。\n通常のコード紐とサテンリボン紐の2種類が付いているので、 コーデやシーンに合わせて、付け替えてお楽しみいただけます♪",
+    "detail_source": "jsonld"
+  }
 }

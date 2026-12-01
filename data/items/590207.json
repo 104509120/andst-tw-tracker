@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/590207/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持っているだけでシーズンムード高まるもこもこ素材 持っているだけでふわふわの素材に気分が高まる半月型ポーチ。\n色ごとに異なる種類の生地を使用しているので、触り心地で選んでも◎ マチもしっかりついているので、収納力もたっぷり。\n華やかな見た目なので、プレゼントとしても喜ばれること間違いなし。\n同素材のハンドル付きポーチもございます。\nこちら＞＞ ■原産国：中国 ■洗濯：不可\n※素材上、生地がファスナーに引っ掛かりやすいので開閉の際はご注意ください。\n※濃色は濡れたり摩擦によって色落ちすることがございます。\n\nポーチ 収納 小物収納 もこもこ",
+    "detail_source": "jsonld"
+  }
 }

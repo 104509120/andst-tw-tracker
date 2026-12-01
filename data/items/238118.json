@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/238118/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...オリジナル雑貨シリーズ「ビリー」 niko and ...オリジナル雑貨シリーズ「KNOXHILL UNIVERSITY」のキーホルダー。\nアメリカの大学アメフトチームのマスコットキャラクターをイメージした、クマの「BILLY(ビリー)」を立体的にデザイン。\nゆるい雰囲気で、持っているだけでちょっと楽しい気分になれそうなアイテムです。\n【BILLY(ビリー)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【KNOXHILL UNIVERSITY(ノックスヒル・ユニバーシティ)】\nniko and ...が作った架空の大学「KNOXHILL UNIVERSITY」を舞台に、 大学の生協で購入できそうなデスクトップ雑貨やステーショナリーを展開しています。\nアメフトチームのマスコットキャラクターである、クマのビリーがポイント。\n文具ブランドPENCOとコラボレーションにより、可愛いだけでなく機能的でオシャレなラインナップです。\n\nキーホルダー ビリー BILLY",
+    "detail_source": "jsonld"
+  }
 }

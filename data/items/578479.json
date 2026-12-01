@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/578479/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーションvol.6 今回は、キルトシリーズで登場！\nピンク、ブラック、ヒョウ柄が中心のカラーラインナップ。\nハローキティのぬいぐるみキーホルダー。\n小ぶりのサイズ感でモバイルグッズと組み合わせて アクセサリー感覚で使いやすいアイテムです。\n■サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第5弾はand STで人気の『GLOBAL WORK』『LOWRYS FARM』『Heather』『repipi armario』『Elura』『AND YUA ANY』『PAIR MANON』『tiny tiny』『10C REPIPI』の9ブランドとコラボ！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661",
+    "detail_source": "jsonld"
+  }
 }

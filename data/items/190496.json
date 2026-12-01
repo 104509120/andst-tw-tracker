@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/190496/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "椰子の葉を編んで作られた蓋付きのカゴ。\n天然素材ならではの素朴な風合いに、適度なすき間があることで見た目にも涼し気で通気性もよいデザインです。\n同じ椰子の葉で作られたバニティカゴもおすすめです。\n\n■モロッコ製\n※この製品は、ひとつひとつ手作りのため、サイズや色に個体差があります。他では味わえない雰囲気をお楽しみください。",
+    "detail_source": "jsonld"
+  }
 }

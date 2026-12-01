@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/110444/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手首の疲労を軽減する、マウスレスト一体型のマウスパッド。\n裏のシートをはがしてデスクにぴったりと吸着させれば、ズレや移動を防げます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/105452/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "無垢の木材を使用したブラウン色を基調にしたハイスツール。\nキッチン周りや、カウンターなどにも合わせやすい高さで使いやすい〇 また花台などディスプレイ棚としてのご使用もお部屋にアクセントをもたらしてくれます。\n\n■耐荷重：80kg ■組み立て式",
+    "detail_source": "jsonld"
+  }
 }

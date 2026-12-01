@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/586614/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "秋冬らしいベロア素材とフリンジを使用した巾着バッグ\n\n【素材】\n・軽さのあるベロアなので暑い時期からでも取り入れやすい\n【デザイン】\n・開閉が楽な巾着仕様\n・コンパクトながらも巾着なので日常の携帯品を入れやすいサイズ感\n・フェイクレザーのショルダー紐とドロストで高見えも\n・荷物をたくさん入れた時に開いてしまわないようにメタルのストッパー付き\n・ショルダー紐は取り外し可能で、巾着ポーチとして大きめバッグの収納にも！\n【コーディネート】\n・モードな辛めスタイルのハズシにもぴったり！",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 343,
     "amount": 147,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/157122/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルな文字盤の、アラーム機能付きデジタル置き時計。\n時刻だけではなく、温度も分かる便利なアイテムです。\nアラームはスヌーズ機能つきで、朝が苦手な方にもおすすめ。\nまた、ライト付きなので夜中に起きたときなど、暗がりでのちょっとした明かりにもお使いいただけます。\n\n■対応電池：単4乾電池×2本(※別売り)",
+    "detail_source": "jsonld"
   }
 }

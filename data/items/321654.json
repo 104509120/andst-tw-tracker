@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/321654/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いつものコーデをアップデート！\nたっぷりの装飾が可愛いプラスワン小物 刺繍やスパンコール、テープなどの装飾をふんだんに使用した付け襟。\nデコラティブなデザインながらも、落ち着いたカラーがコーディネートに馴染みやすく、カジュアルなスウェットやカットソースタイルにぴったりです。\n雰囲気を変えて楽しめるアソートデザインなので、色違いで揃えるのもおすすめ！\nシアー素材のグレーは、より春夏らしく仕上がっています。\n\n付け襟 刺繍 スパンコール シアー",
+    "detail_source": "jsonld"
+  }
 }

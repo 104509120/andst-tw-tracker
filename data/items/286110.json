@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/286110/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "上質感と操作性が両立したハイブリッドな傘 高級な傘に使用される温もりある木製シャフトとハンドル、 スライダー部分にゴム製のスライダーをついてあり濡れた手でも 操作しやすい作りです。\nさらに開閉しやすいアシスト機能付きで、力を入れずに開閉可能。\n生地部分はUVケア加工と高めの撥水加工が施され、グログラン テープで装飾されています。無地調でコーデもしやすい1本です。\n《ポイント》\n・木製シャフト\n・握らくハンドル\n・はっ水4級\n・UVカット 90％ ■親骨サイズ：58cm\n\n傘 晴雨兼用 UVカット はっ水",
+    "detail_source": "jsonld"
+  }
 }

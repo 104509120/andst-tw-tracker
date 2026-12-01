@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/181895/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オリジナル型で１から作成した本革ベルト。\n\n希少な厚口ヌメ革を選定。\n更にベルト裏には、イタリア製フィルムを、一般的なふのりではなく、ボンディングしています。天然なシワが高級感ある味を出します。\nデザインはツイストされたバックルとサルカンがインパクトがありながらやり過ぎておらず、どんなスタイルにも合わせやすい。\n長持ちし、デイリーに使用していただけるため、持っていて間違いのない一品です。\n※カラーにより原産国が異なります\n【MADE IN JAPAN】\n・ブラック系その他08,ブラック09,ブラック系その他10,ブラック系その他11,ゴールド50\n【MADE IN CHINA】\n・ブラック系その他12,ブラック系その他13,ゴールド系その他60",
+    "detail_source": "jsonld"
+  }
 }

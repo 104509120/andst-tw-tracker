@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/571014/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅行や出張、オフィス、ジムなど、様々なシーンで活躍する携帯スリッパ。\n薄型で荷物の隙間にも入れやすくなっています。\n折りたたまないタイプなので、履いた後に底面に触れずに収納でき、出し入れも簡単。\n底面も折り目が無くまっすぐなので履きやすく、携帯スリッパにありがちなストレスを軽減してくれる便利アイテムです。\n\n■グレー(15)：Mサイズ ■ブラック(19)：Lサイズ\n※各色1サイズのみ ■対応サイズ：(M)23～24.5cm、(L)25～27cm ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

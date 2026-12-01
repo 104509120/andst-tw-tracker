@@ -28,5 +28,10 @@
     "to": 245,
     "amount": 98,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "status": "not_found"
   }
 }

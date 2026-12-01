@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/158370/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "全国のアニマル好きさん必見アイテムが登場！！\n様々な種類の動物がデザインされたオリジナル湯呑。\n可愛い表情と仕草に癒されるアイテムです。\n電子レンジ・食洗器使用可能なのでお手入れも簡単なのが嬉しいポイント◎ 動物好きさんへのプレゼントにオススメです♪ ■電子レンジ：可 ■食洗機：可 ■オーブン：不可\n\n湯呑 コップ アニマル ドッグ 犬 キャット 猫 モンキー 猿 鳥 バード",
+    "detail_source": "jsonld"
+  }
 }

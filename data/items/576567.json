@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Me%",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/me/disp/item/576567/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クレヨンしんちゃんとMe％のスペシャルコラボレーション 「こっそりのぞいちゃうゾ！」シリーズです。\nしんちゃん、ひまわり、シロ、ぶりぶりざえもん、そしてワニ山さんが片目を隠したポーズで登場。\nMe％オリジナルアートなので、本コラボレーションの特別なデザインとなっております。\n幼稚園のお名前バッジをイメージしたキーホルダー。\n中の台紙は取り外し可能なので、お好きにカスタムして頂けます。\n他にも、キーホルダーとじゃらっとバッグに付けていただくのもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

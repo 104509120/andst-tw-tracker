@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/326771/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シナリーベースデザイン グラス リサイクルガラスを使用した凹凸デザインのグラス。\n淡いカラーが爽やかで魅力的かつとてもあたたかみがあり、 厚みや角度によって表情が変わります。\n少し喉を潤したいときにちょうど良いサイズ感なので 複数購入して家族で日常使いするのもおススメです。\nガラスを再利用して作られたハンドメイド作品のため 歪みや継ぎ目などひとつひとつに個体差がありますが、 リサイクルガラスの味わいとしてお楽しみください。\n■容量：250ml ■原産国：インド\n※ハンドメイドのため個体差がございます。\n※ガラス製品なのでお取り扱いにご注意ください。\n\nグラス 食器 ハンドメイド リサイクルガラス シーグラス",
+    "detail_source": "jsonld"
+  }
 }

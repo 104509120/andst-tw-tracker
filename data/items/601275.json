@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/601275/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "細見ですっきりとしたシルエットで濃い色味なので着合わせしやすい一本。\nストレッチ性もあり動きやすさと穿きやすさを兼ね備えています。\n\n【素材】\nハリがありサラッとした素材。\n中肉の素材でシーズン問わず穿いていただけます。\n【スタイリング】\nキレイ目スタイルはもちろん、トップスにボリュームを出してメリハリのあるスタイルにするとバランスが良いです。",
+    "detail_source": "jsonld"
+  }
 }

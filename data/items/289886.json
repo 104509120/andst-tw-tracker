@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/289886/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "縁を金色で囲った、アンティーク感のあるガラスミニプレート。\n薬味やちょっとした一品の盛り付けをする小皿としてはもちろん、アクセサリー置きやお香用にインテリアトレーとしてもおすすめです。\n\n■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ▼カラー違いはこちら\n・ガラスミニプレート[シルバー] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・ガラスミニプレート[クリア] ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

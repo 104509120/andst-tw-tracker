@@ -28,5 +28,15 @@
     "to": 245,
     "amount": 98,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/102901/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\nバイカラーデザインの長傘。\n透明な生地とカラー生地のコントラストが特徴的なアイテム。\n目線部分がクリアなので、視界が見えやすくなっているのも嬉しいポイント。",
+    "detail_source": "jsonld"
   }
 }

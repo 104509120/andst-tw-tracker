@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/495422/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなフラップデザインのショルダーバッグ。\nコンパクトなデザインながらも、やわらかいフェイクレザーでマチがあり収納力も◎ クリーンにもカジュアルにも馴染むアイテムです。\nフラップはマグネットボタン仕様で開け閉めも楽にできます。\nショルダー紐は長さ調整が可能。",
+    "detail_source": "jsonld"
+  }
 }

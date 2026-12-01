@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/581986/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "重ねてすっきり！毎日使いたくなるマグカップ ヴィンテージライクなロゴが目を惹く、オリジナルのステンレスマグ。\n内側も外側もステンレス素材を使用しているので、丈夫で長く愛用いただけます。\nスタッキングできるので、家族分や色違いを揃えても収納がすっきり◎ コーヒーや紅茶を楽しむのはもちろん、ギフトにもぴったりのアイテムです！\nカラーはオフホワイトとチャコールの2色展開。\nお気に入りのカラーを選んで、毎日のリラックスタイムをもっと楽しく。\n■電子レンジ・オーブン・食洗機：不可\n\nオリジナル ステンレスマグ マグカップ コップ ギフト コーヒー カフェ スタッキング",
+    "detail_source": "jsonld"
+  }
 }

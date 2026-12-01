@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/137067/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなデザインのパッカブルボストンバッグ。\n内ポケットが収納ポケットになり、コンパクトに持ち運びいただけます。\nキャリーオンベルトが背面に付いているので、旅行時にキャリーバッグにひっかけてお使いいただけます。\n旅行や買い物でのサブバッグとしても活躍するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

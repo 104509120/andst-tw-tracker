@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/162739/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リビングにもお使いいただける、大きめサイズの掛け時計。\nウッドの質感が、お部屋のインテリアにも馴染みやすいデザインです。\n秒針のないタイプで、カチカチ音も気になりません。\n\n■対応電池：単3乾電池×1本(別売り)",
+    "detail_source": "jsonld"
+  }
 }

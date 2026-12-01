@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/749283/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さりげなく彩る、インテリアグラス エスニックで雰囲気のあるストライプ模様のモザイクガラスが印象的な、niko and …オリジナルグラス。\nインド照明のようなカラフルな色使いが光を受けるたびに、静かにきらめく繊細なデザインが魅力です。\nペン立てやフワラーベース、小物入れなど幅広く活躍。\n空間にさりげない彩りを添えてくれる、大人のインテリアアイテムです。\n\nモザイクガラス インテリア ペンスタンド フワラーベース 小物入れ ガラス シンプル 装飾 グラス",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/582455/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "レイヤードスタイルが叶うおすすめアイテム！\n\n【デザイン】\n毎年大人気のレイヤードインナーが今年も登場します！\n丈の長さが異なる2サイズ展開なので身長やお好みの長さで合わせることができます！\n【スタイリング】\n・スウェットやニットの下に合わせてレイヤードスタイルをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

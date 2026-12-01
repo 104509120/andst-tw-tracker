@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/636468/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "肉厚の裏毛素材で寒い日でも着用できるスウェット\n\nユニセックスで着用できるアイテムで、パンツでもスカートでも合わせやすい1枚！\nワッペンデザインが特徴で、切りっぱなしの裾デザインも可愛く、着るだけで様になるアイテムです。\n大人サイズの展開もあるので、親子コーデもお楽しみいただけます！\n【大人サイズはこちら】\n☆636459\n【産前・産後対応】マタニティ／ワッペンロゴプリントスウェット→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

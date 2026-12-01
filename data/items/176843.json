@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176843/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ごはんがすくいやすい、ミニサイズの日本製しゃもじ。\n\nお弁当のごはん詰めや手巻き寿司づくり、アウトドアなど、さまざまなシーンで活躍します。\n両面にエンボス加工を施し、ごはんがくっつきにくい仕様に。\n平らな場所に置いたとき、ヘラがテーブル面につかないようになっており、衛生的にお使いいただけます。\n■食洗機：可 ■耐熱温度：120℃",
+    "detail_source": "jsonld"
+  }
 }

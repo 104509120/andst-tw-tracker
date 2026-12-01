@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 19,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/110442/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ケーブルをまとめるのに便利なシリコンバンド。\nLサイズは、長いケーブルもしっかりまとめられる便利なアイテム。\n同色3本SETで、カラーをそろえてお使いいただくと自分用の目印にもなります。\n\n▼サイズ違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/601682/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さりげない胸元の刺繍がポイントの裏毛フードパーカー\n\n【デザイン】\nゆったり着れるサイズ感が快適に着れるパーカーです。\n裾は前後差をつけているので、どんなシルエットのボトムスと相性抜群！\n綺麗見えする裏毛を使用しているので、カジュアルになりすぎないので合わせやすいです！\n【スタイリング】\n・スラックスパンツなどと合わせたカジュアルスタイルがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/249551/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハートモチーフ付きのハンドストラップ。\nメタル素材のボールチェーンとパールの組み合わせが、可愛らしいデザイン。\nストラップシート付きなので、お使いのスマホケースに挟み込んでご使用いただけます。\nアクセサリー感覚で使えるアイテムで、スマホだけでなく、ポーチに付けたりしてもお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

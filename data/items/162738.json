@@ -28,5 +28,15 @@
     "to": 245,
     "amount": 49,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/162738/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いびつな形状が魅力の、ガラス製掛け時計。\nインテリアのアクセント使いに最適です。\nスイープ秒針タイプで、カチカチ音も気になりません。\n\n■対応電池：単3乾電池×1本(別売り)",
+    "detail_source": "jsonld"
   }
 }

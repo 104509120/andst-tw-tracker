@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 345,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/498083/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バルーンモチーフが可愛らしいバッグチャーム。\nクリアカラーのチェーンがアクセントになっています。\n単体でも複数つけても可愛らしいアイテムです。\nバッグ以外にもポーチやベルトループにつけるのもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

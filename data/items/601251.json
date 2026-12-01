@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/601251/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 裾フリルデザインがCUTEなトレンドショートパンツ。\nハイウエストですっきりきれい見え＆スタイルアップが叶います。\n裾口に絶妙なゆとりがあるので気になる太もも周りもカバー◎ ◆素材 履き心地の良いさらっとした素材。\n\n◆スタイリング GIRLYなトップスと合わせるだけで大人見えLOOKが完成。\nINでもOUTでも、オシャレに決まります！\nリボンやシアーアイテムをプラスするとより「きゅるあま」スタイルに。\n◆商品仕様 ウエストゴム： アジャスター：なし ファスナー：あり ...repipi armario girly line... おんなのこたちは結局、 きゅるきゅるであまあまが大好き。\nレトロでロマンティックな感じが あまくて今っぽい。\n韓国ガールに\"小さじはんぶん\" フレンチっぽさを。\n♯アプリでご覧の方はこちらgirly line all item. ♯ブラウザでご覧の方はこちらgirly line all item.",
+    "detail_source": "jsonld"
+  }
 }

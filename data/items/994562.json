@@ -28,5 +28,15 @@
     "to": 95,
     "amount": 19,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/994562/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スマートフォンの機種を問わずお使いいただける、ストラップバンド。\nシリコンバンドをケースに巻き、クリップで留めるだけで簡単に装着ができます。\n手を通してお使いいただくことで、落下防止に役立つアイテム。\n薄い形状なのも嬉しいポイントです。\n\n※スマホケースの形状によって、取り付けできない場合がございます。予めご了承下さい。",
+    "detail_source": "jsonld"
   }
 }

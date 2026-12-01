@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/260052/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■ポイント 様々なデザインを施したブレスレット。\n錆びづらいステンレスを使用することで、長い期間でご着用いただけます。\nユニセックスで使えるので、ご自身用としてはもちろん、プレゼントにもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

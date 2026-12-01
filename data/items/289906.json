@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/289906/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "時刻・日付・温度を表示できるデジタル時計。\nアラームは3つ設定可能です。\n文字の明るさも3段階で調整可能。\nシャープなデザインで、お部屋のさりげないインテリアとしてもお楽しみいただけます。\n\n■給電方法：USB給電5Vまたは単4電池4本(同梱なし)\n※充電式ではありませんので、USBケーブルと乾電池を抜くと電源が落ち、設定がリセットされます。\n※乾電池は電力消費が早いため、通常はUSBからの給電をおすすめします。\n▼サイズ違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

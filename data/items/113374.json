@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/113374/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お料理の最中に少しだけ味見をしたい時に活躍するミニサイズのカップです。\n内側の段差までで、小さじ1杯、カップ一杯で大さじ1杯分の計量もできます。\n食卓では一人分のドレッシングなど、アイデア次第で楽しい食卓を演出できるアイテム。\n飾っておくだけでもかわいいサイズ感〇 重ねることもできるので、色々なカラーを組み合わせてオブジェのようにディスプレイを楽しむのもお勧めです。\n\n内容量：約15ｃｃ\n※電子ﾚﾝｼﾞ可〇 / 食洗機可〇／オーブン不可×",
+    "detail_source": "jsonld"
+  }
 }

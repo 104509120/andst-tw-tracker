@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/985826/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2色のパラコードを編んだ、スマホショルダー。\n1本の中で編み方を変えて、表情のあるデザインに仕上げました。\nショルダーは少し長めの作りになっています。\n落ち着いたカラーリングでまとめているので、スタイリングを選ばずお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

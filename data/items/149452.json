@@ -28,5 +28,15 @@
     "to": 413,
     "amount": 177,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/149452/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クラシカルな佇まいが大人っぽい イギリスのティータイムをイメージして作ったティーカップ。\n丸い形状で少し厚みがあり、深みカラーの大人な雰囲気が魅力。\nブラウン・アイボリーはお揃いのティーポットもあるので セット使いや、揃えてギフトにもおすすめです。\nこちら＞＞ ■電子レンジ・食洗器：可 ■オーブン：不可\n※本製品は一点ずつ仕上がりに個体差があります。製品の特性としてご理解ください。\n\nティーカップ カップ&ソーサー ナチュラルカラー クラシカル",
+    "detail_source": "jsonld"
   }
 }

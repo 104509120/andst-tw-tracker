@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/295105/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...のロングセラーアイテム 人気のniko and ...ロゴシリーズのエプロン。\nホワイト・ブラック・ブルー（デニム）の3色展開で、カジュアルで老若男女問わず使いやすアイテムです。\nホワイトとブラックはハリのあるキャンバス地で、ブルーは少し柔らかい生地感。\n炊事、掃除、DIYなど色々なシーンで活躍してくれるエプロンは、ギフト用としても人気です。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nニコロゴ エプロン キッチン",
+    "detail_source": "jsonld"
+  }
 }

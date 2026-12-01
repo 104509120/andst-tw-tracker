@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/112035/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトに持ち運べる、折り畳み式のPCスタンド。\n画面の高さを上げることで目線をアップし、気になる姿勢を改善してくれます。\nまた、パソコンの底面とデスクが直接触れないため、こもりがちな熱を逃します。\n専用の巾着ポーチ付きなので、オフィス内やテレワーク時の移動にも便利です。",
+    "detail_source": "jsonld"
+  }
 }

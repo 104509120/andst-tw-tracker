@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/981568/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "丁寧な編み込みと革みえパーツで高見えに\n\n【デザイン】\nGLOBAL WORKでご好評頂いている定番のゴムメッシュベルトです。\n伸縮性のあるゴム糸を使用しており、締めた状態でも伸縮するので動きやすいのがうれしいポイントです。\n【スタイリング】\n丁寧な編み込みと革みえパーツが高見えするので、 カジュアルスタイルはもちろん、クリーンスタイルでも相性ばっちりです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/596238/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン デイリー使いにピッタリなワッペンスウェット。\nフロントはデニムワッペンデザインで、 オシャレ見えかつ高見えも。\nお袖はリブ仕様でしっかり留まるので安心です。\n1枚でもインナーとしても大活躍するアイテム！\n◆素材 着心地の良いスウェット素材。\n\n◆素材 どんなアイテムとも相性バツグン。\nデニムパンツやカーゴパンツ合わせのストリートスタイルや、 ミニボトム合わせのカジュアルスタイルがおすすめ。\n肌寒くなったら軽アウターのインナーとしてもお使いいただけます！",
+    "detail_source": "jsonld"
+  }
 }

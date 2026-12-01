@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/622004/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リアルで可愛いスイーツが描かれた、アメリカンスイーツシリーズ 美味しそうなスイーツが印象的な、『アメリカンスイーツ』デザインのロルバーンミニサイズ。\n1960年代以前の雑誌広告をイメージした、どこか懐かしいヴィンテージテイストが魅力。\nコンパクトで使い勝手の良いサイズ感で、中面は、全ページミシン目付きの5mm方眼。\n紙はクリーム色のインクがにじみにくく裏移りしにくい上質紙を使用。\n巻末にはクリアポケット付きなのも嬉しいポイント◎ 同シリーズのアイテムと揃えて使えば、統一感のあるレトロな世界観を楽しめます。\n\nデルフォニックス リングノート DELFONICS ポケット付きメモ ロルバーン ステーショナリー Rollbahn スイーツ デザート レトロ",
+    "detail_source": "jsonld"
+  }
 }

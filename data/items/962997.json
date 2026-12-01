@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/962997/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のスクエアトートバッグがさらにブラッシュアップ！\nシーンを選ばずにお使いいただける、スクエアシルエットはそのままに、外ポケットがついて、さらに便利になりました。\n\n【素材】\n・一枚仕立てで、軽量かつ程よい厚みのあるフェイクレザー。\n・シボ感とやや光沢のある素材で、上品な印象を与えてくれます。\n【デザイン】\n・トートバッグにもショルダーバッグにもなる2WAY仕様。\n・三層の仕切りで中の荷物を整理しやすく、収納力もばっちり。\n・500mlペットボトルが入るサイズ。\n・丸手のハンドルでフェミニンな印象に。\n・スマホが入る外ポケット付。\n・しっかりした底マチで自立するデザイン。",
+    "detail_source": "jsonld"
+  }
 }

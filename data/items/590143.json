@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/590143/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトで使い勝手の良い\n【Size/Specifications】\n・容量：約0.3リットル\n・重さ：約120g\n・開口部： ファスナー\n・内装ポケット×1\n【Design／Detail】\n・きゅっと締まったメッシュとさりげない光沢感で高見え。\n・ブランドロゴ入りの持ち手が付いており、スマートな印象。\n・お出かけ時にクラッチバッグのように使用したり、旅行の際の小物入れに。\n▽NUMERALSのこちらの小物もおすすめ▽ 品名：[NUMERALS]D-RING MINI POUCH 品番：643464 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：【NUMERALS】パスケース 品番：252860 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ メッシュ ポーチ",
+    "detail_source": "jsonld"
+  }
 }

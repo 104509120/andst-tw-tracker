@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/578741/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "これ一つでお化粧直しも◎ 秋冬らしさを感じられる上品な光沢感あるベロア生地でお作りしたポーチ。\nファスナーを開けるとミラーが付いているので、ちょっと外でお直ししたいときにとっても便利。\nこちらのサイズは、リップや目薬を入れるのにちょうど良い大きさです。\nサイズ違いの商品もございます。\n横長サイズはこちら＞＞ ■原産国：中国\n※洗濯はお避け下さい。\n※使用する前にミラーのフィルムをはがしてください。\n\nポーチ ミラー ベロア",
+    "detail_source": "jsonld"
+  }
 }

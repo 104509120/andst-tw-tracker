@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/188479/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "HOUSEHOLD GOODSシリーズのウェットティッシュケース 木の蓋を組み合わせてナチュラルテイストに仕上げました。\n内部で湿気に触れる部分にシリコンを採用しすることでカビの発生を予防します。\n《ポイント》\n・赤ちゃん用の「おしりふき」にぴったり大きさ\n・ウエットティッシュを入れやお掃除用シート入れなど様々な用途に\n・シンプルで柔らかなシルエット\n・ABS樹脂製の本体は傷の目立ちにくいマットな仕上げ\n・簡単に分解できるのでお手入れにも便利\n・大きな開口部分は詰め替えやすく、シリコン製パッキンで密閉でき乾燥を防ぎます ■内寸サイズ：15×11×6cm(一般的なウエットティッシュは収納可能) [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使える シリーズ感にこだわりました。\n\nウェットティッシュケース シンプル ナチュラル HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
+  }
 }

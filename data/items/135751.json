@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/135751/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "空気のように軽い、エアかるシリーズ\n\n・機能 軽量 撥水 抗菌防臭\n・デザイン 伝統的な製法、バルガナイズ製法で作製したスニーカー。\n手作業の工程があり、限られた工場でしか製造できないバルガナイズ製法で作製したアイテムは、 ソールがしなやかで耐久性が高い上、シルエットを綺麗に保てます。\nそのメリットを生かし、クラシックなデザインのスニーカーに落とし込んでいます。\nノスタルジックな雰囲気がありながら、新鮮なスタイルが実現できるのが人気のポイント。\nカジュアルにはもちろん、意外とキレイ目にもマッチします。\nカラーによって印象が全く異なるので、選ぶ楽しさも。",
+    "detail_source": "jsonld"
+  }
 }

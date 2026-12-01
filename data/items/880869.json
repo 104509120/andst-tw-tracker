@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/880869/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンビニビニールサイズのミニエコバッグ。\nミニバックにも治まるサイズ感でいつでも携帯しやすく、ちょっとした買い物にも大活躍です。\n折り畳んだ後に留めるゴム付きなので、バッグの中で広がることなくすっきりと持ち運べます。\n\nエコバック ミニエコバック コンビニ ミニパック",
+    "detail_source": "jsonld"
+  }
 }

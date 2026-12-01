@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/287227/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "簡易保冷保温機能付きのボトルケース。\n保冷剤などを入れられる外ポケット付き。\nショルダーベルトは取り外し可能でシーンに合わせてお使いいただけます。\n本体にハンドルが付いており、ショルダーを外しても持ち運びやすいのも嬉しいポイント。\n\n※本品は簡易保温保冷商品の為、長時間の保温保冷には対応しておりません。予めご了承ください。",
+    "detail_source": "jsonld"
+  }
 }

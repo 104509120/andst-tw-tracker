@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/598139/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドの襟デザインスウェット\n\n素材も綿100％なので洗濯にも強く着心地も柔らかいスウェットです。\n後ろが少し長めでドルマンの形なので着るだけで可愛せがプラスされます！\n襟はドッキングになっているので取り外しはできませんが、マタニティとお揃いデザインなのでリンクコーデも可能です◎\n【大人サイズはこちら】\n☆591429\n【産前・産後対応】マタニティ／2WAY襟付きスウェットプルオーバー→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

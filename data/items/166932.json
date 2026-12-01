@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/166932/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "洗い物がたっぷり置ける容量の、水切りバスケット。\nカトラリーを立てて収納できるポケット付きです。\n排水ノズルは可動式なので、タテ置き・ヨコ置きのどちらにも対応。\nまた、本体が上下に分かれるセパレートタイプで、洗いやすく清潔さを保てます。\n必要に応じて、排水ノズルを取って排水栓をつければ、シンク横以外にも設置可能です。",
+    "detail_source": "jsonld"
+  }
 }

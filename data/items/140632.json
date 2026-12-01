@@ -28,5 +28,15 @@
     "to": 763,
     "amount": 327,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/140632/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルで使いやすいstudio CLIP定番の晴雨兼用折りたたみ傘。\nstudio CLIPのロゴ刺繍がポイントになっています。\n強い日差しの日や急な大雨でも安心してさしていただけるように 傘の大きさを通常より5cm大きくしました。\nカラーは性別問わずお使いいただけるベーシックカラーで、 これからの季節にも似合う深みのある色合いにしました。\n\n●晴雨兼用：紫外線遮蔽率 95％以上 生地にUVカット加工を施してありますので、日傘としても 雨傘としてもご使用いただけます。\n・親骨の長さ：60cm",
+    "detail_source": "jsonld"
   }
 }

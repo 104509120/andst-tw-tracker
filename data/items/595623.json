@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/595623/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 主役級フーディ―が登場。\n身頃とフードの配色がオシャレ見え間違いなし。\n大きめフードで小顔効果もバッチリ。\nフロントのCOOLなロゴもポイントに。\nゆったりルーズなサイズ感ですが、 お袖と裾はリブ仕様でしっかり留まる安心仕様です◎ ◆素材 しっかりめのスウェット素材。\n\n◆スタイリング ミニボトム合わせのギャルスタイルや、 デニムパンツ合わせのゆるズルスタイルがおすすめ。\nチェックなどの柄アイテムを合わせるとよりトレンド感のあるスタイルが完成します！",
+    "detail_source": "jsonld"
+  }
 }

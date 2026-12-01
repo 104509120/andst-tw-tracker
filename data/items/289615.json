@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/289615/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ロゴと配色が目を引くスウェットパーカー ◆身頃にオリジナリティのあるカーブカッティングを採用したスウェットパーカー。\n◆切替を配色にすることでカーブラインが強調された唯一無二なデザインに。\n◆ミリタリーテイストのサークルロゴとボディカラーで仕上げています。\n◆スウェットパンツとのセットアップコーディネートもオススメです。\n【NUMERALS(ヌメラルズ)】\nFor Urban Athletics.都市というアスレチックフィールドに生きる人たちへ。\n都市は、変わった。\n無秩序な喧騒から解放された都市空間は、静かだが、より複雑さを増し、広大なアスレチックフィールドのように広がっている。\n都市は、もっと直感的で、適応力の高い服を必要としている。\n新しい都市生活に最適な機能性とデザインを兼ね備えた「NUMERALS」。\nすべては都市に生きる人たちが、より自由に生きるため。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ パーカー フーディー ブランドロゴ 配色",
+    "detail_source": "jsonld"
+  }
 }

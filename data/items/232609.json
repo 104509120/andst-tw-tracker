@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/232609/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "縁を金色で囲った、アンティーク感のあるガラス小鉢。\n食器としてだけでなく、インテリアとしてもおすすめです。\n薬味入れやちょっとした一品の盛り付け、酒器としてもお使いいただけます。\n\n■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ▼その他、同シリーズの小鉢はこちら\n・GOLDラインガラス小鉢B ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・GOLDラインガラス小鉢C ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・GOLDラインガラス小鉢D ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

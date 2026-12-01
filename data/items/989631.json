@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/989631/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気repipiの文房具シリーズ！\nかわいいだけでなく、機能性もバッチリなクリアファイル。\n5ポケットあるのでプリント類の整理がしやすい◎ ハートのデザインもとってもCUTE。\n学校や習い事の時にあると便利なアイテムです！\n\nステーショナリー ステショ ファイル クリアファイル 文房具",
+    "detail_source": "jsonld"
+  }
 }

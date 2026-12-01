@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/102313/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "空気のように軽い、エアかるシリーズ\n\n・機能 抗菌防臭テープ\n・デザイン 軽さとクッション性を追求したソールを採用した、履き心地軽やかなスニーカー。\nベルトはゴムで伸縮性があるので圧迫感がなく、サイズの調整も可能です。\nカップインソール入りで、足裏のクッション感が抜群！\nかかと部分にもクッションを内蔵しているので、歩行をサポートしてくれます。\nアッパーはメッシュ生地なので通気性が良く、蒸れにくいです。\nサンダル感覚で気軽に履けるアイテムです。\n\n・お勧めスタイリング ブラックメッシュ11は、素肌が透けるようなシアーなメッシュ素材になっています。\n靴下合わせで透けさせても可愛いですし、素足で履くと通気性が抜群で涼しいです。",
+    "detail_source": "jsonld"
+  }
 }

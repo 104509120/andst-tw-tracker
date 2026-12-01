@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/452460/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インテリアにもなるスマホスタンド ナチュラルでシンプルなスマホタンド。\nゴールド×ウッドのコンビでずっとも見ても飽きないデザインでお作りしました。\n置いておくだけでもおしゃれなのでインテリアとしても◎ スタンドアーム部分のケーブルホールに通すことで、キレイ見えします。\n■原産国：中国\n\nスマホスタンド オブジェ インテリア",
+    "detail_source": "jsonld"
+  }
 }

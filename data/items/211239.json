@@ -28,5 +28,15 @@
     "to": 294,
     "amount": 196,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/211239/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やわらかな肌触りのチェアパッド。\nチェアーの上でもフローリングや床に敷いてもお使いいただけ、座り心地の良いパッドです。\n裏面に滑り止め加工を施しています。\nインテリアに馴染むカラーをご用意しました。",
+    "detail_source": "jsonld"
   }
 }

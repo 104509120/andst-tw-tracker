@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/151467/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "studio CLIPオリジナルデザインの模様を使用した一本 お洋服とのバランスを意識し、目立ちすぎず、かつ地味過ぎない配色 にこだわり、伝統的な柄はどんなスタイルにもマッチします。\nお揃いの折りたたみ傘もおすすめです。\n■晴雨兼用：紫外線遮蔽率 95％ ■親骨の長さ：60cm\n\n傘 晴雨兼用 モロッカン モロッコ オリジナル柄",
+    "detail_source": "jsonld"
+  }
 }

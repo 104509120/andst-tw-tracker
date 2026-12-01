@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/607281/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "思わず手に取りたくなる、遊び心のある一本。\n本物のルアーのようなリアルで個性的な魚モチーフのボールペン。\nキラッとした目や尾びれのディテールなど、遊び心たっぷりのデザインが魅力です。\nペン先を覆うキャップ部分が尾びれになっており、使うたびにクスッと笑えるユニークなアイテム。\n透明感のあるクリア2色と、キラキラ輝く2色をご用意しました。\nギフトやちょっとした話題作りにもおすすめのアイテムです。\n\nステーショナリー 筆記用具 魚モチーフ 文房具 フィッシュ ボールペン",
+    "detail_source": "jsonld"
+  }
 }

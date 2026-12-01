@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/252977/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手軽に、キブンは町中華 レトロ可愛いニコアンドの中華食器シリーズ niko and ...からオリジナルの中華食器シリーズが登場！\n伝統的な柄がお店っぽい、ちょうどいいサイズのラーメンどんぶり。\nラーメンの他にも、うどん、蕎麦、フォー、冷麺などの麺鉢、ご飯物などの丼ものの器にもぴったり◎ 遊び心のあるイラストにも注目です！\nおうちで中国料理店のようなテーブルコーディネートが楽しめます。\nぜひシリーズの食器と揃えてお使いください。\n■食洗機：可 ■電子レンジ：可 ■オーブン：不可 オリジナル中華食器シリーズはこちらをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\n中華食器シリーズ 中華食器 食器 ラーメン鉢 どんぶり 町中華 ラーメンバチ",
+    "detail_source": "jsonld"
+  }
 }

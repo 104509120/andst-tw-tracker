@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/290712/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "丸みのあるシルエットがポイント 女性らしいデザインのTブラウス\n\n【素材】\n暑くなるこれからの時期におすすめなラミー素材を使用。\n清涼感があり、独特のシャリ感と通気性が特徴です。\n【デザイン】\n丸みのあるシルエットが大人可愛いTブラウス。\n襟元の華奢なリブやランタンスリーブも女性らしく、一枚で着映えするデザインです。\nボトムスを選ばずバランスのとりやすい着丈も◎ トップス カットソー シアー\n\n【スタイリング】\nデニムやチノパンと合わせたカジュアルな着こなしや、スカート合わせの女性らしい着こなしがおすすめです。\nジャンスカやサロペットにインにもぴったり。",
+    "detail_source": "jsonld"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 763,
     "amount": 327,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/490710/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気エコバッグが大きくなりました 人気のリップエコバッグに新サイズが登場！\n今までのサイズでは少し物足りないとのお声にお応えして大き目のお作りにしました。\n使わないときはコンパクトに畳めることが出来るので持ち運びの時も便利。\n3色のカラー展開からお好きなお色をお選びください♪ ■原産国：中国\n\n夏 エコバッグ",
+    "detail_source": "jsonld"
   }
 }

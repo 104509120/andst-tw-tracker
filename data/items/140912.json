@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/140912/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "異素材で袖を切り替えたデザイントップス\n\n【デザイン】\n長い夏に使いやすいシアー素材のカットソーに繊細なチュールを使用した1枚です。\nアウトトップスとしても着れる程良い肌離れのあるサイズ感にこだわりました。\n【スタイリング】\n・シャツやベスト、ニットから袖を覗かせたりいろいろな着こなしがお楽しみいただけます！",
+    "detail_source": "jsonld"
+  }
 }

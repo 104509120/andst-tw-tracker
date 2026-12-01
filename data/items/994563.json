@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/994563/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スマホケースに貼り付けてお使いいただける、カードポケット。\n普段お使いのスマホケースに、カード入れを増やせる便利なアイテム。\n薄い形状なのも嬉しいポイントです。\n\n※スマートフォンに直接貼り付けないでください。\n※スマホケースの形状・素材によっては貼り付けできない場合があります。予めご了承下さい。",
+    "detail_source": "jsonld"
+  }
 }

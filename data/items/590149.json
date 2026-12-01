@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/590149/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚着としてもインナーとしても使える着回しアイテム 着心地の良いロンT\n\n【素材】\n着心地の良いコットンを使用。\n身生地にもほんのり透け感があります。\n袖口にはチュール素材を使用しています。\n【デザイン】\n一枚着としてもインナーとしてもお使いいただけるロンT。\n腰下くらいの着丈で程よくゆったりとしたサイズ感がポイント。\n袖口の切り替えデザインが、トレンドのレイヤードコーデのアクセントに。\nトップス カットソー インナー シアー 切り替え\n\n【スタイリング】\nパンツにもスカートにも合うので、今の時期はさらっと一枚で◎ 季節が進んだらカットソーやスウェット、ニットのインに着用し、袖口からチュールをのぞかせた着こなしがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

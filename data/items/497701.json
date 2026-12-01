@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/497701/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 甘めスタイルにおすすめなデニムパンツ。\nキラッと輝くビジューとリボン刺繍、 裾にハートとラインスト―ンが散りばめられたアソートデザイン。\nビジューはフロントのみで座った時も安心。\n太すぎないシルエットでスッキリと着用いただけます。\nウエストはアジャスター付きでサイズ調節も可能◎ ◆素材 デニム素材。\n\n◆スタイリング ブラウスやシャツ、ニット合わせの甘めスタイルがおすすめ。\nコンパクトトップスと合わせたり、 キャミワンピースとも相性バツグンです◎ 足元は厚底のブーツやローファー合わせがGOOD。\n◆商品仕様 ウエストゴム：あり（うしろ） アジャスター：あり ファスナー：あり ...repipi armario girly line... おんなのこたちは結局、 きゅるきゅるであまあまが大好き。\nレトロでロマンティックな感じが あまくて今っぽい。\n韓国ガールに\"小さじはんぶん\" フレンチっぽさを。\n♯girly line all item.",
+    "detail_source": "jsonld"
+  }
 }

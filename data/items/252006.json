@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/252006/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ユニセックスで使える☆\n\n【素材/機能】\nUVカット、洗濯機洗い可能、汗帯吸水速乾・抗菌防臭 綿100％\n【デザイン】\n通年被れる綿ツイル素材のベーシックキャップ。\nアラエルクリーンキャップ同様、やや深めの被りになっています。\nおでこ周りは汗を素早く吸収し乾かす吸水速乾と、抗菌防臭の機能があります。\nご自宅の洗濯機で洗えます。\n刺繍の\"aestete\"は、ギリシャ語をルーツとした言葉で、”美的感覚”や\"感性のある\"意味をします。",
+    "detail_source": "jsonld"
+  }
 }

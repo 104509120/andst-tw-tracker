@@ -28,5 +28,15 @@
     "to": 483,
     "amount": 207,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/102912/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n裏側がシルバーコーティングになっている晴雨兼用折り畳み傘。\n約140gの軽量タイプなので、持ち運びに便利です。\n紫外線90%カット。\nシンプルなデザインに、ワンポイントのロゴをあしらったデザイン。",
+    "detail_source": "jsonld"
   }
 }

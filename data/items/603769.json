@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/603769/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン トレンドのラインストーンが付いた主役級トップス！\n胸元にある10の重なった大き目の10Cモチーフはキルティング素材で、 着るだけで大人ギャルっぽく＆季節感の出せるアイテムです。\n程よい着丈でどんなアイテムとも合わせやすい◎ お袖と裾はリブ素材の安心仕様です。\n◆素材 着心地の良いスウェット素材。\n\n◆スタイリング ミニボトム×ルーズソックスで合わせるギャルっぽコーデや、 デニムパンツ×ブーツや厚底アイテムで合わせるお姉さんコーデがオススメ。\nヘアアクセでファーやキルティング素材を合わせるとよりCUTEに。\n☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
+    "detail_source": "jsonld"
+  }
 }

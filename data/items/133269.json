@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/133269/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIM定番の【満たされニット】シリーズが今年も登場！\n【デザイン】\n滑らかなタッチが人気のVネックニットです。\nトレンド感のあるリブデザインを首元と裾に入れており、バックデザインにもこだわった1枚です。\n女性らしい抜け感と安心感のある着丈が嬉しいポイント。\n毛玉になりにくく、ご自宅の洗濯機で洗えるのも嬉しいポイントです！\n\n【スタイリング】\n・ワイドパンツや落ち感のあるスカートと合わせてさらっとした女性らしい着こなしに。",
+    "detail_source": "jsonld"
+  }
 }

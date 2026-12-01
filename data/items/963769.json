@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/963769/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "保冷・保温に優れたステンレスタンブラー niko and ...オリジナルのニコロゴデザインのタンブラー。\n冷たい飲み物にも温かい飲み物にもご利用できます◎ フタ付きなので中身がこぼれにくく、ホコリなどが入りにくいため、オフィスや在宅ワークのお供にもぴったりです！\nサイドコード付きなので、アウトドアシーンにもオススメです。\n■容量：400ml ■保温効力：78℃以上(1時間) ■保冷効力：5℃以上(1時間) ■食洗機：不可 ■電子レンジ：不可 ■オーブン：不可\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nニコロゴ タンブラー ボトル 水筒",
+    "detail_source": "jsonld"
+  }
 }

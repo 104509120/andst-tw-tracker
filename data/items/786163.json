@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/786163/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "木製の土台にアイアンを組み合わせた、ナチュラルなデザインのペーパーホルダー。\n温もり感がありどんなテイストのキッチンにも馴染みやすく、置いてあるだけでもおしゃれ感がアップしそう。\n置き場所も取らず、ロールペーパーを差し込むだけの簡単仕様はペーパーの交換も楽ちんです。",
+    "detail_source": "jsonld"
+  }
 }

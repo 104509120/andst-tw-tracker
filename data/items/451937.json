@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/451937/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n長傘を肩掛けして持ち運べるケース。\n雨の日に外から屋内に入る時など、濡れた傘をサッとしまえて、楽に持ち運びができるアイテムです。\n一番下のスナップをはずせば、たまった雨水を排水できます。\nスナップを止める位置を上にすると、小さめサイズの傘にも対応可能。\nカバーを使わない時は、付属のゴムでコンパクトにたためるので、バッグに入れておくと便利です。\nショルダーは長さ調節が可能で、満員電車の車内や、車の中でのご使用もおすすめ。\n\n※完全防水ではありません。使用後はよく乾燥させてください。",
+    "detail_source": "jsonld"
+  }
 }

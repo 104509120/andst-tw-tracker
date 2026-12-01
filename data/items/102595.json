@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/102595/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "おしゃれで便利なサイドテーブル。\nちょうどよいサイズ感の丸形で、さまざまな場所に置けるので、手軽にお使いいただけます。\n就寝前のマグカップやパソコン、本などを置くのに便利なアイテムです。\n耐荷重:約30kg\n\n※天然素材を使用した商品のためサイズや形状、色味などの仕上がりに個体差があります｡\n※天然素材を使用しているため、木目や節の出方、素材の割れ、欠け、飛び出し、色むら、黒ずみなどがあることがございますが、不良ではなく、天然ならではの特性になります。\n※天然素材を使用しているため、温度や湿度によっては木の割れやカビが発生する可能性があります。",
+    "detail_source": "jsonld"
+  }
 }

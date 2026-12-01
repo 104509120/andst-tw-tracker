@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/621491/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "立体的なケーブルの編み地がポイント★ シーズンムードを盛り上げるニットパンツ\n\n■Design ケーブルニットがトレンド感抜群のアイテム。\n存在感のある編地で、シンプルトップスと合わせるだけで今年らしいスタイリングに♪ 裏地が付いているので、1枚でも安心して着用いただけます。\n程よく厚みのある生地で、肉感を拾いにくいところが◎ ■Material チクチクしにくい肌触りの良い生地を使用。\nウエストゴムで着脱しやすいところが嬉しいポイント♪ ■Styling ゆったりとしたサイズ感のトップスと合わせたスタイリングがオススメです。\nロングブーツやタイツと合わせると今年らしく◎",
+    "detail_source": "jsonld"
+  }
 }

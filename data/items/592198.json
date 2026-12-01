@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/592198/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "撥水加工されたアノラックパーカー\n\n軽くて薄手の素材になっており、持ち運びしやすいので鞄の中に入れてもかさばらないアウターです。\n雨の日でも着られる撥水機能付きなので安心感も◎ 内側にスピンドルが付いているので、形を調整できるお好みのシルエットで着用できます。\n薄手のアウターなので長く使えるおすすめアイテムです！",
+    "detail_source": "jsonld"
+  }
 }

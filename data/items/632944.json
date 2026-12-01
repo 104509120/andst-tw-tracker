@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/632944/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "美濃焼の煎茶椀\n岐阜県美濃焼の窯元深山さんにお作りしていただいた煎茶碗。\n華奢なデザインと花のような形状がシンプルながらも華やかなデザインに。\n同じシリーズの急須と一緒にお使いするのがおすすめです。\n急須はこちら＞＞\n■電子レンジ、食洗機：可\n■オーブン：不可\n■原産国：日本\n茶碗 煎茶碗 ハレの日 美濃焼\n\n素材：表記なし",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/938529/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなレタリングデザインの、両面仕様のカッティングボード。\n\n片側はガード付きで、切った具材がこぼれにくいのがポイントです。\n表面に凹凸加工をほどこし、まな板にありがちな切り傷が目立ちません◎ カラーは3色展開なので、食材別に色分けしてお使いいただくのもオススメ。\n■食洗機：可\n※全カラー裏面は、ホワイトにLAKOLEロゴが印字されたデザインです。",
+    "detail_source": "jsonld"
+  }
 }

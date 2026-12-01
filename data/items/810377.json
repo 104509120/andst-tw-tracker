@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/810377/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "置いてるだけで可愛いウッドスツール 人気のniko and ...オリジナルスツールに、サイドテーブル感覚でも使いやすい高さのあるデザインが登場。\n座面に配されたクリスタルはかわいい配色でお部屋のポイントにも◎。\n小物を飾ったり植物を置いたり、インテリアとしても可愛いアイテムです。\n\nインテリア スツール 天然木 クリスタル",
+    "detail_source": "jsonld"
+  }
 }

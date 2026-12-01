@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/603766/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "JEANASISらしい加工感がポイント★ 季節感を一気に演出できるニット\n\n■Design 毛足が長く秋冬ムードを演出できるニットプルオーバー。\nヨークと裾・袖口にノルディック柄をあしらい、一気に季節感が出るアイテム♪ 袖や裾にダメージ加工を施し、トラディショナルな柄にJEANASISらしいエッジをプラスしました。\nゆったりしたサイズ感なので体系カバーも叶います★ ■Material アクリル糸をベースにナイロンをミックスした、ふっくらとした糸を使用したニット。\n5ゲージのざっくりとした編地ですが、軽やかな着用感が◎ ニット特有のチクチク感が少なく、ストレスフリーな着心地です。\n■Styling スウェードやコーデュロイ素材のボトムスとの相性抜群！\n中にロンTを着ればこなれ感◎ 存在感のある柄なので、アウターを羽織ってもスタイリングが映えます。\n※本製品は生産の過程で加工の風合いに個体差が生じます。",
+    "detail_source": "jsonld"
+  }
 }

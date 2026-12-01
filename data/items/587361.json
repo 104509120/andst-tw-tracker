@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/587361/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルでおしゃれなレイアウトメモ シンプルなヴィンテージ風のメモ帳。\nレイアウトは全部で4種類。フリー、ノート、マンスリー、ウィークと用途によって異なるデザインでお作りしました。\nメモは丈夫な紙で出来ているので、書き込んだ後にマグネットで貼ったり メモスタンドに挟んで立てかけて置いても様になります◎ ■サイズ：14×8cm ■枚数：80枚 ■原産国：韓国\n\nメモ シンプル ヴィンテージ風",
+    "detail_source": "jsonld"
+  }
 }

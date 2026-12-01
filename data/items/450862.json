@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/450862/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン 定番に使えるプリーツスカート。\n春夏に使いやすい薄手のデニム素材にバージョンアップ！\nウエストはベルトでお腹周りもスッキリ。\nプリーツシルエットでスタイルアップも叶います。\nミニ丈ですがパンツ型裏地付きの安心仕様。\nトップスを選ばず合わせやすい万能アイテムです◎ ◆素材 薄手のデニム素材。\n\n◆スタイリング どんなジャンルとも相性バツグン。\nカジュアルなTシャツと合わせるだけで即オシャレスタイルが完成します。\nコンパクトトップスや柄トップスと合わせるストリートスタイルや、 ブラウスやシャツ合わせの大人っぽスタイルも◎ ◆商品仕様 ウエストゴム：あり アジャスター：なし ファスナー：なし",
+    "detail_source": "jsonld"
+  }
 }

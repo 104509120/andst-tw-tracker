@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/598091/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "こだわりが詰まったリングノート アメリカントラッドなカレッジノートをpenco流にアレンジしたダブルリングノート。\n絶妙なカラーリングのカラーボード紙に、活版印刷でロゴを大胆に施したデザインは、まるで海外の文具のような雰囲気。\n本文は、ブルーの罫線に赤いマージン罫が1本入っており、随所にこだわりが光る一冊に仕上がりました。\n勉強や仕事に使ったり、趣味に使ったり…用途は様々。\n小さめなサイズなので、カバンにもすっきり入るのも嬉しいポイントです。\n■原産国：日本\n\nノート リングノート penco",
+    "detail_source": "jsonld"
+  }
 }

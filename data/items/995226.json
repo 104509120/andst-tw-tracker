@@ -28,5 +28,15 @@
     "to": 693,
     "amount": 297,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/995226/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "さり気ないロゴ刺繍がポイントのトートバッグ。\nキャンバス生地を使用したしっかりとして丈夫な使い心地で、 内部はポケットが充実してあるため、小物類を分けてしまることで 取り出したい物をすぐに取り出せるのも便利なところ。\nバッグ口はスナップボタン式で荷物がこぼれるのも防ぎます。\n珍しい柄模様のテープハンドルもポイントです。",
+    "detail_source": "jsonld"
   }
 }

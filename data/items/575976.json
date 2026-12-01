@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/575976/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アジアン雑貨《台湾》漁師網メッシュポーチ 台湾発祥の漁師網素材で出来たマルチポーチが登場！\nメッシュ素材で通気性も良く、丈夫で軽く水に濡れても大丈夫な素材は 台湾ではお買い物バッグの素材としてとても親しまれています。\n少し透けて見えるので何を入れたか分かるのも収納しやすいポイント。\nこちらのサイズは、文房具を入れたりガジェット系を収納するのにちょうど良いサイズです。\n一緒に展開しているバッグやキーホルダーを組み合わせて使用するのもおすすめです。\n■原産国：台湾\n\nポーチ 台湾",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/580170/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚で決まるパッチワークデザイン カジュアルにも女性らしくも使えるニットプルオーバー\n\n【素材】\n膨らみのある軽くてソフトな風合いの素材を使用。\n片畦が際立って綺麗に見える素材感が特徴です。\n【デザイン】\n5ゲージで作成されたパッチワークデザインのニットプルオーバー。\nパッチワークのようにアクセントになった配色とアウトリンキングがポイントで、見た目にも楽しい一枚です。\nゆったりとしたサイズ感とお尻にかかる着丈で体型カバーも叶います。\nトップス ニット ケーブル\n\n【スタイリング】\nボトムスを選ばずデイリーに活躍する一枚。\nパンツやスカートにさらっと一枚で合わせていただくのはもちろん、インにシャツや薄手のカットソーを合わせても◎",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/602827/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いちご新聞のデザインをそのまま落とし込んだキーホルダー。\nクリアパーツの中にいちご新聞が封入されいるようなデザインがポイントです。\nコンパクトなサイズ感なのでトイキーホルダーと一緒にお好きなデザインのキーホルダーとセットでバッグにつけるのもおすすめです。\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661\n\n素材：樹脂、合金",
+    "translator": "gtx",
+    "detail_source": "jsonld",
+    "review_ja": "良い点\n多くの方がサンリオのキャラクターグッズの可愛さを絶賛しています。特にいちご新聞やポチャッコ、キキララのデザインが好評で、懐かしさを感じる方も多いです。プレゼントとしても喜ばれ、デザインが可愛いので飾って楽しむ方もいらっしゃいます。再入荷に出会えたことや、手頃な価格で購入できる点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

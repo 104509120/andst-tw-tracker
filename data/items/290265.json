@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/290265/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIM定番人気のサラキレシリーズから半袖チュニックが登場！\n【デザイン】\n安心感のある袖・丈感のシャツチュニックです。\nベーシックな色合いからスタイリングのアクセントにもなるカラー展開となっております！\n防シワ加工されているのも嬉しいポイントです！\n【スタイリング】\n・落ち感のあるボトムと合わせたリラックススタイルがおすすめです。\n・キャミワンピースの上に羽織るのも◎",
+    "detail_source": "jsonld"
+  }
 }

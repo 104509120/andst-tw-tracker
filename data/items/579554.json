@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/579554/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン ゆるっとラフに着用できるロングパンツ。\nサイドのシャーリングデザインがオシャレ見え。\nウエストはオールゴムで履き心地もバツグンです。\nウエストはアジャスター付きで自分サイズに着用いただけます。\n裾は絞れる仕様できゅっと足首を絞ったりと シルエットの変化も可能です◎ 少しシャカシャカしたエステルコットンと、 デニム素材の3色展開。\n◆素材 エステルコットン→綿＆ポリエステル素材 デニム生地→オールシーズン着用可能な素材。\n\n◆スタイリング Tシャツと合わせるだけで即オシャレスタイルが完成します。\nコンパクトトップスと合わせるギャルスタイルもGOOD。\n修学旅行や林間合宿にも大活躍するアイテムです。\n◆商品仕様 ウエストゴム：あり（うしろ） アジャスター：あり ファスナー：あり",
+    "detail_source": "jsonld"
+  }
 }

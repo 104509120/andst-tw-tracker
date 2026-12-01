@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/907816/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "別売りの各種ヘッドに差し込み使用する、専用ポール。\n作業しやすい長さに調整できます。\n\n【使用方法】\n・取り付け方法 ポールのストッパーを押しながら、ヘッドに差し込み、ストッパーを穴にはめて固定してください。\n・取り外し方法 ストッパーを押しながら、ポールを引き抜いてください。\n※シリーズ専用商品です。\n▼一緒にお使いいただける、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

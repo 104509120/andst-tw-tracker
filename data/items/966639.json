@@ -28,5 +28,15 @@
     "to": 145,
     "amount": 58,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/966639/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "厚手で高級感のある、シェニール織りのクッションカバー。\n45×45cmの定番サイズです。\n異素材や違ったデザインと組み合わせて、リビングスペースをコーディネートするのも◎\n\n※クッション本体は別売りです。",
+    "detail_source": "jsonld"
   }
 }

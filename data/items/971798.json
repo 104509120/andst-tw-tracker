@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/971798/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天から持ち手にかけてグラデーションでデザインした箸。\n綺麗なニュアンスカラーを揃えてあるので自分好みの一膳が見つかり、家族用に色違いで揃えてお使いいただけます。\n選ぶのが楽しくなるカラーバリエーションで、 白いテーブルウェアに合わせれば食卓のアクセントにもなります。\n\n■日本製",
+    "detail_source": "jsonld"
+  }
 }

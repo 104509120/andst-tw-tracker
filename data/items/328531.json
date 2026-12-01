@@ -28,5 +28,15 @@
     "to": 45,
     "amount": 18,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/328531/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ミニミニサイズのガラス製一輪挿し。\n単体ではのご使用はもちろん、いくつかを並べてもお使いいただくのもおすすめです。\n\n■容量：50ml",
+    "detail_source": "jsonld"
   }
 }

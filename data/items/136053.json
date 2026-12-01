@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/136053/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ニッコリ笑顔とぽっちゃりボディに癒されるキーホルダー ポリウレタンを使用した、低反発のスクイーズのようなキーホルダー。\nついつい触っていたくなるアイテムです◎ 疲れた時に、この笑顔と触り心地で癒されるはず。\nプレゼントのプラスワンとしてもオススメです！\n同じシリーズの【オリジナル ポリスキーホルダー】はこちらからチェック♪ ＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nキーリング ギフト キーチャーム プレゼント ピエロ ホテルマン",
+    "detail_source": "jsonld"
+  }
 }

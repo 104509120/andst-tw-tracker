@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/576335/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "小さくたたんで、毎日一緒におでかけ！\n遊び心と便利さを詰め込んだ、ミニマルシェバッグ ユニークなモチーフがプリントされたオリジナルのミニマルシェバッグ。\n折りたたむと、ポケットにすっきり収納できるパッカブル仕様で、持ち運びにも便利です。\n素材はコットン100％で、軽やかな使い心地。\nちょっとしたお買い物やサブバッグ、ギフトにもぴったり◎\n\nエコバッグ プレゼント コンパクト パッカブルバッグ ギフト",
+    "detail_source": "jsonld"
+  }
 }

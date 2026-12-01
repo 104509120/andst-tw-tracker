@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/632868/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "自由にリボンを結べるコードネックレス。\nサテンコードが垂れるトレンド感溢れるデザインでカワイイ♪\nハートモチーフとリボンモチーフの2種類展開。\nコードの端は金具付きで、モチーフが外れたり無くなったりしない安心仕様です◎\nリボン結びにしても、そのまま垂らすだけでもOK！\n\n素材：表記なし",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

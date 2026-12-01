@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/596311/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いつでもメイクチェック カラフルなドットのような模様の布がかわいいポーチ。\nしっかりとマチがあるので、リップや目薬など最低限必要なメイク道具が入ります。\nささっとメイクが直せる、嬉しいミラー付きです♪ 同じデザインの大きめのポーチもございます。\nこちら＞＞ ■原産国：中国\n\nポーチ コスメポーチ",
+    "detail_source": "jsonld"
+  }
 }

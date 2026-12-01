@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/150576/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "漆器の産地、石川県で職人がひとつひとつ丁寧に仕上げた、山中塗の半月型トレー。\nマット仕上げにし、和洋問わずデイリーにお使いいただけるカラーをご用意しました。\nひとり分のお食事や、晩酌セットを並べるのもおすすめ。\nスタッキングも可能で、収納時に便利です。\n立てて収納しても転がりにくいのも、嬉しいポイント。\n\n■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ■耐冷耐熱温度：-20～60℃ ▼その他、山中塗シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

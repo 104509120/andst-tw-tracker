@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/191628/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "爪の長さ、形を整える爪ヤスリ。\n爪切りを使用せず、ヤスリで長さを整えることで、爪への負担を軽減します。\n\n【使用方法】\n・長さ・形を整える場合 爪に対して45度の角度に当て、サイドから中心に向かって一定方向に削り、カーブ部分は爪の形にそって整えます。\n・爪表面の凹凸を整える場合 削りすぎに注意しながらやさしく削って下さい。\n▼ネイルグッズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

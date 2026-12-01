@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/284116/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "小物が仕分けできる、ダブルポケットショルダーバッグ。\n外ファスナーポケット、背面ポケット付きです。\nショルダー紐はアジャスター付きで、長さ調節が可能。\nミニハンディファンやスマホ、ミニ財布、タオルなどが入るちょうど良いサイズです。\n日常使いはもちろん、フェスや旅行時にも活躍するアイテム。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

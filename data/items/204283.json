@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/204283/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アクセサリー置きにしたり、そのままインテリアとしてもオシャレなフェザーモチーフのトレイ。\nしっかりとした素材感で、長く使っていただけます。\nシンプルなトレイとは一味違う、カフェや雑貨屋さんのような雰囲気のあるアイテム。",
+    "detail_source": "jsonld"
+  }
 }

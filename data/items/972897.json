@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/972897/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ゆるっとした形状がポイントの、美濃焼きの日本製食器。\nラコレオリジナルの型を一から作った、こだわりのアイテム。\n食卓の主役になる、存在感のあるうつわシリーズです。\nSサイズのボウル皿は、サラダや副菜の盛り付けにオススメ◎ スタッキングができるので、収納しやすいのも嬉しいポイント。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可 ▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

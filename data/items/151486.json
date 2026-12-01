@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/151486/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "くるくる畳んで携帯できる、保冷保温エコバッグ。\nデイリーに使いやすいサイズ感で、収納力も抜群。\n内側にポケットつきで、細かい荷物も整理して収納できます。\nさらに、チャック付きで中身が見えないのも嬉しいポイント。\n急に荷物が増えた時などにもおすすめです。\n手洗い可能なので、汚れても洗って清潔に保てます。\n\n■容量：15.6L",
+    "detail_source": "jsonld"
+  }
 }

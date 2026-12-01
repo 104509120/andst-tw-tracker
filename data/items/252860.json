@@ -18,5 +18,15 @@
   "first_seen": "2026-11-25",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/252860/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "NUMERALSから多機能パスケースが登場\n【Size/Specifications】\n・容量：約0.05リットル\n・重さ： 約60g\n・開口部： ファスナー\n・内装ポケット×1\n【Design／Detail】\n・NUMERALSらしいシンプルで細部までこだわられたデザイン。\n・カードを収納できるポケット\n・小物を一緒に収納できるチャック付きポケット付き\n・お財布代わりにも使えるデザイン\n・デイリーユースはもちろん、身軽に楽しみたいフェスやスポーツ、キャンプなどにも。\n・小さなお子様から大人まで使えるカジュアルなデザインもうれしいポイント。\n▽NUMERALSのこちらの小物もおすすめ▽ 品名：[NUMERALS]メッシュポーチ 品番：590143 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック 品名：[NUMERALS]D-RING MINI POUCH 品番：643464 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ ポーチ",
+    "detail_source": "jsonld"
+  }
 }

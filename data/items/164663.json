@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/164663/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シックなデザインに仕上げた、美濃焼きの醤油小皿。\n段がついていいるので、薬味をそえてもタレや醤油に混ざりません。\nまた、傾斜があることで、醤油切れがよく、つけすぎも防ぎます。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可 ▼その他、美濃焼きシリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

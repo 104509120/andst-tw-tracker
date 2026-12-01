@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/178484/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "暮らしを豊かにするmade in JAPAN食器 贈り物の定番アイテム夫婦茶碗。\n老若男女問わず、長く愛用していただける飽きの来ないアイテムです。\n専用のボックス入りなので、そのままお渡しいただけます。\n同シリーズのマグカップとのご利用もおすすめです。\n■電子レンジ：不可 ■食器洗浄機：不可 ■オーブン：不可\n【Fuzzy glaze（ファジーグレイズ）】シリーズのアイテムをチェック！\n＞＞ドットエスティアプリの方はこちら ＞＞ブラウザの方はこちら\n【Fuzzy glaze(ファジーグレイズ)】\n直訳でいうと「あいまいな釉薬」 様々な色や表情を表現する味わいのあるテイスト・土や釉薬などの素材感・削ぎや型押しなどのテクニックなど こっくりした温かみのあるniko and...新ラインのテーブルウェアシリーズです。\n\nfuzzy glaze ファジーグレイズ 食器 和風 ギフト ペア茶碗 茶碗",
+    "detail_source": "jsonld"
+  }
 }

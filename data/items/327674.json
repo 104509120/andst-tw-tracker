@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/327674/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタイリッシュなニコロゴアイテム ▼ポイント\n・シンプルながらも高級感のあるメガネケース。\n・蓋が斜めに落ちたデザインは、眼鏡を収納しても嵩張らず持ち歩きにも便利。\n・開け閉めがスムーズでストレスフリー\n・ユニセックスで使えるので、ギフトにもオススメです◎\n・眼鏡を使わない方も、ペンケースとしてお使いいただけます。\n▽こちらのデザインもチェック▽ 品名：ニコロゴ眼鏡ケース 品番：126182 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nペンケース メタリック 眼鏡ケース シルバー ニコロゴ ブラック niko and... ユニセックス",
+    "detail_source": "jsonld"
+  }
 }

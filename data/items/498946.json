@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/498946/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着るたび癒される、ふわふわの先の「しっとり」へ 触って納得のベルベットファーブルゾン ■素材特性 ベルベットのように艶やかなルックスと肌触りの良いソフトな風合いが魅力。\nフェイクファーとは思えないほどの柔らかくなめらかな質感がこだわりポイント。\n■デザイン 上質感たっぷりの冬の気分をぐっと高めてくれる、ゆったりシルエットのフーディブルゾンです。\nふわふわのファーフードが顔まわりを華やかに。\n裾のドローコードを絞ることで、丸みのあるシルエットにも◎ ■おすすめスタイリング 上品ながらも親しみやすい質感で、オンオフ問わず活躍。\nシンプルだからどんなボトムスとも相性抜群です。\n【MODE NORM CORE】2025冬アイテム一覧をCHECK！\n>>アプリ版 >>ブラウザ版\n\nMODENORMCORE モードノーム ファー ファーコート フェイクファー フード付き",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/196431/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルで使いやすいタオルバスマット。\n洗濯機で丸洗いができるので、いつでも清潔にお使いいただけます。\n同デザインのバスタオルやフェイスタオルと揃えて、統一感のあるサニタリールームに。\nLサイズはH60×W40cmなので、ファミリーで使えるサイズ感です。\n\n▼同シリーズのバスタオルはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのフェイスタオルはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズのバスマット(S)はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

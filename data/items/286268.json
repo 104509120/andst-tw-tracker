@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/286268/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "豊富な収納で推し活にぴったり\n\n・機能 軽量 2WAY キルティング加工\n・デザイン 立体感のあるキルティングがポイントのミニトート。\nリップや小物などが入れられるチャームがついており、アクセントにもなり便利です。\n内側に1つ、外側にすぐ取り出せるポケットが3つあり収納力抜群。\nキルティングがボリュームがあるように見えますが、バッグ自体がソフトなので使いやすいです。\n取り外し可能なショルダー付き。\n\n・お勧めスタイリング 収納が豊富で、推し活に。\nもちろん普段使いや、通勤通学のカジュアルスタイルにもおススメです。\n推しごとシリーズはこちら ブラウザ・PCの方はこちら↓ 推しごとシリーズ",
+    "detail_source": "jsonld"
+  }
 }

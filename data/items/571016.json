@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/571016/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅行や出張時など、長時間の移動に重宝するエアクッションシリーズ。\n腰当てとしても枕としてもお使いいただけるエアピロー。\n手動エアーポンプ式のため、ふくらませるのも簡単で衛生的です。\n収納時は空気を抜いて折り畳めばコンパクトになり、外出時の持ち運びや保管にも便利です。\n\n【使用方法】\n1.本体を広げ、背面の栓を閉めます。\n2.正面のポンプ栓を開けます。\n3.手でポンプを数回押し、適当な大きさに膨らませたら正面の栓を閉めます。\n4.完成。\n5.使用後は背面の栓を開けて空気を抜いてください。\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/291295/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "メタル素材のハートモチーフのバレッタ。\nぷっくりしたシルエットが可愛らしいアイテムです。\n存在感があり、付けるだけでヘアアレンジが完成します。\n\n素材：本体：合金",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、可愛らしいデザインや存在感を高く評価しています。特にハートのモチーフが大きく、華やかさを加える点が好評です。普段使いから特別な日まで幅広く利用できるため、満足度が高いです。サイズ感やぷっくり感も可愛く、使用する楽しみを感じる方が多いです。安価で購入できる点も、多数のレビューで喜ばれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

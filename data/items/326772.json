@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/326772/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シナリーベースデザイン 脚付きパフェグラス どこか懐かしい脚付きのパフェグラス。\nテーブルに置いたときに華やかかつとてもあたたかみがあり、 光の当たる角度によって表情が変わります。\nガラスの表面の凹凸デザインがレトロでかわいらしく、 層を重ねたパフェを美しく仕上げてくれます。\nパフェ以外にも飲み物を入れたり、野菜スティックを入れり 様々な食事シーンで活躍してくれます。\n■容量：300ml ■原産国：インド\n※ハンドメイドのため個体差がございます。\n※ガラス製品なのでお取り扱いにご注意ください。\n\nグラス 食器 パフェグラス レトロ",
+    "detail_source": "jsonld"
+  }
 }

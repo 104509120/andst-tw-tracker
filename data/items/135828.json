@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/135828/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然木の風合いそのままに仕上げたマスキングテープ スケジュール帳のアクセントに、収納ボトルの目印にラッピング に、ネイルのアクセントに使えるマスキングテープの収納に。\nマスキングテープはもちろん、ミニハサミやネイルトップコート や封筒などもまとめて収納できる仕切り付きデザインです。\n※この商品は天然木を加工し、風合いを活かした仕上げをしています。使うほどに馴染む天然木(経年劣化)をお楽しみください。\n\nマスキングテープ 小物収納 天然木 ナチュラル",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/592322/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "幅広いスタイリングに使えるミニマムデザイン ふんわりと着心地の良いニットチュニック\n\n【素材】\n軽くソフトな風合いのブークレ素材を使用。\n心地よい肌触りも特徴です。\n【デザイン】\n3ゲージで作成されたニットチュニック。\nエアリーな風合いを生かしてミニマムデザインにすることで、洗練されたクリアな印象に。\nリブの無い衿元ですっきり見え、大人な着こなしを楽しめます。\n腰回りをカバーするゆったりとした着丈もポイント◎ トップス ニット ブークレ チュニック\n\n【スタイリング】\nデニム合わせでカジュアルに、フレアスカートやナロースカート合わせで女性らしい着こなしに。\nインにシャツや薄手のカットソーを合わせたレイヤードもお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

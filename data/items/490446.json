@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/490446/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "機能性抜群のオールインワン\n【デザイン】\n1枚で様になるのが嬉しいデザインオールインワンです。\nウエストにドロストを使用しており、シルエットの変化をお楽しみいただけます！\nブラック09、モカーキ53、ダークカーキ78はストレッチ、接触冷感、UVカット、防シワ、イージーケアの機能付きです◎\n【スタイリング】\n・上にカーディガンなど羽織ってスタイリングにプラスさせるのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

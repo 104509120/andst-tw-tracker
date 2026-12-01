@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/115126/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "よこ置きもできる冷水筒。\n煮だした麦茶や紅茶を冷蔵庫に入れて、保冷する際に便利なアイテムです。\n\n■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ■耐冷耐熱温度：-30℃/100℃(本体)、-30℃/90℃(栓・止め具)、-30℃/110℃(ふた)、-30℃/180℃(パッキン・ゴムばね)\n※熱湯等を入れた場合は、十分に冷めるまでふた・栓をしないでください。変形や破損の原因になります。\n※よこ置きする場合は、必ず止め具をロックしてください。液漏れの原因になります。\n▼サイズ違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

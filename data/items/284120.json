@@ -28,5 +28,15 @@
     "to": 343,
     "amount": 147,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/284120/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2Lのペットボトルが3本入るサイズの保冷リュック。\nハンドル付きで手持ちもできる2WAY仕様です。\n内側と外側に、小物を収納できるメッシュポケット付きなのも嬉しいポイント。\nショルダーは長さ調整が可能です。\n\n※内側の汚れが気になる際は濡らした布で拭き、しっかりと乾燥させてください。\n※色移りやカビの原因となりますので、濡れた状態で保管しないでください。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/115210/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ヤワラカルイBAGシリーズ累計販売12万点！\n人気のシリーズからNEWデザインが登場！\n\n■デザイン■ 柔らかな素材と持ち運びしやすい軽さが特徴の大容量バック。\nショルダーストラップは長さ調節が出来るので、肩掛け、ショルダー掛けの２ＷＡＹで持つことが出来ます。\nすっきりとしたデザインなので、合わせる服を選ばずどんな場面でも使いやすくなっています。\n【バックの容量参考】\n・携帯\n・長財布収納可能\n・500mlのペットボトル\n・A4ファイル\n・PC収納可能\n\n※こちらの商品の外面ポケットの深さは素材により異なります。\n合皮素材：深さ18cm スエード素材：深さ13cm",
+    "detail_source": "jsonld"
+  }
 }

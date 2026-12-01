@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/291872/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びに便利なケース付きのお箸。\nケースが折れ曲がり、箸が取り出しやすいのも嬉しいポイント。\n同シリーズのランチボックスと一緒にお使いいただくのもおすすめです。\n\n■耐熱温度：(フタ)80℃、(本体)100℃、(箸)100℃ ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

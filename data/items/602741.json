@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 39,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/602741/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ぷっくりしたシルエットのストラップ。\n可愛いらしく、ファッションのポイントになります。\n結び目をほどくとロングにもなり、お好みの長さに変えることが出来る2WAY仕様です。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/151472/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトに掃けるハンディタイプのほうき HOUSEHOLD GOODSのハンディほうきがリニューアル。\n穂はグレーに、紐はネイビーの落ち着きある雰囲気で、収納せず 見える場所に飾っても置けるようにしました。\nミニサイズなので邪魔にならず、ちょっと気になる場所をサッと 掃いて気分もスッキリしていただけます。\n[HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使える シリーズ感にこだわりました。\n■原産国：ベトナム\n※使い始めは素材の繊維屑が出る場合があります。徐々に減っていきますので特性としてご理解ください。\n※天然素材によるハンドメイド製品のため、色味・風合い・サイズ等の仕上がりに多少の個体差があります。\n※穂先は染色しているため色落ちすることがあります。\n※製造工程上、持ち手部分に小さな穴が生じますが、不良ではありません。\n\n掃除 ほうき 天然素材 ナチュラル HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
+  }
 }

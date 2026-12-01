@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/745971/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "植物もお洒落におけるアイテム プランターとハンガーのセット。\nお洒落に植物をお部屋に置けちゃう優れもの◎ ぜひniko and ...のフェイクグリーンを飾ってお使いください。\nプレゼントとしても喜ばれそう！\n■対応鉢：4号\n\n植物 鉢 グリーン インテリア 天吊り 吊るす",
+    "detail_source": "jsonld"
+  }
 }

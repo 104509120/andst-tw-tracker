@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/599470/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "海外旅行も日常使いも。信頼のセキュリティロック 海外旅行や出張時に欠かせない、TSAロック対応のセキュリティロック。\nキャリーケースはもちろん、リュックやロッカー、ジムバッグなどの日常シーンにも活躍します。\n＜ポイント＞\n・TSA承認済みロック付きなので、海外旅行でも安心してお使いいただけます。\n・高い安全性を実現する、再設定可能な3桁ダイヤル式です。\n・耐久性のある鋳造亜鉛合金構造です。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル トラベル ニコロゴ 旅行 セキュリティロック TSAロック 鍵 ナンバーロック",
+    "detail_source": "jsonld"
+  }
 }

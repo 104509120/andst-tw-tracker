@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/151560/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ギフトにもピッタリ！ニコロゴ入りの上品なハンカチ 筆記体のniko and ...ロゴ刺繍がポイントになったタオルハンカチ。\nmade in Japanの高品質なタオルブランドとして有名な今治タオルで、肌触りや使いやすさも◎ ニュアンスのある優しい6色展開。\nプレゼント用にもオススメです。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nハンカチ タオル ギフト プレゼント",
+    "detail_source": "jsonld"
+  }
 }

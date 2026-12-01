@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/595231/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ダメージ加工がポイント★ 幅広い着こなしが楽しめるデニムミニスカート\n\n■Design コンパクトなサイズ感で、秋冬のボリュームトップスと相性抜群なスカート。\n裾に施したダメージ加工が、シンプルながらもスタイリングのポイントに♪ ウエストデザインにもこだわり、コンパクトトップスとの合わせも楽しめる1着に仕上げました。\n■Material 軽く柔らかな風合いで肌触りが良く、季節問わず楽しめます。\n程よく厚みがあるので、シルエットが綺麗に保たれるところが嬉しいポイントです。\n※本製品は生産の過程で加工の風合い・色味に個体差が生じます。\n■Styling ニットやブルゾンなど、ボリュームがあるトップスと合わせたスタイリングがオススメです。\n甘めなスタイルの外しアイテムとしても◎",
+    "detail_source": "jsonld"
+  }
 }

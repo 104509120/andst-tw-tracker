@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/150030/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "床を広く見せる壁掛けタイプの傘ホルダー 傘の持ち手をホルダーの縁に引っ掛けて使用します。\n天然木とホワイトカラーのスチールの組み合わせで、 ナチュラルで清潔感ある見た目にロゴの焼印がポイント。\nHOUSEHOLD GOODSシリーズとのコーディネートもおすすめです。\n[HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使える シリーズ感にこだわりました。\n※本製品は壁掛け専用です。\n※重すぎる物はかけないでください。\n\n傘ホルダー HOUSEHOLD GOODS ナチュラル",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/988459/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "タオルの名産地、今治で作られたコットン100%のハンドタオル。\n吸水性に優れており、ふわふわと柔らかい肌ざわりで、しっかりと肉厚な質感が特徴です。\n小さめのサイズ感で、ポケットや小さなかばんにもコンパクトに収納できます。\nフチのカラーブロッキングがさり気なく効いたデザインなので、ユニセックスでお使いいただけます。\nちょっとしたプチギフトにもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/138465/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "左右で使える2点セットの、アームカバー。\n食器洗いや洗濯などの時に、袖が落ちてこないようにカバーしてくれます。\nシボ感のある、軽くてやわらかな生地で、乾きやすいのも嬉しいポイント。\n同シリーズで揃えれば、お引越し祝いや結婚祝いのギフトとしてもオススメです。\n\n▼同シリーズのエプロンはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼同シリーズの鍋敷きはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

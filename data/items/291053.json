@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/291053/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "凍らせても固まらないソフトタイプの保冷剤。\nユニセックスでお使いいただけるカラーとデザインです。\n\n■内容量：2個セット\n※汚れた場合は軽く水で流すか、濡らした布で拭きしっかりと乾燥させてください。",
+    "detail_source": "jsonld"
+  }
 }

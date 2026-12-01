@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/496154/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "テーブルのアクセントに。\n葉っぱのような形のランチョンマット。\nふちどりにそれぞれカラーを使用してメリハリをつけました。\nお食事やティータイムにはもちろん、インテリアのアクセントマットとしてのご使用もおススメ。\nお気に入りの食器とのテーブルコーディネートをお楽しみください。\n■原産国：中国\n\nランチョンマット 天然素材 テーブルウェア アクセントマット\n\n※濡れた場合は、速やかに水気をふき取りよく乾燥させてください。\n※天然素材を使用した商品のためサイズや形状、色味などの仕上がりに個体差があります｡",
+    "detail_source": "jsonld"
+  }
 }

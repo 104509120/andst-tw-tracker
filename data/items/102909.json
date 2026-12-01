@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/102909/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\n晴雨兼用、遮光遮熱、紫外線99.99％カット。\n畳むとコンパクトな折り畳み傘です。\n晴雨兼用で季節を問わずお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

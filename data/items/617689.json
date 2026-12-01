@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/617689/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大きなリボンモチーフがポイントの マグネットネックレス\n\npoint □リボンモチーフがコーデのアクセントになるトレンド感のあるネックレス □マグネットで着脱可能なデザインで、ストレスフリーに着用できる □後ろのアジャスターで長さ調節が可能な為、襟関係なくどんなトップスでも選ばず使える □リボンモチーフでフェミニンな印象だが、シルバーでHAREらしいモードさもをプラス styling シャツにニットを合わせ、リボンモチーフのネックレスを上から付けることでレディライクなトレンド感満載のスタイリングに◎ シャツワンピなど綺麗めなアイテムとも相性抜群で、様々なシーンで使える万能アイテム。",
+    "detail_source": "jsonld"
+  }
 }

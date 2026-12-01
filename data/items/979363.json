@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/979363/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スマートなデザインが魅力的！ニコロゴ眼鏡ケース シンプルで飽きの来ない、niko and ...オリジナルの眼鏡ケース。\nユニセックスに使えるデザインなので、眼鏡愛用者のお友達やパートナーへのプレゼントにもおすすめです。\n眼鏡ケースのほかにもペンケースとしての代用にもおすすめです◎\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\n眼鏡ケース メガネケース フェイクレザー レザー調 ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

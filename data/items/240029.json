@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/240029/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかな肌触りと柄が可愛いハンカチ ◆織り方や糸の色を変えて柄を表現しているオリジナルのハンカチです。\n◆ハンカチの淵にはニコアンドのブランドロゴ入り。\n◆程よく厚みがあり、綿100％なので吸水性も◎ ◆贈り物にもぴったりなアイテムです！\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nハンカチ タオル 綿100% 柄 ギフト 贈り物 プレゼント ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

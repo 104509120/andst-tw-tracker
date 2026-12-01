@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/586537/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気シリーズ『ウッドアニマルトイ』から、ウサギ・ゾウ\n・ライオンが再登場！！\nniko and ...の人気アイテム、ウッドアニマルトイ。\n今回、終売していたウサギ・ゾウ\n・ライオンが再入荷しました！\n温かみのあるペイントや木目、一つ一つ違う表情にも注目です◎ ぜひ、他のアニマルと一緒に色んなポーズでインテリアをお楽しみください！\n定番の『ウッドアニマルトイ』はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nアニマルトイ ウッド インテリア 置物 アニマルモチーフ 動物",
+    "detail_source": "jsonld"
+  }
 }

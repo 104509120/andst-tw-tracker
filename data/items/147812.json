@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/147812/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "においが付きにくいガラスコーティングされている素材♪ ホウロウ素材のウッド蓋つきバターケース。\n蓋もついているので、安心して冷蔵庫にしまえます。\n優しいクリームカラーと木製のフタが温かみのあるデザインです。\n■素材：琺瑯 ■原産国：中国\n※ガラスコーティングのため、落とすと割れることがありますのでご注意ください。\n\n琺瑯 保存容器 バターケース",
+    "detail_source": "jsonld"
+  }
 }

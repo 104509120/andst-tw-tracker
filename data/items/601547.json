@@ -28,5 +28,16 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/601547/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "置いておくだけキッチンにアクセントを\nマルチに使えるキッチンクロスが登場！\n赤と青のアクセントを取り入れることで、キッチンがぱっと明るい印象に。\n綿100％の天然素材クロスなので食器を拭くのはもちろん、カゴの上にかぶせたり、ランチョンマットとしてもご使用できます。\nループ付きなので、ひっかけてのご使用も◎\n■原産国：中国\nキッチンクロス マルチクロス PUDDING BEFORE DINNER\n\n素材：綿58% ポリエステル42%",
+    "translator": "gtx",
+    "detail_source": "rendered"
   }
 }

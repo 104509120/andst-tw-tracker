@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/604134/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インナーのレイヤードも楽しめる ゆったりとしたサイズ感で着心地の良いプルオーバー\n\n【素材】\n柔らかい風合いのサカリバ生地を使用。\n程よい厚みの生地感なので、冬にもご着用いただけます。\n【デザイン】\n女性らしいVネックデザインのプルオーバー。\n太めのリブがポイントで、首元をすっきりと見せてくれるだけでなく、インナーのレイヤードもお楽しみいただけます。\n一枚でも着用できるVの深さにこだわった一枚です。\nトップス カットソー Vネック\n\n【スタイリング】\n一枚ではもちろん、ゆとりがあるのでインにシャツやタートル系のインナーを合わせても◎ ロンTやシアーのカットソーを合わせていただいても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

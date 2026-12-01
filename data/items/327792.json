@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/327792/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一目惚れしちゃう！インパクト抜群のガブガブキーホルダー！\nコロッとした可愛らしいギミック付きキーホルダー。\n手足やしっぽが動き、口が開くので、パクッと噛み付くことができるなど遊び心満点のギミック付き◎ バッグやポーチ、カギなどに付ければ、注目の的になるアイテムです。\n自分用はもちろん、お子様へのプレゼントにもぴったり！\n\n恐竜 ホビー ダイナソー おもちゃ キーチャーム キーリング プレゼント ワニ トカゲ カメレオン 爬虫類",
+    "detail_source": "jsonld"
+  }
 }

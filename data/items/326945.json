@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/326945/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ロープデザインがかわいい、リール付きのカラビナキーホルダー。\nリールが頑丈なので、多少の重いもの(コスメを入れたミニポーチ・ミニファン等)を取り付けても、リールが伸びっぱなしにならず、使い心地抜群です。",
+    "detail_source": "jsonld"
+  }
 }

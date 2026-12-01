@@ -28,5 +28,15 @@
     "to": 45,
     "amount": 18,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/141999/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\n思わず集めたくなるステッカー。\nスマートフォンやノートをカスタマイズしてお楽しみいただけます。\n\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/252797/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LAKOLEオリジナル美容機器シリーズ コンパクトなヘアアイロン。\n旅先にも携帯ができる便利なアイテムです。\nUSB接続が可能なので、コンセントのない場所でもモバイルバッテリーに接続してお使いいただけます。\n充電電池を搭載していないため、飛行機での移動時は預け入れできるのも嬉しいポイント。\n\n【使用方法】\n1.定格出力５V２A以上のUSB接続式ACアダプター、またはモバイルバッテリーに接続してください。\n2.電源スイッチを右に回して電源を入れてください。\n3.数分待ち、コテが温まってから使用してください。\n■電源：DC5V 2A ■消費電力：10W ■USB端子差込口：Type-C ■温度：約145℃※周囲温度約26℃の場合 ▼オリジナル美容機器のラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

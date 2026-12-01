@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/265814/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "正方形のシルエットが愛らしい、アラーム機能付きの置時計。\nニュアンスカラーでどんなお部屋にもマッチするデザインです。\nミニサイズなので洗面所やトイレ、玄関などの小さなスペースでもお使いいただけます。\n\n■対応電池：単3電池×1本(※別売り)",
+    "detail_source": "jsonld"
   }
 }

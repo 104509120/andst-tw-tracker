@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/573172/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ブロックプリントポーチ 落ち着いた色合いのブロックプリントの柄を掛け合わせたフラットポーチ。\nインドの伝統的なプリント工法である「ブロックプリント」は手作業で一色づつ重ねて柄を作っています。\nフラットなのでカバンの中に入れてもかさばりにくいのが嬉しいポイント◎ 散らかりがちな小物をまとめて収納するのにおすすめのサイズ感です。\n同じブロックプリントデザインはこちら タオルハンカチ＞＞ トートバッグ＞＞ ■原産国：インド\n※手作業で製法しているため、プリントのずれが生じる場合がございます。\n※染色の性質上、濡れた時に色落ちする場合がございます。\n\nポーチ 収納 小物収納 ブロックプリント",
+    "detail_source": "jsonld"
+  }
 }

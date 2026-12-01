@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/250926/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クリップのお香立てがセットになったお香。\nどこにでも持ち運べてお気に入りの香りを楽しめます。\nギフトにもおすすめです。\n\n■内容量：40本 ■燃焼時間：約15分\n【香りイメージ】\n■サンダルウッド/Sandal Wood 温かみのある甘い香り ■ムスク/Musk 深く温かみがあり、甘く官能的な香り ■ヒノキ/Cypress 清々しくてさわやかなウッディ調の香り ■キンモクセイ/Osmanthus 甘くフルーティーでありながら少しスパイシーな香り",
+    "detail_source": "jsonld"
+  }
 }

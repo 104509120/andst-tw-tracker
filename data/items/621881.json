@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/621881/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ホワイトとブルーの2色展開。\n大き目のちゅるっとしたハートがつながったデザインで GIRLYであまめな雰囲気に。\n2個セットなので片側に二連付けしても、ハーフツインなどにして 結び目に付けても、前髪を留めてあげるのも◎",
+    "detail_source": "jsonld"
+  }
 }

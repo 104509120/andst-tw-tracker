@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/578487/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マイメロディ×LOWRYS FARMのスペシャルコラボレーション 赤色のずきんとピンク色のずきんをかぶったマイメロディの2色展開。\nバッグに付けやすい小さめのサイズ感がポイントのぬいぐるみキーホルダー。\nチェック柄のずきん2色とマイメロディのお友だちのマイスウィートピアノもご用意いたしました。\n■サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第5弾はand STで人気の『GLOBAL WORK』『LOWRYS FARM』『Heather』『repipi armario』『Elura』『AND YUA ANY』『PAIR MANON』『tiny tiny』『10C REPIPI』の9ブランドとコラボ！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661",
+    "detail_source": "jsonld"
+  }
 }

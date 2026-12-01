@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/598423/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一枚ではもちろんレイヤードも楽しめる 高見え＆キレイ見えするVネックニットプルオーバー\n\n【素材】\nウォーム感のあるウール混の糸を使用。\n上質な見た目や肌触りの良さも特徴です。\nまた、ご家庭でお洗濯できるマシンウォッシャブル対応です。\n【デザイン】\nメランジカラーと程よく厚みのある畦編みで高見えする一枚。\n浅めのVネックと程よいゆとりがあるので、一枚ではもちろんレイヤードもお楽しみいただけます。\nミニマムなデザインですが、アームホールのアウトリンキングがさりげないポイント◎\n\n【スタイリング】\nパンツ合わせで大人カジュアルに、スカート合わせで女性らしい着こなしに。\n薄手のカットソーやシャツ、フリルブラウスなど、レイヤードもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

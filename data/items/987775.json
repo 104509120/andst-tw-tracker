@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/987775/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "植物をもっと身近にインテリアとして niko and ...でも人気のオリジナル雑貨シリーズ「OLD SMITH」シリーズ。\n植物を置いてインテリアとして楽しめるアイテム◎ アンティーク調の素材感で、お部屋に飾ると一気にこなれ感が出ます。\n＞＞【OLD SMITH(オールドスミス)】シリーズのアイテムはこちら\n【OLD SMITH HARDWARE Co., （オールドスミス ハードウェア）】\n『ペンシルベニア州チェンバーズバーグ。アパラチア山脈を近くに覗む、中規模な街に３世代に渡って営まれているOld Smith hardware Co., プロ用品からDIY用品まで幅広く取り扱っているこのお店がより愛されるようにと3代目が始めたオリジナルロゴの入ったアイテム。\nDIY用品を中心にバケツやツールボックス、プラスチック用品など、アメリカのオーセンティック風なロゴが入ったアイテムが街では人気です。』 そんなイメージで作られた、niko and ...のツールアイテムシリーズです。\n\nオールドスミス インテリア 収納 ドライフラワー ハンギングフック ハンガー",
+    "detail_source": "jsonld"
+  }
 }

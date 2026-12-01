@@ -28,5 +28,15 @@
     "to": 245,
     "amount": 98,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/170634/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然木を使用した、卓上万年カレンダー。\nブロックを回すことで、月/日/曜日/お天気を変えられ、繰り返しずっとお使いいただけます。\nコンパクトなサイズ感で、省スペースでお楽しみいただけます。",
+    "detail_source": "jsonld"
   }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/274269/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "玄関小物の整理に便利な、マグネットタイプのマルチホルダー。\nカサをフッキングしたり、消毒ジェルのホルダーとしてもお使いいただける形状です。\nスッキリと「浮かせる収納」を実現できます。\n同シリーズのスリッパラックやフックなどと組み合わせ、自由に収納スペースをお作りいただけます。\n\n▼同シリーズのラインナップはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/586569/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "遊び心あるおでんデザイン おでんモチーフの陶器箸置き。\nおでんの中でも人気の具の『餅巾着、結び昆布、大根、ごぼう巻』を小さいながらに再現しました。\n冬の寒い時期の食卓に置きたくなるあたたかみのあるデザインです。\nセットで揃えて使うのがおすすめ◎ ■原産国：中国\n\nおでん 冬 食べ物 箸置き テーブルウェア",
+    "detail_source": "jsonld"
+  }
 }

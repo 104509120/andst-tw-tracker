@@ -28,5 +28,15 @@
     "to": 623,
     "amount": 267,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/600954/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "PUDDING BEFORE DINNERオリジナルデザインのステンレスボトル 「YOU ARE WAHT YOU EAT（食べ物はあなたの血肉となり、体や心の健康は日々の食事によって決まる）」のことわざをあしらったステンレスタンブラー。\n赤のレタリングと取っ手がおしゃれなデザインポイントに♪ 480mlのたっぷりと入るサイズ感なので、学校やお仕事のおともにはもちろん 傷が付きにくい加工がされいるのでジムやヨガなどに持っていくのにもおすすめです。\n■電子レンジ、食洗器、オーブン：不可 ■内容量：480ml ■原産国：中国\n\nタンブラー マグ ステンレス ボトル PUDDING BEFORE DINNER 父の日",
+    "detail_source": "jsonld"
   }
 }

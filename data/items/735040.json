@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/735040/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ニコアンド人気シリーズのアロマディフューザー用アロマスティック niko and ...オリジナルシリーズのアロマスティック。\n別売りのアロマディフューザーに挿してお使いください。\n使用するスティックの本数で、芳香期間や香りの量を調整できます。\n○内容量：6本 ＞＞アロマディフューザーはこちら\n【LAUNDROMAT & TUB (ランドロマット＆タブ)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【LAUNDROMAT & TUB （ランドロマット＆タブ）】\nLaundromat とはアメリカ英語でコインランドリーのことを言い、NYなどの都会では１ブロックごとにLaundromat があるように生活の一部であり一種のコミュニティスペースとなっています。\nアメリカにある「ごく普通な」Laundromat をベースイメージとし、バスアイテム（tub）をプラスしたniko and ...オリジナルのランドリー＆バスコレクションです。\n\nLAUNDROMAT&TUB ランドロマットアンドタブ ランドロ ディフューザー フレグランス 芳香剤 香り スティック",
+    "detail_source": "jsonld"
+  }
 }

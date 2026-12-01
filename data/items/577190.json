@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/577190/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "「D」モチーフのワンタッチピアス。\nビジューをあしらった華やかなアイテムです。\nキャッチいらずで着脱がラクチンなのも嬉しいポイント。\n\n素材：合金 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\nデザインが魅力的で、特にDの形が気に入られている方が多いです。シンプルで使いやすく、軽量であることも好評です。サイズ感がちょうど良く、可愛らしい印象を与えるとの意見が多数あります。また、価格が試しやすい点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

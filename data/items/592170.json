@@ -18,5 +18,15 @@
   "first_seen": "2026-11-26",
   "min_price": 836,
   "max_price": 2090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/592170/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "秋らしいメンズライクな一枚 大人っぽく抜け感のある印象のオンブレチェックシャツ\n\n【素材】\n肌触りの良い素材を使用。\n柔らかい生地感も特徴です。\n【デザイン】\n秋らしいオンブレチェックシャツ。\nメンズライクな印象ですが、程よい透け感とゆったりとしたサイズ感で大人っぽく抜け感のある雰囲気に。\n一枚着としてはもちろん、ボタンを外して羽織としてもご着用いただけます。\nトップス シャツ チェック 柄\n\n【スタイリング】\nパンツ合わせの大人カジュアルな着こなしがおすすめ。\n肩や腰に巻いてコーディネートのアクセントとしてお使いいただいても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

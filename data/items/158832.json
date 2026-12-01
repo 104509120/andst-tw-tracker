@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/158832/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ノスタルジックな雰囲気漂う自転車オブジェ 鉄のフレームと温もりのある木のサドルが絶妙にマッチした、どこか懐かしい雰囲気漂うアイテム。\n精巧に作られたチェーンやペダルは、本物の自転車さながらのリアルさを追求。\n棚やデスクに飾るだけで、空間にユニークな個性をプラスします。\nデザイン違いの【オリジナル自転車オブジェ ブラック】とセットで飾るのもオススメ◎ ☆【オリジナル自転車オブジェ ブラック】はこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nインテリア オブジェ 置き物 自転車",
+    "detail_source": "jsonld"
+  }
 }

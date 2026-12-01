@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/576042/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "様々な場面で役立つユーティリティアイテム スマホストラップとしてはもちろん、バッグやパスケース、ポーチ、鍵などに装着しても使えるハンドストラップ。\nユニークなパーツ付きで、スポーツをやっている方へのプレゼントにもおすすめです！\nカラビナリングで付け外しも簡単なので、他のチャームをカスタムして使用してもGOOD◎\n※スマホハンドストラップとしてご使用の際は、お手持ちのストラップベース等をお使いください。\nストラップベースの穴のサイズによっては、本製品が取り付け出来ない場合があります。\n\nモバイルアクセサリー ストラップ チャーム 野球 バスケ テニス サッカー 卓球 バレーボール アメフト ゴルフ",
+    "detail_source": "jsonld"
+  }
 }

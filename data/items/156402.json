@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/156402/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "メタル素材のツイストモチーフをあしらったヘアゴム。\n大人っぽいデザインで、オンオフ問わずにお使いいただけます。\n\n素材：合金 ポリエステル 天然ゴム",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、個性的でおしゃれなデザインを評価しています。色や形が可愛く、特にブラウンの色味が髪に馴染みやすいと感じる方が多数いらっしゃいます。ゴムが二重で切れにくく、束ねる際の安心感を持つ方も多いです。高級感のある素材が高見えする点も好評で、デザインや色合いが季節に合うとの意見もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

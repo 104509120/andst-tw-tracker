@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/325676/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然木のナチュラルな雰囲気そのままに！\n天然木のマホガニーで作ったティーフォーク。\nヘッドは丸くかわいいフォルムで、グリップはスリムで ワンポイントに焼印を施しました。\n木のカトラリーは口当たりが優しく、食器と合わせても音が ならないところも使いやすいポイント。\n同じマホガニーシリーズとのセット使いも楽しめます。\n■浸け置き・食洗機：不可 ■原産国：インドネシア\n\nフォーク ウッド 木製 ナチュラル",
+    "detail_source": "jsonld"
+  }
 }

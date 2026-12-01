@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/242476/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "組み立て式の収納ボックス。\n取り外しできる仕切りと内側にポケット付きで、コスメをたっぷり収納できます。\nハンドル付きなので、お家の中での持ち運びにも便利です。",
+    "detail_source": "jsonld"
   }
 }

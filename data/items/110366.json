@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/110366/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然素材らしいナチュラルテイストな収納バスケット。\n余裕を持たせた詰まらせていない編み方の、軽やかな印象も魅力的。\nぬいぐるみやスリッパなどの小物を収納しつつ、インテリアにもなるデザインです。\nstudio CLIPのロゴ入りのリボンをアクセントにしました。\n\n※重すぎるものは入れないでください。\n※この商品は木目や色味を活かした仕上げをしています。\n※天然素材を使用しているため、色味やサイズ、形状などの仕上がりに個体差があります。製品の特性としてご理解ください。",
+    "detail_source": "jsonld"
+  }
 }

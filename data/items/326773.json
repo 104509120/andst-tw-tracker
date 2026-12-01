@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/326773/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シナリーベースデザイン ガラスボウル 凹凸デザインが涼しげなガラスボウル。\nテーブルに置いたときに華やかかつとてもあたたかみがあり、 光の当たる角度によって表情が変わります。\nサラダボウルとして使いやすい小ぶりなサイズ感は やや深さもあるのでフルーツやヨーグルトを入れても◎ 同じシナリーデザインで揃えて食卓を彩るのもおススメです。\n■サイズ：15cm ■原産国：インド\n※ハンドメイドのため個体差がございます。\n※ガラス製品なのでお取り扱いにご注意ください。\n\nガラス 食器 ボウル",
+    "detail_source": "jsonld"
+  }
 }

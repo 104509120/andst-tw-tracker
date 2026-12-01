@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/571647/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "エアサーマル素材で暖かく着用できるキッズブルゾン\n\n中の綿はエアサーマルなので軽くて暖かく、洗濯ができ、お手入れも簡単にできるアウターです！\n身幅もゆったりしているので、中にスウェットなど着込んでもゴワゴワせずにストレスなく着用できます。\nユニセックスなので女の子でも男の子でも合わせやすいカラー展開にしています！\n大人サイズの展開もあるので親子コーデもお楽しみいただけます！\n【大人サイズはこちら】\n☆523889 スタンドボアキルトブルゾン→【アプリ】\n【ブラウザ】",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-11-25",
   "min_price": 470,
   "max_price": 470,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/278641/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワークテイストなティッシュケース niko and ...オリジナル雑貨シリーズ「OLD SMITH」のボックスティッシュケース。\nタグがワンポイントになったシンプルなアースカラーの布素材で、生活感を抑えインテリアに馴染みます。\nリビングや寝室、車内などどんなシーンにもオススメ。\n簡単に中身の入れ替えが出来て、使わないときは畳んでおけるのも便利です。\n【OLD SMITH(オールドスミス)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【OLD SMITH HARDWARE Co., （オールドスミス ハードウェア）】\n『ペンシルベニア州チェンバーズバーグ。アパラチア山脈を近くに覗む、中規模な街に３世代に渡って営まれているOld Smith hardware Co., プロ用品からDIY用品まで幅広く取り扱っているこのお店がより愛されるようにと3代目が始めたオリジナルロゴの入ったアイテム。\nDIY用品を中心にバケツやツールボックス、プラスチック用品など、アメリカのオーセンティック風なロゴが入ったアイテムが街では人気です。』 そんなイメージで作られた、niko and ...のツールアイテムシリーズです。\n\nOLD SMITH オールドスミス インテリア 収納 ティッシュ",
+    "detail_source": "jsonld"
+  }
 }

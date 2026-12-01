@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/625370/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "華やかフリルが視線を集める主役級ブラウス\n\n薄手のデニム生地を使用したブラウス。\n首元から胸元にかけて大きくうねるフリルデザインが、顔周りを華やかかつ印象的に演出します。\n立体的なフリルながら、Vネックでデコルテはすっきり。\nお出かけ おめかし 旅行 ダンガリー",
+    "detail_source": "jsonld"
+  }
 }

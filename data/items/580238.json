@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/580238/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "気分が上がる簡単デコアイテム キュートなモチーフをたっぷりあしらったチャーム。\nバッグやパスケース、ポーチ、鍵など、いつもの持ち物に装着するだけで可愛いデコレーションが完成！\n単品使いはもちろん、他のチャームと組み合わせて自分好みのカスタマイズも楽しめます☆ お友達とお揃いにしたり、ちょっとしたプレゼントにもおすすめです！\n\nチャーム キーホルダー カスタム デコレーション ハート お花 ビーズ パール調",
+    "detail_source": "jsonld"
+  }
 }

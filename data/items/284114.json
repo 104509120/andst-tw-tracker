@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/284114/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ショルダーベルト付きのマーケットバッグ。\n長さ調節可能なベルト(カラビナ付き)を外せば、手持ちでもお使いいただける2WAY仕様です。\n日常使いやジム、レジャーやトラベルなど様々なシーンで大活躍するアイテム。\n本体生地がメッシュで本当に軽いのも嬉しいポイントです。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

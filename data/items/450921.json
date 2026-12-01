@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/450921/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン コーデのアクセントにおすすめなスカート。\nプリーツシルエットでスタイルアップも叶います。\nウエストはベルト付きでお腹周りもスッキリ。\nミニ丈ですがパンツ型裏地付きの安心仕様です。\nトレンドの柄デザインの主役級アイテム！\n◆素材 薄手素材でロングシーズンお使いいただけます。\n\n◆スタイリング シンプルなアイテムと合わせるとスカートが主役のコーデに。\nピタトップスやショート丈トップスと合わせるストリートスタイルや、 Tシャツ合わせのカジュアル合わせがおすすめです。\n足元は厚底を合わせるとよりスタイルアップが叶うコーデが完成します！\n◆商品仕様 ウエストゴム：あり アジャスター：なし ファスナー：なし",
+    "detail_source": "jsonld"
+  }
 }

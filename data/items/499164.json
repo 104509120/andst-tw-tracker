@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/499164/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン フロントデザインが大人っぽいZIPカーディガン。\n首元が太めのリブ仕様でお顔周りが盛れる◎ バックネック部分の10Cロゴが後ろから見たときのワンポイントに。\nZIPは開けても閉じてもカワイイデザインです。\n◆素材 もちもちで着心地の良い素材。\n\n◆スタイリング プリーツスカート×ルーズソックスのギャルっぽスタイルや デニムパンツで大人っぽスタイルがオススメ。\n小物で赤やピンクのカラー物を取り入れるとよりカワイイ。\n☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
+    "detail_source": "jsonld"
+  }
 }

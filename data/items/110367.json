@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/110367/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ワイヤーで作られたシンプルなカゴ。\nあえて曲線をもたせたラインがクールすぎず素朴な印象を与えます。\nざっくりと編まれたカゴはお部屋に圧迫感を与えず、中身が外から見えることで取り出したい物をすぐ取り出せるところも使いやすいポイントです。\n\n※本製品は歪みをもたせたデザインとなっております。一点ずつ仕上がりに個体差があります。製品の特性としてご理解ください。\n※濡れたものや重すぎるものは入れないでください。",
+    "detail_source": "jsonld"
+  }
 }

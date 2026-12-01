@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/286294/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びに便利なハンドル付きボトル。\n保温・保冷性が高い真空断熱二重構造なので、冷たい飲み物は冷たく、温かい飲み物は温かい状態を長時間キープしてくれます。\n氷が入れやすい広口口径でパーツが少ないので手入れが簡単なのもポイント。\n本体はキズに強いパウダー塗装で仕上げています。\n\n■容量：530ml ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ■保冷/保温：8℃以下(6時間)/66℃以上（6時間）\n※スポーツ飲料のご使用は推奨いたしません。予めご了承くださいませ。\n>>>取り扱い説明書はコチラ",
+    "detail_source": "jsonld"
+  }
 }

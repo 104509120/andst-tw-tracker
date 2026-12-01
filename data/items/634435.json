@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/634435/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シャツやカットソーとレイヤードして着用するスウェット\n【デザイン】\n深Uネックのデザインで顔周りがすっきり見えるスウェットです。\nヒップまで長さがあるので気になる腰回りをカバーしてくれるので安心感も◎\n所々に刺繍を入れているのもポイント！\n【スタイリング】\n・着丈がしっかりとあるので、細身のパンツと合わせるのがおすすめです。\n・ナロースカートと合わせるのも◎\n\n素材：本体:綿68% ポリエステル32% リブ:ポリエステル62% 綿35% ポリウレタン3%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

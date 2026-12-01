@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/318783/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デザイン性の高いバッグでお出かけの気分を高める\n【Specs】\n・容量：約37リットル\n・重さ：約540グラム\n・開口部： スナップボタン\n・内装ポケット×1\n・外装ポケット×1\n【Design／Detail】\n・ヌメラルズのロゴの入ったテープデザインのトートバッグ\n・裏地が施されているのでボトルなど重いものや角のあるものも安心して収納が可能です。\n・ジップ付きの内ポケットは、鍵などバッグの中で行方不明になりやすい小物の収納におすすめ！\n・しっかりとしたマチ付きデザインで、お買い物や旅行などのシーンで頼りになるサイズ感です。\n▽Other size Item▽ 品名：[NUMERALS]トートバッグ S 品番：318795 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n※縫製の都合により、ロゴテープのデザインの出方が異なる場合がございます。\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ 大容量 収納 メッシュ お出かけ",
+    "detail_source": "jsonld"
+  }
 }

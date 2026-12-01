@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/290114/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "生地に洗いをかけて使い込んだような風合いを出しました！\n丈夫なキャンバス生地×洗い加工によるカジュアルな雰囲気が魅力 で、定番に使いやすいサイズ感にしました。\n内側に仕切りポケットをつけ、パスケースや携帯電話などすぐに 取り出したいものを入れておくのに便利です。\n定番カラーとシンプルさで、ユニセックスで使えるデザインです。\n\nトートバッグ キャンバス",
+    "detail_source": "jsonld"
+  }
 }

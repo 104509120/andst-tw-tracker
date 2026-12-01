@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/293075/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and...オリジナルキャラクターくまのBILLYの2025年新商品が登場！\n他にはない可愛らしいビリーデザインのピルケースが登場！\n4つの仕切りがあるので、サプリメントやお薬を分けて収納可能。\n半透明で中身が見えるので飲み忘れ防止にも◎ ピアスやアクセサリー入れとしての使用もおすすめです！\n☆2025年NEWアイテムの一覧はこちら！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【BILLY(ビリー)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【KNOXHILL F.B.C.】\n190年前に設立された歴史あるKNOXHILL UNIVERSITY。現在では10以上の専攻があり、留学生を含め約1万人の生徒が在学しています。スポーツも盛んで、その中でも一番人気のアメフト部がKNOXHILL F.B.C.です。そのクラブマスコットとしてまた人気なのが、Billy(ビリー)という、架空の大学を舞台としたniko and...オリジナルブランドです。\n【BILLY(ビリー)】\nKNOXHILL UNIVERSITYのアメフト部マスコットのBilly(ビリー)。ずっと大学が卒業できないので、大学の寮に住みついています。ファーストフードが大好きで最近太り気味がちょっとした悩みです。負けず嫌いで正義感は強いけどたまに暴走しがちでどこか憎めない感じがビリーのいいところです。\n\nBILLY ビリー 小物入れ アクセサリーケース トラベル 旅行",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/581576/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルながらも細部までこだわったデザイン 着心地の良いニットチュニック\n\n【素材】\n柔らかな質感の素材を使用。\n伸びも良いので着心地が良いのも特徴です。\n【デザイン】\n柔らかな質感が心地よいニットチュニック。\n襟、袖口、後ろ中心に施した配色デザインが、シンプルながらもアクセントに。\n裾はラウンドしたスリットデザインなので、ボトムレイヤードがまとまりやすいのもポイントです。\nトップス ニット レイヤード\n\n【スタイリング】\nカジュアルにデニムパンツやチノパン合わせがおすすめ。\nベロアパンツを合わせた季節感のある着こなしも素敵です。",
+    "detail_source": "jsonld"
+  }
 }

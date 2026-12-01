@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/118228/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "波打ったダブルウォールの形状が特徴的なグラス。\n二重構造なので、冷たい飲み物を入れても水滴が付きにくく、テーブルを濡らしません。\n温かい飲み物にもご使用いただけます。\n\n■容量：220ml ■食洗機：不可 ■電子レンジ・オーブン・IH・直火：不可 ■耐熱温度差：120℃",
+    "detail_source": "jsonld"
+  }
 }

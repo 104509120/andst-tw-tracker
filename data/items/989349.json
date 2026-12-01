@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/989349/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "小回りの利く、刃渡り12.5cmの包丁。\n両刃なので固い食材にも力が加わりやすく、左利きの人でも扱えます。\n刃の状態に応じて砥ぎ直しも可能。\n刃は錆びにくく刃こぼれしにくい、モリブデンバナジウム含有のステンレス刃を使用しています。\n\n■食洗機：不可",
+    "detail_source": "jsonld"
+  }
 }

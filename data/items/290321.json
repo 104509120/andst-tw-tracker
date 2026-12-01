@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/290321/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIM毎年大人気の楊柳パンツが登場！\n\n【デザイン】\n夏らしいデザインで季節感も出しやすいイージーパンツです！\nワイドなシルエットで盛夏も快適に着用していただけます。\nウエストも総ゴムで調節ができる紐も付いているのでノンストレス◎\n【スタイリング】\n・ベーシックなTシャツと合わせてシンプルコーデがおすすめです。\n・足元は華奢なサンダルと合わせるのが◎",
+    "detail_source": "jsonld"
+  }
 }

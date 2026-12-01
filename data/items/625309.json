@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/625309/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "立体ティアードフリルが華やぐ主役トップス\n\n大胆なフリルが目を惹くトップス。\n斜めのフリルラインに加えて、裾部分にもギャザーフリルが重なったティアードデザインで、立体的なふんわり感を演出します。",
+    "detail_source": "jsonld"
+  }
 }

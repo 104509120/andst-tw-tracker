@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/610575/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタイリング映え間違いなしのニットトップス\n\n■Design 景色や風景を落とし込んだ、今年らしい柄のニットトップスが登場。\nシンプルなスタイリングに映える、柄とカラー展開が魅力です。\nヒップにかかるくらいの着丈でパンツ、スカートと合わせるアイテムを選ばないところが◎ ■Material 毛足のある柔らかいニット素材を使用。\nニット特有のチクチク感が少ないところが嬉しいポイントです。\n伸縮性もあるので、ストレスなく着用できます。\n■Styling デニムと合わせた王道カジュアルスタイルが◎ 今季はミニボトムとのスタイリングもオススメです。\n▼同素材のカーディガン landscapeブラッシュVカーディガン",
+    "detail_source": "jsonld"
+  }
 }

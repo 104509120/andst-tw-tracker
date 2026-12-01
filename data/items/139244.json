@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/139244/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人可愛いハートモチーフ ハート型のフォルムがポイントの腕時計。\nシンプルながらもコーディネートのアクセントになるデザインです。\nオンオフ問わず、シーズンレスでお使いいただけます。\n【サイズ調整について】\nお買い上げ時は、手首まわり約16cmの位置に留め具を固定した状態です。\n精密ドライバーを使用して、ご自身で留め具の位置を調整していただけます。\n\n腕時計 アナログ時計 ニコロゴ ハート",
+    "detail_source": "jsonld"
+  }
 }

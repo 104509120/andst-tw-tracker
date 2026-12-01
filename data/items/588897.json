@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/588897/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "プラスワンでアップデート！マルチに使える万能スカーフ niko and ...オリジナル柄の大判スカーフ。\n頭や首、腰に巻いたり、肩に掛けたり、バッグチャームとして飾ったりと、様々なアレンジでスタイリングの幅を広げてくれるアイテムです。\n幅広いテイストと相性が良く、いつもの着こなしにプラスするだけでぐっと華やかな印象に。\nさらっとした滑らかな肌触りが季節問わず使いやすいため、柄違いで揃えるのもおすすめです！\n\nスカーフ 大判 レイヤード ウエストマーク ヘアアレンジ",
+    "detail_source": "jsonld"
+  }
 }

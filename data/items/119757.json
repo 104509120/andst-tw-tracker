@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/119757/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "強風でも安心！\nシンプルでユニセックスに使いやすいレインアイテム◎ niko and ...オリジナルの、シンプルなバイカラーデザイン長傘。\n16本骨タイプは丈夫で、さっと閉じたときテープで留めなくてもコンパクトになり持ち歩きやすさも◎ さらっとした素材のハンドルは太めにして、メンズライクな仕上がりになっています。\n\nカサ ユニセックス レイングッズ 雨傘 ギフト プレゼント シンプル",
+    "detail_source": "jsonld"
+  }
 }

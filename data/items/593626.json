@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/593626/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "今年トレンドの襟がポイントのニットカーディガン\n\n【デザイン】\nWZIP仕様で好みのスタイリングが楽しめるカーディガンです。\nチュニック丈なので気になるところの体型カバーも叶います！\nお腹が大きい時期はもちろん、産後の授乳時にもぴったりです！\n【スタイリング】\n・スカートでもパンツでも合わせやすいです。\n・柄スカートとの相性も◎",
+    "detail_source": "jsonld"
+  }
 }

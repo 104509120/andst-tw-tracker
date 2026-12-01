@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/190299/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日に大活躍する、レインブーツ。\n\nソールを配色にすることで、シンプルになりすぎないデザインに仕上げました。\nサイドゴアのデザインなので、着脱しやすいのもうれしいポイントです。\nショート丈タイプは、ロングタイプに比べ、普段のスタイリングに合わせやすくムレにくいので、天気が変わりやすい日のお出かけにもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/968298/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "八角形をかたどった、美濃焼きの日本製豆皿。\n醤油皿や薬味入れ、ちょっとした一品の盛り付けにもおすすめです。\nさまざまな色や形、質感の豆皿で、お好きな組み合わせをお楽しみください。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可 ▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

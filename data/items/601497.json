@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/601497/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2025 Autumn / Winter 抜群の収納力。実用性とデザイン性を兼ね備えたショルダーバッグ\n【POINT】\n●軽やかなナイロン素材と、中綿入りの柔らかなフォルムが魅力のヘルメットバッグ。\n●前面には便利な大きめポケット付きで収納力も抜群。\n●ショルダーベルトとハンドルの２WAY仕様なので肩掛けと手持ちどちらにも対応可能。\n●お出かけ、通勤・通学など様々なシーンで使いやすいサイズ感になっています。\n●男女問わずに使えるシンプルさもポイントです。\nniko and ... mens 最新アイテムはここからCHECK ＞＞アプリ版はこちら ＞＞ブラウザ版はこちら\n\n鞄 ショルダーバッグ ヘルメットバッグ マルチポケット 収納 ミリタリー",
+    "detail_source": "jsonld"
+  }
 }

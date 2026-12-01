@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/426496/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ぷっくりシルエットがかわいらしいヘアクリップ。\n結んだ髪に付けるだで、簡単にヘアアレンジが完成するアイテムです。\n\n素材：合金",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が軽さと使いやすさを評価しています。デザインが可愛く、存在感があるため、手に取りやすいとの意見が多いです。ちょうど良いサイズ感で、さりげないアレンジが可能であることが好評です。特に、前髪を留める際やサイドを編みつける際に便利で、今時っぽく見えると感じる方がいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

@@ -28,5 +28,15 @@
     "to": 114,
     "amount": 76,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176815/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽くて使いやすい、料理用スプーン。\n\n耐熱温度が220度のナイロン素材なので、炒めものや煮込み料理など幅広くお使いいただけます。\nフライパンや鍋を傷つけにくいのも、うれしいポイント。\n■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可 ■耐熱温度：220℃",
+    "detail_source": "jsonld"
   }
 }

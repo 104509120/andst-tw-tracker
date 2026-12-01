@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/588921/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【一部カラーWEB限定アイテム】\n長さ調節可能 バラのモチーフがポイントになるデザインネックレス\n\npoint □存在感のあるバラのモチーフをデザイン。アンティーク加工した表面で光り過ぎず、上品な印象。\n□チェーン部分に3つ、留める部分を付け、サイズ変更を可能に。一番短い状態で40cm、次に45cm、一番長い状態で50cmと合わせるトップスによって変更できます。\n□デイリーでシーズンレスで使用可能。落ち着きのある加工で派手過ぎず、どんなコーデに合わせても〇 □フェミニンなデザインで男女問わず、おすすめです。",
+    "detail_source": "jsonld"
+  }
 }

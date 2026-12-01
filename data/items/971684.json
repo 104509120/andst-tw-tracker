@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/971684/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "食卓に華を添える一期一会シリーズ 一枚一枚表情が異なる、そんな器との出会いを楽しめる一期一会シリーズ。\n艶とマットの2つの異なる質感と、カラー展開が豊富な小鉢です。\n単品使いはもちろん、お好きなカラーを組み合わせてお使いいただくのもおすすめです◎ ■電子レンジ・食洗機：可 ■オーブン：不可 ■原産国：日本\n※WEB STOREでは直接色味を確認することはできませんが、ぜひどんな出会いがあるか届くまで楽しみにお待ちください。\n\nお皿 器 小鉢 食器 一期一会 電子レンジ可 食洗機可 日本製 陶器",
+    "detail_source": "jsonld"
+  }
 }

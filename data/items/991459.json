@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/991459/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "鍵やパスケースなどの紛失防止に便利な、リール式のキーホルダー。\nカラビナ付きなので、さまざまな所に付けてご使用いただけます。\n丸カンに鍵やパスケースなどの小物を取り付けて、お使いください。\n\n■リール部分の長さ：60cm程度",
+    "detail_source": "jsonld"
+  }
 }

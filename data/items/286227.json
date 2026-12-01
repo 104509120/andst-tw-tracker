@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/286227/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "簡単に折り畳みができるのが魅力◎ お洗濯や脱衣所で大活躍のアイテム。\nniko and ...オリジナルの雑貨シリーズ「LAUNDROMAT & TUB」のランドリースタンド。\n爽やかな配色が清潔感のある雰囲気を演出してくれます。\n室内干しや、脱衣場のタオル掛けとしても◎ 幅の調整可能で、使うスペースによって変えられるのが嬉しいポイント。\n使わない時は折りたたんで収納でき、組み立ても簡単です！\n【LAUNDROMAT & TUB (ランドロマット＆タブ)】シリーズのアイテムをチェック！\n＞＞ドットエスティアプリの方はこちら ＞＞ブラウザの方はこちら\n【LAUNDROMAT & TUB （ランドロマット＆タブ）】\nLaundromat とはアメリカ英語でコインランドリーのことを言い、NYなどの都会では１ブロックごとにLaundromat があるように生活の一部であり一種のコミュニティスペースとなっています。\nアメリカにある「ごく普通な」Laundromat をベースイメージとし、バスアイテム（tub）をプラスしたniko and ...オリジナルのランドリー＆バスコレクションです。\n\nLAUNDROMAT&TUB ランドロマットアンドタブ ランドロ 物干しスタンド タオルハンガー 室内物干し ランドリーラック 洗濯物干し 折り畳み タオル物干し コンパクト",
+    "detail_source": "jsonld"
+  }
 }

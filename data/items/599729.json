@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/599729/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■デザイン■ 今年らしいカラフルなカラーとドットデザインがポイントのヘアピン2個セット。\n前髪やおくれ髪など、レングス関係なく幅広いスタイリングのアクセントにぴったり！\nぱちっと留めるだけの手軽さで、忙しい朝やアレンジが苦手な方にもおすすめ。\nカラーとドットを合わせてスタイリングするとより今年らしいヘアアレンジに。",
+    "detail_source": "jsonld"
+  }
 }

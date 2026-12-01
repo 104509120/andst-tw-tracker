@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/114428/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マットな質感がスタイリッシュなディスペンサーシリーズ。\n洗剤やハンドソープなど、揃えて置きたい詰め替えボトルに最適です。\n\n■容量：330ml ■耐冷耐熱温度：0～80℃\n※アルコールを大量に含むもの、酸性やアルカリ性の強いもの、シンナー、ベンジンなどの溶剤は変質の恐れがありますので使用しないでください。",
+    "detail_source": "jsonld"
   }
 }

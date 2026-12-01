@@ -28,5 +28,15 @@
     "to": 133,
     "amount": 57,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/131958/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\n\n遊び心と便利さを兼ね備えた、コイルチェーンのキーホルダー。\n鍵やパスケース、イヤホンケースなどにご利用いただけます。\nコイルキーホルダーなので、伸び縮みが可能。\nICのタッチやドアの開閉時に活躍します。\n▼その他、同シリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
   }
 }

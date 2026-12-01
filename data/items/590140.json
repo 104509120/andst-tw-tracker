@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/590140/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着こなしの幅が広がる嬉しい2WAY仕様 ボトムスを選ばずコーデが楽しめるカラーボーダープルオーバー\n\n【素材】\nストレート糸やブークレ糸など異なる3素材を組み合わせました。\n立体感のある編地が特徴です。\n【デザイン】\n5ゲージで作成された前後2WAY仕様のミックスカラーボーダープルオーバー。\nトーンを合わせたマルチボーダーが控えめながらも、オリジナリティのある一枚。\nお好みや気分に合わせてVネックとクルーネックの2タイプが楽しめるのもポイントです。\nトップス ニット 2WAY ボーダー\n\n【スタイリング】\nパンツ、スカートどちらとも相性が良く、ボトムスを選ばずコーデをお楽しみいただけます。\nタートル系のインナーを合わせても◎",
+    "detail_source": "jsonld"
+  }
 }

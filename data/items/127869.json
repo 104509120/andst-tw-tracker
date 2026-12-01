@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/127869/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "手作業で絵付けをしたデザインシリーズの急須\n\n北欧風の模様を藍色で絵付けすることで和の雰囲気も漂います。\n手作業での絵付けは、デジタル印刷には出せないぬくもりが魅力。\nお揃いの模様の湯呑みとのセット使いや贈り物にもおすすめです。\n\n【容量】\n・900ml\n【素材】\n・陶器\n・電子レンジ・オーブン・食洗機：不可\n※本製品はハンドメイドで模様をつけているため、多少のかすれやズレ、色飛びが見られる場合があります。製品の特性としてご理解ください。",
+    "detail_source": "jsonld"
+  }
 }

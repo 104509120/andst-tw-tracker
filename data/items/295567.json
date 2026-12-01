@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/295567/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のニコロゴシリーズ バッグに収まるスリムなペンケース 人気のニコロゴシリーズの新作は、刺繍ロゴ入りのペンケース。\nバッグの中で邪魔にならないスリムなデザインに、最低限のアイテムを入れてすっきりコンパクトに。\n男女問わず使えるので、プレゼントにもオススメです。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nニコロゴ 刺繍 ペンケース ステーショナリー 文房具 ギフト",
+    "detail_source": "jsonld"
+  }
 }

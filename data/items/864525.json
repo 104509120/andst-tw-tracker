@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/864525/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "水に強く気軽に扱えるPP(ポリプロピレン)素材の収納バスケット。\n素材に濃淡をつけることで本物らしく見せた、おしゃれな雰囲気が魅力。\n爽やかなお部屋作りや、ナチュラルなお部屋におすすめです。",
+    "detail_source": "jsonld"
+  }
 }

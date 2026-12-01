@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/595372/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "HELLO KITTY×GLOBAL WORK\n\n・デザイン HELLO KITTYとGLOBAL WORKが初コラボレーション。\n「平成レトロ」をテーマに、ちょっと懐かしくてかわいいアイテムを展開。\nそれぞれのハローキティに合わせた、平成ギャルの定番アイテムとのセットチャームです。\n付属のチャームは簡単に着脱可能で、お好みのキーホルダーを付けてアレンジも楽しめます。\nバッグチャームとして使用したり、ボトムのベルトループに通して、スタイリングのポイントにするのもおススメです。\n\nコラボアイテム一覧はこちら アプリの方はこちら コラボアイテム一覧 (C)2025 SANRIO CO., LTD. APPROVAL NO. L655661 ■サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第5弾はand STで人気の『GLOBAL WORK』『LOWRYS FARM』『Heather』『repipi armario』『Elura』『AND YUA ANY』『PAIR MANON』『tiny tiny』『10C REPIPI』の9ブランドとコラボ！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！",
+    "detail_source": "jsonld"
+  }
 }

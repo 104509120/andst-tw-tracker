@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/206231/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "どんなインテリアにも馴染むベーシックカラーのリードリフィル HOUSEHOLD GOODSのフレグランススティックをリニューアル。\n定番のグレーにナチュラルカラーを加え、さらにお手頃に。\n長さは変わらないため使いやすさは変わりません。\n■入り数：10本 ■原産国：中国 『HOUSEHOLD GOODS(ハウスホールドグッズ)』 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使えるシリーズ感にこだわりました。\n※香りの強さはスティックの本数で調節してください。\n※一時的に香りを強くしたい場合は、スティックを上下でひっくり返すと効果的です。\n※素材の特性上、黒ずみや湾曲、ささくれなどが生じる場合があります。製品の特性としてご理解ください。\n\nフレグランス スティック リード ナチュラル",
+    "detail_source": "jsonld"
+  }
 }

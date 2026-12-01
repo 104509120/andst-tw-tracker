@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/282652/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "タブレットとスマートフォンどちらも置ける2WAY仕様のスタンド。\nホルダー部分はお好みの高さ、角度に調整可能です。\n折りたたみ可能なコンパクト設計で、持ち運びにも便利なアイテム。\nビデオ通話や動画視聴におすすめです。\n\n【使用方法】\nホルダー部分を開き、お好みの高さ・角度に調節します。\n土台・ホルダー部分を伸縮させ、使用するタブレットやスマートフォンが安定するように調節します。\n■耐荷重：約1kg",
+    "detail_source": "jsonld"
+  }
 }

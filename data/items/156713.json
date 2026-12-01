@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 78,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/156713/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "高級感のある、フェイクレザー素材を使用したルームシューズ。\nしっかりと厚みのある中敷きを使用し、歩きやすさも抜群です。\n\n■対応サイズ：25～27cm",
+    "detail_source": "jsonld"
   }
 }

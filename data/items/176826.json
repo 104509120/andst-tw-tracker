@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176826/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "衛生的なステンレス製の泡だて器。\nバルーンタイプなので空気が入りやすく、食材をしっかり混ぜられます。\n安心の日本製で、食洗機にも対応しています。\n\n■食洗機：可 ■耐熱温度：100℃(ハンドル部分)",
+    "detail_source": "jsonld"
+  }
 }

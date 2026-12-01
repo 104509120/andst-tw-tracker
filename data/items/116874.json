@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/116874/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ナチュラルな風合いの まるで天然素材なバスケット 天然素材を使用したように見えるバスケット。\nポリエチレン樹脂使用で、軽量で丈夫な作りになっています。\nインテリアに馴染みやすいカラーで見せる収納にも◎ 通気性の良いので、湿度が高くなりやすい洗面所やキッチンなどでの収納にもおすすめです！\nＳサイズ・Ｌサイズの２サイズでのご用意なので、ぜひセットでお使いください。\n\nインテリア 収納 バスケット",
+    "detail_source": "jsonld"
+  }
 }

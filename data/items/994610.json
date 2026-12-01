@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/994610/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やや太めのワイドシルエットのカーゴパンツ。\n裾を絞れるスピンドル付きのデザインでシルエットを変化して楽しめる1本です。\n【素材】\nパリッとしたハリ感と、軽量性が特徴のTCPU素材。\n\n【スタイリング】\nカジュアルな着こなしと相性〇",
+    "detail_source": "jsonld"
+  }
 }

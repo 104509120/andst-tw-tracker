@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/398227/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "思わず手に取りたくなる、コロンとかわいい木のサイコロキーホルダー 天然木を使用したサイコロモチーフのniko and ...オリジナルキーホルダー。\n金具は真鍮を使い、海外のお土産品のような雰囲気のある仕上がりです。\n家のカギやポーチ、バッグチャームとしてお気に入りのトートバッグやリュックに付ければ、さりげなく個性を主張し、おしゃれなアクセントに。\nアクセントトレーに置いたり、壁に掛ければインテリアアイテムにも早変わり◎ 天然木のシックでレトロな雰囲気はどんなお部屋にも溶け込みます。\n\nキーホルダー サイコロ キーチャーム キーリング キーチャーム 天然木",
+    "detail_source": "jsonld"
+  }
 }

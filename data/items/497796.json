@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/497796/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "マットとツヤを組み合わせたサークルモチーフのイヤリング。\n上品な印象でスタイリング問わずにお使いいただけるアイテムです。\n\n素材：合金 鉄 止め具:合金",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が大人っぽいデザインや高見え感を気に入っており、プチプラでありながら存在感がある点が評価されています。軽くて大きめのサイズ感が好評で、カジュアルからキレイめまで幅広く使えるとの声が多いです。デザインが可愛く、普段使いに適していると感じる方が多数いらっしゃいます。長時間着用しても痛くならない点も好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

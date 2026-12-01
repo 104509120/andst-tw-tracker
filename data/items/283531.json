@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/283531/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "一本持っておくだけでスタイリングの幅が広がる！\n\n■ポイント\n・ペイズリー/フラワー柄など様々な柄が施されたジャガードネクタイ！\n・程よく光沢感のあるタイは、締めるだけで上品な雰囲気が漂います。\n・ユニセックスでも使いやすいように、落ち着いた配色に仕上げております。\n・プレゼントやギフトにもおすすめです。\n\n■スタイリング コーディネートのアクセントにピッタリの様々な柄をご用意したネクタイ！\nきれいめスタイルにはもちろん、カジュアルコーデの外しとしてもおすすめです〇 無地シャツと合わせるだけでなく、ストライプ柄のシャツとも相性抜群。\n柄×柄で合わせたコーデはお洒落見えすること間違いありません！",
+    "detail_source": "jsonld"
+  }
 }

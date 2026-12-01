@@ -28,5 +28,15 @@
     "to": 234,
     "amount": 156,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/601870/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バイカラーな配色の砂時計。\nインテリアとしてお部屋に置けば、素敵な空間になります。\n砂時計は見ているだけで楽しめるアイテムです。\n\n※計測期間は誤差があります。あくまで目安としてご使用ください。\n▼同シリーズのアイテムはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

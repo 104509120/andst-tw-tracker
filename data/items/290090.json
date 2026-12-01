@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/290090/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "土ものならではのぬくもりある表情が魅力！\nどちらもナチュラルな色合いに仕上げてあり、ホワイトは器底の バイカラーと鉄粉、マスタードは微妙な色差による色合いが特徴。\n麺類や丼ものとして使うのはもちろん、少し口が広くなっている ので汁気のある大皿盛りにもおすすめです。\n■電子レンジ・オーブン・食洗機：不可 ■原産国：日本\n※本製品は一点ずつ仕上がりに個体差があります。また、釉薬の流れた跡やピンホールが見られる場合がありますが、製品の特性としてご理解ください。\n\n食器 和テイスト 陶器 日本製 父の日",
+    "detail_source": "jsonld"
+  }
 }

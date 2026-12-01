@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/147815/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "幾何学模様がかわいいオリジナルデザインの琺瑯保存容器 出しっぱなしにしてもインテリアになじみ気にならず、 琺瑯は金属にガラス加工をしていますのでにおいがつきにくく 作り置きなどにも重宝します。\n蓋は外枠がシリコンなのでフィットしやすいのも使いやすい特徴。\n色違いで3サイズ用意しています。用途に合わせてお選びください。\n■容量：1.7L ■電子レンジ・オーブン・直火・冷凍庫・食洗機：不可\n※本製品は柄の出方等、一点ずつ仕上がりに個体差があります。製品の特性としてご理解ください。\n※完全密閉ではありません。横向きにすると汁漏れすることがあります。\n\n琺瑯 ホーロー 保存容器 キャニスター",
+    "detail_source": "jsonld"
+  }
 }

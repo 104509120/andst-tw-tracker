@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/499675/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ナチュラル見えのポットカバー ウォーターヒヤシンスのカバーと、籾殻をリサイクルしたポットのセット。\n6号サイズの植え込みが可能のサイズでお作りしております。\nウォーターヒヤシンスのカバーはナチュラル見えするので、どんなインテリアとも相性良いのが◎ お好きな植物を植え替えてお楽しみください。\n■原産国：中国\n※本製品は天然素材を使用しているため、個体差があります。\n※素材の特性上、多少のバリや表面の凹凸が見られる場合がございます。\n※直射日光により退色する場合がございます。\n\nポット ポットカバー ナチュラル",
+    "detail_source": "jsonld"
+  }
 }

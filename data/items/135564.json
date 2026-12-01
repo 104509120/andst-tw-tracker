@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/135564/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お部屋のアクセントにもおすすめな丸形マット\n\n深みのある色合いと毛足約2.5cmのしっかりとした厚みが特徴で、 弾力あるもふもふとした密な触感は素足にも心地よいです。\n滑り止め付きで、椅子やソファにも敷いていただけます。\n同シリーズでのコーディネートもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/608070/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "秋冬にぴったりなコーデュロイ素材のキャップ\n\nユニセックスで合わせやすいカラー展開のキャップです。\n後ろにサイズ調整のアジャスターが付いているので、サイズ調整も可能◎ 手洗いで洗濯できるので汗をかいても安心してお手入れができます。",
+    "detail_source": "jsonld"
+  }
 }

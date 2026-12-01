@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/968023/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フッ素加工で焦げ付きにくい、IH対応のフライパン。\nガス等、全ての熱源に対応しています。\n握りやすく、フッキングが可能なハンドルに仕上げました。\n\n■食洗機：不可 ■電子レンジ・オーブン：不可 ■IH・直火：可",
+    "detail_source": "jsonld"
+  }
 }

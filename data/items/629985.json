@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/629985/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シーズンムードを盛り上げるレトロ柄がポイント★ すっきりとしたフレアシルエットで美脚効果が期待できるコーデュロイパンツ\n\n■Design ウエストゴムのイージー仕様で、楽チンな着心地が◎ スタイリングの主役になるレトロ柄で、冬のコーデを格上げします。\n裾に向かって広がるフレアシルエットで、スタイリングに取り入れるだけでこなれた印象に。\n■Material 柔らかく肌当たりの良い生地を使用。\n畝の細かいコーデュロイ素材で、季節感を取り入れつつすっきりと着用できます。\n■Styling オーバーシルエットのニット・スウェットトップスとの相性◎ ミニボトムを重ねたトレンドのレイヤードスタイルも今季オススメです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/498106/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日常に馴染むデザイン ウォールポケット タイベックとマグネットを使った壁面収納シリーズ。\nポイントカードや輪ゴムなど、買い物やキッチンで使用する細かいアイテムの収納に困る… そんな悩みを解決してくれるアイテム。\n散らかりがちな小物たちを分かりやすく収納することが出来ます。\n軽量で強度・耐水性・通気性にすぐれた素材なのでキッチンや洗面所での使用がおススメです。\n■原産国：中国 [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\n\n収納 キッチン ラップ ホルダー HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
+  }
 }

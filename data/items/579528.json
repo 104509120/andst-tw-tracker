@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/579528/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "■素材■ 毛足が長く、肌触りの良いふんわりとしたシャギー素材を使用した今年らしいベスト。\n■デザイン■ 昨年好評だったボタンシャギーベストを、今年トレンドの両開ファスナーでしています。\nファスナーを開ければ羽織にもある万能アイテムです。\n\n■スタイリング■ 気温の高いうちはキャミソールやタンクトップとのスタイリングがオススメです。\n季節が進み気温が下がったらロンＴなどと相性良く着用いただけるようになっており 暑い時期から長い季節スタイリングを楽しめるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

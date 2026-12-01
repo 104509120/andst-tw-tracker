@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/976551/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お昼のランチタイムにもniko and ...アイテムを シンプルなカラーとニコロゴがポイントとなるランチボックス。\n深さがあり、蓋にも高さがあるためおかずなどもたっぷりとお入れできる容量です◎ 子供から大人まで使いやすいデザインなので、学校やオフィスでのお昼などにご利用ください。\n■耐熱温度\n・本体・仕切：140度\n・フタ：100度\n・止め具：100度\n・パッキン：140度 ■抗菌加工部分：本体・仕切 ■抗菌材の種類：銀等無機抗菌剤 ■電子レンジ：可 ■ 食洗機：可 ■オーブン：不可 ■容量：750ml\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\n弁当 ランチボックス ニコロゴ ランチタイム",
+    "detail_source": "jsonld"
+  }
 }

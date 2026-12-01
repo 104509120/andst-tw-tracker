@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/612081/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ランチタイムが楽しくなる！\nキッチンカーをイメージしたオリジナルデザイン！\nポップなイラストが可愛い、保冷・保温対応のスープジャー。\n夏は冷たいメニュー、冬は温かいメニューを楽しめて、1年中活躍します。\n毎日のお弁当や休日のレジャーにもぴったりな万能アイテム。\nぜひ同じデザインのシリーズアイテムと一緒にお使いください！\n【STREET QUICK BITES STAND】シリーズはこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら ■実容量：0.38L ■電子レンジ/食洗機/オーブン：不可 ■保温効力：57℃以上（6時間） ■保冷効力：9℃以下（6時間）\n\nオリジナル キッチンカー風 新生活 STREET QUICK BITES STAND ランチ お弁当 ピクニック レジャー 保温保冷 スープジャー",
+    "detail_source": "jsonld"
+  }
 }

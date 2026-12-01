@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/196314/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "温かみあるブラウンの色味を基調とした天然木素材のハンガーラック 軽くコンパクトなのでレイアウトの変更も手軽に行えます。\nサイドの支柱にフックが付いているので収納の幅が広がります。\n■組み立て式 ■耐荷重/バー：約5kg、各フック：約2kg\n※天然木を使用しているので、多少、色の濃淡や節があります。\n家具ご注文についてはこちら＞＞＞\n\nハンガーラック 木製",
+    "detail_source": "jsonld"
+  }
 }

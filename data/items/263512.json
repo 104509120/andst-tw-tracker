@@ -28,5 +28,15 @@
     "to": 245,
     "amount": 98,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/263512/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マットな質感とスタイリッシュな形状が特徴のフラワーベース。\n細身なフォルムで一輪挿しにもおすすめです。",
+    "detail_source": "jsonld"
   }
 }

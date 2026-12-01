@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/954494/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "studio CLIPらしいナチュラルな耐熱陶器製オリジナルおひつ。\n残ったご飯を入れて冷蔵・冷凍できる、炊きたてご飯を美味しく保存できる優れもの。\n調湿に優れた多孔質の陶土を使用しており、保存中のご飯の蒸気をジャーが吸収し、 温めなおすことでその水分がご飯に戻り、まるで炊きたてご飯のような美味しさがよみがえります。\n日本ならではの食文化を取り入れた毎日のご飯をお楽しみいただけます。\n\n■容量：1.5合 [ごはんの温めについて]\n・電子レンジをご使用の際は、必ずジャーのフタをしたまま温めてください。\n・冷凍保存の場合、解凍キーにて解凍、または冷蔵庫内にて解凍した後に温めをしてください。\n・電子レンジで温める時間の目安は、500Wで約5～6分です。\n■日本製",
+    "detail_source": "jsonld"
+  }
 }

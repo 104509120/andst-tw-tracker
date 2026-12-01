@@ -28,5 +28,15 @@
     "to": 345,
     "amount": 138,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/147905/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "折り畳み式のテーブル。\n畳むとトレーとしてもお使いいただけます。\n収納スペースも取らず、持ち運びに便利なので、リビングやベッドルームなどお部屋でのご使用はもちろん、アウトドアでも活躍するアイテムです。\n\n■耐荷重：約10kg",
+    "detail_source": "jsonld"
   }
 }

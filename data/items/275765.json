@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/275765/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "職人がひとつひとつ丁寧に仕上げた、美濃焼きのHAKKAKUプレート。\n存在感のある形状と、温かみのあるカラーで、和洋中さまざまなお食事にお使いいただけます。\n\n■電子レンジ：可 ■食洗機：可 ■オーブン・IH・直火：不可 ▼同シリーズのラインナップはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
   }
 }

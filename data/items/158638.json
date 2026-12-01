@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/158638/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "「ただいま」「おかえり」をキラキラ彩る、ビーズサイン 「WELCOME」の文字を、色とりどりのビーズでデコレーションされたプレート。\nいつもの玄関が、パッと華やかな空間に変わります。\nお家以外にも、カフェやショップの入り口にもピッタリ◎\n\nインテリア サインプレート 玄関 ウェルカム ウェルカムプレート",
+    "detail_source": "jsonld"
+  }
 }

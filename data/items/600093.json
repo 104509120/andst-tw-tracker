@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/600093/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン カレッジ×リボンデザインのトップス。\n女の子らしさを残しつつカレッジロゴでゆるっとした印象に。\nお袖と裾はリブの安心仕様です。\n◆素材 着心地の良いスウェット素材。\n\n◆スタイリング チェック柄やカモフラ柄、レオパード柄のスカートと合わせると 海外のスクールガールのような大人っぽカワイイ印象に。\n足元はルーズソックスを合わせると◎ ☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
+    "detail_source": "jsonld"
+  }
 }

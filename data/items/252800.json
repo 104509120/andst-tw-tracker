@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/252800/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リードディフューザーの交換用スティック6本セット。\n少し太さのある5mmのスティックです。\nカットして長さの調節も可能なので、お持ちのディフューザーに合った長さでお使いいただけます。\n\n■内容量：6本\n【使用方法】\nフレグランスオイルの入った容器にお好きな長さに切ったリードスティックを挿してください。\nしばらくするとフレグランスオイルがリードスティックに染み込み、拡散することにより香りをお楽しみいただけます。\n定期的にリードスティックをひっくり返していただくとムラなく香りを楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/357947/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バンブー素材のフタと、すりガラスのような質感のプラスチックを組み合わせたティッシュケース。\nインテリアに馴染む、落ち着いたカラーリングに仕上げています。\n\n■対応サイズ：横20×縦10.5×高さ6.5cm以内のソフトパックティッシュに対応",
+    "detail_source": "jsonld"
+  }
 }

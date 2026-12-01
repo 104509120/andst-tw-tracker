@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/324434/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アソートロゴをデザインした、カラフルなトートバッグ。\nコンパクトに持ち運びできるので、メインバッグとしてはもちろんサブバッグとしても活躍するアイテム。\n\n【素材】\n・薄手で軽量。\n・ナチュラルな綿素材。\n・目が細かくしなやかな質感。\n・オールシーズン使いやすい素材。\n【デザイン】\n・A4サイズ収納。\n・500mlペットボトルが入るサイズ。\n・キャッチーでインパクトのあるロゴデザイン。\n・カラーに合わせて異なるロゴをあしらったアソート展開。\n・コーディネートのアクセントになるポイントカラー。\n・推し活にもぴったりなカラーバリエーション。\n・アウターを羽織っても肩掛けしやすいハンドルの長さに設定。",
+    "detail_source": "jsonld"
+  }
 }

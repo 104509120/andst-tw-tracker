@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/435658/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "伝統的な美濃焼デザイン茶碗 美濃焼の伸光窯さんの日常使いにちょうど良いサイズのお茶碗。\n毎日の暮らしに馴染み、溶け込む「お気に入りの器」として作品を作り続けています。\n手作りの持ちやすい形ととろっとした釉薬がポイントに。\n家族でお揃いで使ったり、結婚祝いなどの贈り物としてもおススメです。\n■電子レンジ・食洗器：可 ■オーブン：不可 ■容量：295ml ■原産国：日本\n【伸光窯】\n『伸光窯』は、1895年創業。\n現在は五代目 田中一亮により、代々受け継がれた技術の継承とともに、さらなる品質向上に努め、時代ごとの生活スタイルに合った機能性・デザイン性の高い製品づくりに取り組んでいます。\n\n茶碗 食器 美濃焼 伸光窯 ギフト",
+    "detail_source": "jsonld"
+  }
 }

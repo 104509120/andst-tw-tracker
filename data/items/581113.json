@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/581113/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅行に便利なアイディアポーチ メッシュ素材でできた大き目サイズのポーチ。\nこちらのポーチは洗濯ネットとしてもお使いいただけるので、 使った衣類をそのまま洗濯機に入れて洗える便利なアイテム。\nヨガやスポーツジム、旅行などで使えるような大きめサイズです。\n少し小さいMサイズもございます。\nMサイズはこちら＞＞ [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nアクセントカラーを使ったカジュアルなシリーズを展開します。\n■原産国：中国\n\nポーチ 旅行 ジム 洗濯ネット",
+    "detail_source": "jsonld"
   }
 }

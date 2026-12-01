@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/292018/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "Passers Mate：キャンディーカラーの可愛いシャーペン 見た目から書き心地までまるで鉛筆のようなpencoのシャーペン。\nおもちゃのようなカラーリングが輸入文具のようでチープシック な可愛さがあり、軸は細長く、ヘッドキャップは本物の消しゴム。\nずっと使っているとだんだんキャップも消耗しますが、それも 鉛筆さながらの味わい。カラーも豊富で集めたくなるほど。\n本体はプラスチック製なので傷付きにくく、長く愛用いただける筆記具です。\n\nシャープペンシル シャーペン penco ペンコ 筆記用具",
+    "detail_source": "jsonld"
+  }
 }

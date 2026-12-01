@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/591781/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人気アウトドアシリーズからカー用品が登場！\nコンパクトに使える【CITY CREEK】のダストポケット。\nクールでワークテイストなカラーリングに、蛍光色がアクセントになったユニセックスなデザイン。\nレジ袋のようなゴミ袋をセッティングしてお使いいただけます。\n吊り下げることができるので、車の中やBBQやキャンプの際にも便利なアイテムです！\n【CITY CREEK(シティクリーク)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK(シティクリーク)】\n意味は「CITY＝街」、「CREEK＝小川」。\n都会と自然をつなぐ小川（クリーク）のように、フィールドだけでなく室内での使用も想定して誕生した niko and ...オリジナルのアウトドアファニチャー＆ツールシリーズです。\n\nCITY CREEK シティクリーク 車 収納 ダストボックス レジ袋 アウトドア カー用品 車用",
+    "detail_source": "jsonld"
+  }
 }

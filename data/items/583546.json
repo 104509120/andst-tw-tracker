@@ -28,5 +28,15 @@
     "to": 295,
     "amount": 295,
     "pct": 50.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/583546/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いつものバッグがトレンド顔に\n\n遊び心満載のバックチャーム。\nリアルなアニマルフィギュアがインパクト抜群。\nバッグやリュック、鍵につけておくだけで、思わず目を惹くアクセントに。\n動物好きな方へのギフトや、個性派ファッションのワンポイントとしてもおススメです。",
+    "detail_source": "jsonld"
   }
 }

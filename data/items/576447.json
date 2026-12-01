@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/576447/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "遊びゴコロを敷き詰めたスポーツモチーフマット まるでゴルフコースや陸上トラックをそのまま切り取ったような、niko and ...オリジナルデザインのスポーツマット。\nスポーティーな配色は空間にインパクトを与えながらも、レトロポップなテイストでインテリアにすんなり馴染むデザイン。\n玄関・ベッドサイド・デスク下など、置くだけで遊び心をプラスする存在です。\n裏面はすべり止め仕様で安心感も◎ スポーツ好きな方へのギフトや、部活を頑張るお子様のお部屋にもおすすめ！\n\nインテリア トラックアンドフィールド 玄関マット スポーツ アクセントマット 部活動 陸上競技 ギフト 子供部屋 すべり止め付き スポーツ好き ゴルフ グリーン",
+    "detail_source": "jsonld"
+  }
 }

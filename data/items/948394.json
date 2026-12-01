@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/948394/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "使い勝手抜群なHARE渾身のバングル。\n\n多少のサイズ調整が可能で、ユニセックスでご使用いただけるアイテムです。\n素材は強度の高いブラス素材を使用しており、シックな表面加工を施しているので シンプルで落ち着きのある印象でお使いいただけます。\nシンプルなデザインなのでお手持ちのバングル、ブレスレットとの重ね付もでき、 ボリュームデザインや変形デザインでしっかり存在感もあるので、一つ付けでもキマる優秀なアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

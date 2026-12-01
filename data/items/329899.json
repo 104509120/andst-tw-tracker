@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/329899/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "優しいデザインのお茶碗 studio CLIPではお馴染みのデザインマグからお茶碗が仲間入り！\n食卓が華やかになる優しい花柄でお作りしました。\nセットで揃えてギフトにもおすすめです。\n■電子レンジ、食洗器：可 ■オーブン：不可 ■原産国：日本\n\nお茶碗 食器 ハンドメイド",
+    "detail_source": "jsonld"
+  }
 }

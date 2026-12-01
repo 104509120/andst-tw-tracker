@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/175109/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなデザインの、日本製美濃焼きシリーズ。\nデイリーに使いやすいサイズ感のマグカップは、ちょっとしたギフトにもオススメです。\nどんな食卓にも合わせやすい、豊富なカラーバリエーションをご用意しました。\n\n■満水：250ml ■電子レンジ：可 ■食洗機：可 ■オーブン・IH・直火：不可\n※焼き物は、ひとつひとつ手作業で制作しているため若干の色ムラや釉だれ、黒点や小さな穴あきなど、個々の質感に差が生じる場合がございます。予めご了承ください。\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

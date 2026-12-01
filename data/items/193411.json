@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/193411/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ナチュラルな柳のバスケット。\n花びらのように縁取った抜け感のあるデザインが素敵。\nおしゃれな見た目でインテリアのポイントになります。\nキッチンやリビングなど様々なシーンでお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

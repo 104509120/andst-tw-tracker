@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/572042/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2025 Summer スクリーンスターズからアメリカンなグラフィックTが登場！\n【POINT】\n◆SCREEN STARSに日焼け加工を施した、ヴィンテージ感あふれるラグランスリーブTシャツを別注。\n◆ドライでざっくりした風合いの生地のBODYに日焼け加工を施し、アメリカンなアニマルグラフィックのプリントは、ヴィンテージ感ある仕様で施されています。\n◆リラックス感のあるオリジナルシルエットに前Vガゼット、袖口リブ仕様などのスウェットライクな拘りのディティールもポイントです。\n◆素材は綿100%の天竺なので、一年を通してコーディネートをお楽しみいただけます。\n【SCREEN STARS(スクリーンスターズ)】\nスクリーンスターズは、アメリカの老舗メーカーである「FRUIT OF THE LOOM」のブランドの１つでプリント用ボディとして幅広く流通していた。ボディの染色技術の高さに加え、様々なプリント技法を用いた、ヴィンテージ好きをもうならせる高いクオリティーが特徴だ。\nniko and ... mens 最新アイテムはここからCHECK ＞＞アプリ版はこちら ＞＞ブラウザ版はこちら\n\nSCREEN STARS スクリーンスターズ 別注",
+    "detail_source": "jsonld"
+  }
 }

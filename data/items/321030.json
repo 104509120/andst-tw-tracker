@@ -28,5 +28,15 @@
     "to": 195,
     "amount": 78,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/321030/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "パイル素材でふんわり履き心地の良いサンダルスリッパ。\nクロスデザインがアクセントになったアイテムです。\n手洗い、またはネット使用で洗濯機で洗えるのが嬉しいポイントです。\n\n■対応サイズ：23～25cm ■手洗い、洗濯機(洗濯ネット使用)：可 ■乾燥機：不可",
+    "detail_source": "jsonld"
   }
 }

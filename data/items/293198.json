@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/293198/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びOK キャンバス収納 キャンバス生地の収納バスケット。\nシンプルで使いやすいデザインで、内側にプリントされたメッセージがワンポイントに。\n持ち手がついているので、リビングや寝室などに物を持ち運ぶのにも◎ Mサイズは奥行きもありますので、おもちゃなど収納力抜群です。\nサイズ違いもございます。\n■原産国：インド\n\n収納ボックス キャンバス リビング キッチン",
+    "detail_source": "jsonld"
+  }
 }

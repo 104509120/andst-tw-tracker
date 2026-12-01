@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/129603/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ドロップ型のモチーフ×ボリュームチェーンがポイントのミドルネックレス\n\npoint □ラリエットでも使用できるデザインで、印象を変えて着用ができる2WAY仕様 □ドロップ型のモチーフ付きでトレンド感あり □左右のチェーンも変化を持たせ、人と被らないポイントになるデザイン styling ジャンル関係なく様々なスタイリングで着用できるマルチアイテムです。\nミドル丈なのでVネックトップスやハイネックとの相性抜群◎",
+    "detail_source": "jsonld"
+  }
 }

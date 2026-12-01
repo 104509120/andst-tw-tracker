@@ -28,5 +28,15 @@
     "to": 145,
     "amount": 58,
     "pct": 28.6
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176852/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日本製の3WAYオープナー。\n缶切り・栓抜き・コルク抜きと、1つで3通りの使い方ができます。\nコンパクトに折りたため、鋭利な部分は隠して収納可能。\n\n■食洗機：不可 ■耐熱温度：80℃(樹脂部)",
+    "detail_source": "jsonld"
   }
 }

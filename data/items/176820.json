@@ -28,5 +28,15 @@
     "to": 133,
     "amount": 57,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176820/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽くて使いやすい、ナイロン製のトング。\n\nフライパン等を傷つけにくいのも、うれしいポイント。\nサラダなどの取り分けはもちろん、パスタの調理や盛り付けにも重宝します。\n■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可 ■耐熱温度：220℃",
+    "detail_source": "jsonld"
   }
 }

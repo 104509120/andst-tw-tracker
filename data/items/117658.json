@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/117658/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フックに真鍮を使用した品ある雰囲気のウォールミラー。\n洗練されたデザインが、お部屋を品よく演出します。\n気分の上がるアイテムは贈り物にもおすすめです。\n\n【ブラスフック 取り扱い上のご注意】\n・無塗装仕上げのため、黒くくすんできます。経年変化をお楽しみください。\n・ハンドメイド製品のため、個体差や多少の歪みがあります。ご了承ください。\n・ハンドメイド製品の風合いを活かした商品のため刻印のムラなどがあります。",
+    "detail_source": "jsonld"
+  }
 }

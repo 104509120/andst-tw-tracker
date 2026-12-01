@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/232527/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "パールの質感で塗分けた、日本製のお箸。\nさりげなく華やかさを演出してくれます。\nデイリー使いもおすすめで、和洋問わずお使いいただけます。\n\n■長さ：23cm ■食洗機：可 ■電子レンジ・オーブン・IH・直火：不可\n※生産工程上、釉薬のムラなど多少の個体差があります。\nご使用に際しては問題ございませんので、予めご了承ください。\n▼その他、若狭塗シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

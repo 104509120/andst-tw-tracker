@@ -28,5 +28,15 @@
     "to": 553,
     "amount": 237,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/600953/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "PUDDING BEFORE DINNERオリジナルデザインのステンレスボトル 「BREADAND BUTTER（生きていくための糧）」のことわざをあしらったステンレスタンブラー。\n青のレタリングと取っ手がおしゃれなデザインポイントに♪ 小さめのバッグにも入るコンパクトなサイズ感なので、お出かけなどにとっても便利。\n傷が付きにくい加工がされているのも◎ ■電子レンジ、食洗器、オーブン：不可 ■内容量:400 ml ■原産国：中国\n\nタンブラー マグ ステンレス ボトル PUDDING BEFORE DINNER 父の日",
+    "detail_source": "jsonld"
   }
 }

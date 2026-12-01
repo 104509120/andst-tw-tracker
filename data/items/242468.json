@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/242468/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIMで大人気のニットスカートから春バージョンが登場！\n【デザイン】\nすっきりとしたナローシルエットのスカートです。\nニット素材なので伸縮性があり動きやすさも抜群！\n普段使いはもちろん、行事やお仕事などシーンを選ばず着用できます。\n【スタイリング】\n・スウェットやフーディーと合わせてカジュアルコーデがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

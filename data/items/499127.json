@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/499127/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "おうち時間や運動時に便利な前髪クリップ。\n前髪に跡が付きにくい平面型に。\n制服のポケットやスクールバッグに付けるのもイマドキです◎",
+    "detail_source": "jsonld"
+  }
 }

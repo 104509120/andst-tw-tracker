@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/876778/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "折りたためる、軽やかなコルクデザインのメガネケース ナチュラルなコルク素材にカラフルな差し色を散りばめた、オリジナルのメガネケース。\n使わないときは平らに畳んでコンパクトに収納できるので、持ち運びやすく旅行やお出かけにもぴったり！\nメガネやサングラスを入れるのはもちろん、ペンケースのように使っても◎\n\nメガネケース サングラスケース 折りたたみ コルク素材 ナチュラル カラフル 軽量 携帯 折り畳み トラベルグッズ アイウェアケース ギフト",
+    "detail_source": "jsonld"
+  }
 }

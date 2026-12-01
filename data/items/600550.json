@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/600550/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "2つの糸を使用したボリューム感のあるニット\n\n【デザイン】\nふわっとした表面感と配色がポイントのニットプルオーバーです。\n柔らかく、軽い着心地がおすすめ！\n1枚で存在感があるので、主役級のアイテムです！\n【スタイリング】\n・ボトムは落ち感のあるシルエットの物と合わせるのがおすすめです。\n・今年はツヤ感のあるボトムと合わせた大人っぽいスタイリングも◎",
+    "detail_source": "jsonld"
+  }
 }

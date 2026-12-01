@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/136368/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リクエストにお応えして新サイズ登場\n\n・機能/素材 撥水 ナイロン(アイボリー08はポリエステル)\n・デザイン リクエスト多数！定番の撥水軽量12ポケットリュックの中間サイズが仲間入りしました。\n少し小さ目で、ポケットにレザー見え素材をあしらった大人っぽいデザイン。\n小さ目ながらノートPCも収納でき、高評価をいただいている多機能ポケットも反映させています。\n撥水加工で急な雨でも安心。\n普段使いから旅行、マザーズバッグとしてもおススメです。",
+    "detail_source": "jsonld"
+  }
 }

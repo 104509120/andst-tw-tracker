@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/189693/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大きめのメタルパーツがポイントのロングネックレス。\n\nスライドして長さ調節ができるデザイン。\nネックデザイン関係なくアイテムを選ばず身に着けやすいです。\n華奢なチェーンを使用している為、大人っぽく綺麗めな印象でご着用頂けます。\nパーツを上の方で設定してチョーカー風に着けるのもおすすめ◎",
+    "detail_source": "jsonld"
+  }
 }

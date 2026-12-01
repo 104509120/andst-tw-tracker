@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/582398/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "LEPSIMで定番人気のアンゴラ混素材のニットプルオーバー\n\n【デザイン】\n落ち感があり着用しやすいサイズ感のニットです。\n今回はネックの開きが良いVネックをトレンド感のあるダブルカラーと袖もレイヤードしたようなデザインにしています！\n配色カラーもポイントになっています◎\n【スタイリング】\n・秋冬らしいチェック柄のボトムと合わせるのがおすすめです。\n・スラックスパンツと合わせるのも◎",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/611464/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "即完売の予感…！\n大人気アウターにときめく新色が加わって再登場！\n\n【デザイン】\nふわふわもこもこの風合いが特徴的なボア素材が可愛い ミドル丈のジャケット。\n大きめのポケットがアクセントになったカジュアルなデザインに 柔らかな甘いムードが漂います。\nスリーブタブで袖のボリューム調整や 襟裏のボタンを留めればスタンドネックでの着用も可能です。\n\n【スタイリング】\nボリューム感のあるオーバーシルエットのアウターには コンパクトなミニボトムを合わせたヘザーらしい王道コーデが おすすめです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/111348/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽量・コンパクトで、持ち運びに便利な折り畳みスツール。\nキャンプ、釣り、花火大会など、屋外のアクティビティにもおすすめです。\n\n■耐荷重：80kg\n【使用方法】\n1.両脚を前後に開いてください。\n2.完全に脚が開いていることを確認してください。\n3.ハンドルを回し、必ずロックをかけてください。",
+    "detail_source": "jsonld"
+  }
 }

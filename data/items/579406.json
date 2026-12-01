@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/579406/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "置くだけでインテリアにもなる卓上ライト どこか海外のアンティーク家具を思わせるようなデザインの木製LEDライト。\nベッドサイドやテーブルに置くだけでおしゃれな雰囲気に。\nこちらのライトはケーブルについている、スイッチでオンオフ出来ます。\n少しだけ明るさが欲しい、就寝時間のリラックスタイムなどにおススメのライトです。\n■仕様：USB給電 ■LED点灯時間：20,000時間 ■原産国：中国\n※PCからの給電は、故障の原因となりますのでお控え下さい。\n※天然木をしようしているため、色合いやサイズ木目などに個体差がございます。\n※故障の原因になりますので、水に濡らしたり、火気・暖房器具に近づけないで下さい。\n\nUSB LED ライト インテリア 木製",
+    "detail_source": "jsonld"
+  }
 }

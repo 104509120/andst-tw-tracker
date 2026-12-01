@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/875936/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然木をそのまま活かしたナチュラルテイストなラバーウッドカトラリー。\n柔らかく優しい木目のラバーウッドを使用し、柄にはstudio CLIPのロゴを焼き印しました。\n和洋問わずにお使いいただけるアイテムです。\n■食器洗浄機非対応",
+    "detail_source": "jsonld"
+  }
 }

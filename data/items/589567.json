@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/589567/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...の新たなバスシリーズ『バブリングバブル』 バスタイムが楽しくなるアイテムが登場！\nカラフルでPOPなカラーリングが目を惹くディスペンサー。\n持ち手があり、持ち運びも楽ちん！デザインも可愛いアイテムです！\n容量も約１Lとたっぷり入ります。\nカラー展開も豊富なので、入れるものによって色分けして使っても◎ ぜひ同じシリーズアイテムと一緒にお使い頂き、楽しいバスタイムをお過ごしください！\n■容量：約１L\n【Bubbling BUBBLE（バブリングバブル）】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【Bubbling BUBBLE（バブリングバブル）】\n石鹸の泡ってなんか幸せな気持ちにさせてくれて気分をリフレッシュさせてくれる。泡のようにライフスタイルも無限大で自分色にしてほしい。Bubbling bubbleはそれぞれのバスタイムをPOPでカラフルに彩るバスシリーズです。\n\nBubbling BUBBLE バブリングバブル オリジナル シャンプー コンディショナー ボディソープ ディスペンサー 詰め替えボトル ポンプ式",
+    "detail_source": "jsonld"
+  }
 }

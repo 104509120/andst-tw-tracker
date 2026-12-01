@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/606022/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "マルチな使い方で印象が変わるチェーンネックレス\n\npoint □スライド式のアジャスター付きで簡単に付け外しができる □長さ調節が可能な為、どんなトップスにも合わせられる万能ネックレス\n・バーのパーツを下にしてラリエット見せ\n・チェーン部分を下にしてショート～ロングネックレスとして使える styling 厚みのあるトップスや首が詰まっているトップスには長さを出してロングネックレスやタイ風に付けると〇 華奢なチェーン部分をフロントに持ってくるとシンプルな印象になり、太さのあるチェーン部分をフロントにするとカジュアルな印象になります。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/499674/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "おしゃれ見えする吸水ポット ガラスの容器に水を貯めて、テラコッタポットに吸水させるタイプのポット。\n少しずつ水分を吸うので、長期の旅行や不在時に便利なアイテム。\nセラミックとガラスのツートンデザインは、おしゃれ見えもします。\n■原産国：中国\n※こちらの商品は、個体差がございます。\n※ガラス製のためお取り扱いにご注意下さい。\n※使用していくうちにテラコッタに白い粉状のものが生じることがあります。\n\nガラス セラミック ポット 吸水",
+    "detail_source": "jsonld"
+  }
 }

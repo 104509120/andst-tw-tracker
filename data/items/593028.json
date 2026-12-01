@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/593028/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "あたたかみのある箸置き 滋賀県の陶器の産地、信楽焼で作ってもらった箸置き。\n鳥が葉っぱを加えたほっこりあたたかみのあるデザインにしました。\n落ち着いた色合いは、様々な食器との相性も◎ つい集めたくなるアイテムです。\n■電子レンジ、オーブン、食洗器：不可 ■原産国：日本\n\n鳥 箸置き 信楽 日本製",
+    "detail_source": "jsonld"
+  }
 }

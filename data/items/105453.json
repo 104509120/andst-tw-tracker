@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/105453/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ぬくもりあるブラウン色を基調にした3段のコーナーラック デッドスペースになりがちなお部屋の角にぴったりと収まるスタイル とサイズ感で、高さの変更も可能。\n無垢の木材を使用した温かみのある風合いで、様々なテイストの インテリアにマッチする合わせやすいアイテムです。\n同シリーズの無垢の3段シェルフと一緒に並べるとより統一感のある 収納スペースを作ることができます。\n■耐荷重：各棚3kg ■組み立て式 ■高さ288mm、318mm、348mmの3段階で変更可能\n※天然木を使用しているので、多少、色の濃淡や節があります。\n家具ご注文についてはこちら＞＞＞\n\nコーナーラック 木製 ナチュラル",
+    "detail_source": "jsonld"
+  }
 }

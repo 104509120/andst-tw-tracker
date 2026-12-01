@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/166497/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "置くだけでお洒落な雰囲気に◎ 味わいのあるウッド素材収納 枕木を再利用して作れらた、ヴィンテージライクな収納アイテム。\n留め具はブラックカラーのアイアンで、niko and ...らしく仕上げました。\nひとつひとつ異なる木目やヒビ、釘の跡など、リサイクルの天然木素材ならでは。\n小物やアクセサリーをディスプレイしたり、植物との相性も◎\n\n収納 すのこ 天然木 枕木 リサイクル",
+    "detail_source": "jsonld"
+  }
 }

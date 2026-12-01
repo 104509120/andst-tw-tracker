@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/612078/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ランチタイムが楽しくなる！\nキッチンカーをイメージしたオリジナルデザイン！\nポップなイラストが可愛いカトラリーセット。\n持ち運びに便利なケース付きで、スプーンと箸のシーンを選ばず使える、ちょうどいい組み合わせです。\n毎日のお弁当や休日のレジャーにピッタリなアイテム。\nぜひ同じデザインのシリーズアイテムと一緒にお使いください！\n【STREET QUICK BITES STAND】シリーズはこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら ■電子レンジ/食洗機/オーブン：不可 ■耐熱温度 80°℃ ■耐冷温度-20°℃\n\nオリジナル キッチンカー風 新生活 STREET QUICK BITES STAND ランチ はし スプーン お弁当 ピクニック レジャー ランチカトラリー",
+    "detail_source": "jsonld"
+  }
 }

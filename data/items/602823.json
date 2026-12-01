@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/602823/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いちご新聞のデザインがプリントされたシンプルなキンチャクポーチ。\nメイク道具なども入るサイズ感で、シワになりにくいのも嬉しいポイントです。\n裏面にはキャラクターのロゴプリントも施していて、 絞りのハンドル部分も配色にしているので細部までこだわりを詰め込んだアイテムです。\n(C)2025 SANRIO CO., LTD. APPROVAL NO. L655661\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "jsonld",
+    "review_ja": "良い点\n多くの方がデザインの可愛さを絶賛しています。特にレトロな雰囲気が好評で、懐かしさを感じる方もいらっしゃいます。サイズ感がちょうど良く、使いやすいとの声が多数寄せられています。生地感や触り心地が良いことも評価されており、安心して小物を収納できる点が魅力です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

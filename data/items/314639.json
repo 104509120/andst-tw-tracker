@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/314639/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "集めて飾って癒される。ユニークなインテリアアイテム 天然木の風合いと、どこか愛嬌のある表情が魅力のウッドアニマルトイ。\n木目や色味の違いが、それぞれの個性を引き立てます。\n玄関やリビング、デスクの上などに飾るだけで、心がほっと和むような癒しの存在に。\n動物の種類ごとにコレクションする方も多く、ギフトにもおすすめです。\n［POINT］\n・ひとつひとつ木目の異なる天然素材のぬくもり\n・飾るだけでお部屋のアクセントに\n・沢山集めて、並べて飾っても楽しめる人気アイテム 再入荷したウサギ・ゾウ\n・ライオンはこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nアニマルトイ ウッド インテリア 置物 アニマルモチーフ 動物",
+    "detail_source": "jsonld"
+  }
 }

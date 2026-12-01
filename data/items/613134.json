@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/613134/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン ロゴが目を惹く主役級フーディトップス。\nフロントのベロアワッペンが高見えします。\n無地はもちろん、カモフラやレオパード柄など フロントロゴとフードの配色がコーデのアクセントに。\nゆるっとしたサイズ感ですが お袖、裾はリブでしっかりとまる安心仕様。\n秋冬に大活躍するヘビロテ間違いなしアイテムです！\n◆素材 しっかりとしたスウェット素材。\n裏起毛で冬でもあたたか。\n\n◆スタイリング ロングパンツと合わせてゆるっとカジュアルに合わせたり、 トレンドのレーススカートなどミニボトムを合わせるのがおすすめ。\nロゴとフードの配色と同じボトムスや小物をコーデに使うと、よりオシャレに。\n足元は厚底スニーカ―やブーツでまとめるのがGOOD！",
+    "detail_source": "jsonld"
+  }
 }

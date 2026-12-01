@@ -22,5 +22,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/611227/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "キャミワンピにもスカートにも。着回し自在2WAY\n\n・デザイン ロングスカートとしてもキャミワンピとしても使える、嬉しい2WAY仕様。\n裏地付きで透けの心配もありません。\n取り外し可能なストラップは長さ調節ができるため、大きめサイズを選んで成長に合わせて長く楽しむのもおすすめです。\nほどよいボリューム感ながら、すっきり見えるシルエットが魅力。\n足さばきも良く、通学からお出かけまで幅広く活躍する、今シーズンマストなアイテムです。\n\n・おすすめスタイリング カジュアルなスウェットと合わせてスカート使いに、すっきりとしたリブインナーと合わせてキャミワンピにと、着こなしは自由自在。\nトップスを選ばず、これ一枚でトレンドのお洒落なコーディネートが完成します。",
+    "detail_source": "jsonld"
+  }
 }

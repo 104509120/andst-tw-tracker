@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/286096/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルでどんなお部屋にも馴染む買い物かご 軽く持ち手付きで、お部屋の中でも移動させやすく、 衣類や布類、ぬいぐるみなどの収納などの収納に便利です。\n馴染みあるレジかごがお部屋の中にあるユニークさもポイント。\nスタッキングタイプなので、使わない分は重ねて収納も可能です。\n■容量：33L ■耐荷重：約5kg ■素材：ポリプロピレン ■原産国：日本 [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使えるシリーズ感にこだわりました。\n\nカゴ バスケット 収納 日本製 シンプル スタッキング HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
+  }
 }

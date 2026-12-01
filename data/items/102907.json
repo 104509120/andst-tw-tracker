@@ -28,5 +28,15 @@
     "to": 345,
     "amount": 69,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/102907/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "雨の日が楽しくなる、ラコレのレインシリーズ。\nワンタッチで開閉できる、オートマチック折り畳み傘。\nハンドル部についているボタンを押すと自動で開き、再度ボタンを押すと閉じることができます。\n荷物が多い日や乗り物で移動する時などに、便利なアイテム。\n持ち手が薄型なので、従来の自動開閉傘よりも軽量で、持ち運びもしやすい形状です。",
+    "detail_source": "jsonld"
   }
 }

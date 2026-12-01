@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/180183/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "新生活やおうち時間をハッピーに こんにちは！と出迎えてくれるHELLOのメッセージデザインが可愛いコーナーマット。\nやわらかいパイル地で、シーズン問わず使っていただけます！\nお部屋の入り口や玄関マットにオススメ◎\n\nインテリア コーナーマット マット 一人暮らし 玄関マット 洗面所 新生活 模様替え アクセントマット",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/241832/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "時間計測も楽しい時間に！\nインテリアになるユニークなアイテム ◆ハンバーガ－をモチーフにした可愛らしいキッチンタイマー。\n◆ユーモアのあるデザインで気分を明るくしてくれます。\n◆インテリアアイテムとしてお部屋のアクセントに◎ ◆最大59分まで計測可能。\n◆調理中はもちろん、勉強中のタイマーにもおすすめです！\n\nキッチンタイマー キッチンツール ハンバーガー",
+    "detail_source": "jsonld"
+  }
 }

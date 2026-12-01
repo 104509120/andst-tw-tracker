@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/242475/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "太さの違うブラシを4本収納できるメイクブラシケース。\nブラシが当たる部分は汚れが拭き取りやすい素材を使用しています。\n蓋を折り返して面ファスナーを付けると、ブラシスタンドとしてお使いいただけます。",
+    "detail_source": "jsonld"
   }
 }

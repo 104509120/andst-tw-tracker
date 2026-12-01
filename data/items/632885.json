@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/632885/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\nふわふわのフェイクファー素材のシュシュ。\n柔らかな手触りとボリューム感もポイントです。\n冬のまとめ髪にプラスするだけで一気に華やかな印象に。\n\n素材：ポリエステル ゴム",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、ヒョウ柄のシュシュのデザインや可愛さを評価しており、特にふわふわした質感やボリューム感が好評です。秋冬にぴったりのアイテムとして、シンプルなコーディネートにアクセントを加えることができる点が魅力とされています。また、ゴムがしっかりしているため、使いやすさも高く評価されています。セールでの購入に満足している方が多数いらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

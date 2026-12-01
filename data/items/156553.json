@@ -28,5 +28,15 @@
     "to": 203,
     "amount": 87,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/156553/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなデザインがラコレらしい、ネオプレーン素材のポーチ。\n生地本体がとても軽いので、荷物が多くなりがちな日常使いに便利。\nスクエアポーチは充電器はアダプター・ケーブル・マウスなどの収納にぴったりです。",
+    "detail_source": "jsonld"
   }
 }

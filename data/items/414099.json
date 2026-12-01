@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/414099/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ニューヨーク発祥の老舗テーブルウエアブランド エッジの効いたユニークなデザインが魅力 ”I LOVE FE NYC”の大胆なロゴがPOPで可愛いデザイン。\nピンクベースのカラーマグは使うだけで気分を上げてくれちゃうかも。\nぜひシリーズのアイテムと合わせてカフェタイムをお楽しみください。\n■内容量：380ml ■電子レンジ：可 ■食器洗浄機：可 >>【FISHS EDDY】インスタアカウントはこちら\n【FISHS EDDY(フィッシュエディ)】シリーズのアイテムをチェック！\n>>アプリ版 >>ブラウザ版\n【FISHS EDDY(フィッシュエディ)】\n1986年、アメリカ・ニューヨークで創業された食器＆テーブルウエアブランド。\nニューヨークの街並みや名所をモチーフにしたアイテムをはじめ、個性的なデザインを中心に、 アメリカンヴィンテージ風の食器や、POPでウイットに富んだデザインを起用したユーモラスな食器を取りそろえる。\n\nFISHS EDDY フィッシュエディ ニューヨーク ブルックリン キッチンツール 電子レンジ対応 食洗機対応 陶磁器",
+    "detail_source": "jsonld"
+  }
 }

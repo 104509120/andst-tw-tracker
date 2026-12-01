@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/138536/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルなデザインの、日本製美濃焼き豆皿。\n表情が違うさまざまなカラーを揃えました。\n複数枚組み合わせてお使いいただくのもおすすめです。\n\n■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※釉薬の風合いに個体差が出る場合があります。予めご了承ください。\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

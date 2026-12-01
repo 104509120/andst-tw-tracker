@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/289653/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やや透け感のあるシアーT。\nクルーのシンプルなデザインながら、首元や裾、袖口のデザインも華奢にすることで繊細なシアーな表面感が伝わるデザインの1枚です。\nシルエットはピッタリしすぎずゆとりがありすぎず、インナーにも1枚着でも活躍するサイジングに。\n【素材】\n柔らかく肌離れのよいさらっとした素材感。\n\n【スタイリング】\n程よい透け感でスタイリングにヘルシーさをプラスできるアイテムです。\nジャケットやサロペットのインナーとしても活躍します。",
+    "detail_source": "jsonld"
+  }
 }

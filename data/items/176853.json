@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176853/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "丈夫で衛生的な、ステンレス製のピーラー。\n野菜の表面にそって刃がフィットしやすく、キレイに皮むきができます。\nじゃがいもなどの芽を簡単に取れる、芽取りつき。\n安心の日本製で、食洗機にも対応しています。\n\n■食洗機：可",
+    "detail_source": "jsonld"
+  }
 }

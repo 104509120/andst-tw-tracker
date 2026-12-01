@@ -18,5 +18,17 @@
   "updated_at": "2026-11-30",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/634086/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\n柔らかな煌めきが魅力の淡水パールを使用したネックレス。\n上品な印象でオンオフ問わずにお使いいただけるアイテムです。\n\n素材：淡水真珠 真鍮 鉄",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が、本物の淡水パールを使用しているため高級感があると評価しています。デザインがスラッとしており、カジュアルにもきれいめにも合わせやすい点が好評です。卒業式や入学式などの特別な場面でも使えるとの意見が多く、普段使いにも便利であると感じる方が多数いらっしゃいます。また、ビーズネックレスとの重ね付けが可愛いとの声もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

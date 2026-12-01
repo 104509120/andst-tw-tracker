@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/290890/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトに持ち運べる巾着付きのスリッパ。\n旅行先や飛行機、新幹線などの移動中にトラベルアイテムとして活躍します。\n授業参観や入園、入学式用にも便利。\nゴム仕様なので歩き回ってもズレにくい仕様となっています。",
+    "detail_source": "jsonld"
+  }
 }

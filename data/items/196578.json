@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/196578/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ナチュラルな木製カレースプーン。\nひとつずつ色目や木目が若干異なるので、木のぬくもりを感じられます。\n使用するごとに味が出てくるのも木製ならではの魅力。\nステンレス製のスプーンと比べると口当たりが滑らかで、食器に当たる耳障りな音も発しません。\nメニューや用途にあわせ豊富なバリエーションを揃えています。\nストレスなく日常使いできるアイテムです。\n\n■電子レンジ非対応、食器洗浄機非対応",
+    "detail_source": "jsonld"
+  }
 }

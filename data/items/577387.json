@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/577387/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルデザインの使いやすいお椀 天然木を使用したシンプルなstudio CLIPオリジナル木製お椀。\n無駄のないシンプルなフォルムとナチュラルな雰囲気は、ご家庭にセットで揃えておきたいアイテム。\n木目の出方に個性のある、天然素材ならではの特性もお楽しみください。\n■電子レンジ、食洗機、オーブン：不可 ■原産国：中国\n※天然木を使用しているため、一点ずつ仕上がりに個体差がございます。\n※油分や色味の強い料理を入れたまま放置しないでください。\n※酸性の強い成分のものを入れると変質したりツヤがなくなることがあります。\n\n食器 お椀 木製 天然木",
+    "detail_source": "jsonld"
+  }
 }

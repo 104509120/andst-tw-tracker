@@ -18,5 +18,16 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/608102/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "入園・入学で使える巾着セット\nお弁当箱や箸・フォーク・コップ・歯ブラシ等が入れやすい巾着のセットです！\nポリエステル素材なので汚れても洗濯機で洗えて、シワにならないのでお手入れがとても簡単☆\n中が配色になっているのでバッグを開けた時も可愛いデザインになっています。\n内側に名前も記入でき、『学ぶのって楽しい！毎日が冒険だ！』と新生活を楽しんでもらえるようピスネームに英文を入れています！\n卒園式 卒業式 入園式 入学式 お弁当箱 巾着\n\n素材：表地：ポリエステル 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

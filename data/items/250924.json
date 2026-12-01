@@ -28,5 +28,15 @@
     "to": 145,
     "amount": 29,
     "pct": 16.7
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/250924/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ちょっと変わった雫型のお香。\nパッケージの蓋を台座替わりに使用する事ができます。\n缶なので保管しやすく、ギフトにもおすすめ。\n\n■内容量：30個入り ■燃焼時間：約10分\n【香りイメージ】\n■サンダルウッド/白檀 温かみのある甘い香り ■ムスク/麝香 深く温かみがあり、甘く官能的な香り ■キャラ/伽羅 ウッディ調の香りが絶妙に混ざり合った重厚感のある香り ■キンモクセイ/金木犀 甘くフルーティーでありながら少しスパイシーな香り",
+    "detail_source": "jsonld"
   }
 }

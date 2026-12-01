@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/856882/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "愛らしさが人気のniko and...オリジナルキャラクタービリーアイテム！\nniko and ...オリジナルのキャラクター・クマのビリーがかわいいマグネットクリップ。\nアメリカの大学アメフトチームのマスコットをイメージした、ポップなデザインが楽しいシリーズです。\nメモや手紙を挟んで、冷蔵庫などに貼っておける便利なアイテム。\nぜひシリーズのステーショナリーやポーチと揃えてお使いください。\n【BILLY(ビリー)】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n【KNOXHILL F.B.C.】\n190年前に設立された歴史あるKNOXHILL UNIVERSITY。現在では10以上の専攻があり、留学生を含め約1万人の生徒が在学しています。スポーツも盛んで、その中でも一番人気のアメフト部がKNOXHILL F.B.C.です。そのクラブマスコットとしてまた人気なのが、Billy(ビリー)という、架空の大学を舞台としたniko and...オリジナルブランドです。\n【BILLY(ビリー)】\nKNOXHILL UNIVERSITYのアメフト部マスコットのBilly(ビリー)。ずっと大学が卒業できないので、大学の寮に住みついています。ファーストフードが大好きで最近太り気味がちょっとした悩みです。負けず嫌いで正義感は強いけどたまに暴走しがちでどこか憎めない感じがビリーのいいところです。\n\nBILLY ビリー 小物入れ 薬入れ 薬ケース サプリ入れ サプリケース",
+    "detail_source": "jsonld"
+  }
 }

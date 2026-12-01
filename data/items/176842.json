@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176842/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "置き場所に困らない、自立する日本製のしゃもじ。\n\n両面にエンボス加工を施し、のり状のごはんでもくっつきにくい仕様です。\nヘラ部分のフチを薄くし、スプーン状にくぼんだ形状にすることで、ごはんがすくいやすくこぼれにくい設計に。\nジャーの端についてしまった、ごはん粒も取りやすいアイテムです。\n■食洗機：可 ■耐熱温度：120℃",
+    "detail_source": "jsonld"
+  }
 }

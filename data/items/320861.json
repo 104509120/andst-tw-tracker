@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/320861/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "いつものコーデをアップデート！\nマルチに使える万能スカーフ niko and ...オリジナル柄のスカーフ。\n頭や首、腰に巻いたり、肩に掛けたり、バッグチャームとして飾ったりと、様々なアレンジで着こなしの幅を広げてくれるアイテムです。\nシンプルなワントーンや、Tシャツ×デニムのカジュアルテイストなど、いつものコーデにプラスするだけで華やかな印象に。\nさらっとした滑らかな肌触りが季節問わず楽しめる素材なので、柄違いで揃えるのもおすすめです。\n\nスカーフ ペイズリー柄 レイヤード ウエストマーク",
+    "detail_source": "jsonld"
+  }
 }

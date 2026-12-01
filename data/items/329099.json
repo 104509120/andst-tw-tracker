@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/329099/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【CITY CREEK】からファッションアイテムにもなる新作グッズが登場！\n▼ポイント\n・まるで図鑑アートのようなイラスト\n・大判サイズバンダナハンカチ。\n・ハンカチとしてはもちろん、インテリアとして飾ったり、コーデのワンポイントにしたりとマルチにお使いいただけます。\n・アウトドアやレジャー好きの方へのプレゼントにもオススメです◎\n【CITY CREEK(シティクリーク)】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK（シティクリーク）】\n意味は「CITY＝街」、「CREEK＝小川」。\n都会と自然をつなぐ小川（クリーク）のように、フィールドだけでなく室内での使用も想定して誕生した niko and ...オリジナルのアウトドアファニチャー＆ツールシリーズです。\n\nCITY CREEK シティクリーク レジャー ピクニック アウトドア フェス 公園 ハンカチ キャンプ",
+    "detail_source": "jsonld"
+  }
 }

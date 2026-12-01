@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/325587/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【CITY CREEK】からレジャーシーズンにピッタリな新作アイテムが登場！\n様々なサイズのペットボトルや缶飲料に対応できるドリンクショルダー。\nカラビナ付きで、バッグやベルトフープに付けて持ち歩け、ショルダーストラップも付いているので、肩掛けでもお使いいただけます。\n使わないときは嵩張らずにしまえるもの嬉しいポイント◎ アウトドアやレジャー以外に、普段のお出掛けでも使える便利なアイテムです！\n【CITY CREEK(シティクリーク)】の2025年、新作アイテム一覧はこちらの！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK(シティクリーク)】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【CITY CREEK（シティクリーク）】\n意味は「CITY＝街」、「CREEK＝小川」。\n都会と自然をつなぐ小川（クリーク）のように、フィールドだけでなく室内での使用も想定して誕生した niko and ...オリジナルのアウトドアファニチャー＆ツールシリーズです。\n\nCITY CREEK シティクリーク レジャー ピクニック アウトドア フェス 公園 ボトル 水筒 キャンプ ハイキング",
+    "detail_source": "jsonld"
+  }
 }

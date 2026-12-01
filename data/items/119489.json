@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/119489/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ファブリック見えするチェック柄フロスト生地のビニール傘。\n半透明で見え過ぎないフロスト生地を使用し、カラーごとに柄の色も変えました。お洋服に合わせやすい配色もポイントです。",
+    "detail_source": "jsonld"
+  }
 }

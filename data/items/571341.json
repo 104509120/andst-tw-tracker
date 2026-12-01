@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/571341/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン コーデが映えるZIPカーディガン。\nバックのナンバリングが目を惹くデザイン。\nフロストはワンポイントワッペンがポイントです。\nお袖、裾はリブ仕様でしっかり留まる安心仕様。\n※ホワイトのみお袖と身頃がカラー配色デザイン。\n◆素材 着心地の良いニット素材。\n\n◆スタイリング ミニボトム合わせのギャルスタイルや、 デニムパンツ合わせのストリートスタイルがおすすめです。\nチェックやカモフラ柄アイテムとの相性もバツグン◎ 網目で透けのあるアイテムなのでタンクトップやロンTなどの インナーをご着用ください。\n☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
+    "detail_source": "jsonld"
+  }
 }

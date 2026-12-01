@@ -28,5 +28,15 @@
     "to": 763,
     "amount": 327,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/140636/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気の高い水彩カラーデザインの晴雨兼用傘\n\nデザインはもちろん、傘のパーツも改善し、使いやすさにも こだわった傘です。\nくすみピンクとくすみブルーの2色展開で、水彩風の穏やかな グラデーションの優しい印象に仕上げました。\n\n【ポイント】\n・晴雨兼用：紫外線遮蔽率：95％以上 生地にUVカット加工を施してありますので、日傘としても ご使用いただけます。\n【親骨の長さ】\n・60cm",
+    "detail_source": "jsonld"
   }
 }

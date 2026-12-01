@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/238635/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "温かみのある天然木で作られたお箸。\n毎日の食卓を彩るアイテムとして、長くお使いいただけるデザインです。\n持ち手を八角形にすることで、手に馴染みやすく、正しい持ち方で疲れることなくお使いいただけます。\n\n■食洗機：可\n※天然木を使用してる特性上、色の出方に個体差がございます。予めご了承ください。",
+    "detail_source": "jsonld"
+  }
 }

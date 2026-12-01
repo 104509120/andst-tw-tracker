@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/150627/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のニコロゴアイテムからランチグッズが登場！\nニコロゴデザインのおにぎりポーチ。\nおにぎりの形を崩さずに持ち運ぶことができます。\n内側には保冷材を入れるポケットがあり気温の高い日中も安心◎ おにぎりの他にお菓子やデザートの持ち運びにもおすすめです。\nダブルジッパーで大きく開くので中身が取り出しやすいのもポイント。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nニコロゴ おにぎりケース ランチ 保冷 ランチバッグ 新生活 おにぎりポーチ",
+    "detail_source": "jsonld"
+  }
 }

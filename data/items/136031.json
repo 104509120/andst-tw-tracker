@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/136031/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "空気のように軽い、エアかるシリーズ\n\n・機能 軽量 抗菌防臭 撥水\n・デザイン 大き目のバックルがポイントになるローファー。\n厚底ながら驚きの軽さ！\n是非一度実際に履いてみていただきたいです。\nクッション性のあるソールに、ソフトなかかとで歩行時の衝撃を吸収。\n長時間の歩行でも疲れにくいです。\n厚底でスタイルアップもでき、ロングシーズン活躍するので、ワードローブに一足あると便利です。\n新たにサイズ展開が増え、よりフィットする一足を見つけていただけるようになりました。",
+    "detail_source": "jsonld"
+  }
 }

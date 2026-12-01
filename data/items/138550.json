@@ -28,5 +28,15 @@
     "to": 174,
     "amount": 116,
     "pct": 40.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/138550/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "フチにあしらったラインがポイントの、日本製美濃焼きボウル。\n洋食はもちろん、どんな料理にも合わせやすいデザインです。\nMサイズのボウルは、サラダやシチューなど使い勝手のよい大きさです。\n\n■容量：490ml ■食洗機：可 ■電子レンジ：可 ■オーブン・IH・直火：不可\n※こちらの商品は、色むら、釉だれなど個々の質感に差が生じる場合がございます。\nご使用に際しては問題ございませんので、予めご了承ください。",
+    "detail_source": "jsonld"
   }
 }

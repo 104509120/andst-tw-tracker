@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/171687/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "木目調のナチュラルテイストな踏み台 アルミ製素材を採用した軽量タイプの2段ステップ。\nHOUSEHOLD GOODSオリジナルカラーをパーツ部分に採用し、 爽やかなデザインに落とし込みました。\n《ポイント》\n・扱いやすい軽量のアルミ素材\n・出しっ放しにしてもインテリアに馴染みやすい木目調デザイン\n・折りたたんで隙間に収納できます\n・車の中に入れて洗車時に使用したり、花台として使ったりなど、 様々な用途でお使いいただけます ■耐荷重：100kg [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使える シリーズ感にこだわりました。\n※踏み台としての用途以外はお避けください。\n※椅子としては使用しないでください。\n※同時に二人以上で乗らないでください。\n\n踏み台 木目調 軽量 HOUSEHOLD GOODS",
+    "detail_source": "jsonld"
+  }
 }

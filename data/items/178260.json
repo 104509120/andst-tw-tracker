@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/178260/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "新色 チャコール登場！\nお手持ちのスマホケースで使える！トレンドのスマホショルダー ストラップ穴がないスマートフォンケースにも、取り付け可能なスマホショルダー。\nお手持ちのスマホケースで使えるので、機種変更をしても引き続き使える便利なデザインです。\nショルダーの長さをシーンに合わせて調節可能なのも魅力。\nユニセックスで持ちやすく、ニコロゴが映える5色展開です。\n□対応機種：iPhone、スマートフォン各種 □対応ケース：ケース背面が固い素材のケース/ハイブリッドケース/ケーブル穴が中央に開口されているケース\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nストラップ iPhone ガジェット お出かけ スマホ スマホショルダー ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

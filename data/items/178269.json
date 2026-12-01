@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/178269/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "クッション性とデザイン性を兼ねそなえた、キルティングシリーズ。\nキルティング素材で衝撃を和らげてくれるノートPCケース。\n\n中綿入りなので、バッグの中でも安心してノートPCを持ち運びいただけます。\nケースの内側と外側の両方にポケットが付いているので、充電ケーブルなどの付属品や筆記用具なども一緒に収納できる便利なアイテムです。\n■対応サイズ：13インチ程度まで(PC本体サイズ32×22cm程度) ▼その他、キルティングシリーズのラインナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

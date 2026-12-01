@@ -28,5 +28,15 @@
     "to": 623,
     "amount": 267,
     "pct": 30.0
+  },
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/600952/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "PUDDING BEFORE DINNERオリジナルデザインのステンレスマグ 保温・保冷に優れたステンレスマグカップ。\n温かい飲み物は冷めにくく、氷で冷やしても結露しにくいステンレス素材でお作りしました。\n内側がセラミック加工になっているので、汚れもつきにくくステンレス特有の匂いが気にならないのも嬉しいポイント。\n蓋が付いているので、飲んでる最中のホコリなどを防ぐことも出来ます。\n一年中使える便利なアイテムなのでギフトにもおすすめです。\n■電子レンジ、食洗器、オーブン：不可 ■内容量:400 ml ■原産国：中国\n\nマグ ステンレス 蓋つき PUDDING BEFORE DINNER",
+    "detail_source": "jsonld"
   }
 }

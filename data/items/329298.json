@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/329298/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン こなれ感満載のコンパクトトップス。\nフロントのデニムワッペンがオシャレ見え間違いなし。\nサイドはシャーリングデザインで 絞ったりとシルエットの変化も楽しめます！\n合わせるアイテムを選ばない優秀アイテムです◎ ◆素材 薄手のカット素材。\n綿100％でお肌に優しい生地感。\n\n◆スタイリング コンパクトアイテム×ニボトム合わせが今季のトレンド。\nプリーツスカートやカーゴパンツ合わせのKギャルスタイルや、 デニムパンツ、ハーフパンツと合わせるストリートスタイルがおすすめです。\nカモフラやレオパードなどアイテムを合わせるのもGOOD。",
+    "detail_source": "jsonld"
+  }
 }

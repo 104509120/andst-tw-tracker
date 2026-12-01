@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/582179/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅の快眠パートナー！どこでもリラックスできるネックピロー コンパクトに持ち運べる便利なネックピロー。\n旅のお供に１つ持っておきたいアイテムです！\n＜おすすめポイント＞ 空気を入れて簡単セット ポンプを押すだけで空気が入る仕様。\n面倒な空気入れが不要で衛生的です。\n二段階サイズ調整 首のフィット感を調整可能。好みに合わせてしっかりサポート。\n収納もラクラク 空気を抜いて付属の巾着袋に収納すれば、持ち運びやすいコンパクトサイズに。バッグに入れても場所を取らないのが嬉しいポイント◎ ユニセックスで使えるポップなデザイン 「SLEEPY?」「DON’T DISTURB」のメッセージ入りで、遊び心をプラス。移動時間をちょっと楽しくしてくれるデザインです！\n\nオリジナル ネックピロー トラベル 旅行 飛行機",
+    "detail_source": "jsonld"
+  }
 }

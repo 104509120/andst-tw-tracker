@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/492510/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "涼し気な天然木マドラー 持ち手上部にクリア素材を使った天然木のマドラー。\n夏らしいカラー展開で食卓が一気に涼し気な印象に。\n複数購入して家族内でおそろいで使うのもおススメです。\n同シリーズのスプーン、箸もございます。\n■電子レンジ、オーブン、食洗器：不可 ■原産国：フィリピン\n※天然素材のため仕上がりには個体差があります。\n\n夏 マドラー テーブルコーディネート",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/243948/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "普段使いからビジネスシーンまで活躍する\n\n【素材/機能】\n合成皮革\n【デザイン】\n本革に近い質感の軽量合皮を使用したファスナー付きのトートバッグです。\n本体内側にはA4サイズやPCが入る収納スペースやボトルポケット、小物用ポケットがついています。\n\n【お勧めスタイリング】\n普段使いから、ビジネスシーンまで幅広いスタイリングに合わせてお使い頂けます。",
+    "detail_source": "jsonld"
+  }
 }

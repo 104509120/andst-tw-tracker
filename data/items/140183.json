@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/140183/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リニューアルしたワッフル生地のバスマット。\nワッフル織り特有の吸水力と凹凸が足裏に柔らかな踏み心地で、サラッとしているのにあたたかみもあり、オールシーズンご使用いただけます。\nグレーと、グレー×ホワイトのチェックの 2パターンです。\n【ポイント】\n・抗菌加工を施し、菌の繁殖を抑制し生乾きの嫌なにおいを抑えます\n・裏面はすべり止め付き\n\n[HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使える シリーズ感にこだわりました。\n※多少の縮みがあります。",
+    "detail_source": "jsonld"
+  }
 }

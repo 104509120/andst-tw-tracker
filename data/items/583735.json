@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/583735/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "◆デザイン ギャルLOOKが完成するデニムショートパンツ。\nサイドにカーゴポケットが付いたオシャレなデザイン。\nポケットにはZIPが付いていて、 加工感も強くトレンド見えが叶うアイテムです。\nアジャスター付きでサイズ調節も可能◎ ◆素材 しっかりめのデニム素材。\n\n◆スタイリング 今年はミニボトム×ミニトップス合わせの ギャルスタイルが大流行中！\nウエストにベルトやチャームを付けてアレンジするとよりオシャレ見え。\nルーズトップスやワンピースに合わせるのもGOOD。\n◆商品仕様 ウエストゴム：あり（うしろ） アジャスター：あり ファスナー：あり ベルトループにつけるとかわいい！チャームはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

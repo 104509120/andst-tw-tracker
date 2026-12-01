@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/595796/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "程よいツヤ感でリアルレザーのような風合いのブーツ\n\n【デザイン】\n・履きやすいストレッチ素材で長時間の着用でも安心\n・カジュアルさを残した少しボリュームのあるオブリークトゥ\n・丸みが出過ぎないよう設計された爪先のシルエットでシャープさも〇\n・安定感のある太めのヒール×ストレッチのアッパーで履き心地も快適\n・着脱しやすいファスナー仕様\n【コーディネート】\n・スラックスやデニムなど辛めのボトムスにフェミニンさをプラスするのがおすすめ\n・スカート×毛足のあるニットで思い切りフェミニンに仕上げるスタイルも！",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/284965/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "天然木のマホガニーを使ったシンプルなケーキスタンド。\n無駄な装飾はなく、裏面にはワンポイントで焼印が施しています。\nケーキやパン、スコーンやクッキーなどを盛り付けて、ご自宅でアフタヌーンティーを楽しめます。\n来客時や、お誕生日といったイベントシーンにも活躍します。\n\n※本製品は天然素材を使用し、手作業で加工しているため色合いやサイズ、木目の模様や濃淡などばらつきがあります。",
+    "detail_source": "jsonld"
+  }
 }

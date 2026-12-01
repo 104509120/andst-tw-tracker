@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/110304/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "選ぶのも楽しいピアスセット その日の気分やスタイリングに合わせて選べるピアス左右セット×10種類入り。\n小ぶりながらも程よい存在感のあるデザインで、オンオフ問わず幅広いシーンで活躍してくれます。\nそのままシンプルにつけるのはもちろん、左右で異なるデザインを合わせたり、お手持ちのピアスとの重ね付けもおすすめです。\n\nアクセサリー ピアス",
+    "detail_source": "jsonld"
+  }
 }

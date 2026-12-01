@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/124147/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コットンとペーパー素材を使用した動物型のオーナメント。\n一点一点ハンドメイドで作られた、素朴でぬくもりある 雰囲気も魅力です。\n自立するため、ツリーに飾った後もオブジェとして飾れます。\n\n※本製品は一点ずつ仕上がりに個体差があります。製品の特性としてご理解ください。",
+    "detail_source": "jsonld"
+  }
 }

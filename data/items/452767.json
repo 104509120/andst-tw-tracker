@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/452767/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ブロックプリント風エプロン インドのブロックプリント柄が目を引くエプロン。\nドビーの凹凸ある生地感なので、ワンピースのようにおしゃれに着こなせます。\nポケット付きなのも嬉しいポイント。\nご自身用にはもちろん、プレゼントにもおすすめです。\n■原産国：インド\n※手染めの風合いを大切にしている商品ですので、ドビー糸部分へのにじみ・かすれ・色飛びがございます。風合いとしてお楽しみください。\n\nエプロン ブロックプリント ハンドメイド",
+    "detail_source": "jsonld"
+  }
 }

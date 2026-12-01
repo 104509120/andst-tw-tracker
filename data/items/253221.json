@@ -18,5 +18,15 @@
   "updated_at": "2026-11-30",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/253221/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "バレル型のキャンバス地のショルダーバッグ。\nシンプルなデザインなので、スタイルやシーンを選ばずお使いいただけるアイテム。\n\n【素材】\n・ナチュラルな風合いのキャンバス素材。\n・ソフトで程よい厚みのある生地。\n【デザイン】\n・A3サイズ/PC収納可。\n・500mlペットボトルが入るサイズ。\n・バレル型で立体感のあるシルエット。\n・ファスナー仕様で中身が見えず、荷物の飛び出しも防止。\n・長さ調整が可能なショルダーバックル。\n・内ポケット付で、イヤホンや鍵などの細かい荷物も整理しやすい仕様。\n※濃色製品は水濡れや摩擦により、色移りする場合がありますのでご注意ください。",
+    "detail_source": "jsonld"
+  }
 }
