@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 270
+    },
+    {
+      "date": "2026-12-02",
+      "price": 189
     }
   ],
   "salepage_id": "11039880",
   "url": "https://www.dot-st.tw/SalePage/Index/11039880",
   "title": "niko and仿真食物造型鑰匙圈手機吊飾-五色-571450",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11039880/0/639154725944330000?v=1",
-  "current_price": 270,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11039880/0/639317161334270000?v=1",
+  "current_price": 189,
   "original_price": 270,
-  "min_price": 270,
+  "min_price": 189,
   "max_price": 270,
   "listed_date": "2025-08-19",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 270,
+    "to": 189,
+    "amount": 81,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

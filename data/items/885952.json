@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 700
+    },
+    {
+      "date": "2026-12-02",
+      "price": 490
     }
   ],
   "salepage_id": "7940191",
   "url": "https://www.dot-st.tw/SalePage/Index/7940191",
   "title": "niko and天然木樹葉造型置物盤擺飾-一色-885952",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/7940191/0/639282970125470000?v=1",
-  "current_price": 700,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/7940191/0/639317161334270000?v=1",
+  "current_price": 490,
   "original_price": 700,
-  "min_price": 700,
+  "min_price": 490,
   "max_price": 700,
   "listed_date": "2022-07-08",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 700,
+    "to": 490,
+    "amount": 210,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

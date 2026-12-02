@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 700
+    },
+    {
+      "date": "2026-12-02",
+      "price": 490
     }
   ],
   "salepage_id": "10889001",
   "url": "https://www.dot-st.tw/SalePage/Index/10889001",
   "title": "niko and品牌OLD SMITH時尚化妝品包收納包-二色-494081",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10889001/0/638860295838570000?v=1",
-  "current_price": 700,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10889001/0/639317161334270000?v=1",
+  "current_price": 490,
   "original_price": 700,
-  "min_price": 700,
+  "min_price": 490,
   "max_price": 700,
   "listed_date": "2025-06-20",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 700,
+    "to": 490,
+    "amount": 210,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

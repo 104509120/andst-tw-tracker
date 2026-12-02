@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 540
+    },
+    {
+      "date": "2026-12-02",
+      "price": 378
     }
   ],
   "salepage_id": "11214455",
   "url": "https://www.dot-st.tw/SalePage/Index/11214455",
   "title": "niko and【PUPPET SUNSUN聯名】2026年月記事手帳A-一款-584700",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11214455/0/638961191503870000?v=1",
-  "current_price": 540,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11214455/0/639317161334270000?v=1",
+  "current_price": 378,
   "original_price": 540,
-  "min_price": 540,
+  "min_price": 378,
   "max_price": 540,
   "listed_date": "2025-10-16",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 540,
+    "to": 378,
+    "amount": 162,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

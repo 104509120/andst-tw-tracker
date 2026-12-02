@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 390
+    },
+    {
+      "date": "2026-12-02",
+      "price": 273
     }
   ],
   "salepage_id": "11076580",
   "url": "https://www.dot-st.tw/SalePage/Index/11076580",
   "title": "niko and可愛棒棒糖積木黏貼式手機吊飾-三色-429421",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11076580/0/639058009749400000?v=1",
-  "current_price": 390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11076580/0/639317161334270000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 390,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2025-09-03",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 390,
+    "to": 273,
+    "amount": 117,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 510
+    },
+    {
+      "date": "2026-12-02",
+      "price": 357
     }
   ],
   "salepage_id": "10246172",
   "url": "https://www.dot-st.tw/SalePage/Index/10246172",
   "title": "niko and可愛仿真食物串珠鑰匙圈-五款-116990",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10246172/0/639144574088700000?v=1",
-  "current_price": 510,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10246172/0/639317161334270000?v=1",
+  "current_price": 357,
   "original_price": 510,
-  "min_price": 510,
+  "min_price": 357,
   "max_price": 510,
   "listed_date": "2024-10-22",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 510,
+    "to": 357,
+    "amount": 153,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

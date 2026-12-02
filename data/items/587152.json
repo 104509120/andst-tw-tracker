@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 350
+    },
+    {
+      "date": "2026-12-02",
+      "price": 245
     }
   ],
   "salepage_id": "11432810",
   "url": "https://www.dot-st.tw/SalePage/Index/11432810",
   "title": "niko and美式餐點主題午餐墊桌墊-二款-587152",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11432810/0/639168816214770000?v=1",
-  "current_price": 350,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11432810/0/639317161334270000?v=1",
+  "current_price": 245,
   "original_price": 350,
-  "min_price": 350,
+  "min_price": 245,
   "max_price": 350,
   "listed_date": "2025-12-24",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 350,
+    "to": 245,
+    "amount": 105,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

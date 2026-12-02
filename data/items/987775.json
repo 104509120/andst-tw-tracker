@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 970
+    },
+    {
+      "date": "2026-12-02",
+      "price": 679
     }
   ],
   "salepage_id": "9706372",
   "url": "https://www.dot-st.tw/SalePage/Index/9706372",
   "title": "niko and品牌OLD SMITH懸掛式吊掛盆栽架-一色-987775",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9706372/0/639135986227300000?v=1",
-  "current_price": 970,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9706372/0/639317161334270000?v=1",
+  "current_price": 679,
   "original_price": 970,
-  "min_price": 970,
+  "min_price": 679,
   "max_price": 970,
   "listed_date": "2024-04-16",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 970,
+    "to": 679,
+    "amount": 291,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

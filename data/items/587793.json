@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 470
+    },
+    {
+      "date": "2026-12-02",
+      "price": 329
     }
   ],
   "salepage_id": "11349979",
   "url": "https://www.dot-st.tw/SalePage/Index/11349979",
   "title": "niko and【Bubbling BUBBLE】沐浴系列毛巾-二色-587793",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11349979/0/638996885538870000?v=1",
-  "current_price": 470,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11349979/0/639317161334270000?v=1",
+  "current_price": 329,
   "original_price": 470,
-  "min_price": 470,
+  "min_price": 329,
   "max_price": 470,
   "listed_date": "2025-11-25",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 470,
+    "to": 329,
+    "amount": 141,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 860
+    },
+    {
+      "date": "2026-12-02",
+      "price": 602
     }
   ],
   "salepage_id": "11039875",
   "url": "https://www.dot-st.tw/SalePage/Index/11039875",
   "title": "niko and復古印花抱枕套-二色-327305",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11039875/0/639141068499670000?v=1",
-  "current_price": 860,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11039875/0/639317161334270000?v=1",
+  "current_price": 602,
   "original_price": 860,
-  "min_price": 860,
+  "min_price": 602,
   "max_price": 860,
   "listed_date": "2025-08-19",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 860,
+    "to": 602,
+    "amount": 258,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

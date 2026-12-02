@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 930
+    },
+    {
+      "date": "2026-12-02",
+      "price": 651
     }
   ],
   "salepage_id": "11364500",
   "url": "https://www.dot-st.tw/SalePage/Index/11364500",
   "title": "niko and【Bubbling BUBBLE】沐浴系列立體地墊-二色-586949",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11364500/0/639160152514100000?v=1",
-  "current_price": 930,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11364500/0/639317161334270000?v=1",
+  "current_price": 651,
   "original_price": 930,
-  "min_price": 930,
+  "min_price": 651,
   "max_price": 930,
   "listed_date": "2025-12-01",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-02",
+    "from": 930,
+    "to": 651,
+    "amount": 279,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,
