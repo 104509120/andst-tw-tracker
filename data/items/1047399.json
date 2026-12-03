@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 4990,
   "max_price": 4990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1047399/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\n軽さ、暖かさ、スタイル。すべてを叶える万能アウター。\nパートナーや家族と一緒に使える、ユニセックスデザインの中綿ライトパーカー。\n着ぶくれしないシルエットと、軽さと温かさ兼ね備えた、今季大本命のアイテムです。\n■スタイリング\nコンパクトなシルエットなので、ワイドボトムと合わせると今年らしいスタイリングになります。\n\n素材：表側：ナイロン100% 裏側：ポリエステル100% 中わた：ポリエステル100% 別布：ポリエステル100%\n洗濯表示：ブラック09で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

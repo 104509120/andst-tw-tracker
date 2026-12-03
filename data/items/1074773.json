@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1074773/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "メイク用品がたっぷり入るバニティポーチ ブラシなどを個別に収納できるポケット付きで、中身がきれいに整理整頓できます。\n旅先でもいつものコスメをスマートに出し入れできる、実用性にこだわったアイテムです。\nたっぷり入るサイズ感で小さいポケットなども備わっているので、普段のメイク用品の収納にも活躍してくれます。\nサイズ：W180×D100×H100 素材：綿、ポリエステル 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：綿 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090320/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "普段の料理がワンランクアップする便利なキッチンツール\nお弁当やおもてなしの料理を華やかに仕上げてくれる抜き型。\n桔梗・菊・松・桜・竹・梅の6種類のモチーフをセットにしました。\nお手入れしやすいステンレス製なのも嬉しいポイント。\n普段の料理の彩としてはもちろん、おせちなどのおもてなし料理に取り入れたいアイテムです。\n小サイズもございます。\nこちら＞＞\n■食洗機：可\n■電子レンジ：不可\n■原産国：日本\n抜き型 おせち お弁当 ステンレス製 収納ケース付き 食洗機 対応\n\n素材：本体：ステンレス鋼 ケース：スチロール樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

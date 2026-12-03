@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1057119/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "＼＼KKfashion YouTube紹介アイテム／／\n\n太フリンジで膨らみのある優しいタッチのストール\n\n・オリジナルのチェック柄はカラー使いがポイントで、巻くだけでスタイリングが明るくなるアイテム♪\n・長さもしっかりあるので1周ぐるりと巻いても、2つ折りで差し込んでもOK！\n・肩から掛けたり膝に掛けたりと万能アイテム◎",
+    "detail_source": "jsonld"
+  }
 }

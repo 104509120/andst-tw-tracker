@@ -18,5 +18,17 @@
   "first_seen": "2026-12-03",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1098675/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n光沢と深みのあるなめらかな生地を使用し、フチにあしらったパイピングがアクセントになります。\n結ぶだけで後ろ姿を華やかで上品な印象に仕上げてくれます！\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方がブラウンと水色の配色を可愛いと感じており、冬に最適なアイテムとして支持されています。どんな服装にも合うという意見があり、特にブラウンベロアにブルーのラインがオシャレであるとの評価が高いです。また、存在感があり、高見えすると感じる方もいらっしゃいます。色違いを希望する声も多く、人気の高さが伺えます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

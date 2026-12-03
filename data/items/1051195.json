@@ -22,5 +22,15 @@
   "first_seen": "2026-11-28",
   "min_price": 555,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051195/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ゆったりシルエットで叶う大人カジュアル\n\n・機能 マシンウォッシャブル アンチピリング 毛玉になりにくい\n・デザイン 薄くさらっとした、表面感のある素材のプルオーバー。\n非常に軽く、少し暑さの残る時期から着やすい素材感です。\nゆったりとしたリラックス感のあるシルエットで、大人のカジュアルスタイルに仕上がります。\n袖口にはスリットが入り。\nアクセントかつ、手首を華奢に見せてくれます。\n・おすすめスタイリング パンツにもスカートにも合わせやすいアイテム。\n前の裾は少しインしてブラウジングするスタイリングがおすすめです。\n晩夏 ボートネック 体型カバー カラーニット",
+    "detail_source": "jsonld"
+  }
 }

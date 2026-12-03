@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1102937/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■素材■\nトンプキン編み機でゆっくり時間をかけて編み立てた、風合いに特徴がある甘編みの裏毛素材です。\n■デザイン■\nフードフリルが今年らしいフーディです。\nゆったりとしたサイズ感ですが、着丈は短めにしているので重くなりすぎずボトムとのバランスも取りやすいです。\n加工を施してカジュアルダウンさせたのもポイントです！\n■スタイリング■\nコンパクト丈なのでボリュームのあるボトムとも相性が良いです◎\n羽織りとしても使いやすく、キャミワンピ等との合わせもオススメです。\n\n素材：本体 綿59％ ポリエステル41％ リブ 綿58％ ポリエステル39％ ポリウレタン3％\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

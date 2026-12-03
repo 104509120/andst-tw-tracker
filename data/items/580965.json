@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 860,
   "max_price": 860,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/580965/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "重ねて楽しい！まるで本物のハンバーガーみたいなコースターセット 思わず二度見してしまう、遊び心あふれる「ハンバーガーコースター」。\nバンズ、チーズ、パティ、レタス、トマトまで、本物そっくりのパーツを重ねればまるでジューシーなハンバーガーに！\n使わないときは積み重ねてディスプレイしておけるので、収納まで楽しくなるアイテム。\nギフトにもぴったりのユーモアと実用性を兼ね備えたコースターセットです。\n□食洗機：不可 □耐熱温度：60°C\n\nコースター ハンバーガー テーブルウェア ドリンク キッチン雑貨 食卓小物 インテリア プレゼント ギフト",
+    "detail_source": "jsonld"
+  }
 }

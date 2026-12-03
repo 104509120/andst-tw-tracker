@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1074775/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "しっかり自立するスタンドポーチ コスメだけでなくガジェットや文房具の収納にも最適です。\nケーブル整理に便利なベルクロ付きで中身もすっきり収納できます。\n持ち手付きなのでミニバッグ感覚でも使える万能アイテム。\nしっかり自立してくれて、間口が大きく開くので、狭い場所でも散らからずに使えて、快適。\nサイズ：W150×D80×H180 素材：綿、ポリエステル 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：綿 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1090,
   "max_price": 1090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/801657/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "持ち歩く小物でも季節感を取り入れて\n秋冬の定番素材 立体感のある細畝コーデュロイ生地の横長マルチポーチ。\n仕分けて収納できる二層式構造で、様々な種類のポケット付き。\nアイテムの大きさに合わせて収納できるのでポーチの中がこちゃごちゃしません。\n同じデザインのアイテムはこちら\nカラビナ付きミニポーチ＞＞\nトートバッグ＞＞\n■洗濯：不可\n■原産国：中国\n※摩擦(特に湿った状態)により色が移る場合がございます。他の物との組み合わせにご注意ください。\nコーデュロイ 横長 マルチ ポーチ 収納 メイクポーチ\n\n素材：表地:ポリエステル55% 綿45% 裏地:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

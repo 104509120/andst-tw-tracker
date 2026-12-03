@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 890,
   "max_price": 890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1066893/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "サイズ違いの3点セットが嬉しい 旅行時ももちろんのこと、普段から使えるフラットタイプのポーチ。\nサイズ違いの3点セットで用途によって使い分けてください。\nちょっとしたポーチがあるだけで、旅先で物が乱れずに快適です。\nサイズ：SサイズW13×H9、MサイズW18×H13、LサイズW25.5×H18 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：表地:綿100% 刺繍部分:綿100% 裏地:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

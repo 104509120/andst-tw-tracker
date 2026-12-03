@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1049522/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "もちもち優しい色合いに癒されるシリーズ\nもちもちの肌触り、淡い色味が特徴のクリーミータッチ（Creamy Touch）シリーズからカイロポケット付きポーチが登場！\n寒い日にカイロを入れて持ち歩くことが出来る、冬のお出かけに嬉しいポーチにしました。\nカイロ以外にもポケットティッシュケースとしてもお使いいただけます。\nカラビナ付きなのでバッグに付けて持ち運べば、通勤や通学はもちろんレジャーシーンでも大活躍！\nポジティブな言葉に身も心も温まるアイテムです。\nCreamy Touchシリーズはこちら\nクッション＞＞\nブランケット\nカイロポケット付きポーチ\nフロアマット＞＞\n■洗濯：不可\n■原産国：中国\n※使い捨てカイロをご使用ください。\n※就寝時は低温火傷の可能性がありますので、カイロを使用しないでください。\nクリーミータッチ（Creamy Touch）カイロポケット ポーチ ティッシュケース\n\n素材：表地:ポリエステル100％ 裏地:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

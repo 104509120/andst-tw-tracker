@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1090,
   "max_price": 1090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1049090/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "軽い着心地で家事のしやすさUP\n派手過ぎないストライプでナチュラル見えするエプロン。\nインド綿の柔らかなコットン生地を使用し、着心地にもこだわりました。\n背面の紐をH型にしたことで、さっと被るだけで着用できます。\n忙しい毎日に心地よく使える楽さが魅力的なアイテムです。\n■洗濯：可(洗濯ネット推奨)\n■原産国：インド\n※この製品は、洗濯で若干縮むことがあります。\n※濃色は色落ちすることがあります。\n※手作業によるインド綿の風合いをお楽しみください。\nエプロン インド綿 コットン H型 軽い 柔らかい\n\n素材：綿65% ポリエステル34% レーヨン1%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

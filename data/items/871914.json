@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-03",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/871914/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "さりげない刺繍ロゴが目を引くコーデュロイシャツ\n\n・素材/機能 軽量 細コール素材\n・デザイン さりげない刺繍ロゴがアクセントのコーデュロイシャツ。\n細畝でカジュアルになり過ぎません。\n腰巻きもできるくらい、薄手で軽量に仕上げています。\nトップスとしてはもちろん、軽い羽織としてもおすすめ。\n・おすすめスタイリング レイヤードスタイルが引き続きトレンドなので、同素材のライトコーデュロイビスチェ/871915や、ニットビスチェを重ねるスタイルがおすすめ。\nライトコーデュロイワイドパンツ/721247とのセットアップも。\nSETUP 羽織 ハオリ ライトアウター 季節の変わり目 ボルドー 秋 重ね着",
+    "detail_source": "jsonld"
   }
 }

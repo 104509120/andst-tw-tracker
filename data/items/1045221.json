@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1045221/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ふかふかのモチーフキルトがおしゃれ見え\n程よい厚みのあるキルティング生地でお作りしたポーチ。\nよく見るとさりげないモチーフになったキルティングがデザインポイントになっています。\nこちらのポーチは、コンパクトに持ち歩けるミニサイズ。\nティッシュポケットが付いているので、一緒にリップや目薬などを入れて毎日持ち歩くのにおすすめです。\n同じ生地を使用したシリーズはこちら\nポーチS\nポーチM\nトートバッグ\n■原産国：インド\n※この商品は、汗や水、摩擦などで多少色落ちや色移りすることがございます。\n※摩擦で毛羽立ちやピリングが生じます。\nポーチ モチーフ キルティング生地 インド ナチュラル ティッシュ\n\n素材：綿 ポリエステル レーヨン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

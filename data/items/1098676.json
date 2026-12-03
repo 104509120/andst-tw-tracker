@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1098676/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n質感違い（ファータッチ、スパイラル、ベロア調）が楽しめるヘアゴム3点セットです。\n別々で使っても存在感があるので使いまわしも万能です！\n\n素材：本体：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

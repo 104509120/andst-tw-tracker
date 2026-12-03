@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 474,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051128/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "他の服に色移りしにくい安心のデニム\n\n・素材/機能 マシンウォッシャブル ちょっとだけストレッチ生地の色落ちしないストレートデニムです。\nウエストアジャスターゴムで調整しやすい仕様です。\n・デザイン 色落ちや他の衣類への色移りの心配がない、新しいジーンズが登場しました。\nインディゴ染料の代わりに反応染料を使用して作られており、新品の濃紺や黒の色合いを長く保てます。\n白い衣類と一緒でも色移りせず、面倒な単独洗いの手間が省けるのも嬉しいポイントです。\n\n・おすすめスタイリング 色落ちしにくいデニムGジャンとセットアップにできます。\n色落ちしにくいデニムGジャン1051650 アプリの方はこちら",
+    "detail_source": "jsonld"
+  }
 }

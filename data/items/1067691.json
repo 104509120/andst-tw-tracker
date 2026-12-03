@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1067691/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "極上の肌触りと高級感が魅力の大人トップス\n・素材/機能\n家庭洗濯可能\n好評の細番手のモールを表側に使用し、裏側にポリエステル素材を使用した編地です。\n程よい張り感がありつつも表面の触り心地はソフトです。\nまた、高級感のある見た目が特徴です。\n・デザイン\nベーシックなデザインです。\n襟まわりのおさまりがよくなるよう調整しました。\n・おすすめスタイリング\nシンプルなデザインなので合わせるボトムを選びません。\n\n素材：ポリエステル100％\n洗濯表示：グレージュ50で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1056859/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "締め付け感のないウエストで快適なはき心地\n・デザイン\nコットン素材でストレッチ性があり、肌ざわりが心地よく使用しやすくなっております。\n締め付け過ぎないウエストゴムなので、腰やお腹への負担も少ないのもおすすめです。\n\n素材：本体：綿92% ポリウレタン8% ウエストゴム：ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

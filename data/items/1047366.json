@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 3690,
   "max_price": 3690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1047366/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "組み立て式キッチンワゴン キッチンの調味料や食材を入れるワゴンとしてはもちろん、高さも平均的なテーブルの下に入る高さにしているためデスク収納としてもお使いいただけます。\nトイレや洗面所周り、さらにはリビングで使用しても様になります。\nタイヤ付きで移動も簡単でお掃除も楽々♪ 素材：ポリプロピレン、鉄 サイズ：W350×D230×H700 原産国：中国\n\n素材：収納部：ポリプロピレン フレーム：金属(鋼)",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

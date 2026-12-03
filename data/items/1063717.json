@@ -22,5 +22,15 @@
   "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1063717/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デイリーに大活躍する裏毛スウェット\n\n・デザイン デイリーに大活躍する、可愛さとカジュアルさを兼ね備えた裏毛スウェットトレーナーです。\n通気性と肌触りの良いスウェット素材を使用し、通園・通学から休日のお出かけまで幅広く大活躍します。\nゆったりとしたシルエットで、1枚でパッとかわいく決まります。\n\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
+    "detail_source": "jsonld"
+  }
 }

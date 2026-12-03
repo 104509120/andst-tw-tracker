@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1057190/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スタイリングのアクセントになるチェックマフラー\n\nお子様でもつけやすいように穴に通すだけで着用できるマフラーです！\n落ち着いた色味が増えてくる季節でも映える色合いがポイント◎",
+    "detail_source": "jsonld"
+  }
 }

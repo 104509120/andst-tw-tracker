@@ -22,5 +22,15 @@
   "first_seen": "2026-11-25",
   "min_price": 455,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1051637/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シルク混で肌触り滑らかな上質インナー\n\n・デザイン 肌触りやさらりとした風合いが気持ちの良いシルク混フライスを使用したクルーTシャツ。\n一枚でもインナーとしても着られる、程よいサイジングに仕上げました。\n色違いで揃えても重宝間違いなしの全5色。\nワンランク上の上質素材を感じられるベーシックインナーです。\n・おすすめスタイリング どんなボトムとも相性抜群で、アイテム問わずオールシーズン活躍します。\n同系色のワイドパンツと合わせればリラクシングムードな大人スタイルが完成します。\nシルク 絹 薄手 ロンT 無地T レイヤード 重ね着",
+    "detail_source": "jsonld"
+  }
 }

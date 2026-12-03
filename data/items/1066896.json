@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1066896/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "洋服もしっかり収納できるオーガナイザー 上品な小花総柄刺繍が大人可愛いオーガナイザー。\nしっかり収納できる大きなサイズ感は長期の旅行にも最適なサイズ。\n自宅での収納やタンスでもお使いいただけます。\nサイズ：W40×H12×D30 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：表地:綿100% 刺繍部分:綿100% 裏地:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

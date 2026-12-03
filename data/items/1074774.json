@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1074774/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "旅先で大活躍する吊り下げタイプのポーチ 旅先で吊り下げておけば、すぐに取り出す事もでき、 さらに2つのメッシュポーチは取り外しができるので、必要な物だけを個別に使えるなど実用性抜群。\n中身が見えやすく、スキンケアや洗面用具のスマートな持ち運びに最適です。\nメッシュ素材のため、水に濡れても乾きやすく、普段の銭湯やサウナに行くときなどにも使えて便利です。\nサイズ：W200×D82×H150 素材：綿、ポリエステル 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：綿 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

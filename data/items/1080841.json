@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080841/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n温かみのあるウール紺の素材をつかいつつ、耳当てが温かいボア付きの、バック刺繍がさりげなくかわいいキャップです。\n\n素材：本体 ポリエステル53%・毛45%・ナイロン1％・アクリル1％ ボア部分 ポリエステル100% 裏地 ポリエステル81%・綿19％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

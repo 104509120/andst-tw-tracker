@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1056868/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "伸縮性に優れた素材で腰まわりもストレスフリー\n・デザイン\nさらさらしている素材を採用しているので、蒸れの不快感を気にすることなくご使用いただけます。\n伸縮性もあるので、腰やお腹への負担を減らすこともできます。\n\n素材：本体：ナイロン88% ポリウレタン12% ウエストゴム：ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

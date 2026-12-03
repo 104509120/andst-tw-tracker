@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 2890,
   "max_price": 2890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1051548/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "掛けることもできる！リビング収納をおしゃれに アイアンと本柳の編み込みで、置きも掛けることもできるラックを作りました。\nサイドテーブルとしても使えるコンパクトなサイズ感。\n観葉植物やディフューザーをディスプレイしてみたり、サイドテーブルとしても万能に活躍してくれること間違いなし。\n素材：天然木、天然草木(柳)、鉄 サイズ：W350×D140×H480mm 原産国：中国\n\n素材：天然木 天然草木(柳) 鉄",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1098663/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n首元にすっと通すだけで、洗練された大人のニュアンスをプラスするネックカフ。\n繊細なメタルラインに散りばめられたパールや天然石風のパーツが、デコルテを華やかに彩ります。\n\n素材：樹脂 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

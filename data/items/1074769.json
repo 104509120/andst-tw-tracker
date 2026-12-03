@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1074769/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "可愛く留めて、すっきり持ち歩く。\n帽子、手袋などバッグに取り付けられるマグネットクリップキーホルダー。\n挟むだけなので簡単に取り付けてさっと外すことが出来ます。\n使い方はアイデア次第で、使用済みの濡れたハンカチをバッグに入れたくないときに挟んで持ち歩いたり、\n病院などでちょっとマスクを外したいとき\n帽子の置き場に困るとき…などにとっても便利。\nバッグに付ければお花の刺繍が見えてワンポイントにも♪\n旅行やテーマパークなどのお出かけ時にハンドフリーになってとっても便利なアイテムです。\n■原産国：中国\nバッグ チャーム キーホルダー マグネット 帽子クリップ\n\n素材：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

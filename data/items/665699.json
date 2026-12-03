@@ -18,5 +18,15 @@
   "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/665699/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "首回りがよれにくく、ヘビロテできるヘビロッTEE\n\n・機能 ヨレにくい首回り\n・デザイン 配色使いがお洒落な、カジュアルな雰囲気のリンガーロゴＴ。\nフロッキープリントでさり気ないヴィンテージ感をプラスしました。\nゆったりしたサイジングで着やすく、着丈に前後差があるので、ウエストインスタイルも綺麗にきまります。\n・おすすめスタイリング ベージュのチノパン合わせが、今年らしくて特におススメ。\n首元にヴィンテージ柄のスカーフを巻くと、トレンド感お洒落度がアップします。\nビンテージ メンズライク カラー 夏 お出かけ 旅行 映え コンビ ブラウン ブルー イエロー フレンチ",
+    "detail_source": "jsonld"
+  }
 }

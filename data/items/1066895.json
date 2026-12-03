@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1066895/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "旅行には必須。洋服をきれいに収納♪ 上品な小花総柄刺繍が大人可愛い、オーガナイザー。\nちょうど良いサイズ感で1泊の旅行の収納ならこれ一つでも賄えちゃう♪ 大きさ違いで揃えると用途や宿泊数にで分けてつかえるのでおすすめ。\n素材：ポリエステル サイズ：W30×H12×D28 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：表地:綿100% 刺繍部分:綿100% 裏地:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

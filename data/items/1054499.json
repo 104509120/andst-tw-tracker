@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 632,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054499/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "首回りがよれにくく、ヘビロテできるヘビロッTEE\n\n・機能 ヨレにくい首回り\n・デザイン 人気の切り替えヘビロッTEEが今年も登場。\nフェミニンなムードのトレンドに合わせて、レース切り替えでつくりました。\n一枚でおしゃれ見えするだけでなく、気になる腰回りがカバーできるのも嬉しいポイント。\nレースやシルエットがそれぞれ異なり、様々な雰囲気を楽しめます。\n・おすすめスタイリング ショート丈やコンパクトなトップスとの合わせがおススメ。\nレイヤード 重ね着 コンビ チラ見せ プチプラ ロンT",
+    "detail_source": "jsonld"
+  }
 }

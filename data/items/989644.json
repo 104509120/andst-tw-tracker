@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 1050,
   "max_price": 1050,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/989644/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "インパクト抜群！！お部屋のアクセントになるアニマルマットが登場！\n個性的でインパクトも大きく、気分が上がること間違いなしのアイテムです◎ マットとしてのご利用も出来ますが、壁に掛けてインテリアにしてもおすすめです。\n裏地には滑り止めも付いています。\nぜひ他のアニマルシリーズと合わせてお部屋のコーディネートをお楽しみください！\n☆オススメのアニマルグッズはこちら！\n＞＞ブラウザの方はこちら ＞＞and ST アプリの方はこちら\n\n玄関マット アクセントマット ベッドマット ラグ インテリア アニマル 虎",
+    "detail_source": "jsonld"
+  }
 }

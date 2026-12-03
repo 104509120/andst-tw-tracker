@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1077246/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "フワフワな肌触りが魅力の優秀ニット\n・機能\nマシンウォッシャブル\n・デザイン\nモール糸とシャギー糸をミックスした、ふんわり柔らかくチクチク感のないニットプルオーバー。\n身頃のケーブル編みが秋冬らしい着こなしを演出します。\n極上の肌触りと上品なデザインで、デイリーからおでかけまで幅広く活躍する一着です。\n\n素材：【その他カラー】 ポリエステル100％ 【レッド35】 ポリエステル99％ ナイロン1％\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

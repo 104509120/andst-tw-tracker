@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/643430/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "思わず使いたくなる丁度良いサイズ感\n【Specs】\n・容量：約2リットル\n・重さ： 約100グラム\n・開口部： ファスナー\n・内装ポケット×1\n・外装ポケット×1\n【Design／Detail】\n街中への外出シーンはもちろん、アウトドアやフェス、スポーツシーンなどのアクテビティにも持ち運びやすいアイテム。\n・取り外し可能なショルダーベルトで手持ちバッグとして使用できる２WAYサコッシュ。\n・お財布や鍵、ハンカチなど必要なものをコンパクトに収納が可能です。\n【NUMERALS(ヌメラルズ)】\nNUMERALSはブランドコンセプトである「URBAN FIT SMARTWARE」という視点から、都市生活に適した洗練されたデザインと様々な機能が融合したアパレルやグッズを展開。\nそれらの製品が備えた機能はブランド名の由来でもある数字をアイコンに表現されています。\n都市生活をスマートに楽しむためのブランド、それがNUMERALSです。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official\n\nNUMERALS ヌメラルズ バッグ ショルダー サコッシュ",
+    "detail_source": "jsonld"
+  }
 }

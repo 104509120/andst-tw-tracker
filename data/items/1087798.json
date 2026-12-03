@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 3990,
   "max_price": 3990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1087798/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■素材\n中空ポリエステル原料を使用したエアサーマルのボアになります。\n膨らみのある風合いでウォーム感と軽さが感じられる素材です。\nリサイクル原料も使用しているので、環境にも配慮した素材になります。\n■デザイン\n暖かなボアと袖から脇の素材切替えが印象的なデザインです。\nインナーにボリュームのあるニットやパーカーと合わせてもゆったり着こなせます。\n裾部分はドローコードで調節が可能なので、着こなしにバリエーションを持たせるだけでなく防寒性も抜群です。\n\n素材：表地：ポリエステル100% 裏地：ポリエステル100% 別布：ナイロン100%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

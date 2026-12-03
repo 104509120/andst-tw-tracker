@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 903,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1044418/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ベロア風モールで魅せる秋のトレンド\n\n・機能 マシンウォッシャブル\n・デザイン ベロアライクなモール素材を使用したベスト。\nコンパクトなサイズ感でこなれた印象になります。\nトレンドのアーガイル柄を、手軽に取り入れられるアイテムです。\n・おすすめスタイリング ショート丈なので、ビスチェのようにカットソーやシャツとのレイヤードがおすすめです。\n家庭洗濯 柄 秋 着映え レイヤード 重ね着 スタイルUP プラスワン",
+    "detail_source": "jsonld"
+  }
 }

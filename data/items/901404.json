@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 390,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/901404/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドレースをデイリーに\n\n・デザイン 程よいシアー感とさり気ない凹凸感のあるシャーリングレーストップス。\n一枚でトレンドライクな印象になります。\nぴったりしすぎないサイジングで着やすく、夏のデイリーアイテムにぴったりです。\n目の詰まったレースで、透け感が強すぎないのもポイント。\nレース 着映え ペール 旅行 お出かけ レイヤード 重ね着 洒落 プチプラ トレンド",
+    "detail_source": "jsonld"
+  }
 }

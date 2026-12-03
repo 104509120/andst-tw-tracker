@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1094305/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "LOWRYS FARMの人気スタッフ「フェミニンチーム」\ntoyo.\n、\nRina\n、\nmarina\n、\nのあ\n4名がプロデュース！\n「あったら嬉しい！」をぎゅっと詰め込んだ特別企画のキャリーオンバッグが登場しました！\nフェミニン派の日常や旅行スタイルに寄り添い、デザインの可愛さはもちろん、使いやすさや収納力にもとことんこだわった自信作です。\n■デザイン■\nキャンバス素材のボストンバッグです。\n後面ポケットのファスナーを開けて、キャリーバッグに差し込む事ができます。\n表地には色ごとに花柄・ドット柄をプリントしており、フェミニンなバッグに仕上がっています。\n側面には500mlペットボトルや折り畳み傘などを収納するのに便利なポケット付き。\n内部にもポケットがたくさん付いているので、バッグが大きくても整理したすいのがポイントです。\n\n素材：表地：綿 裏時：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

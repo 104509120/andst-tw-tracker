@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1057121/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "両面が異なるカラー仕様のダブルフェイスストール\n\n・太フリンジで膨らみのある優しいタッチの素材のストールです。\n・ベーシックカラーとポイントカラーのセットで、さらにポイントカラーも馴染みやすいカラーなので2色がどちらも見えてくる巻き方でも使いやすいです◎",
+    "detail_source": "jsonld"
+  }
 }

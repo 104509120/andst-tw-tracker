@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 3490,
   "max_price": 3490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1093266/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\nフェアアイル柄にトレンドのハイジップデザインを融合させた、性別やスタイルを超えて楽しめるユニセックスのニットポロ。\nジップを上まで閉めれば首元まで暖かいハイネックになるので、首元まで保温できます。\n■スタイリング\nスラックスやロングスカートと合わせた上品なトラッドコーデはもちろん、ワイドデニムやカーゴパンツでストリートテイストに外す装いもおすすめ。\nジップを開けてインナーのカットソーやシャツを見せるレイヤードも映えます。\n\n素材：ポリエステル85% アクリル12% ポリウレタン3%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

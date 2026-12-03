@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1018042/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "食卓を明るく彩るおいしそうなイラストランチョンマット\nパンやジャムなど見ているだけでお腹が空いてきそうなあたたかみのあるイラストのランチョンマット。\nコットンの軽やかな風合いは、ナチュラル見えしつつ食卓を優しく彩ります。\nまた、お洗濯しても乾きやすいのも嬉しいポイント。\nランチョンマット以外にもキッチンのちょっとした目隠しに使ったり、ファブリックポスターのように飾っても素敵です。\n■原産国：インド\nランチョンマット テーブルウェア パン ジャム コットン\n\n素材：綿100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 890,
   "max_price": 890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1067064/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カラーをMIXした糸で織られた三角形の大判ストール\n\n・胸や腰に巻いたり、肩に掛けたり万能なサイズ感のストール\n・肩から掛けた際には安定するスリット入りなので、動いても落ちてきにくい仕様に\n・シンプルながら大人カラーで、どんなスタイリングにも映えます♪",
+    "detail_source": "jsonld"
+  }
 }

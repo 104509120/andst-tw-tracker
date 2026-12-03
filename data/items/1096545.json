@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 4290,
   "max_price": 4290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1096545/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "表面感のある素材とボンディングされた素材が特徴的なミドルコート\n\n【デザイン】\n異なる素材をボンディングしたコートです。\n着用しやすいよう張りが出過ぎない素材を使用していますが、ボンディングされているのでしっかりとシルエットが出るデザイン！\nスタンドネック仕様でも着用できるので、スタイリングの変化をお楽しみいただけます。\n【スタイリング】\n・パンツを合わせて大人っぽく着用するのがおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

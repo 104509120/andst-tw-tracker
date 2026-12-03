@@ -24,7 +24,13 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-03",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/797958/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "フリンジがアクセントになる万能シャツ\n\n・素材 6.5オンスのデニム素材\n・デザイン 様々なボトムと相性の良いクロップドデニムシャツ。\n裾の切りっぱなしフリンジがポイント。\n身幅はゆとりがあり、着るだけでこなれたシルエットにきまります。\n軽めの羽織としても、シーズンレスで活躍します。\n・おすすめスタイリング ボリュームのあるボトムとの組み合わせが、バランスが良くおすすめです。\nトレンドの裾レースキャミと合わせたレイヤードスタイルも。\n羽織 ハオリ 季節の変わり目 レイヤード 重ね着 DENIM コットン",
+    "detail_source": "jsonld"
   }
 }

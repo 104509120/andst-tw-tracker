@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1086566/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "おいしそうな遊び心あるデザインシール\nお菓子のパッケージがそのまま小さなシールになりました。\n中には、それぞれお菓子が入っていて、眺めているだけでも楽しいデザイン。\nコレクションしたりお友達との交換にはもちろん、お気に入りの文房具やノート、お手紙などのデコレーションにもおすすめです。\n■原産国：中国\nシール デコレーション パッケージ お菓子 フルーツ シャカシャカ\n\n素材：PVC",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

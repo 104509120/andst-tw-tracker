@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1074776/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "お土産が増えても大丈夫！\nスーツケースのハンドルに取り付け可能なポケッタブルバッグ。\n軽くてコンパクトにたためるため、スーツケースの中に忍ばせておくことができます。\n旅先でお土産を買って荷物が増えても、このバッグがあれば大丈夫！\n上品な小花総柄刺繍やカジュアル過ぎない洗練されたデザインに、抜群の実用性をプラス。\nショルダーバッグとしても使えて、実用性と大人可愛いデザインを両立したバッグです。\nサイズ：W350×D220×H320 素材：ナイロン、綿 原産国：中国\n〈TRAVELシリーズはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\n素材：ナイロン 綿",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

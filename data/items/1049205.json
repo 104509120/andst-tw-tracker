@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1049205/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "動くたびにふんわり揺れる。花柄がパッと映える。\n・デザイン\n目を惹く花柄プリントが映える、存在感たっぷりのリボンクリップ。\n動くたびに軽やかに揺れるロングリボンが、ヘアスタイルに上品な華やかさをプラス。\n忙しい朝でもテクニックいらずでこなれ感のあヘアスタイルが完成します。\nクリップ部分は小ぶりなので、髪型問わずつけやすいのも嬉しいポイント。\nシンプルなポニーテールやお団子ヘアのアクセントとして、気分を上げてくれます。\nフラワー シフォン 透け シアー ヘアアレンジ セルフ プチプラ\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

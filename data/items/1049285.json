@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1049285/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "様々な使い方ができるスクエアスカーフ\n\n・70cm四方で大きすぎない汎用性のあるスカーフ\n・腰回り、胸回り、頭周り、バッグなど使い方自由自在♪\n・秋らしいこっくりカラーで夏スタイルにプラスワンしやすいアイテムです！",
+    "detail_source": "jsonld"
+  }
 }

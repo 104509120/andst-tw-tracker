@@ -30,7 +30,13 @@
     "pct": 20.0
   },
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-03",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1067225/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "お手入れが楽になる機能満載、乾きやすいスウェットシリーズ\n\n・素材/機能 洗濯後乾きやすい しわになりにくい ヨレにくい首まわり\n・デザイン 乾きやすい裏毛スウェットに、総柄刺繍3柄が仲間入りしました。\nトレンドの小花柄2カラーと、今季要注目のドット1カラーの展開です。\n着やすい着丈と程よいボリュームのサイズ感は、どんなボトムとも高相性です。\n通学 デイリー使い 大人カジュアル 旅行 秋 冬 トレンド 着心地",
+    "detail_source": "jsonld"
   }
 }

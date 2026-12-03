@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 3990,
   "max_price": 3990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1097070/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n見た目は楽ちんなフラットブーツなのに、実はの中に1.5cmのインヒールが入っています！\n内側に抗菌消臭テープを使用しています。\n「ヒールは疲れるけど、スタイル良く見せたい」そんなわがままを叶えてくれる一足です。\n\n素材：甲材：合成皮革 底材：合成底",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1098677/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n素材・質感: ふんわりとしたニット素材で、温かみとボリューム感があります。\nリブ編みのような縦ラインが入っており、立体感と表情を生み出します！\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

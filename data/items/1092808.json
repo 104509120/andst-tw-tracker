@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1690,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1092808/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■素材■\nメランジ感が特徴的なサカリバの素材に裏起毛をかけました。\n肉厚でありながら軽い着心地が特徴です。\n■デザイン■\n袖にタックを施し立体的に仕上げたのがポイント。\n適度にゆったりとさせたサイズ感ですが、袖にタックがあるので身頃にボリュームがですぎないようにサイズにもこだわりました。\n1枚でも着映えする今年らしいデザインのアイテムです。\n■スタイリング■\nボリュームのあるシルエットなので、サテンスカート等すっきりとしたシルエットのアイテムと合わせるのがオススメです。\nパンツと合わせてカジュアルに着こなすのも◎\n\n素材：ポリエステル100％\n洗濯表示：ブルー85で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

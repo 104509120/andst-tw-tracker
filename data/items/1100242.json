@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 2090,
   "max_price": 2090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1100242/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アソートのフロントデザインがポイントのスウェット 半袖でも人気だったアイテムがスウェットになって再登場！\n\n【素材】\nふっくらした柔らかな風合いの裏毛を使用。\n【デザイン】\n秋にTシャツで展開したフォトプリント＋レースモチーフを貼り付けたデザインのスウェット、NEWバージョンです。\nボディカラーによってフォト、レースモチーフのデザインを変更した点がポイントです。\nトップス スウェット レース フォトプリント\n\n【スタイリング】\nベーシックな着丈感なので1枚着ではもちろん、薄手のタートルやシャツなどのレイヤードスタイルもおすすめ◎",
+    "detail_source": "jsonld"
+  }
 }

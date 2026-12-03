@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 2690,
   "max_price": 2690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1068194/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかく微起毛の素材を使用したカーゴパンツ\n\n【デザイン】\n秋冬らしい表情でカジュアルにも綺麗めにも着用でき、今期トレンドのカーゴデザインに仕上げました！\n大人女性らしいミリタリースタイルをお楽しみいただけます。\n【スタイリング】\n・フーディーと合わせた大人カジュアルコーデがおすすめです。\n・ロゴニットやスウェットと合わせるのも◎",
+    "detail_source": "jsonld"
+  }
 }

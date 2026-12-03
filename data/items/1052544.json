@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 3690,
   "max_price": 3690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1052544/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "撥水加工で雨の日も活躍 軽くて暖かな中綿スタンドブルゾン\n\n【素材】\n程よくハリ感と上品なフィブリル感のあるナイロン生地に撥水加工を施しています。\n【デザイン】\nシルエットは程よく広がるAラインで裾のゴムでボリュームの箇所を変化させたり印象を変えてくれます。\nフード周りの太めの共紐がポイントになって◎ シンプルながらもフードが立体感があり、タウン使いにもぴったり！\nヒップもすっぽり隠れる丈感で、バックテールはラウンドになっており長めなので防寒もばっちり◎ アウター ブルゾン\n\n【スタイリング】\nカジュアルなスタイリングにさっと羽織るのもおすすめです。\nすっきりと細めのパンツとも相性◎",
+    "detail_source": "jsonld"
+  }
 }

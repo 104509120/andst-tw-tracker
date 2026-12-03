@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/pageboy/disp/item/1067570/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "＼胸元をシャープに魅せる主役級Y字デザインネックレス／\n繊細に輝くストーンラインと、エッジの効いたチェーンをドッキングさせた洗練されたY字ネックレス。\n無骨な金属の質感にストーンの眩い煌めきをプラスすることで、甘さを抑えた大人のクールモードスタイルへと導きます。\n縦ラインを強調するY字シルエットは、首元やすっきりとしたVネック・開襟シャツとの相性も抜群。\n洗練されたレイヤード感があり、シンプルなトップスに一歩差がつくスタイリングを完成させてくれます。\nデイリーから少しドレスアップしたいシーンまで、シーンを問わずワードローブの“CORE”として活躍する万能アイテムです。\n\n素材：真鍮 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

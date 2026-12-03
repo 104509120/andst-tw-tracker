@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1103609/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "シンプルにまとめたロゴがポイント 大人カジュアルなロゴジャガードプルオーバー\n\n【素材】\nウールがブレンドされた膨らみのある素材を使用。\nチクチクせず着心地が良いのも特徴です。\n【デザイン】\n5ゲージで作成されたロゴジャガードプルオーバー。\nアーチ状でシンプルにまとめたロゴがポイントで、大人なカジュアルスタイリングが完成します。\n袖口と襟の配色ラインもデザインアクセントに◎ トップス ニット ロゴ\n\n【スタイリング】\nボトムスを選ばず様々な着こなしをお楽しみいただけます。\nカジュアルな印象ですが、フレアスカートやナロースカートなど女性らしいアイテムとも好相性です。",
+    "detail_source": "jsonld"
+  }
 }

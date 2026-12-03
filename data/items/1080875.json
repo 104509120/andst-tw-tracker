@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1080875/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ジャガードのフラワー柄が目を惹く大判マフラー\n■ポイント\n身に纏うだけで、こなれ感満載なフラワー柄マフラーが登場。\nボリューム感を抑えたスタイリッシュなアイテムなので、クリーンな女性らしいスタイルにぴったり◎\nフリンジがあしらわれているので、シンプル過ぎないのも嬉しいポイント。\n一周巻いて垂らすだけで、こなれ感のある着こなしが叶うアイテムです。\n\n素材：本体：ポリエステル100% レザー部分：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

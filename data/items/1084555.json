@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1084555/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "表情ある大人ケーブル\n・機能\nマシンウォッシャブル\n・デザイン\n柔らかな風合いで、杢見えの表情のあるスラブヤーンを使用したニット。\nざっくりした大人なケーブル編みに仕上げています。\n程よい首元の開きのバランスで重たさを軽減し、抜け感を出してくれます。\n・おすすめスタイリング\n大人な杢カラーと重すぎないサイズ感で、ワイドパンツやスカートなど、どんなボトムともバランス良く着られます。\n洗える 家庭洗濯 ミックス 防寒 お出かけ\n\n素材：ポリエステル39％ アクリル37％ 綿21％ レーヨン2％ ポリウレタン1％\n洗濯表示：モカ53で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

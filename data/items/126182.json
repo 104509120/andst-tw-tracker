@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 470,
   "max_price": 470,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/126182/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ロゴが目を引くスリムな眼鏡ケース ▼ポイント\n・シンプルで飽きの来ない、niko and ...オリジナルの眼鏡ケース。\n・使わないときは平らにたたんでしまえてかさばらない\n・マグネット式の開閉\n・開いた時の配色がアクセント。\n▽こちらのデザインもチェック▽ 品名：ニコロゴアルミメガネケース 品番：327674 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\n眼鏡ケース メガネケース フェイクレザー レザー調 ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1000066/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "食卓を明るく彩るおいしそうなコースター\nパンやジャムなど見ているだけでお腹が空いてきそうなあたたかみのあるイラスをコースターにしました。\n贅沢に刺繍でイラストを描いているので、平面にもかかわらず立体感があります。\nコースターとしてはもちろんインテリアの様に飾っても素敵なアイテムです。\n■原産国：インド\nコースター 刺繍 テーブルウェア パン ジャム プレッツェル\n\n素材：本体:綿100% 刺繍:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

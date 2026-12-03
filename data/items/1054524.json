@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 1393,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1054524/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "羽織るだけでこなれ感が出る抜け感シルエット\n\n・デザイン 軽やかで着心地が良いジップパーカー。\nダブルジップが便利で、カジュアルにもきれいめにも合わせやすいです。\n後ろタックを入れることでほどよくたぷっとしたボリュームが出て、パーカーでありながら抜け感が出せるようにシルエットにこだわりました。\nスカート合わせからワイドパンツまで幅広いアイテムと相性抜群です。\n羽織 ハオリ スウェット レイヤード 重ね着 フーディー",
+    "detail_source": "jsonld"
+  }
 }

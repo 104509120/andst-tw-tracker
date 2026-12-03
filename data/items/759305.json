@@ -30,7 +30,13 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-11-28",
-    "status": "not_found"
+    "checked_at": "2026-12-03",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/759305/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "襟と前立ての配色が光る上品リブニット\n\n・機能 アンチピリング マシンウォッシャブル\n・デザイン なめらかだけどサラッとしている、着心地の良い素材を使用したリブニット。\n身体のラインを拾いすぎず、程よいフィット感のあるすっきりとしたシルエットです。\n襟と前立てのレイヤード風配色デザインがきいているシンプルな1枚です。\n・おすすめスタイリング トレンド感あるデザインなので、1枚でトレンド感のあるスタイルが完成します。\n通勤 通学 デイリー使い オフィスカジュアル お出かけ トレンド",
+    "detail_source": "jsonld"
   }
 }

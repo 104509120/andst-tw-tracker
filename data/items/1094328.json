@@ -18,5 +18,16 @@
   "first_seen": "2026-12-03",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1094328/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "裾と袖口から覗く配色のラインが目を引くスウェット\n・素材/機能\n裏側に配色を施した裏毛スウェット素材を使用しています。\n・デザイン\n裾と袖口に裏側の配色がライン状に見えるデザインに仕上げています。\nトレンド感のある配色デザインなので、1枚でもサマ見えします。\n・お勧めスタイリング\nデニムやチノなどのカジュアルボトムと合わせたスタイリングがおすすめです。\nワイドスラックスと合わせてきれいめにバランスをとったスタイリングにも合います。\n\n素材：本体:綿100% リブ:綿97% ポリウレタン3%\n洗濯表示：エクリュ(08)で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

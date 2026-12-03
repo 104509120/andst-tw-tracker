@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1095735/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ざっくりとした手編みのような素材が特徴のカーディガン\n\n【デザイン】\nモール糸を使うことで、タッチは気持ち良くとても軽いカーディガンです。\nBIGサイズの前開きカーディガンの為、アウター感覚での着用も可能◎ また大きめのボタンがトレンドのクラフト感を演出してくれます！\n【スタイリング】\n・すっきりとしたフレアパンツやナロースカートとの相性抜群のアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

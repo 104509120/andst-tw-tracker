@@ -18,5 +18,15 @@
   "first_seen": "2026-12-03",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-03",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/656727/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\n肌見せコーデに欠かせない！\nインナーを気にせずお洒落にスタイリングできちゃう 総レースのベアトップ。\n内側には3段階の調整ホックが付いているので 体型に合わせてジャストフィットな着心地に◎ デコルテ部分には滑り止めテープを施して 動いてもずれにくい安心設計が嬉しいアイテムです。\n\n【スタイリング】\nジャケットコーデのインナーやオフショルデザインの インナー使いにおすすめです！\n繊細で上品な総レース仕様なのでちらっと見せても 可愛いのが魅力◎",
+    "detail_source": "jsonld"
+  }
 }
