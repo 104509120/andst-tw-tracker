@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 2690
+    },
+    {
+      "date": "2026-12-03",
+      "price": 2152
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "salepage_id": "12337381",
   "url": "https://www.dot-st.tw/SalePage/Index/12337381",
   "title": "RAGEBLUE女不對稱下襬鬆緊腰層次蕾絲長裙-二色-1087962",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337381/0/639312857852130000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337381/0/639318190951600000?v=1",
+  "current_price": 2152,
   "original_price": 2690,
   "first_seen": "2026-11-26",
-  "min_price": 2690,
+  "min_price": 2152,
   "max_price": 2690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2690,
+    "to": 2152,
+    "amount": 538,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-11-29",
     "status": "pending_render",

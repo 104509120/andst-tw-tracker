@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 2990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 2093
     }
   ],
   "salepage_id": "12244528",
   "url": "https://www.dot-st.tw/SalePage/Index/12244528",
   "title": "RAGEBLUE男復古尼龍褲管抽繩打褶寬版長褲-二色-1076872",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244528/0/639316289216130000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244528/0/639318192036500000?v=1",
+  "current_price": 2093,
   "original_price": 2990,
-  "min_price": 2755,
+  "min_price": 2093,
   "max_price": 2990,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "バギーシルエットとナイロン素材がストリート感を演出\n\n■ポイント ナイロン素材とゆとりのあるサイズ感が特徴のバギーパンツが登場。\n膝あたりからふんだんにタックを入れており、立体感のあるシルエットに仕上げております。\n裾にはドローコードがついており、コーディネートに合わせて丈感を簡単に調整することができます。\nまた、ウエスト部分はゴムひもを使用したイージーパンツ仕様で、ベルトレスでも着用いただけます。\n■素材 軽量で耐久性のある綿とナイロン素材を使用。\n特殊な加工も施しているので、色落ちしたようなヴィンテージ感のある風合いに仕立てています。\nしわにもなりにくいので、長時間座るドライブにもおすすめです。\nまた、穿くだけでテック系の雰囲気を演出してくれます。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2990,
+    "to": 2093,
+    "amount": 897,
+    "pct": 30.0
+  }
 }

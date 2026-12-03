@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 4490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 2694
     }
   ],
   "salepage_id": "12262279",
   "url": "https://www.dot-st.tw/SalePage/Index/12262279",
   "title": "RAGEBLUE男簡約雙拉鍊短版皮革外套-二色-1074588",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262279/0/639316289695830000?v=1",
-  "current_price": 4490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262279/0/639318192503930000?v=1",
+  "current_price": 2694,
   "original_price": 4490,
-  "min_price": 4255,
+  "min_price": 2694,
   "max_price": 4490,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "シンプルなデザインでクリーンに落とし込んだ一着\n\n■DETAIL 高級感のあるシンセティックレザーを使用したジャケット。\nダブルジップ仕様になっているので、ジップの開閉具合で様々な着こなしが楽しめます。\n胸ポケットのジップにはオリジナルの引手を採用し、細部までこだわったデザインです。\nカフスにはスナップボタンをあしらっているので、インナーに合わせて調整が可能です。\n■SILHOUETTE スタイリッシュな印象を与えてくれるショート丈仕様。\n全体的にコンパクトなサイズ感なのですっきりと着用いただけます。\n■FABRIC 柔らかく軽量なシンセティックレザーを採用。\n高級感のある上品な光沢が魅力です。\nレザー特有のお手入れも不要で、快適な着心地と手軽さを兼ね備えております。\n■STYLING シンプルなデザインなのでストリートにもクリーンにも合わせられます。\nジップを開けて抜け感を出す着こなしもおすすめです。\nショート丈なのでワイドパンツとの相性が抜群です。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 4490,
+    "to": 2694,
+    "amount": 1796,
+    "pct": 40.0
+  }
 }

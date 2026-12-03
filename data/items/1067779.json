@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 890
+    },
+    {
+      "date": "2026-12-03",
+      "price": 801
     }
   ],
   "salepage_id": "12266538",
   "url": "https://www.dot-st.tw/SalePage/Index/12266538",
   "title": "GLOBAL WORK童保暖印花大學T恤長袖上衣(130cm-160cm)-七色-1067779",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266538/0/639316424444400000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266538/0/639318960370670000?v=1",
+  "current_price": 801,
   "original_price": 890,
-  "min_price": 890,
+  "min_price": 801,
   "max_price": 890,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が暖かさや肌触りの良さを評価しており、裏起毛の生地が特に好評です。デザインについてはシンプルで可愛いと感じる方が多く、子供も気に入っている様子が伺えます。洗濯後の毛玉ができにくい点も便利で、毎年購入する方もいらっしゃいます。冬に向けての購入が多く、実際に着用するのが楽しみという声が多数あります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 890,
+    "to": 801,
+    "amount": 89,
+    "pct": 10.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1192
     }
   ],
   "salepage_id": "12266551",
   "url": "https://www.dot-st.tw/SalePage/Index/12266551",
   "title": "GLOBAL WORK女下擺蕾絲拼接針織長袖上衣-三色-1080247",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266551/0/639317192188830000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266551/0/639318960370670000?v=1",
+  "current_price": 1192,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1192,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n裾のレースデザインが素敵で、可愛さと品の良さを兼ね備えています。肌触りが良く、チクチク感がないため、着心地が非常に良いと感じる方が多いです。暖かさもあり、普段使いやお出かけ用としても活躍するとの声が多数寄せられています。サイズ感も丁度良く、ゆったりとした着用感が好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1490,
+    "to": 1192,
+    "amount": 298,
+    "pct": 20.0
+  }
 }

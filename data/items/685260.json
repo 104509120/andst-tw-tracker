@@ -4,16 +4,20 @@
     {
       "date": "2026-11-25",
       "price": 1155
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1374
     }
   ],
   "listed_date": "2026-10-22",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "salepage_id": "12257964",
   "url": "https://www.dot-st.tw/SalePage/Index/12257964",
-  "title": "GLOBAL WORK【網路限定55價】女雙材質拼接絎縫外套-三色-685260",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12257964/0/639313813240370000?v=1",
-  "current_price": 1155,
+  "title": "GLOBAL WORK女雙材質拼接絎縫外套-三色-685260",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12257964/0/639318080693870000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
   "first_seen": "2026-11-25",
   "min_price": 1155,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1043
     }
   ],
   "salepage_id": "12266515",
   "url": "https://www.dot-st.tw/SalePage/Index/12266515",
   "title": "GLOBAL WORK女Melty柔滑高領坑條針織長袖上衣-五色-759458",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266515/0/639312025965900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266515/0/639318960364800000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、肌触りやデザインの良さを評価しています。首元のデザインがシュッとしている点や、シンプルでありながらおしゃれなスリットがあることが好評です。また、柔らかい素材感や色合いも多くの方に支持されています。特に、ブルベサマーに合う色として評価されており、アクセサリーとの相性も良いと感じる方が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

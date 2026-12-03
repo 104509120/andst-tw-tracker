@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1032
     }
   ],
   "salepage_id": "12266530",
   "url": "https://www.dot-st.tw/SalePage/Index/12266530",
   "title": "GLOBAL WORK童圈圈紗蕾絲拼接長袖上衣(130cm-160cm)-二色-1063447",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266530/0/639317192184570000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266530/0/639318960370670000?v=1",
+  "current_price": 1032,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1032,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、ゆったりとした着心地や可愛いデザインを評価されています。肌触りが良く、温かさを感じる方もいらっしゃいます。特にグレーの色合いが大人っぽくて可愛いとの声が多く、オーバーサイズのため体型を気にせず着用できる点が好評です。レースのデザインや淡い色合いも魅力的で、ジーンズなどと合わせやすいとの意見もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1290,
+    "to": 1032,
+    "amount": 258,
+    "pct": 20.0
+  }
 }

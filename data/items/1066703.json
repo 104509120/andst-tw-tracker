@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1592
     }
   ],
   "salepage_id": "12266533",
   "url": "https://www.dot-st.tw/SalePage/Index/12266533",
   "title": "GLOBAL WORK男Melty菱格紋針織長袖上衣-三色-1066703",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266533/0/639316335906630000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266533/0/639318960370670000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

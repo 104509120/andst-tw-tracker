@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 2490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1743
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "salepage_id": "12337384",
   "url": "https://www.dot-st.tw/SalePage/Index/12337384",
   "title": "RAGEBLUE女破壞感雙拉短版連帽上衣-二色-1089351",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337384/0/639312858363400000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337384/0/639318191419830000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
   "first_seen": "2026-11-26",
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-29",
     "status": "pending_render",

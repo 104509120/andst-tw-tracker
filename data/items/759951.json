@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 3990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 2793
     }
   ],
   "salepage_id": "11922851",
   "url": "https://www.dot-st.tw/SalePage/Index/11922851",
   "title": "RAGEBLUE男斜口袋打褶褲管抽繩寬版長褲-二色-759951",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11922851/0/639316289293400000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11922851/0/639318192110870000?v=1",
+  "current_price": 2793,
   "original_price": 3990,
-  "min_price": 3755,
+  "min_price": 2793,
   "max_price": 3990,
   "listed_date": "2026-06-24",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 3990,
+    "to": 2793,
+    "amount": 1197,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

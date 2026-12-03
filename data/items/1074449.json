@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-03",
+      "price": 845
     }
   ],
   "salepage_id": "12254992",
   "url": "https://www.dot-st.tw/SalePage/Index/12254992",
   "title": "GLOBAL WORK女蝙蝠袖針織拼接緞面長版長袖上衣-三色-1074449",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254992/0/639312832705130000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254992/0/639318960364800000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "異素材切替で華やかに決まるドルマンプルオーバー\n\n・機能 マシンウォッシャブル\n・デザイン 光沢感のある異素材切り替えがポイントの、ドルマン風チュニックプルオーバー。\n胸下で素材を切り替えたペプラムデザインで、スタイルアップ効果抜群です。\n腰まわりが隠れるのもうれしいポイント。\n抜け感のあるボートネックで、甘すぎずこなれ感が出ます。\n・おすすめスタイリング ペプラムデザインなので、デニムやシンプルなパンツ合わせがおすすめ。\nきれいめ素材なので、オンオフ問わず幅広いシーンに活躍してくれます。\n洗える 家庭洗濯 トレンド お出かけ 旅行 テーマパーク きれいめ サテン ニット 体型カバー ドッキング",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1690,
+    "to": 845,
+    "amount": 845,
+    "pct": 50.0
+  }
 }

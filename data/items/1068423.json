@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2190
+    },
+    {
+      "date": "2026-12-03",
+      "price": 2093
     }
   ],
   "salepage_id": "12179641",
   "url": "https://www.dot-st.tw/SalePage/Index/12179641",
   "title": "RAGEBLUE女俐落西裝外套與寬版西裝長褲二件組-二色-1068423",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179641/0/639316288281100000?v=1",
-  "current_price": 2190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179641/0/639318191030830000?v=1",
+  "current_price": 2093,
   "original_price": 2990,
   "min_price": 2055,
   "max_price": 2990,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2190,
+    "to": 2093,
+    "amount": 97,
+    "pct": 4.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

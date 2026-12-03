@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1494
     }
   ],
   "salepage_id": "12145380",
   "url": "https://www.dot-st.tw/SalePage/Index/12145380",
   "title": "RAGEBLUE女小鹿斑比毛料針織V領長袖開襟罩衫上衣-二色-1066850",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12145380/0/639316288368030000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12145380/0/639318191307430000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 1755,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-09-09",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1990,
+    "to": 1494,
+    "amount": 496,
+    "pct": 24.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-25",
       "price": 990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 792
     }
   ],
   "listed_date": "2026-02-03",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "salepage_id": "11536527",
   "url": "https://www.dot-st.tw/SalePage/Index/11536527",
   "title": "GLOBAL WORK女緞面蕾絲背心上衣-三色-642681",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11536527/0/639316570692200000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11536527/0/639318960367770000?v=1",
+  "current_price": 792,
   "original_price": 990,
   "first_seen": "2026-11-25",
-  "min_price": 990,
+  "min_price": 792,
   "max_price": 990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 990,
+    "to": 792,
+    "amount": 198,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

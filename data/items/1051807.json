@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1032
     }
   ],
   "salepage_id": "12266522",
   "url": "https://www.dot-st.tw/SalePage/Index/12266522",
   "title": "GLOBAL WORK女Hug me柔軟蓬鬆V領針織長袖上衣-三色-1051807",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266522/0/639316335900770000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266522/0/639318960370670000?v=1",
+  "current_price": 1032,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1032,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が可愛いデザインや形を評価しており、ゆるっとした着心地が好まれています。丈感がちょうど良く、使いやすいとの声も多く、特にロングスカートやワイドパンツとの相性が良いとされています。また、洗濯機で洗える点が便利であるとの意見もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1290,
+    "to": 1032,
+    "amount": 258,
+    "pct": 20.0
+  }
 }

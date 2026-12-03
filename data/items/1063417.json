@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-03",
+      "price": 903
     }
   ],
   "salepage_id": "12266529",
   "url": "https://www.dot-st.tw/SalePage/Index/12266529",
   "title": "GLOBAL WORK童保暖彈性內刷毛工裝長褲(130cm-160cm)-三色-1063417",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266529/0/639293859983270000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266529/0/639318960370670000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、カーゴパンツの暖かさや動きやすさを評価しています。肌触りが良いとの声も多く、特に子供たちが気に入っている様子が見受けられます。裾が絞れるデザインは、長さ調整ができるため、成長に合わせて使える点が好評です。また、学校にも着ていけるデザインが魅力的で、プレゼントとしても喜ばれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

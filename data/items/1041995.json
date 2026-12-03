@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1495
     }
   ],
   "salepage_id": "11980807",
   "url": "https://www.dot-st.tw/SalePage/Index/11980807",
   "title": "RAGEBLUE女多WAY花朵透膚連身長洋裝與針織背心二件組-二色-1041995",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11980807/0/639294124483000000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11980807/0/639318191153470000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 1690,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-07-16",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1690,
+    "to": 1495,
+    "amount": 195,
+    "pct": 11.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,16 +4,20 @@
     {
       "date": "2026-11-26",
       "price": 755
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1043
     }
   ],
   "listed_date": "2026-09-24",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "salepage_id": "12183626",
   "url": "https://www.dot-st.tw/SalePage/Index/12183626",
-  "title": "GLOBAL WORK【網路限定55價】女GOOD牛仔丹寧短版襯衫外套-三色-797958",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12183626/0/639313775477830000?v=1",
-  "current_price": 755,
+  "title": "GLOBAL WORK女GOOD牛仔丹寧短版襯衫外套-三色-797958",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12183626/0/639318080545030000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
   "first_seen": "2026-11-26",
   "min_price": 755,

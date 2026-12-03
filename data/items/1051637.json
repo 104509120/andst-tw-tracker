@@ -4,18 +4,23 @@
     {
       "date": "2026-11-25",
       "price": 455
+    },
+    {
+      "date": "2026-12-03",
+      "price": 553
     }
   ],
   "listed_date": "2026-09-10",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "salepage_id": "12146573",
   "url": "https://www.dot-st.tw/SalePage/Index/12146573",
-  "title": "GLOBAL WORK【網路限定55價】女舒適絲綢混紡圓領長袖上衣-四色-1051637",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146573/0/639311146153630000?v=1",
-  "current_price": 455,
+  "title": "GLOBAL WORK女舒適絲綢混紡圓領長袖上衣-四色-1051637",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146573/0/639318080307070000?v=1",
+  "current_price": 553,
   "original_price": 790,
   "first_seen": "2026-11-25",
   "min_price": 455,
-  "max_price": 790
+  "max_price": 790,
+  "last_drop": null
 }

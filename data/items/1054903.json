@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1192
+    },
+    {
+      "date": "2026-12-03",
+      "price": 894
     }
   ],
   "salepage_id": "12188120",
   "url": "https://www.dot-st.tw/SalePage/Index/12188120",
   "title": "GLOBAL WORK童蓬鬆鋪棉背心外套(100cm-160cm)-三色-1054903",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188120/0/639316296567770000?v=1",
-  "current_price": 1192,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188120/0/639318960364800000?v=1",
+  "current_price": 894,
   "original_price": 1490,
-  "min_price": 1155,
+  "min_price": 894,
   "max_price": 1490,
   "listed_date": "2026-09-29",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1192,
+    "to": 894,
+    "amount": 298,
+    "pct": 25.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

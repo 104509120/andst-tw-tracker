@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 3490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 3090
     }
   ],
   "salepage_id": "12272868",
   "url": "https://www.dot-st.tw/SalePage/Index/12272868",
   "title": "RAGEBLUE男復古刷色燈芯絨寬版繭型長褲-三色-1074902",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272868/0/639316289204030000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272868/0/639318192018370000?v=1",
+  "current_price": 3090,
   "original_price": 3490,
-  "min_price": 3255,
+  "min_price": 3090,
   "max_price": 3490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "存在感のあるシルエットと素材で主役級の一着\n\n■ポイント ヴィンテージ加工がかかったコーデュロイ素材のバレルレッグパンツが登場。\nしっかりとした太さのカーブラインで、立体感のあるコーデに仕上がります。\n前後には斜めにカットしたサイドシームを入れており、360度どこから見ても美しいカーブシルエットで着用いただけます。\n■素材 厚みのあるコーデュロイ素材で、暖かく秋冬にぴったりのパンツです。\nさらに表面にフェード加工をかけており、ヴィンテージ感を演出してくれます。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 3490,
+    "to": 3090,
+    "amount": 400,
+    "pct": 11.5
+  }
 }

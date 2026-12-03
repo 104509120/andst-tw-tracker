@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1592
     }
   ],
   "salepage_id": "12266519",
   "url": "https://www.dot-st.tw/SalePage/Index/12266519",
   "title": "GLOBAL WORK女輕盈燈芯絨寬版直筒長褲-五色-814370",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266519/0/639304428340170000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266519/0/639318960364800000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がコーデュロイのワイドパンツの暖かさや可愛さを評価しています。サイズ感については、SサイズやMサイズを選ぶ方が多く、特にウエストや丈感がちょうど良いと感じる方が多いです。生地の柔らかさや動きやすさも好評で、様々なコーディネートに合わせやすいとの意見が多数あります。また、裾上げなしで着用できる点も嬉しいポイントとして挙げられています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

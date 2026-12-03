@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 995
+    },
+    {
+      "date": "2026-12-03",
+      "price": 796
     }
   ],
   "salepage_id": "12080344",
   "url": "https://www.dot-st.tw/SalePage/Index/12080344",
   "title": "RAGEBLUE女雙色羅紋層次感排釦針織開襟短袖上衣-二色-1050976",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12080344/0/639316288794630000?v=1",
-  "current_price": 995,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12080344/0/639318191528370000?v=1",
+  "current_price": 796,
   "original_price": 1990,
-  "min_price": 855,
+  "min_price": 796,
   "max_price": 1990,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 995,
+    "to": 796,
+    "amount": 199,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

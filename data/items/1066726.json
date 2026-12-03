@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1393
     }
   ],
   "salepage_id": "12254984",
   "url": "https://www.dot-st.tw/SalePage/Index/12254984",
   "title": "GLOBAL WORK男Light Cushion假兩件圓領T恤長袖上衣-六色-1066726",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254984/0/639313775663530000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254984/0/639318960364800000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "もっちり快適な着心地の重ね着風トップス\n\n・素材/機能 イージーケア 三層構造により空気を含んだ、 もっちりとした膨らみを持つライトクッションシリーズです。\n・デザイン 18チャコールと50グレージュには安定の白インナー。\n36ボルドーと76グリーンにはライトグレー、 15ライトグレーにはライトイエロー、 86グレーネイビーには杢グレーのインナーにすることで、 トレンド感のあるカラーレイヤードスタイルを楽しむことができます。\n\n・おすすめスタイリング スラックスと合わせて綺麗めにまとめたスタイリングがおすすめです。\nまたカジュアルなボトムスと合わせて、 リラックス感のあるスタイリングとも相性が良いです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

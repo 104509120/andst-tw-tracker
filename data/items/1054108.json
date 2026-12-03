@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1743
     }
   ],
   "salepage_id": "12254979",
   "url": "https://www.dot-st.tw/SalePage/Index/12254979",
   "title": "GLOBAL WORK女摩爾紗線撞色V領長袖上衣與直筒長裙二件組-三色-1054108",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254979/0/639299033461800000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254979/0/639318960364800000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "スウェットライクで楽に着られるセットアップ\n\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン なめらかなモール糸を使用した、スウェットライクなプルオーバーと、Iラインスカートのセット。\nシンプルながらも配色襟が華やかな印象で、スキッパーの程よい空きが抜け感を演出してくれます。\nスカートは細めのリブにウエストゴムで、楽ちんながら細見えします。\n・おすすめスタイリング セットアップでそのまま着るだけで、簡単にトレンドライクな大人カジュアルコーデがきまります。\n足元をショートブーツなどで合わせた、季節感あるスタイリングがおすすめです。\n洗える 家庭洗濯 SETUP セットアップ 着回し コスパ 大人カジュアル 通学 お出かけ 旅行 帰省 楽ちん",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  }
 }

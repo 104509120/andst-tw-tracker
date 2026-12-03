@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 693
+    },
+    {
+      "date": "2026-12-03",
+      "price": 495
     }
   ],
   "salepage_id": "12161445",
   "url": "https://www.dot-st.tw/SalePage/Index/12161445",
   "title": "GLOBAL WORK童棉質運動錐形長褲(100cm-160cm)-三色-1023731",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161445/0/639316296549000000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161445/0/639318960367770000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 655,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

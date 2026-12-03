@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1245
     }
   ],
   "salepage_id": "12289890",
   "url": "https://www.dot-st.tw/SalePage/Index/12289890",
   "title": "RAGEBLUE男華夫格拼接假兩件連帽上衣-二色-1069645",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289890/0/639305077472000000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289890/0/639318192552100000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "1枚で着映える切り替えデザインが魅力\n\n■ポイント 半袖Tシャツとワッフル素材のフーディーを重ねたようなデザインが特徴のパーカーが登場。\nトレンド感あふれるフェイクレイヤードデザインで、1枚着るだけでコーデが決まります。\n全体にピグメント加工を施しており、古着のような風合いを感じることができます。\n■素材 フードと袖はワッフル素材を使用しており、立体感がありコーデに奥行きが出ます。\nTシャツ部分は綿100%で仕立てているので、肌あたりが良く吸湿性も抜群です。\n====== ■参考サイズ FREE：160cm～ ======",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2490,
+    "to": 1245,
+    "amount": 1245,
+    "pct": 50.0
+  }
 }

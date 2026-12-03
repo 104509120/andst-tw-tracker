@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 990
+    },
+    {
+      "date": "2026-12-03",
+      "price": 792
     }
   ],
   "salepage_id": "11119978",
   "url": "https://www.dot-st.tw/SalePage/Index/11119978",
   "title": "GLOBAL WORK女Beautee緹花造型長袖上衣-四色-580844",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11119978/0/639313775092570000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11119978/0/639318960367770000?v=1",
+  "current_price": 792,
   "original_price": 990,
-  "min_price": 990,
+  "min_price": 792,
   "max_price": 990,
   "listed_date": "2025-09-16",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 990,
+    "to": 792,
+    "amount": 198,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,23 @@
     {
       "date": "2026-11-24",
       "price": 1655
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1743
     }
   ],
   "salepage_id": "12235602",
   "url": "https://www.dot-st.tw/SalePage/Index/12235602",
-  "title": "GLOBAL WORK【網路限定55價】女撞色燈芯絨領工裝外套-二色-678617",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235602/0/639307656318800000?v=1",
-  "current_price": 1655,
+  "title": "GLOBAL WORK女撞色燈芯絨領工裝外套-二色-678617",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235602/0/639318080621070000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
   "min_price": 1655,
   "max_price": 2490,
   "listed_date": "2026-10-14",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
-  "first_seen": "2026-11-24"
+  "first_seen": "2026-11-24",
+  "last_drop": null
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1183
     }
   ],
   "salepage_id": "12254983",
   "url": "https://www.dot-st.tw/SalePage/Index/12254983",
   "title": "GLOBAL WORK男Light Cushion圓領LOGO大學T恤長袖上衣-五色-1066725",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254983/0/639313775661630000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254983/0/639318960364800000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "もっちり軽い着心地が魅力のライトクッション\n\n・素材/機能 イージーケア 三層構造により空気を含んだ、もっちりとした膨らみを持つライトクッションシリーズ。\n・デザイン グラフィックテーマはcycle of happiness(幸せの循環) GLOBALWORKを着ていただけるお客さまからその周りにいる人へ幸せが循環していく、そんな願いを込めたテーマです。\n07オフ/62イエロー：フロントにテーマロゴを刺繍。\nバックには幸せに必要な要素を羅列したグラフィック。\n14杢グレー：何気ない日常を祝うフラワーグラフィック。\n18チャコール：EUFLOWRIA＝EUPHORIA(幸福)＋FLOW(流れ)を組み合わせた造語ロゴ。\n50グレージュ：日々の思考を整理する、夜の読書時間をイメージしたグラフィック。\n\nライトクッションシリーズ一覧はこちら ライトクッションシリーズ一覧 アプリの方はこちら",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

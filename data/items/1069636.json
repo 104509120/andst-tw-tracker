@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1690
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1495
     }
   ],
   "salepage_id": "12262276",
   "url": "https://www.dot-st.tw/SalePage/Index/12262276",
   "title": "RAGEBLUE男漸層暈染格紋襯衫長袖上衣-三色-1069636",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262276/0/639316289527230000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262276/0/639318192205870000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 1555,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "季節感あふれるオンブレ柄と美しいグラデーションが魅力\n\n■デザイン オンブレチェック柄のシャツを裾に向かって、グラデーション染めを施したシャツ。\n境界線が自然に馴染む、ディップダイ(浸し染め)のような美しいグラデーションが小慣れた印象に。\n着丈も身幅も程よい大きさで、一枚着としてもインナーとしても重宝します。\n■素材 程よい厚みのコットン100％生地を使用。\n柔らかな質感と肌触りから季節感も漂います。\n====== ■参考サイズ M：～175cm L：175cm～ ======",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 1690,
+    "to": 1495,
+    "amount": 195,
+    "pct": 11.5
+  }
 }

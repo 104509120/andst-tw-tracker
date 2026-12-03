@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-03",
+      "price": 1832
     }
   ],
   "salepage_id": "12254985",
   "url": "https://www.dot-st.tw/SalePage/Index/12254985",
   "title": "GLOBAL WORK男Light Cushion連帽T恤長袖上衣-三色-1066728",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254985/0/639313775665570000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254985/0/639318960364800000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "スポンディッシュな素材感が魅力の一着\n\n・素材/機能 吸水速乾 イージーケア ポリエステルながらスポンディッシュな素材感の、 ライトクッションシリーズ新素材。\n・デザイン 全体的にミニマルなデザインに仕上げています。\nポケットはシームポケットにすることで、 都会的な印象にしています。\n\n・おすすめスタイリング クリーンなスラックスと合わせて、 都会的なスタイリングがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-03",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }
