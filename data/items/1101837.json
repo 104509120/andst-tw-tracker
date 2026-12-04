@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 5990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4212
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "salepage_id": "12344186",
   "url": "https://www.dot-st.tw/SalePage/Index/12344186",
-  "title": "JEANASIS輕盈保機能連帽夾克外套-二色-1101837",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344186/0/639313967502400000?v=1",
-  "current_price": 5990,
+  "title": "JEANASIS【網路限定12價】輕盈保機能連帽夾克外套-二色-1101837",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344186/0/639319743227500000?v=1",
+  "current_price": 4212,
   "original_price": 5990,
   "first_seen": "2026-11-28",
-  "min_price": 5990,
+  "min_price": 4212,
   "max_price": 5990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 5990,
+    "to": 4212,
+    "amount": 1778,
+    "pct": 29.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1183
     }
   ],
   "salepage_id": "12300103",
   "url": "https://www.dot-st.tw/SalePage/Index/12300103",
   "title": "LAKOLE男微垂墜柔軟皮革肩背托特包-二色-1077402",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300103/0/639300103930130000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300103/0/639319749268230000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

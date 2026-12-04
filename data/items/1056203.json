@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12078237",
   "url": "https://www.dot-st.tw/SalePage/Index/12078237",
   "title": "Heather雙拉鍊粗花呢鍊條波士頓包-三色-1056203",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12078237/0/639310372956400000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12078237/0/639319743119730000?v=1",
+  "current_price": 990,
   "original_price": 1990,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1990,
   "listed_date": "2026-08-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1055
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1374
     }
   ],
   "salepage_id": "12062025",
   "url": "https://www.dot-st.tw/SalePage/Index/12062025",
-  "title": "studio CLIP【網路限定55價】下擺荷葉邊抓褶無袖罩衫上衣-三色-864802",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12062025/0/639313843022370000?v=1",
-  "current_price": 1055,
+  "title": "studio CLIP下擺荷葉邊抓褶無袖罩衫上衣-三色-864802",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12062025/0/639319749078730000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
   "min_price": 1055,
   "max_price": 2290,
   "listed_date": "2026-08-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": null,

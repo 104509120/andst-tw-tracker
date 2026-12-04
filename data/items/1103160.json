@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2490
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "salepage_id": "12359044",
   "url": "https://www.dot-st.tw/SalePage/Index/12359044",
   "title": "PAGEBOY高腰交叉設計腰頭寬版長褲-二色-1103160",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359044/0/639318299355230000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359044/0/639319752423570000?v=1",
+  "current_price": 2490,
   "original_price": 2990,
   "first_seen": "2026-12-03",
-  "min_price": 2990,
+  "min_price": 2490,
   "max_price": 2990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2490,
+    "amount": 500,
+    "pct": 16.7
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

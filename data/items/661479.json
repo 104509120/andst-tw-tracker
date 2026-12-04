@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1245
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "11690433",
   "url": "https://www.dot-st.tw/SalePage/Index/11690433",
-  "title": "GLOBAL WORK女亞麻無袖寬版連身長褲-二色-661479",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11690433/0/639318922585930000?v=1",
-  "current_price": 1245,
+  "title": "GLOBAL WORK【網路限定12價】女亞麻無袖寬版連身長褲-二色-661479",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11690433/0/639319752171700000?v=1",
+  "current_price": 912,
   "original_price": 2490,
-  "min_price": 1245,
+  "min_price": 912,
   "max_price": 2490,
   "listed_date": "2026-04-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1245,
+    "to": 912,
+    "amount": 333,
+    "pct": 26.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

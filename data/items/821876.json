@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4312
     }
   ],
   "salepage_id": "12251799",
   "url": "https://www.dot-st.tw/SalePage/Index/12251799",
-  "title": "BARNYARDSTORM側邊雙褶休閒直筒長褲-二色-821876",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251799/0/639318069727700000?v=1",
-  "current_price": 4790,
+  "title": "BARNYARDSTORM【網路限定12價】側邊雙褶休閒直筒長褲-二色-821876",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251799/0/639319752318170000?v=1",
+  "current_price": 4312,
   "original_price": 4790,
-  "min_price": 4790,
+  "min_price": 4312,
   "max_price": 4790,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "スラリと着こなすジャージー素材のサイドラインデザイン 太すぎないストレートシルエット。\nサイドのピンタックラインが縦ラインを強調し、 スラっと見せてくれるだけでなく、 さりげないデザイン性でジャージー素材をカジュアルに転ばせない効果も。\n\n【スタイリング】\n横から見たデザインがシャープで素敵です。\nきれいめなアイテムと合わせても、 Tシャツやシャツ等と合わせてトレンド感のある大人カジュアルスタイルにも、 幅広いスタイリングを楽しめます。\n【素材】\nお手入れ方法：ハンドウォッシャブル 滑らかな肌触りと落ち感がきれい見えするジャージー素材。\nストレッチ性があって動きやすく皴になりにくいので、 一日中快適にお召し頂けます。中肉で身体のラインも拾いません。\n【原産国】\n中国",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4790,
+    "to": 4312,
+    "amount": 478,
+    "pct": 10.0
+  }
 }

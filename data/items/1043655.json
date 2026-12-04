@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12241620",
   "url": "https://www.dot-st.tw/SalePage/Index/12241620",
-  "title": "repipi armario麻花編織毛毛連帽拉鍊外套-三色-1043655",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241620/0/639313859216830000?v=1",
-  "current_price": 2290,
+  "title": "repipi armario【網路限定12價】麻花編織毛毛連帽拉鍊外套-三色-1043655",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241620/0/639319869484870000?v=1",
+  "current_price": 1412,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1412,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン トレンド感たっぷりなニットZIPパーカー。\nフードにはふわふわのエコファーがデザインされていて、 着るだけでお顔周りが華やかな印象に。\nファーはボタンで取り外し可能なのでお洗濯もしやすい◎ コンパクトな丈感でどんなアイテムとも相性バツグンです。\n◆素材 もちもちとして肌触りの良い素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング フリルショーパンやデニムプリーツスカート、ショーパンなど ミニボトムと合わせるとあまめGIRLYなコーデに。\nゆるっとホックデニムパンツや切り替えデニム、スウェットパンツ合わせで、 カジュアルGIRLYなコーデになるのでオススメです。\nシュシュやヘアクリップを使ってアップスタイルのヘアアレンジをすると お顔周りがすっきり、盛れるのでカワイイ着こなしに。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1412,
+    "amount": 878,
+    "pct": 38.3
+  }
 }

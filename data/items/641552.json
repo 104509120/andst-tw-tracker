@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 590
     }
   ],
   "salepage_id": "11706794",
   "url": "https://www.dot-st.tw/SalePage/Index/11706794",
   "title": "LOWRYS FARM【三麗鷗聯名】HELLO KITTY串珠臉型吊飾鑰匙圈-四色-641552",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11706794/0/639287934933300000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11706794/0/639319743301670000?v=1",
+  "current_price": 590,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 590,
   "max_price": 790,
   "listed_date": "2026-04-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 590,
+    "amount": 200,
+    "pct": 25.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

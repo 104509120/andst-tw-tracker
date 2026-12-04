@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2856
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2512
     }
   ],
   "salepage_id": "12131196",
   "url": "https://www.dot-st.tw/SalePage/Index/12131196",
-  "title": "◎index女grove優雅輕盈荷葉短袖洋裝-兩色-76853011 NT$2,856",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131196/0/639276553247870000?v=1",
-  "current_price": 2856,
+  "title": "◎index女grove優雅輕盈荷葉短袖洋裝-兩色-76853011 NT$2,512",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131196/0/639319739746730000?v=1",
+  "current_price": 2512,
   "original_price": 4080,
-  "min_price": 2856,
+  "min_price": 2512,
   "max_price": 4080,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2856,
+    "to": 2512,
+    "amount": 344,
+    "pct": 12.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

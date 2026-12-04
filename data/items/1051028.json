@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12281709",
   "url": "https://www.dot-st.tw/SalePage/Index/12281709",
-  "title": "repipi armario童毛絨連帽外套-三色-1051028",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281709/0/639294069809900000?v=1",
-  "current_price": 1890,
+  "title": "repipi armario【網路限定12價】童毛絨連帽外套-三色-1051028",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281709/0/639319752422670000?v=1",
+  "current_price": 1112,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1112,
   "max_price": 1890,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン もこもこでカワイイ！ファーフーディ。\nお袖部分の10Cロゴ刺繍がワンポイントに。\nボリューム感があるフードで後ろ姿のシルエットもカワイイ。\n裾はドローコード付きで絞ったりとシルエットの変更が可能です。\nドローコードは裏で留まっている為、紐がでない安心デザイン◎ ◆素材 ふわふわ、モコモコなフェイクファー素材。\n裏地付きでお袖通りもしやすく着脱もスムーズ。\n\n◆スタイリング ミニスカートにルーズソックスやレースソックス、タイツを合わせる あまめさんにオススメのGIRLYコーデや、 ロングパンツ合わせのお姉さん見えスタイルがオシャレに決まります。\nどんなアイテムとも相性抜群で、シンプルなデザインなので バッグやヘアアクセなどの小物を合わせるのがお洒落さんみえしてオススメ。\n☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1112,
+    "amount": 778,
+    "pct": 41.2
+  }
 }

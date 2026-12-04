@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2190
     }
   ],
   "salepage_id": "12273044",
   "url": "https://www.dot-st.tw/SalePage/Index/12273044",
   "title": "PAGEBOY不規則拼接設計魚尾長裙-二色-1067303",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273044/0/639316296272830000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273044/0/639319752423570000?v=1",
+  "current_price": 2190,
   "original_price": 2990,
-  "min_price": 2755,
+  "min_price": 2190,
   "max_price": 2990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n多くの方が、レザーのスカートの可愛さや使いやすさを評価しています。スリットがあることで、ロング丈でも軽やかに着こなせる点が好評です。ウエストがゴム仕様であるため、着用時の快適さが感じられ、低身長の方でもスタイリッシュに着用できるとの意見が多数寄せられています。また、デザインが素敵であることも多くのレビューで言及されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2190,
+    "amount": 800,
+    "pct": 26.8
+  }
 }

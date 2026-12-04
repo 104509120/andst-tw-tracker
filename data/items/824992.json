@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2094
     }
   ],
   "salepage_id": "12317453",
   "url": "https://www.dot-st.tw/SalePage/Index/12317453",
   "title": "GLOBAL WORK男復古水洗燈芯絨工裝外套-三色-824992",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317453/0/639316336047100000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317453/0/639319826390970000?v=1",
+  "current_price": 2094,
   "original_price": 3490,
-  "min_price": 3490,
+  "min_price": 2094,
   "max_price": 3490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "古着のようなこなれ感を演出する本格トラッカー\n\n・素材/機能 軽量 ストレッチ 見た目も温かな9ウェルの太畝コーデュロイに、洗い加工を施してこなれ感をプラスしました。\n軽さとソフトな肌触り、さらに動きやすいストレッチ性まで兼ね備えた快適素材です。\n・デザイン クラシックなトラッカージャケットをベースに、肩幅や身幅にゆとりを持たせリラックス感のあるフィットに仕上げています。\n両胸のフラップポケットや、フロントのプリーツなどのディテールを再現しました。\n製品洗い加工を施すことで、柔らかな着心地と、古着のようなこなれた表情に仕上げました。\nオリジナルのタックボタンもポイントになっています。\n\n・おすすめスタイリング 同素材のペインターパンツと合わせたカジュアルセットアップスタイルがお勧めです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3490,
+    "to": 2094,
+    "amount": 1396,
+    "pct": 40.0
+  }
 }

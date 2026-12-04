@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12324614",
   "url": "https://www.dot-st.tw/SalePage/Index/12324614",
   "title": "studio CLIP前後穿復古荷葉邊襯衫上衣-二色-1081466",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324614/0/639318086167670000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324614/0/639319749295000000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ヴィンテージライクな仕上がりがポイント\n\n【素材】\n綿のローンに特殊染料を使用して加工を入れました。\n家庭での色落ちの心配がない、優しい加工感を楽しめるアイテムです。\n【デザイン】\nダブルフロントで着用できるブラウスです。\nフリルの端を断ち切りに仕上げた抜け感のあるフリル襟です。\n袖口にはゴムシャーリングを入れてフリル仕立てのカフスになっています。\n優しいヴィンテージライクな加工感がデザインのボリューム感と合わせて、ヴィンテージライクな仕上がりです。\nトップス ブラウス シャツ フリル\n\n【スタイリング】\n襟フリルを生かしたコーディネートがおすすめです。\nコットンのブラウスなので一年を通して羽織りやインナーとして幅広く活躍するブラウスです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

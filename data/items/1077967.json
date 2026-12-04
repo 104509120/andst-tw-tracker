@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12221317",
   "url": "https://www.dot-st.tw/SalePage/Index/12221317",
-  "title": "LOWRYS FARM女可拆式蕾絲領西裝外套-二色-1077967",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221317/0/639318338208570000?v=1",
-  "current_price": 1490,
+  "title": "LOWRYS FARM【網路限定12價】女可拆式蕾絲領西裝外套-二色-1077967",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221317/0/639319743298630000?v=1",
+  "current_price": 812,
   "original_price": 3490,
-  "min_price": 1490,
+  "min_price": 812,
   "max_price": 3490,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 812,
+    "amount": 678,
+    "pct": 45.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

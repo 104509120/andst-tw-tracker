@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1095
+    },
+    {
+      "date": "2026-12-04",
+      "price": 876
     }
   ],
   "salepage_id": "12020130",
   "url": "https://www.dot-st.tw/SalePage/Index/12020130",
   "title": "PAGEBOY男女PBLIM系列接觸涼感條紋寬版休閒上衣-三色-1051172",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12020130/0/639312242734300000?v=1",
-  "current_price": 1095,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12020130/0/639319752423570000?v=1",
+  "current_price": 876,
   "original_price": 2190,
-  "min_price": 1095,
+  "min_price": 876,
   "max_price": 2190,
   "listed_date": "2026-07-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1095,
+    "to": 876,
+    "amount": 219,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/pageboy/disp/item/1051172/",

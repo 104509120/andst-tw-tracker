@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 445
+    },
+    {
+      "date": "2026-12-04",
+      "price": 356
     }
   ],
   "salepage_id": "11405842",
   "url": "https://www.dot-st.tw/SalePage/Index/11405842",
   "title": "LAKOLE女貓咪造型釦環掛飾-二色-598961",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11405842/0/639300055061400000?v=1",
-  "current_price": 445,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11405842/0/639319749261630000?v=1",
+  "current_price": 356,
   "original_price": 890,
-  "min_price": 445,
+  "min_price": 356,
   "max_price": 890,
   "listed_date": "2025-12-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 445,
+    "to": 356,
+    "amount": 89,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

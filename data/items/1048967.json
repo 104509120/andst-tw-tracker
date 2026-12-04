@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "salepage_id": "12344509",
   "url": "https://www.dot-st.tw/SalePage/Index/12344509",
-  "title": "LAKOLE男百搭柔滑小高領T恤上衣-二色-1048967",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344509/0/639314007054070000?v=1",
-  "current_price": 1290,
+  "title": "LAKOLE【網路限定12價】男百搭柔滑小高領T恤上衣-二色-1048967",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344509/0/639319749282870000?v=1",
+  "current_price": 812,
   "original_price": 1290,
   "first_seen": "2026-11-28",
-  "min_price": 1290,
+  "min_price": 812,
   "max_price": 1290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 812,
+    "amount": 478,
+    "pct": 37.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

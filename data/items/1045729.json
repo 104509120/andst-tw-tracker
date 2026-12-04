@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 623
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12103514",
   "url": "https://www.dot-st.tw/SalePage/Index/12103514",
-  "title": "GLOBAL WORK童防潑水透膚連帽外套(130cm-160cm)-三色-1045729",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12103514/0/639318922585930000?v=1",
-  "current_price": 623,
+  "title": "GLOBAL WORK【網路限定12價】童防潑水透膚連帽外套(130cm-160cm)-三色-1045729",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12103514/0/639319752255100000?v=1",
+  "current_price": 412,
   "original_price": 890,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 890,
   "listed_date": "2026-08-26",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 623,
+    "to": 412,
+    "amount": 211,
+    "pct": 33.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

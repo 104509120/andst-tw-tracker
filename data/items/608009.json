@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "11311409",
   "url": "https://www.dot-st.tw/SalePage/Index/11311409",
-  "title": "Heather腰帶設計百褶迷你短裙-七色-608009",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11311409/0/639251782346100000?v=1",
-  "current_price": 790,
+  "title": "Heather【網路限定12價】腰帶設計百褶迷你短裙-七色-608009",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11311409/0/639319743119730000?v=1",
+  "current_price": 512,
   "original_price": 1990,
-  "min_price": 790,
+  "min_price": 512,
   "max_price": 1990,
   "listed_date": "2025-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 512,
+    "amount": 278,
+    "pct": 35.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 894
     }
   ],
   "salepage_id": "12317470",
   "url": "https://www.dot-st.tw/SalePage/Index/12317470",
   "title": "GLOBAL WORK女磨毛幾何蕾絲微喇叭長褲-二色-1077794",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317470/0/639311387617570000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317470/0/639318960372800000?v=1",
+  "current_price": 894,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 894,
   "max_price": 1490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "秋冬気分を高める起毛レースパンツ\n\n・素材/機能 マシンウォッシャブル 秋冬らしい起毛感のあるレース素材です。\n・デザイン 表面が起毛した意匠感あるレース素材のイージーパンツです。\n幾何柄のレースに起毛を施しているので、はくだけでトレンド感あるスタイリングが完成します。\nウエストの内側にはドロスト紐があり、調整も可能です。\nオフ白にはベージュの袋布でポケットの透け感を軽減しています。\n・おすすめスタイリング すっきりとしたセミフレアのシルエットなので、ボリューム感のあるニット、カットソーやオーバーサイズのシャツなど、幅広く合わせていただけます。\nトレンド 秋 冬 レース お出かけ 旅行",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 894,
+    "amount": 596,
+    "pct": 40.0
+  }
 }

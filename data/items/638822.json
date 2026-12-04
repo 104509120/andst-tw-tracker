@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2945
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2712
     }
   ],
   "salepage_id": "11543100",
   "url": "https://www.dot-st.tw/SalePage/Index/11543100",
-  "title": "HARE女毛呢格下襬流蘇附腰帶開釦外套-二色-638822",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11543100/0/639319015325600000?v=1",
-  "current_price": 2945,
+  "title": "HARE【網路限定12價】女毛呢格下襬流蘇附腰帶開釦外套-二色-638822",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11543100/0/639319754721270000?v=1",
+  "current_price": 2712,
   "original_price": 5890,
-  "min_price": 2945,
+  "min_price": 2712,
   "max_price": 5890,
   "listed_date": "2026-02-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2945,
+    "to": 2712,
+    "amount": 233,
+    "pct": 7.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

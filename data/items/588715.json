@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 676
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "11251827",
   "url": "https://www.dot-st.tw/SalePage/Index/11251827",
-  "title": "LAKOLE男舒適不易皺寬袖襯衫上衣-三色-588715",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11251827/0/639319052510200000?v=1",
-  "current_price": 676,
+  "title": "LAKOLE【網路限定12價】男舒適不易皺寬袖襯衫上衣-三色-588715",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11251827/0/639319749282870000?v=1",
+  "current_price": 612,
   "original_price": 1690,
-  "min_price": 676,
+  "min_price": 612,
   "max_price": 1690,
   "listed_date": "2025-10-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 676,
+    "to": 612,
+    "amount": 64,
+    "pct": 9.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

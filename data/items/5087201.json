@@ -12,18 +12,22 @@
     {
       "date": "2026-11-30",
       "price": 2856
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "listed_date": "2026-11-23",
   "salepage_id": "12327954",
   "url": "https://www.dot-st.tw/SalePage/Index/12327954",
-  "title": "◎index女Couture Brooch包釦柔軟絨面長裙-二色-50872011 NT$2,856",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12327954/0/639316297225570000?v=1",
-  "current_price": 2856,
+  "title": "◎index女Couture Brooch包釦柔軟絨面長裙-二色-50872011 NT$2,212",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12327954/0/639319739363730000?v=1",
+  "current_price": 2212,
   "original_price": 4080,
   "min_price": 2055,
   "max_price": 4080,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-23",
   "jp": {
@@ -32,10 +36,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-11-24",
-    "from": 4080,
-    "to": 2055,
-    "amount": 2025,
-    "pct": 49.6
+    "date": "2026-12-04",
+    "from": 2856,
+    "to": 2212,
+    "amount": 644,
+    "pct": 22.5
   }
 }

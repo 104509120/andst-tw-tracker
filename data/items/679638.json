@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 356
+    },
+    {
+      "date": "2026-12-04",
+      "price": 312
     }
   ],
   "salepage_id": "12047502",
   "url": "https://www.dot-st.tw/SalePage/Index/12047502",
-  "title": "LAKOLE女涼感字母寬版無袖T恤上衣-四色-679638",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12047502/0/639312242734300000?v=1",
-  "current_price": 356,
+  "title": "LAKOLE【網路限定12價】女涼感字母寬版無袖T恤上衣-四色-679638",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12047502/0/639319877461970000?v=1",
+  "current_price": 312,
   "original_price": 890,
-  "min_price": 356,
+  "min_price": 312,
   "max_price": 890,
   "listed_date": "2026-08-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 356,
+    "to": 312,
+    "amount": 44,
+    "pct": 12.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

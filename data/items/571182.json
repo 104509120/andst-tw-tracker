@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2612
     }
   ],
   "salepage_id": "11211190",
   "url": "https://www.dot-st.tw/SalePage/Index/11211190",
-  "title": "HARE男奢華感飛行雙頭拉鍊短版夾克外套-六色-571182",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11211190/0/639319015325600000?v=1",
-  "current_price": 2790,
+  "title": "HARE【網路限定12價】男奢華感飛行雙頭拉鍊短版夾克外套-六色-571182",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11211190/0/639319755443430000?v=1",
+  "current_price": 2612,
   "original_price": 5490,
-  "min_price": 2755,
+  "min_price": 2612,
   "max_price": 5490,
   "listed_date": "2025-11-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2790,
+    "to": 2612,
+    "amount": 178,
+    "pct": 6.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

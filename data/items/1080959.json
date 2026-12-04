@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 6790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 5490
     }
   ],
   "salepage_id": "12299903",
   "url": "https://www.dot-st.tw/SalePage/Index/12299903",
   "title": "HARE男皮革拼接領層次長版大衣外套-二色-1080959",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299903/0/639316296937800000?v=1",
-  "current_price": 6790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299903/0/639319756045900000?v=1",
+  "current_price": 5490,
   "original_price": 6790,
-  "min_price": 6790,
+  "min_price": 5490,
   "max_price": 6790,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 6790,
+    "to": 5490,
+    "amount": 1300,
+    "pct": 19.1
+  }
 }

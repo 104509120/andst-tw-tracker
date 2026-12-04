@@ -12,18 +12,22 @@
     {
       "date": "2026-12-03",
       "price": 1883
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12262285",
   "url": "https://www.dot-st.tw/SalePage/Index/12262285",
-  "title": "RAGEBLUE男不對稱立體縫線燈芯絨襯衫上衣-三色-1076004",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262285/0/639318191866030000?v=1",
-  "current_price": 1883,
+  "title": "RAGEBLUE【網路限定12價】男不對稱立體縫線燈芯絨襯衫上衣-三色-1076004",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262285/0/639319743332530000?v=1",
+  "current_price": 1712,
   "original_price": 2690,
-  "min_price": 1883,
+  "min_price": 1712,
   "max_price": 2690,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2690,
-    "to": 1883,
-    "amount": 807,
-    "pct": 30.0
+    "date": "2026-12-04",
+    "from": 1883,
+    "to": 1712,
+    "amount": 171,
+    "pct": 9.1
   }
 }

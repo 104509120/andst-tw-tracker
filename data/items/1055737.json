@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1183
     }
   ],
   "salepage_id": "12300083",
   "url": "https://www.dot-st.tw/SalePage/Index/12300083",
   "title": "LAKOLE女日常正式波士頓皮革肩背包-三色-1055737",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300083/0/639318176086770000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300083/0/639319749264700000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "デイリーユースから少しきれいめなお出かけまで、幅広いスタイリングにマッチするボストンバッグ。\n厚手のコートの上からでもゆとりを持ってスマートに肩掛けが可能です。\n\n【素材】\n・毎日のお出かけに嬉しい、軽やかな使い心地\n・リアルレザーのようなしっとりとした滑らかな質感\n【デザイン】\n・コーディネートに合わせて選べるシックなカラー展開\n・マチがしっかりと確保されており、見た目以上の収納力",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1032
     }
   ],
   "salepage_id": "12324641",
   "url": "https://www.dot-st.tw/SalePage/Index/12324641",
   "title": "studio CLIP蕾絲領邊棉質長袖T恤上衣-三色-1092151",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324641/0/639307835825370000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324641/0/639319749296430000?v=1",
+  "current_price": 1032,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1032,
   "max_price": 1290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "着回しのきく1枚 こだわりのベーシックロンT\n\n【素材】\n柔らかい風合いの天竺生地を使用したベーシックなロンT。\n【デザイン】\nベーシックなだけでなく、衿ぐりを伸縮性のあるレースでトリミングし、サイドスリットにもテープレースを施しました。\n程良くゆとりのあるロンTなのでインナーとしても、1枚着としても着用できます。\nトップス インナー ロンT カットソー レース\n\n【スタイリング】\nパンツにもスカートにも合う1枚です。\nキャミワンピやベストのインナーに合わせていただくのもおすすめです◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1032,
+    "amount": 258,
+    "pct": 20.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 711
     }
   ],
   "salepage_id": "12317472",
   "url": "https://www.dot-st.tw/SalePage/Index/12317472",
   "title": "GLOBAL WORK童休閒內刷毛半開襟高領長袖上衣(130cm-160cm)-二色-1084783",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317472/0/639316336055230000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317472/0/639318960372800000?v=1",
+  "current_price": 711,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 711,
   "max_price": 790,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "首元まで暖かく軽い優秀アノラック\n\n・機能 アンチピリング イージードライ 裏起毛\n・デザイン 首元まで包み込むような暖かさと、軽やかな着心地を両立した裏起毛アノラックスウェットです。\nハーフジップやボタンの開閉で簡単に温度調節ができ、着こなしのアレンジも楽しめます。\n前立てや襟裏に効かせた配色デザインがさりげないアクセント。\n程よいドロップショルダーとワイドシルエットが、旬な抜け感を演出します。\n\n・おすすめスタイリング ベイカーパンツなどのカジュアルボトムスと合わせたトレンドスタイルはもちろん、ロングスカートを合わせた甘辛ミックスな着こなしもおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 711,
+    "amount": 79,
+    "pct": 10.0
+  }
 }

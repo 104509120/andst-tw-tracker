@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4312
     }
   ],
   "salepage_id": "12251795",
   "url": "https://www.dot-st.tw/SalePage/Index/12251795",
-  "title": "BARNYARDSTORM字母圖樣軟毛針織上衣-三色-813072",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251795/0/639318069727700000?v=1",
-  "current_price": 4790,
+  "title": "BARNYARDSTORM【網路限定12價】字母圖樣軟毛針織上衣-三色-813072",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251795/0/639319752318170000?v=1",
+  "current_price": 4312,
   "original_price": 4790,
-  "min_price": 4790,
+  "min_price": 4312,
   "max_price": 4790,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "チクチクしない極上の肌触り。ベロア調ロゴニットプルオーバー 「L’AVION」（フランス語で”飛行機”の意味） ロゴが映えるクルーネックニットプルオーバー。\n毎年人気のロゴニットですが、今回は着丈を短くし横長見えのバランスにチェンジ。\nワイドめなボトムと良く合うバランスです。\n\n【スタイリング】\nホワイトのニットにホワイトのサテンパンツを合わせたワントーンスタイルが 今期のおすすめスタイリングです。\nキャメルやネイビーはデニムを合わせてチェックのストールを巻けば、 暖かみのあるカジュアルなスタイリングに。\n【素材】\nお手入れ方法：クリーニング モール糸を使用したベロア調のニットです。\nチクチクせずに肌触りが良いのが特徴です。\nモール糸・・・糸全体に直立した毛羽のある意匠糸のこと。\nビロード調、ベロア調の編み地を作ることが出来る。\n【原産国】\n中国",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4790,
+    "to": 4312,
+    "amount": 478,
+    "pct": 10.0
+  }
 }

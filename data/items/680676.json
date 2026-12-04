@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1194
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12120442",
   "url": "https://www.dot-st.tw/SalePage/Index/12120442",
-  "title": "GLOBAL WORK男俐落挺版開領長袖襯衫上衣-六色-680676",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12120442/0/639318922585930000?v=1",
-  "current_price": 1194,
+  "title": "GLOBAL WORK【網路限定12價】男俐落挺版開領長袖襯衫上衣-六色-680676",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12120442/0/639319825701430000?v=1",
+  "current_price": 912,
   "original_price": 1990,
-  "min_price": 1194,
+  "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-09-01",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1194,
+    "to": 912,
+    "amount": 282,
+    "pct": 23.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

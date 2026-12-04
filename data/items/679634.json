@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 316
+    },
+    {
+      "date": "2026-12-04",
+      "price": 312
     }
   ],
   "salepage_id": "12047501",
   "url": "https://www.dot-st.tw/SalePage/Index/12047501",
-  "title": "LAKOLE女涼感時髦側開衩法國袖上衣-四色-679634",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12047501/0/639312242734300000?v=1",
-  "current_price": 316,
+  "title": "LAKOLE【網路限定12價】女涼感時髦側開衩法國袖上衣-四色-679634",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12047501/0/639319749264700000?v=1",
+  "current_price": 312,
   "original_price": 790,
-  "min_price": 316,
+  "min_price": 312,
   "max_price": 790,
   "listed_date": "2026-08-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 316,
+    "to": 312,
+    "amount": 4,
+    "pct": 1.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

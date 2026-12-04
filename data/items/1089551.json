@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1612
     }
   ],
   "salepage_id": "12241390",
   "url": "https://www.dot-st.tw/SalePage/Index/12241390",
-  "title": "JEANASIS蕾絲滾邊羅紋連帽針織上衣-四色-1089551",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241390/0/639318338224030000?v=1",
-  "current_price": 1990,
+  "title": "JEANASIS【網路限定12價】蕾絲滾邊羅紋連帽針織上衣-四色-1089551",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241390/0/639319743227500000?v=1",
+  "current_price": 1612,
   "original_price": 2690,
-  "min_price": 1990,
+  "min_price": 1612,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "薄手のニットで重ね着しやすい★ 甘すぎないレーストリムフーディ\n\n■Design 伸縮性のあるリブ組織のニット生地にレースを施したモードな印象のトップス。\nダボっとしすぎないスッキリとしたシルエットで着膨れしにくいところが◎ 1枚でも、アウターのインナーとしても着用いただけます。\n■Material 柔らかく肌触りの良い生地で、チクチクしにくいところが◎ 厚すぎないニット素材でレイヤードしやすく、長い季節着用いただけます。\n■Styling ワイドパンツのようなカジュアルボトムと合わせたスタイリングがオススメです。\nテーラードジャケットのインナーとして着用し、フードを出すスタイルも今年らしく◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1612,
+    "amount": 378,
+    "pct": 19.0
+  }
 }

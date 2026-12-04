@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1592
     }
   ],
   "salepage_id": "12324613",
   "url": "https://www.dot-st.tw/SalePage/Index/12324613",
   "title": "studio CLIP【官網/統一時代限定】蓬鬆刷毛蕾絲針織上衣《natural by clip》-二色-1081448",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324613/0/639318086165300000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324613/0/639319749295000000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\n裏起毛であたたかく、ふくらみのある柔らかなスウェット地を使用。\n【デザイン】\nゆったりとしたドルマンシルエットのスウェットにレースをあしらいました。\n杢グレーはフロントにチュールレースを、ブラウンは後ろに綿レースを。色に合わせて印象を変えています。\n裏起毛でやわらかく着心地のよい1枚に仕上がっています。\n重ね着なしでもあたたかく着られて、ニットが苦手な方にもおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

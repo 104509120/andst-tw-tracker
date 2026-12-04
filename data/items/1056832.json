@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1390
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12221916",
   "url": "https://www.dot-st.tw/SalePage/Index/12221916",
-  "title": "RAGEBLUE女浪漫蕾絲荷葉Ｖ領開襟長袖上衣-二色-1056832",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221916/0/639316288617300000?v=1",
-  "current_price": 1390,
+  "title": "RAGEBLUE【網路限定12價】女浪漫蕾絲荷葉Ｖ領開襟長袖上衣-二色-1056832",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221916/0/639319743332530000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
-  "min_price": 1255,
+  "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1390,
+    "to": 1212,
+    "amount": 178,
+    "pct": 12.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "11667347",
   "url": "https://www.dot-st.tw/SalePage/Index/11667347",
-  "title": "HARE男【ICY FEEL接觸涼感】基本款無袖背心上衣-五色-639066",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11667347/0/639319015325600000?v=1",
-  "current_price": 990,
+  "title": "HARE【網路限定12價】男【ICY FEEL接觸涼感】基本款無袖背心上衣-五色-639066",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11667347/0/639319755159930000?v=1",
+  "current_price": 812,
   "original_price": 1190,
-  "min_price": 955,
+  "min_price": 812,
   "max_price": 1190,
   "listed_date": "2026-03-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 990,
+    "to": 812,
+    "amount": 178,
+    "pct": 18.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

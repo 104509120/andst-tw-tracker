@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 516
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "11947467",
   "url": "https://www.dot-st.tw/SalePage/Index/11947467",
-  "title": "LAKOLE女蕾絲拼接不對稱下襬設計上衣-四色-671861",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11947467/0/639300900681100000?v=1",
-  "current_price": 516,
+  "title": "LAKOLE【網路限定12價】女蕾絲拼接不對稱下襬設計上衣-四色-671861",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11947467/0/639319749261630000?v=1",
+  "current_price": 412,
   "original_price": 1290,
-  "min_price": 516,
+  "min_price": 412,
   "max_price": 1290,
   "listed_date": "2026-07-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 516,
+    "to": 412,
+    "amount": 104,
+    "pct": 20.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

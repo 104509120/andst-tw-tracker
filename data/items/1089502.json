@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1690
     }
   ],
   "salepage_id": "12316893",
   "url": "https://www.dot-st.tw/SalePage/Index/12316893",
   "title": "PAGEBOY男女PBLIM系列混色格紋翻領針織上衣-三色-1089502",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316893/0/639318092088430000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316893/0/639319752348100000?v=1",
+  "current_price": 1690,
   "original_price": 2990,
-  "min_price": 2755,
+  "min_price": 1690,
   "max_price": 2990,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,5 +37,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 1690,
+    "amount": 1300,
+    "pct": 43.5
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1992
     }
   ],
   "salepage_id": "12306366",
   "url": "https://www.dot-st.tw/SalePage/Index/12306366",
   "title": "studio CLIP立領拉鍊刷毛背心-二色-863061",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306366/0/639304423906400000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306366/0/639319749296430000?v=1",
+  "current_price": 1992,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1992,
   "max_price": 2490,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "寒い時期のカジュアルなスタイリングに カジュアルにさっと羽織りやすいスタンドファーベスト\n\n【素材】\nふわふわとした毛足がポイントのファーを使用。\n少し目の詰まったふわふわの細かな表面感で、カジュアルにさっと羽織りやすい素材で仕上げました。\n【デザイン】\n存在感のあるカジュアルなスタンドファーベスト。\n脇には便利なシームポケット付き◎ スタンドカラーは高すぎない襟で、ジップ開きなのでオープンカラーな着こなしもお楽しみいただけます。\nベスト ジレ ファー\n\n【スタイリング】\nロンTやスウェットなどのカジュアルなアイテムにプラスしていただくのがおすすめ。\nフェミニンなブラウスに合わせて、カジュアルな雰囲気をプラスしていただくのも素敵です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1992,
+    "amount": 498,
+    "pct": 20.0
+  }
 }

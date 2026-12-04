@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12090430",
   "url": "https://www.dot-st.tw/SalePage/Index/12090430",
-  "title": "LAKOLE男復古麻花編織針織上衣-三色-869676",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090430/0/639316296447230000?v=1",
-  "current_price": 590,
+  "title": "LAKOLE【網路限定12價】男復古麻花編織針織上衣-三色-869676",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090430/0/639319749268230000?v=1",
+  "current_price": 412,
   "original_price": 1290,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 1290,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 590,
+    "to": 412,
+    "amount": 178,
+    "pct": 30.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

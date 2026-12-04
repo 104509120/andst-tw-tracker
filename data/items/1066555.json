@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1990
     }
   ],
   "salepage_id": "12240645",
   "url": "https://www.dot-st.tw/SalePage/Index/12240645",
   "title": "LEPSIM【MOUL系列】雪尼爾柔軟光澤感刷毛鉚釘直筒牛仔丹寧長褲-二色-1066555",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240645/0/639317229601000000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240645/0/639319752314170000?v=1",
+  "current_price": 1990,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 1990,
   "max_price": 2990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が柔らかく温かい素材に感動し、履き心地の良さを評価しています。スタッズやサイドデザインが可愛いと感じる方が多く、特に秋冬にぴったりのアイテムとして高く評価されています。ウエストがやや大きめでも、ベルトを使用することで問題ないとの意見があり、さまざまな体型の方にフィットするようです。セットアップとしてのコーディネートも楽しめる点が好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 1990,
+    "amount": 1000,
+    "pct": 33.4
+  }
 }

@@ -4,19 +4,23 @@
     {
       "date": "2026-11-25",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "salepage_id": "12333394",
   "url": "https://www.dot-st.tw/SalePage/Index/12333394",
-  "title": "Heather燈芯絨毛絨拼接高腰修身短褲-二色-1089037",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333394/0/639311342980970000?v=1",
-  "current_price": 1990,
+  "title": "Heather【網路限定12價】燈芯絨毛絨拼接高腰修身短褲-二色-1089037",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333394/0/639319827023530000?v=1",
+  "current_price": 912,
   "original_price": 1990,
   "first_seen": "2026-11-25",
-  "min_price": 1990,
+  "min_price": 912,
   "max_price": 1990,
   "jp": {
     "checked_at": "2026-11-29",
@@ -28,5 +32,11 @@
     "detail_ja": "【ポイント】\n１．デザイン 裾のふわふわボアが目を惹く、冬のスタイリングにぴったりなショートパンツ。\nコーデに華やかさと季節感をプラスしてくれます♪ ２．スタイルアップ 腰回りがスッキリとしていてスタイルアップ効果抜群！\n裾幅にゆとりがあり、太ももとの間に隙間ができるため脚をスッキリ見せてくれます♪\n\n【スタイリング】\nボリューム感のあるトップスを合わせるとガーリーなスタイリングに。\nコンパクトトップスとの合わせで全体がスッキリと見えます！\nスウェットなどを合わせてカジュアルダウンするのもおすすめ♪",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 912,
+    "amount": 1078,
+    "pct": 54.2
+  }
 }

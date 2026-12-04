@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 395
+    },
+    {
+      "date": "2026-12-04",
+      "price": 312
     }
   ],
   "salepage_id": "11592840",
   "url": "https://www.dot-st.tw/SalePage/Index/11592840",
-  "title": "GLOBAL WORK童【三麗鷗聯名】布貼圖案T恤長袖上衣-二色-640770",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11592840/0/639318922585930000?v=1",
-  "current_price": 395,
+  "title": "GLOBAL WORK【網路限定12價】童【三麗鷗聯名】布貼圖案T恤長袖上衣-二色-640770",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11592840/0/639319752166430000?v=1",
+  "current_price": 312,
   "original_price": 790,
-  "min_price": 355,
+  "min_price": 312,
   "max_price": 790,
   "listed_date": "2026-03-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 395,
+    "to": 312,
+    "amount": 83,
+    "pct": 21.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

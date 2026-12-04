@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1155
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1245
     }
   ],
   "salepage_id": "12099233",
   "url": "https://www.dot-st.tw/SalePage/Index/12099233",
-  "title": "studio CLIP【網路限定55價】刺繡氣球繭型長褲-三色-1043637",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099233/0/639313843022370000?v=1",
-  "current_price": 1155,
+  "title": "studio CLIP刺繡氣球繭型長褲-三色-1043637",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099233/0/639319772347570000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
   "min_price": 1155,
   "max_price": 2490,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": null,

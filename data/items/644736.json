@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1043
+    },
+    {
+      "date": "2026-12-04",
+      "price": 745
     }
   ],
   "salepage_id": "12090423",
   "url": "https://www.dot-st.tw/SalePage/Index/12090423",
   "title": "LAKOLE女抗UV防曬寬檐遮陽帽-二色-644736",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090423/0/639300050687730000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090423/0/639319749264700000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12270210",
   "url": "https://www.dot-st.tw/SalePage/Index/12270210",
-  "title": "LOWRYS FARM女珠飾打褶西裝長褲-二色-1077969",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270210/0/639317203534430000?v=1",
-  "current_price": 2690,
+  "title": "LOWRYS FARM【網路限定12價】女珠飾打褶西裝長褲-二色-1077969",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270210/0/639319743298630000?v=1",
+  "current_price": 1212,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1212,
   "max_price": 2690,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がビジューのキラキラ感を可愛いと評価しており、特にデザインのオシャレさやシルエットの美しさが好評です。ゆったりとしたサイズ感が楽であり、普段使いから特別な場面まで幅広く活躍するとの声が多いです。また、ウエストのゴムやベルトループがあるため、調整が可能である点も便利とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 1212,
+    "amount": 1478,
+    "pct": 54.9
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12264872",
   "url": "https://www.dot-st.tw/SalePage/Index/12264872",
-  "title": "JEANASIS撞色假兩件V領針織上衣-三色-1091307",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264872/0/639318338250500000?v=1",
-  "current_price": 1890,
+  "title": "JEANASIS【網路限定12價】撞色假兩件V領針織上衣-三色-1091307",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264872/0/639319743227500000?v=1",
+  "current_price": 1412,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1412,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、デザインのユニークさやお洒落さを評価しています。特に、アシンメトリーな裾や深めのVネックが魅力的で、インナーとの組み合わせが楽しめると感じる方が多いです。また、綿100%で肌触りが良く、温かい着心地が好評です。丈感や色合いも高く評価されており、様々なスタイルに合わせやすい点が支持されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1412,
+    "amount": 478,
+    "pct": 25.3
+  }
 }

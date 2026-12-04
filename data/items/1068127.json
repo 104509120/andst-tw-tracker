@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12324585",
   "url": "https://www.dot-st.tw/SalePage/Index/12324585",
   "title": "studio CLIP抓皺蕾絲荷葉邊襯衫上衣-三色-1068127",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324585/0/639307819393930000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324585/0/639319749296430000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "顔周りがパッと華やかに 1枚で着映えするブラウス\n\n【素材】\n縦と緯に間隔を空けてポリウレタンを入れて、自然なシャーリング感のある生地を使用。\n製品洗いの加工をしています。\n【デザイン】\nフリル襟の端に、フリルレースを合わせたブラウスです。\n襟元はフリルで、ボタン開きをスキッパーシルエットにした事で、大人の甘さ(抜け感)に仕上がりました。\n一色かなり細いチェック柄を入れて展開をしています◎ トップス シャツ ブラウス フリル\n\n【スタイリング】\nゆったりしたボトムに合わせて楽に着ても、 しっかりお出かけ感もあるフリルディテールがコーディネートの主役になります！",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

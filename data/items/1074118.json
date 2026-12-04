@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1590
     }
   ],
   "salepage_id": "12131042",
   "url": "https://www.dot-st.tw/SalePage/Index/12131042",
   "title": "PAGEBOY男女PBLIM系列袖口刺繡前短後長寬鬆襯衫上衣-三色-1074118",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12131042/0/639316296275100000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12131042/0/639319752348100000?v=1",
+  "current_price": 1590,
   "original_price": 2690,
-  "min_price": 1655,
+  "min_price": 1590,
   "max_price": 2690,
   "listed_date": "2026-09-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1590,
+    "amount": 300,
+    "pct": 15.9
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/pageboy/disp/item/1074118/",

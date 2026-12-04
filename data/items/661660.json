@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2512
     }
   ],
   "salepage_id": "11711160",
   "url": "https://www.dot-st.tw/SalePage/Index/11711160",
-  "title": "HARE女漸層透膚印花排釦西裝外套-二色-661660",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11711160/0/639319015325600000?v=1",
-  "current_price": 2690,
+  "title": "HARE【網路限定12價】女漸層透膚印花排釦西裝外套-二色-661660",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11711160/0/639319754735270000?v=1",
+  "current_price": 2512,
   "original_price": 5290,
-  "min_price": 2690,
+  "min_price": 2512,
   "max_price": 5290,
   "listed_date": "2026-04-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2512,
+    "amount": 178,
+    "pct": 6.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 894
+    },
+    {
+      "date": "2026-12-04",
+      "price": 712
     }
   ],
   "salepage_id": "12266516",
   "url": "https://www.dot-st.tw/SalePage/Index/12266516",
-  "title": "GLOBAL WORK女俐落修身後拼接傘長裙-三色-814110",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266516/0/639318922585930000?v=1",
-  "current_price": 894,
+  "title": "GLOBAL WORK【網路限定12價】女俐落修身後拼接傘長裙-三色-814110",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266516/0/639319826364630000?v=1",
+  "current_price": 712,
   "original_price": 1490,
-  "min_price": 755,
+  "min_price": 712,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、オフィスやカジュアルなシーンでの着用に適していると評価しています。動きやすさやデザインの良さが好評で、特にシルエットが美しいとの意見が多く見受けられます。丈感についても、足首が見える程度でちょうど良いと感じる方が多いです。シワになりにくい点や、軽やかな着心地も高く評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 894,
+    "to": 712,
+    "amount": 182,
+    "pct": 20.4
+  }
 }

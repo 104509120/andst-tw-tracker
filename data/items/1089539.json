@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12255803",
   "url": "https://www.dot-st.tw/SalePage/Index/12255803",
   "title": "repipi armario復古水洗印花寬版大學T-七色-1089539",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255803/0/639316296269870000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255803/0/639319752422670000?v=1",
+  "current_price": 990,
   "original_price": 2290,
   "min_price": 955,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "◆デザイン ゆったりシルエットがカワイイスウェットトップス。\nお袖と裾部分はリブ仕様なのでルーズなシルエットですが だらしなく見えずらいデザイン。\nレピピで大人気のAcidwashの加工感で、着るだけで こなれ感たっぷりなコーデが完成します◎ ◆素材 しっかりとしたデイリー使いできる素材。\n◆サイズ感 ゆったり\n\n◆スタイリング ホックデニムパンツやカーブデニムパンツ合わせでカジュアルに、 裾プリーツスカートやフリルショーパンなどミニボトム合わせで 甘辛MIXなコーデがオススメ。\n足元はレースアップブーツやエンジニアブーツ、ウエスタンブーツ、 ボリューム感のあるスニーカー合わせがトレンド感のある着こなしに。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

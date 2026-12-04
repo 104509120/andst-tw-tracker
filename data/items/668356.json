@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 5490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4392
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "salepage_id": "12357420",
   "url": "https://www.dot-st.tw/SalePage/Index/12357420",
   "title": "GLOBAL WORK女修身美型防潑水可拆帽羽毛外套-四色-668356",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357420/0/639318217359070000?v=1",
-  "current_price": 5490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357420/0/639318960372800000?v=1",
+  "current_price": 4392,
   "original_price": 5490,
   "first_seen": "2026-12-03",
-  "min_price": 5490,
+  "min_price": 4392,
   "max_price": 5490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 5490,
+    "to": 4392,
+    "amount": 1098,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

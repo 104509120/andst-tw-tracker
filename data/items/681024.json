@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 16490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 14812
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "BARNYARDSTORM",
   "salepage_id": "12344192",
   "url": "https://www.dot-st.tw/SalePage/Index/12344192",
-  "title": "BARNYARDSTORM日本製面料羊毛雙面附圍巾大衣【JAPAN FABRIC】-三色-681024",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344192/0/639318069727700000?v=1",
-  "current_price": 16490,
+  "title": "BARNYARDSTORM【網路限定12價】日本製面料羊毛雙面附圍巾大衣【JAPAN FABRIC】-三色-681024",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344192/0/639319752318170000?v=1",
+  "current_price": 14812,
   "original_price": 16490,
   "first_seen": "2026-11-28",
-  "min_price": 16490,
+  "min_price": 14812,
   "max_price": 16490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 16490,
+    "to": 14812,
+    "amount": 1678,
+    "pct": 10.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2061
     }
   ],
   "salepage_id": "12302942",
   "url": "https://www.dot-st.tw/SalePage/Index/12302942",
   "title": "GLOBAL WORK男休閒彈性保暖內刷毛長褲-四色-821717",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302942/0/639300861424800000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302942/0/639318960372800000?v=1",
+  "current_price": 2061,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 2061,
   "max_price": 2290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "暖かさと動きやすさを両立したパンツ\n\n・素材/機能 裏起毛 ストレッチ イージーケア 抜群の伸縮性でストレスフリーなはき心地です。\n肌触り暖かな裏起毛素材を使用しています。\n洗濯後のシワも残りにくいイージーケアを備えています。\n・デザイン 肌触り暖かな裏起毛素材を使用し、 リラックス感がありつつ裾にかけて程よく細くなる、 テーパードシルエットに仕上げました。\nウエスト部分はイージー仕様で、 抜群の伸縮性と相まってストレスフリーなはき心地を実現します。\n\n・おすすめスタイリング スウェットやニットと合わせた、 カジュアルコーディネートにおすすめのアイテムです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 2061,
+    "amount": 229,
+    "pct": 10.0
+  }
 }

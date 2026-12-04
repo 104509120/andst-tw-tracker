@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1728
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2016
     }
   ],
   "salepage_id": "12102505",
   "url": "https://www.dot-st.tw/SalePage/Index/12102505",
-  "title": "◎index女OPAQUE.CLIP簡約基本款襯衫 -五色-63785057 NT$1,728",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102505/0/639262959188770000?v=1",
-  "current_price": 1728,
+  "title": "◎index女OPAQUE.CLIP簡約基本款襯衫 -五色-63785057 NT$2,016",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102505/0/639319739483030000?v=1",
+  "current_price": 2016,
   "original_price": 2880,
   "min_price": 1728,
   "max_price": 2880,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "last_drop": null,

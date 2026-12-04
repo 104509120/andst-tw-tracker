@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2152
     }
   ],
   "salepage_id": "12317444",
   "url": "https://www.dot-st.tw/SalePage/Index/12317444",
   "title": "GLOBAL WORK女2WAY雙面穿無領毛絨外套-四色-668370",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317444/0/639318901305930000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317444/0/639318960372800000?v=1",
+  "current_price": 2152,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2152,
   "max_price": 2690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "大人カジュアルに馴染む上品な軽量ボアアウター\n\n・機能 リバーシブル マシンウォッシャブル 撥水加工\n・デザイン/アップデートポイント 毎年大好評のボアアウターが、アップデートして再登場。\n切り替え線を入れ、ウエスト位置が高めに見えてスタイルUP。\n今年はトレンドのチェック柄ボアが一押しです。\n表側は小さ目粒のボアで、カジュアルになりすぎず大人も着られるデイリー使いにぴったりなボアです。\n裏面のタフタ素材はシンプルで、どんなスタイリングにも合わせやすいのが嬉しいポイントです。\n前中心はアクセントになる配色異素材使い。\n・おすすめスタイリング 中のインナー次第で真冬までしっかり暖かく過ごせます。\n少しゆったりしたサイズ感で、ロンTから厚みのあるニットまで、幅広く合わせられます。\n洗える ウォッシャブル リバーシブル バイカラー 防寒 雪 着回し お出かけ 旅行 大人カジュアル",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2152,
+    "amount": 538,
+    "pct": 20.0
+  }
 }

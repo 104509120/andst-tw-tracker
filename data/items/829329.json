@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 2355
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2312
     }
   ],
   "salepage_id": "12284476",
   "url": "https://www.dot-st.tw/SalePage/Index/12284476",
-  "title": "studio CLIP【網路限定55價】混羊毛西裝外套大衣-二色-829329",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284476/0/639313843022370000?v=1",
-  "current_price": 2355,
+  "title": "studio CLIP 【網路限定12價】混羊毛西裝外套大衣-二色-829329",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284476/0/639319879339400000?v=1",
+  "current_price": 2312,
   "original_price": 3490,
-  "min_price": 2355,
+  "min_price": 2312,
   "max_price": 3490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n多くの方が、ウールが入ったジャケットの軽さと暖かさに満足されています。着膨れせず、下に厚手の服を着込んでも問題ないサイズ感が好評です。デザインや風合いも気に入られており、シンプルでありながら個性的な印象を与える点が評価されています。また、着回しのしやすさや、縦のラインがきれいに見えるという意見も多く見られます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 3490,
-    "to": 2355,
-    "amount": 1135,
-    "pct": 32.5
+    "date": "2026-12-04",
+    "from": 2355,
+    "to": 2312,
+    "amount": 43,
+    "pct": 1.8
   }
 }

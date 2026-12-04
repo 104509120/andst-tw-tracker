@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 5490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2745
     }
   ],
   "salepage_id": "12285092",
   "url": "https://www.dot-st.tw/SalePage/Index/12285092",
   "title": "GLOBAL WORK男立領鋪棉工裝外套-三色-910885",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285092/0/639294924480700000?v=1",
-  "current_price": 5490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285092/0/639318960370670000?v=1",
+  "current_price": 2745,
   "original_price": 5490,
-  "min_price": 5490,
+  "min_price": 2745,
   "max_price": 5490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -23,5 +27,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 5490,
+    "to": 2745,
+    "amount": 2745,
+    "pct": 50.0
+  }
 }

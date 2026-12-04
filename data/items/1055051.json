@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12144565",
   "url": "https://www.dot-st.tw/SalePage/Index/12144565",
   "title": "LEPSIM光澤材質皺褶窄版長裙-三色-1055051",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144565/0/639317229569230000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144565/0/639319752314170000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1590,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1055051/",

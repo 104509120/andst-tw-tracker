@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 203
+    },
+    {
+      "date": "2026-12-04",
+      "price": 145
     }
   ],
   "salepage_id": "11985418",
   "url": "https://www.dot-st.tw/SalePage/Index/11985418",
   "title": "LAKOLE霧面真空壓縮收納袋M-三色-642295",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985418/0/639306064155870000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985418/0/639319749284870000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-07-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

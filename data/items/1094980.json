@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1490
     }
   ],
   "salepage_id": "12290313",
   "url": "https://www.dot-st.tw/SalePage/Index/12290313",
   "title": "JEANASIS斜紋拼接羅紋針織上衣-三色-1094980",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290313/0/639317203573130000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290313/0/639319743227500000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
-  "min_price": 1890,
+  "min_price": 1490,
   "max_price": 2490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "斜めの切り替えデザインがポイントのニットトップス\n\n■Design シンプルなスタイリングでも映えるニットトップスが登場★ 斜めに切り替えたリブニットでスタイルアップ効果が期待できます。\n首元を広めにすることで、顔回りをすっきりとした印象に。\n程よくゆとりのある身幅とヒップにかかるくらいの着丈で、トレンドのワイドボトムとの相性◎ 袖やフロントの切り替え部分をあえてリンキングが見えるデザインにすることで、着用したときのポイントになります。\n■Material ニット特有のチクチク感を感じにくいリブニットを使用。\n細かいリブで、程よいフィット感が特徴です。\n伸縮性があるので、着用時のストレスが少ないところもうれしいポイント。\n■Styling デニムと合わせた王道のカジュアルスタイルが◎ シンプルなアイテムなので、アクセサリーや小物使いでスタイリングの印象が大きく変わります。\nサロペットやジャケットのインナーとしてもオススメです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2016
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "12130840",
   "url": "https://www.dot-st.tw/SalePage/Index/12130840",
-  "title": "◎index女grove雕花縷空蕾絲短袖襯衫-三色-76883014 NT$2,016",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12130840/0/639301625118470000?v=1",
-  "current_price": 2016,
+  "title": "◎index女grove雕花縷空蕾絲短袖襯衫-三色-76883014 NT$1,812",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12130840/0/639319739709370000?v=1",
+  "current_price": 1812,
   "original_price": 2880,
-  "min_price": 2016,
+  "min_price": 1812,
   "max_price": 2880,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2016,
+    "to": 1812,
+    "amount": 204,
+    "pct": 10.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

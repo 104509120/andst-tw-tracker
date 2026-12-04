@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 237
+    },
+    {
+      "date": "2026-12-04",
+      "price": 212
     }
   ],
   "salepage_id": "12030073",
   "url": "https://www.dot-st.tw/SalePage/Index/12030073",
-  "title": "LAKOLE男涼感親膚百搭厚實背心上衣-三色-1045104",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12030073/0/639317323478700000?v=1",
-  "current_price": 237,
+  "title": "LAKOLE【網路限定12價】男涼感親膚百搭厚實背心上衣-三色-1045104",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12030073/0/639319749268230000?v=1",
+  "current_price": 212,
   "original_price": 790,
-  "min_price": 237,
+  "min_price": 212,
   "max_price": 790,
   "listed_date": "2026-07-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 237,
+    "to": 212,
+    "amount": 25,
+    "pct": 10.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1490
     }
   ],
   "salepage_id": "12270216",
   "url": "https://www.dot-st.tw/SalePage/Index/12270216",
   "title": "LOWRYS FARM女半拉鍊撞色滾邊刷毛上衣-三色-1080423",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270216/0/639318338263730000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270216/0/639319743298630000?v=1",
+  "current_price": 1490,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "■素材■ 適度な厚みのフリース素材を使用しています。柔らかい風合いで着心地の良い素材です。\n■デザイン■ 適度にゆとりを持たせたフリースプルオーバーです。\n裾はドロストすることでシルエットを変えることができます。\n衿からフロントは配色のパイピングを施したのがポイント◎\n\n■スタイリング■ 厚すぎない適度な肉感のフリース素材を使用し、ジャケット等のインナーとしても使えるようにしました。\nスカートを合わせるとカジュアルダウンできるのでオススメ。\nインナーにカラータートルをレイヤードしたり、ZIPを開けて抜け感をプラスするとまた違ったスタイリングを楽しめます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
+  }
 }

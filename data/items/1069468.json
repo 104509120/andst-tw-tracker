@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1494
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12209853",
   "url": "https://www.dot-st.tw/SalePage/Index/12209853",
-  "title": "GLOBAL WORK男素色長袖T恤上衣與華夫格針織外套二件組-四色-1069468",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209853/0/639318922585930000?v=1",
-  "current_price": 1494,
+  "title": "GLOBAL WORK【網路限定12價】男素色長袖T恤上衣與華夫格針織外套二件組-四色-1069468",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209853/0/639319752254630000?v=1",
+  "current_price": 1212,
   "original_price": 2490,
-  "min_price": 1255,
+  "min_price": 1212,
   "max_price": 2490,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1494,
+    "to": 1212,
+    "amount": 282,
+    "pct": 18.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

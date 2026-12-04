@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 2214
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2012
     }
   ],
   "salepage_id": "12221932",
   "url": "https://www.dot-st.tw/SalePage/Index/12221932",
-  "title": "RAGEBLUE女2WAY復古燈芯絨領下擺抽繩工裝風外套-三色-1067047",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221932/0/639318190819170000?v=1",
-  "current_price": 2214,
+  "title": "RAGEBLUE【網路限定12價】女2WAY復古燈芯絨領下擺抽繩工裝風外套-三色-1067047",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221932/0/639319743332530000?v=1",
+  "current_price": 2012,
   "original_price": 3690,
-  "min_price": 2214,
+  "min_price": 2012,
   "max_price": 3690,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 3690,
-    "to": 2214,
-    "amount": 1476,
-    "pct": 40.0
+    "date": "2026-12-04",
+    "from": 2214,
+    "to": 2012,
+    "amount": 202,
+    "pct": 9.1
   },
   "jp": {
     "checked_at": "2026-12-01",

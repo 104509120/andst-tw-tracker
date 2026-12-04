@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 395
+    },
+    {
+      "date": "2026-12-04",
+      "price": 312
     }
   ],
   "salepage_id": "11880382",
   "url": "https://www.dot-st.tw/SalePage/Index/11880382",
-  "title": "GLOBAL WORK童立體皺感圖案長版短袖上衣(100cm-120cm)-二色-806458",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11880382/0/639318922585930000?v=1",
-  "current_price": 395,
+  "title": "GLOBAL WORK【網路限定12價】童立體皺感圖案長版短袖上衣(100cm-120cm)-二色-806458",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11880382/0/639319752255100000?v=1",
+  "current_price": 312,
   "original_price": 790,
-  "min_price": 395,
+  "min_price": 312,
   "max_price": 790,
   "listed_date": "2026-06-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 395,
+    "to": 312,
+    "amount": 83,
+    "pct": 21.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

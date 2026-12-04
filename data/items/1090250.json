@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1463
     }
   ],
   "salepage_id": "12284486",
   "url": "https://www.dot-st.tw/SalePage/Index/12284486",
   "title": "studio CLIP馬海毛荷葉邊套頭針織外套-四色-1090250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284486/0/639316422050270000?v=1",
-  "current_price": 2090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284486/0/639319879350600000?v=1",
+  "current_price": 1463,
   "original_price": 2090,
-  "min_price": 2090,
+  "min_price": 1463,
   "max_price": 2090,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\nデザインが可愛く、特にフリルやボタンが好評です。肌触りが良く、軽やかで着心地が良いと感じる方が多いです。色合いも華やかで、コーディネートのアクセントになると評価されています。また、重ね着が楽しめる点や、年齢を問わず着用できる点も好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2090,
+    "to": 1463,
+    "amount": 627,
+    "pct": 30.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1540
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12131311",
   "url": "https://www.dot-st.tw/SalePage/Index/12131311",
-  "title": "◎index女grove復古立領雪紡短袖襯衫-兩色-76883009 NT$1,540",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131311/0/639276553217570000?v=1",
-  "current_price": 1540,
+  "title": "◎index女grove復古立領雪紡短袖襯衫-兩色-76883009 NT$1,412",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131311/0/639319739689100000?v=1",
+  "current_price": 1412,
   "original_price": 2200,
-  "min_price": 1540,
+  "min_price": 1412,
   "max_price": 2200,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1540,
+    "to": 1412,
+    "amount": 128,
+    "pct": 8.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

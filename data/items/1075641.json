@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12270871",
   "url": "https://www.dot-st.tw/SalePage/Index/12270871",
   "title": "studio CLIP【官網/統一時代限定】附絲巾蕾絲套頭針織衫上衣《natural by clip》-三色-1075641",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270871/0/639289542025430000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270871/0/639319879323730000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ゆったり目な着丈で体型カバーにも使えるニット\n\n【素材】\n程よい厚みのある柔らかなウール混素材を使用しています。\n【デザイン】\n同素材のニットスカーフ付きプルオーバーです。\nスカーフの縁取りと袖口にはナチュラルなトーションレースをあしらいました。\nレースは細幅の同色でさりげなく。大人の方でも着やすいバランスにしています。\nスカーフはお持ちのアイテムとも合わせやすい大判サイズです。\nスカーフだけでもコーディネートのポイントになります。\n\n【スタイリング】\nパンツでもスカートでも合わせやすい万能着丈です。\n程よい厚みで体型を拾わず、スッキリと着られます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

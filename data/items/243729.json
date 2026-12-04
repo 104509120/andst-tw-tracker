@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2812
     }
   ],
   "salepage_id": "12287592",
   "url": "https://www.dot-st.tw/SalePage/Index/12287592",
-  "title": "LOWRYS FARM女WOOLLYTEC機能性長版大衣外套-四色-243729",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287592/0/639317203546770000?v=1",
-  "current_price": 4990,
+  "title": "LOWRYS FARM【網路限定12價】女WOOLLYTEC機能性長版大衣外套-四色-243729",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287592/0/639319743298630000?v=1",
+  "current_price": 2812,
   "original_price": 4990,
-  "min_price": 4990,
+  "min_price": 2812,
   "max_price": 4990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がこのコートの軽さやデザイン性を高く評価しています。ウエストを絞ることでスタイルが良く見える点や、様々なコーディネートに合わせやすい点が特に好評です。暖かさについても、軽量ながらしっかりとした作りで、冬に活躍するアイテムとして期待されています。色味やシルエットの美しさも多くの方に支持されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4990,
+    "to": 2812,
+    "amount": 2178,
+    "pct": 43.6
+  }
 }

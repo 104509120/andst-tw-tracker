@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1612
     }
   ],
   "salepage_id": "12240628",
   "url": "https://www.dot-st.tw/SalePage/Index/12240628",
-  "title": "LEPSIM撞色縫線感大V領開針織罩衫上衣-四色-834312",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240628/0/639318069727700000?v=1",
-  "current_price": 1890,
+  "title": "LEPSIM【網路限定12價】撞色縫線感大V領開針織罩衫上衣-四色-834312",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240628/0/639319752318170000?v=1",
+  "current_price": 1612,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1612,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2690,
-    "to": 1890,
-    "amount": 800,
-    "pct": 29.7
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1612,
+    "amount": 278,
+    "pct": 14.7
   },
   "jp": {
     "checked_at": "2026-11-27",

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12282817",
   "url": "https://www.dot-st.tw/SalePage/Index/12282817",
-  "title": "repipi armario童麻花編織半開襟拉鍊針織上衣-三色-1069777",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282817/0/639316349945330000?v=1",
-  "current_price": 990,
+  "title": "repipi armario【網路限定12價】童麻花編織半開襟拉鍊針織上衣-三色-1069777",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282817/0/639319752422670000?v=1",
+  "current_price": 812,
   "original_price": 1490,
-  "min_price": 990,
+  "min_price": 812,
   "max_price": 1490,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,10 +38,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1490,
-    "to": 990,
-    "amount": 500,
-    "pct": 33.6
+    "date": "2026-12-04",
+    "from": 990,
+    "to": 812,
+    "amount": 178,
+    "pct": 18.0
   }
 }

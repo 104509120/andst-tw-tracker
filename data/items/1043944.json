@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 2632
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2012
     }
   ],
   "salepage_id": "12300115",
   "url": "https://www.dot-st.tw/SalePage/Index/12300115",
-  "title": "LAKOLE女立領俐落顯瘦夾克外套-三色 -1043944",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300115/0/639316296453000000?v=1",
-  "current_price": 2632,
+  "title": "LAKOLE【網路限定12價】女立領俐落顯瘦夾克外套-三色 -1043944",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300115/0/639319749264700000?v=1",
+  "current_price": 2012,
   "original_price": 3290,
-  "min_price": 2455,
+  "min_price": 2012,
   "max_price": 3290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,5 +37,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2632,
+    "to": 2012,
+    "amount": 620,
+    "pct": 23.6
+  }
 }

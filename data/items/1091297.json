@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "salepage_id": "12264868",
   "url": "https://www.dot-st.tw/SalePage/Index/12264868",
-  "title": "JEANASIS可拆襯裙網紗直筒長裙-三色-1091297",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264868/0/639313770153570000?v=1",
-  "current_price": 2690,
+  "title": "JEANASIS【網路限定12價】可拆襯裙網紗直筒長裙-三色-1091297",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264868/0/639319743227500000?v=1",
+  "current_price": 2212,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2212,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、スカートの伸縮性や履き心地の良さを高く評価しています。ウエストゴムで楽に着用でき、スタイルを良く見せるシルエットが好評です。生地は柔らかく、サラサラした感触で、季節を問わず着用できる点が魅力とされています。デザインや柄の可愛さ、コーディネートのしやすさも多くの方に支持されています。特に、タイトなデザインながらも動きやすく、体型を気にせず着こなせる点が評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2212,
+    "amount": 478,
+    "pct": 17.8
+  }
 }

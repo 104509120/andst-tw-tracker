@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1555
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1345
     }
   ],
   "salepage_id": "12160054",
   "url": "https://www.dot-st.tw/SalePage/Index/12160054",
-  "title": "studio CLIP【網路限定55價】純淨鏤空刺繡長袖上衣-三色-828727",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160054/0/639313843022370000?v=1",
-  "current_price": 1555,
+  "title": "studio CLIP純淨鏤空刺繡長袖上衣-三色-828727",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160054/0/639319772526400000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
-  "min_price": 1555,
+  "min_price": 1345,
   "max_price": 2690,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1555,
+    "to": 1345,
+    "amount": 210,
+    "pct": 13.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1161
     }
   ],
   "salepage_id": "12285085",
   "url": "https://www.dot-st.tw/SalePage/Index/12285085",
   "title": "GLOBAL WORK童牛仔丹寧保暖刷毛微喇叭長褲(130cm-160cm)-二色-1080509",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285085/0/639318076094870000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285085/0/639318960370670000?v=1",
+  "current_price": 1161,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1161,
   "max_price": 1290,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1161,
+    "amount": 129,
+    "pct": 10.0
+  }
 }

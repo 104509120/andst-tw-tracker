@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12179771",
   "url": "https://www.dot-st.tw/SalePage/Index/12179771",
-  "title": "LEPSIM童配色滾邊荷葉剪裁洋裝-二色-1071756",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179771/0/639318069727700000?v=1",
-  "current_price": 490,
+  "title": "LEPSIM【網路限定12價】童配色滾邊荷葉剪裁洋裝-二色-1071756",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179771/0/639319752318170000?v=1",
+  "current_price": 412,
   "original_price": 990,
-  "min_price": 490,
+  "min_price": 412,
   "max_price": 990,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 490,
+    "to": 412,
+    "amount": 78,
+    "pct": 15.9
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1071756/",

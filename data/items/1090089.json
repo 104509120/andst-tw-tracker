@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1592
     }
   ],
   "salepage_id": "12270878",
   "url": "https://www.dot-st.tw/SalePage/Index/12270878",
   "title": "studio CLIP【官網/統一時代限定】異材質荷葉邊針織外套《natural by clip》-二色-1090089",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270878/0/639289544976370000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270878/0/639319749295000000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【デザイン】\nアイレットの透かし模様が特徴のニットカーディガン。\n胸元と袖口に施したコットン素材のフリルデザインがフェミニンな印象を演出してくれます。\n羽織としてはもちろん、前を閉じてトップスとしても着こなせる万能ニットです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

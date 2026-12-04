@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12281719",
   "url": "https://www.dot-st.tw/SalePage/Index/12281719",
-  "title": "repipi armario毛圈提花合身短褲-二色-1089421",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281719/0/639294033519200000?v=1",
-  "current_price": 1890,
+  "title": "repipi armario【網路限定12價】毛圈提花合身短褲-二色-1089421",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281719/0/639319752422670000?v=1",
+  "current_price": 1212,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1212,
   "max_price": 1890,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン 素材感が秋冬ムード高まるコンパクトショーパン。\n主張しすぎない総ロゴデザインで、コーデのワンポイントに。\n柔らかくて履き心地バツグンです◎ ◆素材 伸縮性があり肌触りの柔らかい素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング どんなアイテムとも合わせやすい万能アイテム。\nゆるっとルーズなロンTやスウェット、ニット合わせで 裾からショーパンがちらっと見える着こなしや、 コンパクトなトップス合わせでトレンド感のある着こなし、 アウターと合わせてもカワイイコーデになります。\n足元はレースアップブーツやエンジニアブーツ、ウエスタンブーツなど ボリューム感のあるシューズ合わせがオススメ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1212,
+    "amount": 678,
+    "pct": 35.9
+  }
 }

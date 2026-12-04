@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12256155",
   "url": "https://www.dot-st.tw/SalePage/Index/12256155",
   "title": "LEPSIM大荷葉領前開襟長袖襯衫上衣-二色-1057118",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256155/0/639317229606900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256155/0/639319752314170000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 1990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が、大きな襟のデザインを可愛いと評価しており、特にレイヤードスタイルに適している点が好評です。柔らかい生地感やゆったりとしたシルエットも魅力的で、他のアイテムとのコーディネートを楽しむ方が多いです。特に、チェック柄のシンプルさが年齢を問わず着やすいとの意見もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
+  }
 }

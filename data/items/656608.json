@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 745
+    },
+    {
+      "date": "2026-12-04",
+      "price": 712
     }
   ],
   "salepage_id": "11814921",
   "url": "https://www.dot-st.tw/SalePage/Index/11814921",
-  "title": "GLOBAL WORK女涼感舒適喇叭寬版長褲(標準/短版)-四色-656608",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11814921/0/639318922585930000?v=1",
-  "current_price": 745,
+  "title": "GLOBAL WORK【網路限定12價】女涼感舒適喇叭寬版長褲(標準/短版)-四色-656608",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11814921/0/639319752171700000?v=1",
+  "current_price": 712,
   "original_price": 1490,
-  "min_price": 745,
+  "min_price": 712,
   "max_price": 1490,
   "listed_date": "2026-05-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 745,
+    "to": 712,
+    "amount": 33,
+    "pct": 4.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

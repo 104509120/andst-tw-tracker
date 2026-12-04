@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 845
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "12194191",
   "url": "https://www.dot-st.tw/SalePage/Index/12194191",
-  "title": "LAKOLE男草寫英文刺繡大學T恤上衣-四色-1072681",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12194191/0/639318175731470000?v=1",
-  "current_price": 845,
+  "title": "LAKOLE【網路限定12價】男草寫英文刺繡大學T恤上衣-四色-1072681",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12194191/0/639319749282870000?v=1",
+  "current_price": 612,
   "original_price": 1690,
-  "min_price": 755,
+  "min_price": 612,
   "max_price": 1690,
   "listed_date": "2026-10-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 845,
+    "to": 612,
+    "amount": 233,
+    "pct": 27.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12273214",
   "url": "https://www.dot-st.tw/SalePage/Index/12273214",
-  "title": "Heather附罩杯蕾絲寬領露肩長袖上衣-二色-1094284",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273214/0/639318945893330000?v=1",
-  "current_price": 1590,
+  "title": "Heather【網路限定12價】附罩杯蕾絲寬領露肩長袖上衣-二色-1094284",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273214/0/639319827001100000?v=1",
+  "current_price": 1212,
   "original_price": 1590,
-  "min_price": 1590,
+  "min_price": 1212,
   "max_price": 1590,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【デザイン】\n肌見せコーデに欠かせない！\nインナーを気にせずお洒落にスタイリングできちゃう総レースのインナー。\nデコルテ部分には滑り止めテープを施していて、 動いてもずれにくい安心設計が嬉しいアイテムです。\n繊細で上品な総レース仕様なのでちらっと見せても可愛いのが魅力◎\n\n【スタイリング】\nジャケットスタイルのインナーや、肌見せトップスのインナー合わせで女っぽく抜け感のあるコーデに♪",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1590,
+    "to": 1212,
+    "amount": 378,
+    "pct": 23.8
+  }
 }

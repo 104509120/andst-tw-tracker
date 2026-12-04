@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1245
     }
   ],
   "salepage_id": "12244372",
   "url": "https://www.dot-st.tw/SalePage/Index/12244372",
   "title": "PAGEBOY膝部拼接光澤感絲絨寬鬆長褲-三色-1080843",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244372/0/639318092047000000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244372/0/639319752348100000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1555,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n着心地が良く、ゆったりとしたデザインが好評です。後ろゴム仕様により楽に着用できるため、快適さが感じられます。低身長の方にもフィットしやすいサイズ感があり、特にSサイズがちょうど良いとの声が多いです。裾がしぼられていることでスッキリとした印象を与え、ブーツやスニーカーとのコーディネートも楽しめる点が評価されています。安価で購入できたことも、満足度を高めています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1245,
+    "amount": 445,
+    "pct": 26.3
+  }
 }

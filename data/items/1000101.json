@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 232
+    },
+    {
+      "date": "2026-12-04",
+      "price": 203
     }
   ],
   "salepage_id": "12316302",
   "url": "https://www.dot-st.tw/SalePage/Index/12316302",
   "title": "studio CLIP塑膠植絨亮粉吊飾《CHRISTMAS 2026》-四色-1000101",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316302/0/639312837333430000?v=1",
-  "current_price": 232,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316302/0/639319749295000000?v=1",
+  "current_price": 203,
   "original_price": 290,
-  "min_price": 232,
+  "min_price": 203,
   "max_price": 290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 290,
-    "to": 232,
-    "amount": 58,
-    "pct": 20.0
+    "date": "2026-12-04",
+    "from": 232,
+    "to": 203,
+    "amount": 29,
+    "pct": 12.5
   }
 }

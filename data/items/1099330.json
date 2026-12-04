@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2061
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "salepage_id": "12357446",
   "url": "https://www.dot-st.tw/SalePage/Index/12357446",
   "title": "GLOBAL WORK男Light Cushion假兩件襯衫領長袖上衣-四色-1099330",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357446/0/639318203244770000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357446/0/639318960490570000?v=1",
+  "current_price": 2061,
   "original_price": 2290,
   "first_seen": "2026-12-03",
-  "min_price": 2290,
+  "min_price": 2061,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 2061,
+    "amount": 229,
+    "pct": 10.0
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

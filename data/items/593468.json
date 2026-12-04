@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "11032012",
   "url": "https://www.dot-st.tw/SalePage/Index/11032012",
-  "title": "LAKOLE【官網獨售】女優雅柔軟彈性針織上衣-三色-593468",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11032012/0/639319052510200000?v=1",
-  "current_price": 890,
+  "title": "LAKOLE【網路限定12價】【官網獨售】女優雅柔軟彈性針織上衣-三色-593468",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11032012/0/639319749201930000?v=1",
+  "current_price": 612,
   "original_price": 1290,
-  "min_price": 890,
+  "min_price": 612,
   "max_price": 1290,
   "listed_date": "2025-08-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 890,
+    "to": 612,
+    "amount": 278,
+    "pct": 31.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

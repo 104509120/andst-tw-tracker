@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "12290310",
   "url": "https://www.dot-st.tw/SalePage/Index/12290310",
-  "title": "JEANASIS假兩件POLO領拼色襯衫領針織上衣-三色-1089575",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290310/0/639295805913330000?v=1",
-  "current_price": 2490,
+  "title": "JEANASIS【網路限定12價】假兩件POLO領拼色襯衫領針織上衣-三色-1089575",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290310/0/639319743227500000?v=1",
+  "current_price": 1812,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1812,
   "max_price": 2490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "トレンドのレイヤードスタイルが1枚で完成♪ 配色デザインが魅力のニットトップス\n\n■Design ポロニット×シャツのレイヤード風デザイントップスが登場★ カラーによって配色・柄を組み合わせた、トレンディな1着です。\nヒップにかかるくらいのミドル丈で合わせるボトムを選ばないところが◎ すっきりとした肩回り、身幅なので華奢見えが叶います。\nフロントのボタンを多めに設定し、JEANASISらしいモードな印象に仕上げました。\n■Material ボディはレーヨン混のなめらかで落ち感があるハイゲージニットを使用。\nニット特有のチクチク感が少なく、伸縮性があるので着心地が良いところが魅力です。\n衿と袖はレイヤード風デザインなので、身頃のもたつきがなくすっきりと着こなせます。\n■Styling デニムやミリタリー素材のカジュアルな素材のアイテムとのスタイリングが◎ ミディ丈のパンツやスカートを合わせた、今年らしいスタイリングもオススメです。\nジャケットのインナーにして、衿のカラーを見せた着こなしも◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1812,
+    "amount": 678,
+    "pct": 27.2
+  }
 }

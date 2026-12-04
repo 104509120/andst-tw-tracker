@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12256519",
   "url": "https://www.dot-st.tw/SalePage/Index/12256519",
-  "title": "LOWRYS FARM【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列輕薄透膚尼龍連帽上衣-二色-1070368",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256519/0/639318338236000000?v=1",
-  "current_price": 1490,
+  "title": "LOWRYS FARM【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列輕薄透膚尼龍連帽上衣-二色-1070368",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256519/0/639319743227500000?v=1",
+  "current_price": 812,
   "original_price": 3490,
-  "min_price": 1355,
+  "min_price": 812,
   "max_price": 3490,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "■素材 20Dナイロンリップストップ生地を使用した軽量で引き裂きに強く、耐久性に優れた素材です。\nシアー感と軽やかさが特徴の薄手ナイロン素材です。\n■デザイン 首周りにボリュームを持たせたアノラックパーカーです。\n程よい透け感がコーディネートに抜け感をプラスし、羽織るだけで旬なスタイリングが完成します。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 812,
+    "amount": 678,
+    "pct": 45.5
+  }
 }

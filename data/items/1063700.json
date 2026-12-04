@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12256158",
   "url": "https://www.dot-st.tw/SalePage/Index/12256158",
   "title": "LEPSIM童絨毛皮草背心外套-三色-1063700",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256158/0/639300744102330000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256158/0/639319752314170000?v=1",
+  "current_price": 990,
   "original_price": 1890,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -27,5 +31,11 @@
     "detail_ja": "大人と同デザインでお揃いで着用できるベスト\nパッチワークとシンプルなファーデザインのアソートベストです。\nフリーサイズで、120cm～140cmの身長で着られるサイズ感！\nスカートやパンツと合わせられる丈感なので、どんなアイテムでも合わせやすいです！\nポケット付きなのでハンカチなども入れられるのも嬉しいポイント♪\n【大人サイズはこちら】\n☆839834 アソートファーロングベスト→\n【アプリ】\n【ブラウザ】\n\n素材：表地：ポリエステル100% 裏地：ポリエステル100%\n洗濯表示：パッチワーク08で計測しています。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

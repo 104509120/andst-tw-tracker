@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12241631",
   "url": "https://www.dot-st.tw/SalePage/Index/12241631",
-  "title": "repipi armario復古刷色寬鬆棉質休閒長褲-三色-1074250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241631/0/639313859226230000?v=1",
-  "current_price": 2290,
+  "title": "repipi armario【網路限定12價】復古刷色寬鬆棉質休閒長褲-三色-1074250",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241631/0/639319752423570000?v=1",
+  "current_price": 1412,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1412,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "SETで着るとカワイイ！同素材のトップスはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら\n\n◆デザイン こなれた印象のスウェットパンツ。\nルーズなシルエットで履くだけでお洒落さん見えします。\nベルトループ付きなので、コーデやシーンに合わせて ベルトを付けたスタイルも楽しめる優秀アイテム◎ スタッズ、サイド部分にはRが刺繍されていてさり気ないワンポイントに。\n裾部分はドローコード付きなので、シルエットを変えて着用いただけます。\n◆素材 柔らかくて着心地の良いスウェット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング 同素材のトップスと合わせるSETUPスタイルがオススメ。\n足元はミュール合わせで大人っぽく決めたり、 レースアップブーツや厚底のスニーカー合わせが◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1412,
+    "amount": 878,
+    "pct": 38.3
+  }
 }

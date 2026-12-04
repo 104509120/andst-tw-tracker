@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1012
     }
   ],
   "salepage_id": "12301387",
   "url": "https://www.dot-st.tw/SalePage/Index/12301387",
-  "title": "LEPSIM亮絲羅紋修身荷葉傘襬上衣-三色-1068711",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301387/0/639318069727700000?v=1",
-  "current_price": 1890,
+  "title": "LEPSIM【網路限定12價】亮絲羅紋修身荷葉傘襬上衣-三色-1068711",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301387/0/639319752318170000?v=1",
+  "current_price": 1012,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1012,
   "max_price": 1890,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人稱讚閃光的可愛和良好的設計。尤其是遮住臀部的長度和遮蓋體型的效果很受歡迎，很多人都覺得這樣很好看。材質配戴舒適，不刺激肌膚，易於搭配。它也因其洗後不縮水、設計柔軟而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1012,
+    "amount": 878,
+    "pct": 46.5
+  }
 }

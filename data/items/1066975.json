@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 903
     }
   ],
   "salepage_id": "12322078",
   "url": "https://www.dot-st.tw/SalePage/Index/12322078",
   "title": "LEPSIM仿皮抽繩束口手機斜背包-三色-1066975",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322078/0/639307630196530000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322078/0/639319752314170000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人喜歡其柔軟的布料和多個口袋，並發現它適合短途郊遊和現場表演。尺寸剛好，雖然小巧，但儲存容量充足，可以輕鬆存放智慧型手機以外的小物品。該設計也因其可愛和易於搭配而受到歡迎，其中像牙色和黑色尤其受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 645
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "11747522",
   "url": "https://www.dot-st.tw/SalePage/Index/11747522",
-  "title": "LAKOLE女俐落拼色羅紋罩衫上衣-三色-669291",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11747522/0/639300052081600000?v=1",
-  "current_price": 645,
+  "title": "LAKOLE【網路限定12價】女俐落拼色羅紋罩衫上衣-三色-669291",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11747522/0/639319749201930000?v=1",
+  "current_price": 512,
   "original_price": 1290,
-  "min_price": 645,
+  "min_price": 512,
   "max_price": 1290,
   "listed_date": "2026-04-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 645,
+    "to": 512,
+    "amount": 133,
+    "pct": 20.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12324616",
   "url": "https://www.dot-st.tw/SalePage/Index/12324616",
-  "title": "studio CLIP花卉浮雕提花V領針織開襟衫-三色-1081481",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324616/0/639307831157100000?v=1",
-  "current_price": 2490,
+  "title": "studio CLIP 【網路限定12價】花卉浮雕提花V領針織開襟衫-三色-1081481",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324616/0/639319749296430000?v=1",
+  "current_price": 1712,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1712,
   "max_price": 2490,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ふっくらした温もりのある花柄がポイント ジャガード編みのVネックカーディガン\n\n【素材】\nモチっとした滑らかな素材を使用し、立体感のあるフクレジャカードの表面感が特徴です。\n【デザイン】\n14ゲージで作成された花柄のフクレジャカード編みのVネックカーディガン。\n大胆な大柄フラワー柄が目を惹く1枚です。\nハリ感があるため肌離れがよく、キレイなシルエットで着用できるのもうれしいポイント◎ トップス ニット カーデ フラワー\n\n【スタイリング】\n裾からインナーTのレースを見せたレイヤードトップスコーデがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1712,
+    "amount": 778,
+    "pct": 31.2
+  }
 }

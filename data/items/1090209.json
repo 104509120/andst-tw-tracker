@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12316168",
   "url": "https://www.dot-st.tw/SalePage/Index/12316168",
-  "title": "studio CLIP斜紋繭型長褲-三色-1090209",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316168/0/639312048646930000?v=1",
-  "current_price": 1690,
+  "title": "studio CLIP 【網路限定12價】斜紋繭型長褲-三色-1090209",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316168/0/639319749296430000?v=1",
+  "current_price": 1112,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1112,
   "max_price": 1690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "緩やかなカーブシルエットがポイント 穿き心地の良いコクーンパンツ\n\n【素材】\n起毛ツイルの柔らかな質感が特徴の素材を使用。\n温かみがあり秋冬らしい素材感です。\n【デザイン】\nトレンド感のあるカーブシルエットのコクーンパンツ。\nウエストは総ゴムで穿きやすく、履き心地もラクラク◎ メランジ調のカラーなので、幅広いアイテムと合わせやすいのも嬉しいポイントです。\nボトム パンツ コクーン バレル カーブ\n\n【スタイリング】\nニットやクリーンなシャツなどにも合わせやすい一着。\nボリュームのあるスウェット合わせもおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1112,
+    "amount": 578,
+    "pct": 34.2
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 4590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3690
     }
   ],
   "salepage_id": "12179115",
   "url": "https://www.dot-st.tw/SalePage/Index/12179115",
   "title": "HARE女復古緹花圖樣拉鍊短版夾克外套-二色-806588",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179115/0/639317226172170000?v=1",
-  "current_price": 4590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179115/0/639319755781370000?v=1",
+  "current_price": 3690,
   "original_price": 4590,
-  "min_price": 4590,
+  "min_price": 3690,
   "max_price": 4590,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4590,
+    "to": 3690,
+    "amount": 900,
+    "pct": 19.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

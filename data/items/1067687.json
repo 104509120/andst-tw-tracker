@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1374
     }
   ],
   "salepage_id": "12317460",
   "url": "https://www.dot-st.tw/SalePage/Index/12317460",
   "title": "GLOBAL WORK男蓬鬆針織長袖上衣與高領內搭長袖上衣二件組-六色-1067687",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317460/0/639318901311800000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317460/0/639318960372800000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1374,
   "max_price": 2290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "悩まず決まる時短コーディネートセット\n\n・素材/機能 家庭洗濯可能 ニットはふわふわした肌触りの素材を天竺編みで使用。\nインナーはMVS素材で 透けにくい厚さの天竺生地を使用しています。\n・デザイン 無地だけでなくボーダーも展開。\n\n・おすすめスタイリング カジュアルボトム合わせがおすすめ。\n迷うことなくトップスを着用できます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1374,
+    "amount": 916,
+    "pct": 40.0
+  }
 }

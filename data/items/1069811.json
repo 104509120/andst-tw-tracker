@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2612
     }
   ],
   "salepage_id": "12241385",
   "url": "https://www.dot-st.tw/SalePage/Index/12241385",
-  "title": "JEANASIS運動風拼接連帽外套-二色-1069811",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241385/0/639312242829830000?v=1",
-  "current_price": 2990,
+  "title": "JEANASIS【網路限定12價】運動風拼接連帽外套-二色-1069811",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241385/0/639319743227500000?v=1",
+  "current_price": 2612,
   "original_price": 4290,
-  "min_price": 2990,
+  "min_price": 2612,
   "max_price": 4290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "切り替えデザインが◎ スポーティーなムードのマウンテンパーカー\n\n■Design 季節の変わり目にさっと羽織れるマウンテンパーカーが登場。\nフロントから袖にかけて切り替えたスポーティーな印象のアイテムです。\nシンプルながら、立体感があるデザインが魅力。\n程よく身幅にゆとりがあるので、インナーがもたつきにくいところもうれしいポイントです。\nトレンドのワイドボトムに合わせやすいヒップにかかるくらいの着丈でスタイリングに取り入れやすいところも◎ ■Material 綿タッチな風合いのポリエステル素材を使用。\n柔らかく、肌触りが良いところが魅力です。\n水をはじく性質の生地なのでレジャーやアウトドアシーンでも着用が可能。\n■Styling デニムと合わせた王道のカジュアルスタイルが◎ プリーツスカートのようなクラシカルなアイテムと合わせると今年らしいミックススタイルが完成します。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2612,
+    "amount": 378,
+    "pct": 12.6
+  }
 }

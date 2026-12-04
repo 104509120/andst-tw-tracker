@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 1155
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12278204",
   "url": "https://www.dot-st.tw/SalePage/Index/12278204",
-  "title": "studio CLIP【網路限定55價】微刷毛蕾絲針織衫上衣-三色-1081485",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278204/0/639318085986770000?v=1",
-  "current_price": 1155,
+  "title": "studio CLIP 【網路限定12價】微刷毛蕾絲針織衫上衣-三色-1081485",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278204/0/639319749295000000?v=1",
+  "current_price": 1112,
   "original_price": 1690,
-  "min_price": 1155,
+  "min_price": 1112,
   "max_price": 1690,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1690,
-    "to": 1155,
-    "amount": 535,
-    "pct": 31.7
+    "date": "2026-12-04",
+    "from": 1155,
+    "to": 1112,
+    "amount": 43,
+    "pct": 3.7
   }
 }

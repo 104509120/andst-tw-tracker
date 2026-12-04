@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 745
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "11846358",
   "url": "https://www.dot-st.tw/SalePage/Index/11846358",
-  "title": "LAKOLE女優雅微透針織罩衫外套-三色-671483",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11846358/0/639300051592430000?v=1",
-  "current_price": 745,
+  "title": "LAKOLE【網路限定12價】女優雅微透針織罩衫外套-三色-671483",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11846358/0/639319749201930000?v=1",
+  "current_price": 612,
   "original_price": 1490,
-  "min_price": 745,
+  "min_price": 612,
   "max_price": 1490,
   "listed_date": "2026-05-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 745,
+    "to": 612,
+    "amount": 133,
+    "pct": 17.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

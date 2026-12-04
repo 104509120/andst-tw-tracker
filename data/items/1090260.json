@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2312
     }
   ],
   "salepage_id": "12284487",
   "url": "https://www.dot-st.tw/SalePage/Index/12284487",
   "title": "studio CLIP交叉片襟麻花針織外套-三色-1090260",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284487/0/639294828643730000?v=1",
-  "current_price": 2890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284487/0/639319749295000000?v=1",
+  "current_price": 2312,
   "original_price": 2890,
-  "min_price": 2890,
+  "min_price": 2312,
   "max_price": 2890,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多数のレビューで、軽くて温かい着心地が評価されています。丈が長く、お尻を隠せるため安心感があり、様々な襟の服と合わせやすいと感じる方が多いです。ウエストを結ぶことで可愛く着こなせる点も好評で、コーディネートの幅が広がると喜ばれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2890,
+    "to": 2312,
+    "amount": 578,
+    "pct": 20.0
+  }
 }

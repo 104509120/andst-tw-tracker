@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "11777014",
   "url": "https://www.dot-st.tw/SalePage/Index/11777014",
-  "title": "LAKOLE男涼感日常必備口袋T恤上衣-四色-654106",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11777014/0/639316296447230000?v=1",
-  "current_price": 590,
+  "title": "LAKOLE【網路限定12價】男涼感日常必備口袋T恤上衣-四色-654106",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11777014/0/639319749268230000?v=1",
+  "current_price": 412,
   "original_price": 590,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 590,
   "listed_date": "2026-05-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 590,
+    "to": 412,
+    "amount": 178,
+    "pct": 30.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

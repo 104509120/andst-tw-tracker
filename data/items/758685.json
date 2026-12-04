@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 903
     }
   ],
   "salepage_id": "12298879",
   "url": "https://www.dot-st.tw/SalePage/Index/12298879",
   "title": "GLOBAL WORK女毛絨感圓領針織長袖上衣-三色-758685",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298879/0/639312026129170000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298879/0/639318960370670000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ふんわり軽く心地よい、カシミヤタッチ\n\n・機能 マシンウォッシャブル 静電気軽減\n・デザイン カシミヤタッチな素材にストレッチ糸をプレーティングさせて、ハリ感をもたせたニット。\nアームホールの表振りステッチや裾のカールで、カジュアルに仕上げています。\nワイドなシルエットにショートレングスが今までにない新しいシルエットです。\n洗える 家庭洗濯 通勤 通学 デイリー使い きれいめ お出かけ 秋 冬",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 693
+    },
+    {
+      "date": "2026-12-04",
+      "price": 495
     }
   ],
   "salepage_id": "12111453",
   "url": "https://www.dot-st.tw/SalePage/Index/12111453",
   "title": "LAKOLE女刺繡字母仿舊感棒球帽-四色-732205",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12111453/0/639300050647500000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12111453/0/639319749264700000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-08-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

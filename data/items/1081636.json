@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12264859",
   "url": "https://www.dot-st.tw/SalePage/Index/12264859",
-  "title": "JEANASIS不規則拼接短版針織上衣-三色-1081636",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264859/0/639318338243000000?v=1",
-  "current_price": 1890,
+  "title": "JEANASIS【網路限定12價】不規則拼接短版針織上衣-三色-1081636",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264859/0/639319743227500000?v=1",
+  "current_price": 1412,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1412,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\nデザインが可愛く、着回しがしやすいとの評価が多く、特にスッキリとしたシルエットやスタイルアップ効果を感じる方が多いです。カラー展開も豊富で、特にベージュやブラックが人気です。生地感については、薄手で軽やかであるため、春や秋に適しているとの意見が多く、重ね着を楽しむ方もいらっしゃいます。着心地も良く、ストレスフリーな素材感が好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1412,
+    "amount": 478,
+    "pct": 25.3
+  }
 }

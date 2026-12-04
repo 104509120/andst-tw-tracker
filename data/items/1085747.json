@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 903
     }
   ],
   "salepage_id": "12296239",
   "url": "https://www.dot-st.tw/SalePage/Index/12296239",
   "title": "repipi armario品牌LOGO刺繡貓耳針織帽-三色-1085747",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12296239/0/639307807408130000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12296239/0/639319752422670000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "フロント部分のTwinRロゴがアクセントのワッチ。\nシンプルなコーデのアクセントや、いつっものコーデにプラスするだけで 暖かいもカワイイも叶っちゃうアイテム◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

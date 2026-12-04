@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12235487",
   "url": "https://www.dot-st.tw/SalePage/Index/12235487",
-  "title": "studio CLIP抗菌輕量短筒側鬆緊短靴-二色-1068242",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235487/0/639304239424830000?v=1",
-  "current_price": 2290,
+  "title": "studio CLIP 【網路限定12價】抗菌輕量短筒側鬆緊短靴-二色-1068242",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235487/0/639319749296430000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-10-14",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1512,
+    "amount": 778,
+    "pct": 34.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

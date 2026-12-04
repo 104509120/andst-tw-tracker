@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1672
     }
   ],
   "salepage_id": "12254104",
   "url": "https://www.dot-st.tw/SalePage/Index/12254104",
   "title": "studio CLIP蓬鬆可愛短版毛絨背心上衣-三色-863060",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254104/0/639293857648530000?v=1",
-  "current_price": 2090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254104/0/639319749296430000?v=1",
+  "current_price": 1672,
   "original_price": 2090,
-  "min_price": 2090,
+  "min_price": 1672,
   "max_price": 2090,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "バランスのとりやすいショート丈 素材感が可愛いショートボアベスト\n\n【素材】\n小さめのくるくるとしたふんわり感が可愛いファーを使用。\nやわらかな着心地も特徴です。\n【デザイン】\nふんわり感が可愛いショートベスト。\n一番上にスナップ釦が付いており、閉めたり羽織ったりとスタイリングの幅が広がる一着。\nゆとりがありながらもコンパクトな着丈となっており、長めのトップスやチュニックともバランスが取りやすいのも嬉しいポイントです。\nベスト ジレ ボア\n\n【スタイリング】\nワイドパンツやデニムなどにスウェットやロンTと合わせたカジュアルなスタイリングにプラスしていただくのがおすすめ。\n思いきりレディライクなチュニックやワンピースと合わせていただくのも◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2090,
+    "to": 1672,
+    "amount": 418,
+    "pct": 20.0
+  }
 }

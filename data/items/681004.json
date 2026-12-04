@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2093
     }
   ],
   "salepage_id": "12298872",
   "url": "https://www.dot-st.tw/SalePage/Index/12298872",
   "title": "GLOBAL WORK女輕盈保暖翻領飛行外套-二色-681004",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298872/0/639305073894770000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298872/0/639318960370670000?v=1",
+  "current_price": 2093,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2093,
   "max_price": 2990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "生地と同色のドットボタンで洗練された印象\n\n・機能 保湿 軽量 撥水\n・デザイン バランスの良いAラインシルエットに前振りで付いている袖で、柔らかい印象のステンカラーコート。\n裾にドロスト入りで、絞ればブルゾンのようなシルエットも楽しめます。\n生地と同色ボタンで、高見え。\n袖口内側にリブ付きで風の侵入を防ぎ、薄中綿(エアサーマル)が入っているので、冬まで暖かく着られます。\nほどよい厚みに少しシボ感のある生地で、シンプルながらも存在感のある一着です。\n・おすすめスタイリング お尻がしっかりと隠れる丈感なので、パンツスタイルがおすすめ。\nトレンドのハーフパンツにロングブーツで合わせた、フェミニンなスタイリングもおすすめです。\nアウター 軽い ライトアウター 防寒 襟付き カジュアル 羽織 お出かけ アウトドア ナイロン",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2093,
+    "amount": 897,
+    "pct": 30.0
+  }
 }

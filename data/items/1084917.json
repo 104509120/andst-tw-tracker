@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1592
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12237863",
   "url": "https://www.dot-st.tw/SalePage/Index/12237863",
-  "title": "LAKOLE女時髦細燈芯絨假兩件洋裝-三色-1084917",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237863/0/639316296453000000?v=1",
-  "current_price": 1592,
+  "title": "LAKOLE【網路限定12價】女時髦細燈芯絨假兩件洋裝-三色-1084917",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237863/0/639319749264700000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
-  "min_price": 1355,
+  "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1592,
+    "to": 1212,
+    "amount": 380,
+    "pct": 23.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 245
+    },
+    {
+      "date": "2026-12-04",
+      "price": 196
     }
   ],
   "salepage_id": "11101836",
   "url": "https://www.dot-st.tw/SalePage/Index/11101836",
   "title": "LAKOLE甜點包包吊飾-一色-493936",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11101836/0/639306064123770000?v=1",
-  "current_price": 245,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11101836/0/639319749261630000?v=1",
+  "current_price": 196,
   "original_price": 490,
-  "min_price": 245,
+  "min_price": 196,
   "max_price": 490,
   "listed_date": "2025-09-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 245,
+    "to": 196,
+    "amount": 49,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

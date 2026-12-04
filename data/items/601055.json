@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2490
     }
   ],
   "salepage_id": "11521717",
   "url": "https://www.dot-st.tw/SalePage/Index/11521717",
   "title": "LOWRYS FARM女拼接蕾絲復古丹寧直筒寬褲-六色-601055",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11521717/0/639312230197630000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11521717/0/639319743301670000?v=1",
+  "current_price": 2490,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2490,
   "max_price": 2990,
   "listed_date": "2026-01-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2490,
+    "amount": 500,
+    "pct": 16.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

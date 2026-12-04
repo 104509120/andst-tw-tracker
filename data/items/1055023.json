@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1690
     }
   ],
   "salepage_id": "12198721",
   "url": "https://www.dot-st.tw/SalePage/Index/12198721",
   "title": "LEPSIM植絨後鬆緊牛仔丹寧褲-二色-1055023",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198721/0/639316296349200000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198721/0/639319868822030000?v=1",
+  "current_price": 1690,
   "original_price": 2690,
   "min_price": 1655,
   "max_price": 2690,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1690,
+    "amount": 200,
+    "pct": 10.6
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1055023/",

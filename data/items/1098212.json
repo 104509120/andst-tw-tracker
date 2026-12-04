@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1190
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12264874",
   "url": "https://www.dot-st.tw/SalePage/Index/12264874",
-  "title": "JEANASIS柔軟羅紋長袖T恤-五色-1098212",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264874/0/639318338251930000?v=1",
-  "current_price": 1190,
+  "title": "JEANASIS【網路限定12價】柔軟羅紋長袖T恤-五色-1098212",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264874/0/639319743227500000?v=1",
+  "current_price": 912,
   "original_price": 1490,
-  "min_price": 1190,
+  "min_price": 912,
   "max_price": 1490,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が肌触りの良さや着心地の良さを評価しています。特に、袖が長めで裾がラウンドになっているデザインが可愛いと感じる方が多く、重ね着や一枚での着用に便利であるとの意見が多数あります。また、色違いでの購入を希望する方も多く、特にブラウンやブラックのボーダーが人気です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1190,
+    "to": 912,
+    "amount": 278,
+    "pct": 23.4
+  }
 }

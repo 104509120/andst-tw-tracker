@@ -8,26 +8,30 @@
     {
       "date": "2026-11-27",
       "price": 2016
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "12130715",
   "url": "https://www.dot-st.tw/SalePage/Index/12130715",
-  "title": "◎index女grove袖長可調後背打摺短袖襯衫-兩色-76883031 NT$2,016",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12130715/0/639312965987700000?v=1",
-  "current_price": 2016,
+  "title": "◎index女grove袖長可調後背打摺短袖襯衫-兩色-76883031 NT$1,812",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12130715/0/639319740253930000?v=1",
+  "current_price": 1812,
   "original_price": 2880,
-  "min_price": 2016,
+  "min_price": 1812,
   "max_price": 2880,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-27",
-    "from": 2856,
-    "to": 2016,
-    "amount": 840,
-    "pct": 29.4
+    "date": "2026-12-04",
+    "from": 2016,
+    "to": 1812,
+    "amount": 204,
+    "pct": 10.1
   },
   "jp": {
     "checked_at": "2026-12-01",

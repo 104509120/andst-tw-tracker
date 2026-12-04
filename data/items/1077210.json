@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12268820",
   "url": "https://www.dot-st.tw/SalePage/Index/12268820",
-  "title": "repipi armario童拼接荷葉邊牛仔短裙-四色-1077210",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268820/0/639317230159330000?v=1",
-  "current_price": 1290,
+  "title": "repipi armario【網路限定12價】童拼接荷葉邊牛仔短裙-四色-1077210",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268820/0/639319869500270000?v=1",
+  "current_price": 812,
   "original_price": 1690,
-  "min_price": 1290,
+  "min_price": 812,
   "max_price": 1690,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\nデニムとレースの切り替えデザインが可愛いと多くの方が感じており、何にでも合わせやすいと評価されています。ウエスト調節機能があるため、大きめサイズを選んでも問題なく、満足度が高いです。子供用としても安心して着用でき、インパンツが付いているため、透ける心配がない点が好評です。セットアップでの着用が特にお洒落で可愛いと感じる方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 812,
+    "amount": 478,
+    "pct": 37.1
+  }
 }

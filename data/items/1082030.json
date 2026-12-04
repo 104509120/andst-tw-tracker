@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1990
     }
   ],
   "salepage_id": "12190532",
   "url": "https://www.dot-st.tw/SalePage/Index/12190532",
   "title": "PAGEBOY男女PBLIM系列附格紋領巾寬版西裝長褲-二色-1082030",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190532/0/639317229574870000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190532/0/639319752348100000?v=1",
+  "current_price": 1990,
   "original_price": 3690,
-  "min_price": 2255,
+  "min_price": 1990,
   "max_price": 3690,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1990,
+    "amount": 500,
+    "pct": 20.1
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/pageboy/disp/item/1082030/",

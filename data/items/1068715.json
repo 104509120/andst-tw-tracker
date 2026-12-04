@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12198720",
   "url": "https://www.dot-st.tw/SalePage/Index/12198720",
-  "title": "LEPSIM機能款刷毛抽繩長版背心-三色-1068715",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198720/0/639318069727700000?v=1",
-  "current_price": 1290,
+  "title": "LEPSIM【網路限定12價】機能款刷毛抽繩長版背心-三色-1068715",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198720/0/639319752318170000?v=1",
+  "current_price": 912,
   "original_price": 2290,
-  "min_price": 1290,
+  "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1590,
-    "to": 1290,
-    "amount": 300,
-    "pct": 18.9
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 912,
+    "amount": 378,
+    "pct": 29.3
   },
   "jp": {
     "checked_at": "2026-11-27",

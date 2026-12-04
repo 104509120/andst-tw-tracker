@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 596
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "12090436",
   "url": "https://www.dot-st.tw/SalePage/Index/12090436",
-  "title": "LAKOLE女滑順飄逸藝術印花長褲-四色-1023223",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090436/0/639316296453000000?v=1",
-  "current_price": 596,
+  "title": "LAKOLE【網路限定12價】女滑順飄逸藝術印花長褲-四色-1023223",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090436/0/639319749264700000?v=1",
+  "current_price": 512,
   "original_price": 1490,
-  "min_price": 555,
+  "min_price": 512,
   "max_price": 1490,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 596,
+    "to": 512,
+    "amount": 84,
+    "pct": 14.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

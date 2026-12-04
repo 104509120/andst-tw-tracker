@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "11867307",
   "url": "https://www.dot-st.tw/SalePage/Index/11867307",
-  "title": "LAKOLE男時髦印花不易皺短褲-三色-740729",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11867307/0/639316296447230000?v=1",
-  "current_price": 590,
+  "title": "LAKOLE【網路限定12價】男時髦印花不易皺短褲-三色-740729",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11867307/0/639319749268230000?v=1",
+  "current_price": 512,
   "original_price": 1290,
   "min_price": 455,
   "max_price": 1290,
   "listed_date": "2026-06-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 590,
+    "to": 512,
+    "amount": 78,
+    "pct": 13.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

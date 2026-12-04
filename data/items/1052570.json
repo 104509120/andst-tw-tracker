@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 845
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "12151253",
   "url": "https://www.dot-st.tw/SalePage/Index/12151253",
-  "title": "LAKOLE男透膚漸層格紋長袖襯衫-三色-1052570",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151253/0/639317323521500000?v=1",
-  "current_price": 845,
+  "title": "LAKOLE【網路限定12價】男透膚漸層格紋長袖襯衫-三色-1052570",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151253/0/639319877489000000?v=1",
+  "current_price": 512,
   "original_price": 1690,
-  "min_price": 755,
+  "min_price": 512,
   "max_price": 1690,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 845,
+    "to": 512,
+    "amount": 333,
+    "pct": 39.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

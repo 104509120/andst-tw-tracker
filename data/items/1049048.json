@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12025411",
   "url": "https://www.dot-st.tw/SalePage/Index/12025411",
-  "title": "LEPSIM寬版肩帶多WAY拉鍊網紗拼接背心-三色-1049048",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12025411/0/639318069727700000?v=1",
-  "current_price": 1590,
+  "title": "LEPSIM【網路限定12價】寬版肩帶多WAY拉鍊網紗拼接背心-三色-1049048",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12025411/0/639319752318170000?v=1",
+  "current_price": 912,
   "original_price": 2290,
-  "min_price": 1590,
+  "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-07-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1590,
+    "to": 912,
+    "amount": 678,
+    "pct": 42.6
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1049048/",

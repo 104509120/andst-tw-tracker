@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 712
     }
   ],
   "salepage_id": "12197480",
   "url": "https://www.dot-st.tw/SalePage/Index/12197480",
-  "title": "LEPSIM雲朵柔軟感天鵝絨下擺抽繩開襟罩衫上衣-三色-839424",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197480/0/639318069727700000?v=1",
-  "current_price": 990,
+  "title": "LEPSIM【網路限定12價】雲朵柔軟感天鵝絨下擺抽繩開襟罩衫上衣-三色-839424",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197480/0/639319752314170000?v=1",
+  "current_price": 712,
   "original_price": 1890,
-  "min_price": 990,
+  "min_price": 712,
   "max_price": 1890,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 990,
+    "to": 712,
+    "amount": 278,
+    "pct": 28.1
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/839424/",

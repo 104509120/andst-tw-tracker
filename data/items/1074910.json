@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1323
     }
   ],
   "salepage_id": "12268789",
   "url": "https://www.dot-st.tw/SalePage/Index/12268789",
   "title": "repipi armario機能撞色抽繩後背包-三色-1074910",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268789/0/639307807378100000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268789/0/639319752422670000?v=1",
+  "current_price": 1323,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1323,
   "max_price": 1890,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1323,
+    "amount": 567,
+    "pct": 30.0
+  }
 }

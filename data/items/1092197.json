@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12241500",
   "url": "https://www.dot-st.tw/SalePage/Index/12241500",
-  "title": "Heather氣質半月型2WAY斜背肩背包-三色-1092197",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241500/0/639316288336870000?v=1",
-  "current_price": 1790,
+  "title": "Heather【網路限定12價】氣質半月型2WAY斜背肩背包-三色-1092197",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241500/0/639319743119730000?v=1",
+  "current_price": 1212,
   "original_price": 2690,
-  "min_price": 1455,
+  "min_price": 1212,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "【デザイン】\n斜め掛けも◎肩掛けも◎ スタイリングに合わせてショルダーの長さをチェンジ出来ちゃう 2WAY仕様のショルダーバッグ。\nペットボトルが納まるサイズ感も嬉しい♪ 存在感のあるフォルムはコーデのアクセントにも◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1790,
+    "to": 1212,
+    "amount": 578,
+    "pct": 32.3
+  }
 }

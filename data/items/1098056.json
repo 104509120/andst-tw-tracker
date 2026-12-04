@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 1155
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12284490",
   "url": "https://www.dot-st.tw/SalePage/Index/12284490",
-  "title": "studio CLIP【網路限定55價】雙面穿混色V領針織套頭衫上衣-三色-1098056",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284490/0/639318086117170000?v=1",
-  "current_price": 1155,
+  "title": "studio CLIP 【網路限定12價】雙面穿混色V領針織套頭衫上衣-三色-1098056",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284490/0/639319749295000000?v=1",
+  "current_price": 1112,
   "original_price": 1690,
-  "min_price": 1155,
+  "min_price": 1112,
   "max_price": 1690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n多くの方が、軽やかで柔らかな生地感や、ブルーやオレンジなどの美しい色合いを高く評価しています。特に、前後で着用できる2wayデザインや、カーディガンとしてもニットとしても楽しめる点が好評です。着心地の良さや柔らかい素材感も多くのレビューで言及されており、季節に応じた着回しができることが魅力とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1690,
-    "to": 1155,
-    "amount": 535,
-    "pct": 31.7
+    "date": "2026-12-04",
+    "from": 1155,
+    "to": 1112,
+    "amount": 43,
+    "pct": 3.7
   }
 }

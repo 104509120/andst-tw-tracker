@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 745
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "listed_date": "2026-08-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "salepage_id": "12111474",
   "url": "https://www.dot-st.tw/SalePage/Index/12111474",
-  "title": "LAKOLE女假兩件條紋細肩帶設計上衣-三色-1056019",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12111474/0/639312242765570000?v=1",
-  "current_price": 745,
+  "title": "LAKOLE【網路限定12價】女假兩件條紋細肩帶設計上衣-三色-1056019",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12111474/0/639319749201930000?v=1",
+  "current_price": 612,
   "original_price": 1490,
   "first_seen": "2026-11-26",
-  "min_price": 745,
+  "min_price": 612,
   "max_price": 1490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 745,
+    "to": 612,
+    "amount": 133,
+    "pct": 17.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

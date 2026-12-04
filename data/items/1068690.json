@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12301386",
   "url": "https://www.dot-st.tw/SalePage/Index/12301386",
   "title": "LEPSIM多款領型羅紋長袖內搭上衣-三色-1068690",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301386/0/639300806787900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301386/0/639319752314170000?v=1",
+  "current_price": 990,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 990,
   "max_price": 1490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n很多人都評價領子的設計很可愛，尤其是大領子是協調的焦點，也有很多人的意見。它因穿著舒適、易於與各種服裝搭配而廣受歡迎。將其與針織衫和開襟衫搭配特別受歡迎，許多人發現將其作為內層穿著很有趣。另外，有人說蕾絲領子增添了點睛之筆，適合日常穿著。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
+  }
 }

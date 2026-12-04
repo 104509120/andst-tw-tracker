@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "11867282",
   "url": "https://www.dot-st.tw/SalePage/Index/11867282",
-  "title": "LAKOLE男潮流幽靈連帽T恤上衣-三色-662049",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11867282/0/639316296447230000?v=1",
-  "current_price": 690,
+  "title": "LAKOLE【網路限定12價】男潮流幽靈連帽T恤上衣-三色-662049",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11867282/0/639319749282870000?v=1",
+  "current_price": 512,
   "original_price": 1490,
-  "min_price": 555,
+  "min_price": 512,
   "max_price": 1490,
   "listed_date": "2026-06-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 690,
+    "to": 512,
+    "amount": 178,
+    "pct": 25.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

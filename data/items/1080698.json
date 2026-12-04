@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 3090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2490
     }
   ],
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "salepage_id": "12299926",
   "url": "https://www.dot-st.tw/SalePage/Index/12299926",
   "title": "HARE女假兩件式蕾絲拼接綁帶休閒上衣-二色-1080698",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299926/0/639316332205770000?v=1",
-  "current_price": 3090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299926/0/639319755758530000?v=1",
+  "current_price": 2490,
   "original_price": 3090,
   "first_seen": "2026-11-26",
-  "min_price": 3090,
+  "min_price": 2490,
   "max_price": 3090,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3090,
+    "to": 2490,
+    "amount": 600,
+    "pct": 19.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "ok",

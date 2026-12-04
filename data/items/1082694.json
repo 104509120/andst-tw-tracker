@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1490
     }
   ],
   "salepage_id": "12285031",
   "url": "https://www.dot-st.tw/SalePage/Index/12285031",
   "title": "LEPSIM多款圖案照片印花刷毛T恤上衣-四色-1082694",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285031/0/639313850479370000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285031/0/639319868886270000?v=1",
+  "current_price": 1490,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\nデザインや色味が可愛いと感じる方が多く、特にカーキやピンクの組み合わせが人気です。着心地が良く、柔らかい生地感やゆったりとしたサイズ感が好評で、様々なボトムスに合わせやすいとの意見もあります。また、洗濯後もほつれが少なく、長く着られるという点が評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
+  }
 }

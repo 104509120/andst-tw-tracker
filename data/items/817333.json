@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1341
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "salepage_id": "12336202",
   "url": "https://www.dot-st.tw/SalePage/Index/12336202",
   "title": "GLOBAL WORK女保暖刷毛俐落直筒鬆緊長褲-六色-817333",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336202/0/639318901327230000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336202/0/639319826403730000?v=1",
+  "current_price": 1341,
   "original_price": 1490,
   "first_seen": "2026-11-26",
-  "min_price": 1490,
+  "min_price": 1341,
   "max_price": 1490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1341,
+    "amount": 149,
+    "pct": 10.0
+  },
   "jp": {
     "checked_at": "2026-11-29",
     "status": "pending_render",

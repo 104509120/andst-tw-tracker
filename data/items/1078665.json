@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12324608",
   "url": "https://www.dot-st.tw/SalePage/Index/12324608",
-  "title": "studio CLIP拼接喇叭剪裁針織背心上衣-二色-1078665",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324608/0/639318086159900000?v=1",
-  "current_price": 1690,
+  "title": "studio CLIP 【網路限定12價】拼接喇叭剪裁針織背心上衣-二色-1078665",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324608/0/639319749296430000?v=1",
+  "current_price": 1112,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1112,
   "max_price": 1690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "昨年好評だったアイテムがブラッシュアップして今季も登場！\n秋のレイヤードスタイルにぴったりなニットキャミベスト\n\n【素材】\n起毛感のあるふっくらとしたストレッチヤーンを使用。\n柔らかな肌触りが特徴です。\n【デザイン】\n7ゲージで作成された裾切り替えフレアシルエットのニットキャミベスト。\n昨年好評だったキャミベストが素材・シルエットをブラッシュアップして今季も登場です！\n好評だったフレアシルエットはそのままに、すっきりとしたシルエットになっています。\nベスト ジレ\n\n【スタイリング】\nインナー次第で様々なスタイリングを楽しめる一着。\nシャツやブラウス、Tシャツ合わせがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1112,
+    "amount": 578,
+    "pct": 34.2
+  }
 }

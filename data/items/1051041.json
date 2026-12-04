@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12281712",
   "url": "https://www.dot-st.tw/SalePage/Index/12281712",
-  "title": "repipi armario毛絨連帽抽繩外套-三色-1051041",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281712/0/639313859453900000?v=1",
-  "current_price": 2490,
+  "title": "repipi armario【網路限定12價】毛絨連帽抽繩外套-三色-1051041",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281712/0/639319752423570000?v=1",
+  "current_price": 1512,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1512,
   "max_price": 2490,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン レピピ定番のモコモコファーフーディ。\nもこもこなファーでトレンド感＆大人っぽい雰囲気に。\nお袖にはtwinRの刺繍ロゴ入りでワンポイントに。\nフードの裏地もファーで後ろ姿もふんわりボリューム感のシルエットがカワイイ。\nどんなボトムとも合わせやすく、裾はドローコード付きなので コーデやシーンによってシルエットの変化も叶います！\n◆素材 ふわふわ、モコモコなフェイクファー素材。\nおうちの洗濯機で洗濯していただけます◎ ◆サイズ感 ゆったり\n\n◆スタイリング ミニボトム×レースアップブーツやエンジニアブーツ、ウエスタンブーツなどで あまめお姉さんな着こなしがオススメ。\nデニムパンツ合わせでカジュアルGIRLYな着こなしも。\nミトンやマフラー、イヤーマフなど冬の小物を合わせるのも 季節感がたっぷりでカワイイ着こなしに♪",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1512,
+    "amount": 978,
+    "pct": 39.3
+  }
 }

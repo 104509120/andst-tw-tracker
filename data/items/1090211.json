@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1183
     }
   ],
   "salepage_id": "12316169",
   "url": "https://www.dot-st.tw/SalePage/Index/12316169",
   "title": "studio CLIP小毛圈蝙蝠袖長版上衣-三色-1090211",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316169/0/639318086147630000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316169/0/639319749295000000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ゆったりとした着心地の良い一枚 安心感のある長め着丈のドルマンチュニック\n\n【素材】\n適度に地厚でしなやかさもある裏毛素材を使用。\n着心地の良さも特徴です。\n【デザイン】\n安心感のある長め丈のドルマンチュニック。\nゆったりとしたドルマンスリーブで、女性らしい印象に◎ パンツにもスカートにも合わせやすいので着こなしの幅が広がります。\n\n【スタイリング】\nデニムやチノパン合わせでカジュアルにご着用いただくのがおすすめ。\nナロースカートやフレアスカートと合わせた女性らしい着こなしも素敵です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

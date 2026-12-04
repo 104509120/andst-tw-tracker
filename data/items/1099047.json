@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "12290315",
   "url": "https://www.dot-st.tw/SalePage/Index/12290315",
-  "title": "JEANASIS後腰鬆緊打褶寬版中長褲-三色-1099047",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290315/0/639318338285700000?v=1",
-  "current_price": 2290,
+  "title": "JEANASIS【網路限定12價】後腰鬆緊打褶寬版中長褲-三色-1099047",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290315/0/639319743227500000?v=1",
+  "current_price": 1812,
   "original_price": 2990,
-  "min_price": 2290,
+  "min_price": 1812,
   "max_price": 2990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ゆるっと穿いてサマになるシルエットが魅力♪ 今季取り入れたいクラシカルなバミューダパンツ\n\n■Design 今季注目のバミューダパンツをひざ下の長め丈で仕上げました。\nルーズなワイドシルエットでスタイリングにこなれ感をプラスします。\nウエストにタックを左右2本ずつ入れ、ウエスト周りをカバーしつつ、すっきりとした印象に。\nベーシックなカラーバリエーションで、お手持ちのアイテムとすぐにスタイリングを楽しめます。\nウエストの後ろにゴムを入れることで、着心地◎ ■Material ストンと落ち感のある生地を使用。\nサラッとした肌触りで、シーズンレスに楽しめます。\n裏地付きでインナーが響きにくいところも◎ ■Styling 丈感を生かし、足元はブーツやソックス×シューズが◎ オーバーサイズのニットやスウェットを合わせたカジュアルなスタイリングはもちろん、シャツやジャケットを合わせたキレイめスタイルもオススメです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1812,
+    "amount": 478,
+    "pct": 20.9
+  }
 }

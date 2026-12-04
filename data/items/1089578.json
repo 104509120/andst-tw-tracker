@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2290
     }
   ],
   "salepage_id": "12264867",
   "url": "https://www.dot-st.tw/SalePage/Index/12264867",
   "title": "JEANASIS扁帶紗寬版抽繩長袖針織上衣-三色-1089578",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264867/0/639312229746670000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264867/0/639319743227500000?v=1",
+  "current_price": 2290,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2290,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、可愛いデザインや着心地の良さを評価しています。オーバーサイズのシルエットが好評で、ゆったりとした着用感が楽しめると感じる方が多数いらっしゃいます。柔らかい素材感や透け感のない仕上がりも好評で、体型カバーやスタイルアップが期待できるデザインが魅力的です。また、サイドのドロストデザインや多様な着方ができる点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
+  }
 }

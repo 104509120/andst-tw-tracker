@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1352
     }
   ],
   "salepage_id": "12306371",
   "url": "https://www.dot-st.tw/SalePage/Index/12306371",
   "title": "studio CLIP復古小高領套頭針織衫上衣-二色-1075675",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306371/0/639318907205600000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306371/0/639319749295000000?v=1",
+  "current_price": 1352,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1352,
   "max_price": 1690,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "レトロヴィンテージがポイント シンプルながら細部のディテールにこだわった長袖ニット\n\n【素材】\nスッキリと見える肌触りの良い綿混素材を使用。\n【デザイン】\n14ゲージで作成されたパターンメッシュアイレット柄のボトルネックプルオーバー。\n身体を拾い過ぎない程よいサイズ感で1枚着としても着用可能。インナーとしてももたつかずスッキリとしたサイズ感が◎ 今季トレンドのパターンメッシュ柄を取り入れ、レトロヴィンテージな印象に。\n\n【スタイリング】\nサロペットのインナー使いやボリュームのあるボトムスにスッキリトップスのバランスコーデがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1352,
+    "amount": 338,
+    "pct": 20.0
+  }
 }

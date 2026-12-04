@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "10688948",
   "url": "https://www.dot-st.tw/SalePage/Index/10688948",
-  "title": "LAKOLE【官網獨售】女柔美網紗吊帶可拆直筒長褲-三色-327799",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10688948/0/639319052510200000?v=1",
-  "current_price": 690,
+  "title": "LAKOLE【網路限定12價】【官網獨售】女柔美網紗吊帶可拆直筒長褲-三色-327799",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10688948/0/639319749201930000?v=1",
+  "current_price": 612,
   "original_price": 1990,
-  "min_price": 690,
+  "min_price": 612,
   "max_price": 1990,
   "listed_date": "2025-04-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 690,
+    "to": 612,
+    "amount": 78,
+    "pct": 11.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

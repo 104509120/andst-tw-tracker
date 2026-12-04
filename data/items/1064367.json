@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 445
+    },
+    {
+      "date": "2026-12-04",
+      "price": 312
     }
   ],
   "salepage_id": "12151258",
   "url": "https://www.dot-st.tw/SalePage/Index/12151258",
-  "title": "LAKOLE【品牌好友｜曾敬驊 江齊著用款】女凹凸紋理透膚亨利領長袖上衣-四色-1064367",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151258/0/639310374285800000?v=1",
-  "current_price": 445,
+  "title": "LAKOLE【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】女凹凸紋理透膚亨利領長袖上衣-四色-1064367",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151258/0/639319877494000000?v=1",
+  "current_price": 312,
   "original_price": 890,
-  "min_price": 445,
+  "min_price": 312,
   "max_price": 890,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 445,
+    "to": 312,
+    "amount": 133,
+    "pct": 29.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

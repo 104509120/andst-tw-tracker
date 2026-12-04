@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "salepage_id": "12343777",
   "url": "https://www.dot-st.tw/SalePage/Index/12343777",
-  "title": "PAGEBOY復古格紋2WAY寬版襯衫上衣-三色-1088946",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343777/0/639318092107300000?v=1",
-  "current_price": 2490,
+  "title": "PAGEBOY【網路限定12價】復古格紋2WAY寬版襯衫上衣-三色-1088946",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343777/0/639319752348100000?v=1",
+  "current_price": 1812,
   "original_price": 2490,
   "first_seen": "2026-11-28",
-  "min_price": 2490,
+  "min_price": 1812,
   "max_price": 2490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1812,
+    "amount": 678,
+    "pct": 27.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

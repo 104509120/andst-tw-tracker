@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 3143
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2912
     }
   ],
   "salepage_id": "12195611",
   "url": "https://www.dot-st.tw/SalePage/Index/12195611",
-  "title": "RAGEBLUE【品牌好友｜曾敬驊 江齊著用款】男女LUXEASY系列光澤感垂墜皮革領雙拉鍊氣球外套-四色-1051653",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195611/0/639318190730700000?v=1",
-  "current_price": 3143,
+  "title": "RAGEBLUE【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】男女LUXEASY系列光澤感垂墜皮革領雙頭拉鍊氣球外套-四色-1051653",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195611/0/639319822473600000?v=1",
+  "current_price": 2912,
   "original_price": 4490,
-  "min_price": 3143,
+  "min_price": 2912,
   "max_price": 4490,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 4490,
-    "to": 3143,
-    "amount": 1347,
-    "pct": 30.0
+    "date": "2026-12-04",
+    "from": 3143,
+    "to": 2912,
+    "amount": 231,
+    "pct": 7.3
   },
   "jp": {
     "checked_at": "2026-12-01",

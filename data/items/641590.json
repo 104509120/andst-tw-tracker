@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 343
+    },
+    {
+      "date": "2026-12-04",
+      "price": 245
     }
   ],
   "salepage_id": "11985415",
   "url": "https://www.dot-st.tw/SalePage/Index/11985415",
   "title": "LAKOLE網眼扁平收納包M-三色-641590",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985415/0/639300050920830000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985415/0/639319749284870000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-07-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

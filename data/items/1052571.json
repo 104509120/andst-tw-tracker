@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12177373",
   "url": "https://www.dot-st.tw/SalePage/Index/12177373",
   "title": "Heather【PEACH JOHN聯名】碎花層次荷葉托特包-二色-1052571",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177373/0/639257813827130000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177373/0/639319743119730000?v=1",
+  "current_price": 990,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 990,
   "max_price": 1490,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

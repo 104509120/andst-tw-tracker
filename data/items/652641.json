@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2745
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2512
     }
   ],
   "salepage_id": "11667358",
   "url": "https://www.dot-st.tw/SalePage/Index/11667358",
-  "title": "HARE男短版異材質拼接排釦西裝外套-三色-652641",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11667358/0/639319015325600000?v=1",
-  "current_price": 2745,
+  "title": "HARE【網路限定12價】男短版異材質拼接排釦西裝外套-三色-652641",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11667358/0/639319755543130000?v=1",
+  "current_price": 2512,
   "original_price": 5490,
-  "min_price": 2745,
+  "min_price": 2512,
   "max_price": 5490,
   "listed_date": "2026-03-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2745,
+    "to": 2512,
+    "amount": 233,
+    "pct": 8.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12324610",
   "url": "https://www.dot-st.tw/SalePage/Index/12324610",
-  "title": "studio CLIP鏤空花紋針織背心上衣-三色-1078728",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324610/0/639318086162430000?v=1",
-  "current_price": 1690,
+  "title": "studio CLIP 【網路限定12價】鏤空花紋針織背心上衣-三色-1078728",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324610/0/639319749296430000?v=1",
+  "current_price": 1112,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1112,
   "max_price": 1690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "秋冬コーデにプラスワンしたい 裾のフリルが大人フェミニンなニットベスト\n\n【素材】\n起毛感のある軽くソフトな風合いが特徴の素材を使用。\n【デザイン】\n5ゲージで作成された透かし柄のニットベスト。\nAラインシルエットがポイントの透かし柄のニットベスト。着用時の自然な裾のフレア感が新鮮な1枚です。\nベスト ジレ\n\n【スタイリング】\nブラウスやTシャツの上に重ねたレーヤードトップスコーデがおススメ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1112,
+    "amount": 578,
+    "pct": 34.2
+  }
 }

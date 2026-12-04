@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3412
     }
   ],
   "salepage_id": "12264852",
   "url": "https://www.dot-st.tw/SalePage/Index/12264852",
-  "title": "JEANASIS雙面穿尼龍鋪棉飛行外套-三色-1068717",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264852/0/639307647537770000?v=1",
-  "current_price": 3990,
+  "title": "JEANASIS【網路限定12價】雙面穿尼龍鋪棉飛行外套-三色-1068717",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264852/0/639319743227500000?v=1",
+  "current_price": 3412,
   "original_price": 5990,
-  "min_price": 3990,
+  "min_price": 3412,
   "max_price": 5990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n軽くて楽に着られる点が評価されており、丈感も適度でボトムとの合わせやすさが好評です。シンプルながら存在感があり、明るいカラーが顔映りを良くするとの意見が多く見られます。リブ部分が風を防ぎ、真冬でも着用可能との声もあり、秋から春まで幅広く活躍するアイテムとして重宝されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3990,
+    "to": 3412,
+    "amount": 578,
+    "pct": 14.5
+  }
 }

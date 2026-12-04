@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1912
     }
   ],
   "salepage_id": "12319610",
   "url": "https://www.dot-st.tw/SalePage/Index/12319610",
-  "title": "niko and男時尚剪裁側口袋拉鍊寬褲長褲-二色-1055343",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319610/0/639318160245030000?v=1",
-  "current_price": 1990,
+  "title": "niko and【網路限定12價】男時尚剪裁側口袋拉鍊寬褲長褲-二色-1055343",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319610/0/639319749342300000?v=1",
+  "current_price": 1912,
   "original_price": 2490,
-  "min_price": 1955,
+  "min_price": 1912,
   "max_price": 2490,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\nデザインが気に入っている方が多く、特にアクセントとなるポケットやジップデザインが評価されています。オーバーサイズでの着用感がちょうど良いと感じる方もいらっしゃいます。形が綺麗であたたかいという意見もあり、冬に活躍しそうという期待が寄せられています。履き心地が良いとの声もあり、普段着としての活用ができる点が高く評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1912,
+    "amount": 78,
+    "pct": 3.9
+  }
 }

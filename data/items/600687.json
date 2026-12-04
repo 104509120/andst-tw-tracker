@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1455
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1545
     }
   ],
   "salepage_id": "11519647",
   "url": "https://www.dot-st.tw/SalePage/Index/11519647",
-  "title": "studio CLIP【網路限定55價】寬鬆口袋水洗感丹寧外套夾克《CLIP denim》-三色-600687",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11519647/0/639313843022370000?v=1",
-  "current_price": 1455,
+  "title": "studio CLIP寬鬆口袋水洗感丹寧外套夾克《CLIP denim》-三色-600687",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11519647/0/639319772364030000?v=1",
+  "current_price": 1545,
   "original_price": 3090,
   "min_price": 1455,
   "max_price": 3090,
   "listed_date": "2026-01-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": null,

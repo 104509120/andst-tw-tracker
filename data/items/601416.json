@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1374
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1312
     }
   ],
   "salepage_id": "11548247",
   "url": "https://www.dot-st.tw/SalePage/Index/11548247",
-  "title": "niko and男條紋格紋長袖襯衫上衣-四色-601416",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11548247/0/639312242634300000?v=1",
-  "current_price": 1374,
+  "title": "niko and【網路限定12價】男條紋格紋長袖襯衫上衣-四色-601416",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11548247/0/639319749346100000?v=1",
+  "current_price": 1312,
   "original_price": 2290,
-  "min_price": 1374,
+  "min_price": 1312,
   "max_price": 2290,
   "listed_date": "2026-02-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1374,
+    "to": 1312,
+    "amount": 62,
+    "pct": 4.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

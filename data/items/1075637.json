@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1592
     }
   ],
   "salepage_id": "12316141",
   "url": "https://www.dot-st.tw/SalePage/Index/12316141",
   "title": "studio CLIP【官網/統一時代限定】馬海毛透膚貝殼邊針織衫上衣《natural by clip》-二色-1075637",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316141/0/639312048494530000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316141/0/639319749295000000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nヘアリーなモヘア混のＴＯＰ糸を使用しています。\n【デザイン】\n袖口と裾にあしらったさりげないスカラップがポイントのプルオーバー。\n甘すぎないスカラップの幅にこだわりました。\n緩めに編み立て、程よいシアー感を出すことで洗練された印象に仕上がっています。\n\n【スタイリング】\nＴシャツやブラウスとのレイヤードが楽しめる1枚です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

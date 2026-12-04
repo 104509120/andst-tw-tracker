@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12156769",
   "url": "https://www.dot-st.tw/SalePage/Index/12156769",
-  "title": "JEANASIS棉質鏤空線條針織背心-三色-1066484",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12156769/0/639312242799600000?v=1",
-  "current_price": 1290,
+  "title": "JEANASIS【網路限定12價】棉質鏤空線條針織背心-三色-1066484",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12156769/0/639319743227500000?v=1",
+  "current_price": 1212,
   "original_price": 2290,
-  "min_price": 1290,
+  "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-09-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1212,
+    "amount": 78,
+    "pct": 6.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

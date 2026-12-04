@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12240655",
   "url": "https://www.dot-st.tw/SalePage/Index/12240655",
-  "title": "LEPSIM單肩蕾絲拼接假兩件雙邊拉鍊長版上衣-三色-1068713",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240655/0/639318069727700000?v=1",
-  "current_price": 2290,
+  "title": "LEPSIM【網路限定12價】單肩蕾絲拼接假兩件雙邊拉鍊長版上衣-三色-1068713",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240655/0/639319752318170000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がデザインの可愛さや着回しのしやすさを評価しています。特に、サイドジップや裾のレースが魅力的で、オシャレに見える点が好評です。また、オフショルやレースのデザインが控えめでありながらもおしゃれで、年齢を問わず着用できるとの意見もあります。さらに、ボトムスとの相性が良く、カジュアルにも綺麗目にも着こなせる点が支持されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1512,
+    "amount": 778,
+    "pct": 34.0
+  }
 }

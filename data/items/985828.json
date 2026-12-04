@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 395
     }
   ],
   "salepage_id": "11146460",
   "url": "https://www.dot-st.tw/SalePage/Index/11146460",
   "title": "LAKOLE女多款造型前口袋收納包-三色-985828",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11146460/0/639317323427830000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11146460/0/639319749264700000?v=1",
+  "current_price": 395,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 395,
   "max_price": 790,
   "listed_date": "2025-09-26",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 395,
+    "amount": 395,
+    "pct": 50.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1255
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1145
     }
   ],
   "salepage_id": "12278193",
   "url": "https://www.dot-st.tw/SalePage/Index/12278193",
-  "title": "studio CLIP【網路限定55價】復古後蝴蝶結蕾絲馬甲背心上衣-二色-1057760",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278193/0/639313843022370000?v=1",
-  "current_price": 1255,
+  "title": "studio CLIP復古後蝴蝶結蕾絲馬甲背心上衣-二色-1057760",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278193/0/639319772388870000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1255,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "小物感覚でレイヤードが楽しめる スタイリングに取り入れやすいレースビスチェ\n\n【素材】\nコットンレースと生地をコンビニ使い合わせました。\n優しく繊細な印象の素材感です。\n【デザイン】\nトレンドのレイヤードスタイルが楽しめるレースビスチェ。\nはしごレースや細かいフラワーモチーフなど繊細なレースを縫い合わせてヴィンテージ感溢れた仕上がりに。\n肩紐を自由に調節できるので、インナーを選ばないのも嬉しいポイントです。\nトップス キャミソール レース ビスチェ\n\n【スタイリング】\nコーディネートの主役になり、小物のような感覚で取り入れやすいアイテム。\nデニムなどカジュアルなボトムから、少しピリッと綺麗めなボトムまで幅広いアイテムと好相性です。\nインナーはすっきりとタンクトップやTシャツ合わせがおすすめ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1255,
+    "to": 1145,
+    "amount": 110,
+    "pct": 8.8
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2490
     }
   ],
   "salepage_id": "12256524",
   "url": "https://www.dot-st.tw/SalePage/Index/12256524",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列寬羅紋絲絨感POLO針織上衣-三色-1074439",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256524/0/639312229725830000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256524/0/639319743227500000?v=1",
+  "current_price": 2490,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2490,
   "max_price": 2990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "■素材 なめらかで柔らかな風合いと、モール糸ならではの上品な光沢感が魅力のニット素材。\nワイドリブの凹凸感がアクセントになり、存在感のある表情に仕上げています。\n■デザイン 柔らかなモールニットをワイドリブで編み立て、表情のあるポロニットに仕上げました。\nシンプルなデザインに、あえてボタンをすべてブラックで統一することで、引き締まった印象に。\n素材の柔らかな風合いと、リブの立体感がポイントの一着です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2490,
+    "amount": 500,
+    "pct": 16.7
+  }
 }

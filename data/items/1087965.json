@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2190
     }
   ],
   "salepage_id": "12322091",
   "url": "https://www.dot-st.tw/SalePage/Index/12322091",
   "title": "LEPSIM不規則裙襬層次蛋糕長裙-二色-1087965",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322091/0/639307643190530000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322091/0/639319752314170000?v=1",
+  "current_price": 2190,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2190,
   "max_price": 2990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人欣賞不對稱設計和褶邊的可愛，以及它們輕盈且易於穿戴的事實。許多人發現造型很有趣，而且很容易搭配各種服裝。另外，有人說即使是胖胖的人也能穿得很舒服。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 2190,
+    "amount": 800,
+    "pct": 26.8
+  }
 }

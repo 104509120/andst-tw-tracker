@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 894
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "11694363",
   "url": "https://www.dot-st.tw/SalePage/Index/11694363",
-  "title": "LAKOLE男潮流假兩件層次感T恤上衣-三色-639819",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11694363/0/639313769994100000?v=1",
-  "current_price": 894,
+  "title": "LAKOLE【網路限定12價】男潮流假兩件層次感T恤上衣-三色-639819",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11694363/0/639319749268230000?v=1",
+  "current_price": 612,
   "original_price": 1490,
-  "min_price": 894,
+  "min_price": 612,
   "max_price": 1490,
   "listed_date": "2026-04-09",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 894,
+    "to": 612,
+    "amount": 282,
+    "pct": 31.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

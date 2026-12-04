@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1272
     }
   ],
   "salepage_id": "12316162",
   "url": "https://www.dot-st.tw/SalePage/Index/12316162",
   "title": "studio CLIP【官網/統一時代限定】純棉條紋寬鬆套頭上衣《natural by clip》-二色-1086588",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316162/0/639318086145570000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316162/0/639319749295000000?v=1",
+  "current_price": 1272,
   "original_price": 1590,
-  "min_price": 1590,
+  "min_price": 1272,
   "max_price": 1590,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nきれいな表面感でカジュアル過ぎないコットン100%の素材を使用しています。\n【デザイン】\n1枚はほしい、万能ボーダーTシャツです。\n春や秋は1枚で、冬はカーディガンのINとして3シーズン活躍してくれます。\n体型を拾わないゆったりとした身幅のリラックスシルエットも、キレイ目な素材感や首元のあしらいで部屋着に見えないようこだわりました。\n厚地過ぎないので、レイヤードしてもごわつかず、心地よく着られます。\n定番のブラック×アイボリーと今年らしいブラウン×ピンクの2色展開。\n配色に合わせたボーダーピッチにもこだわりました。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1590,
+    "to": 1272,
+    "amount": 318,
+    "pct": 20.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 3190
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3012
     }
   ],
   "salepage_id": "11901003",
   "url": "https://www.dot-st.tw/SalePage/Index/11901003",
-  "title": "HARE女前開衩拼接圖樣網紗寬版長褲-二色-666424",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11901003/0/639319015325600000?v=1",
-  "current_price": 3190,
+  "title": "HARE【網路限定12價】女前開衩拼接圖樣網紗寬版長褲-二色-666424",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11901003/0/639319754528670000?v=1",
+  "current_price": 3012,
   "original_price": 4590,
-  "min_price": 3190,
+  "min_price": 3012,
   "max_price": 4590,
   "listed_date": "2026-06-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3190,
+    "to": 3012,
+    "amount": 178,
+    "pct": 5.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

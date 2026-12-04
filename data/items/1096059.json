@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2812
     }
   ],
   "salepage_id": "12322098",
   "url": "https://www.dot-st.tw/SalePage/Index/12322098",
-  "title": "LEPSIM異材質拼接鋪棉抽繩軍裝風外套-四色-1096059",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322098/0/639318069727700000?v=1",
-  "current_price": 4490,
+  "title": "LEPSIM【網路限定12價】異材質拼接鋪棉抽繩軍裝風外套-四色-1096059",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322098/0/639319752318170000?v=1",
+  "current_price": 2812,
   "original_price": 4490,
-  "min_price": 4490,
+  "min_price": 2812,
   "max_price": 4490,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人稱讚這款外套的輕盈和溫暖，許多人發現可拆卸的毛領特別方便。人們喜歡這種獨特且獨一無二的設計，有人說它呈現出美麗的輪廓。此外，許多人表示它不會顯得笨重，很容易搭配休閒服裝，因此因其百搭性而廣受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4490,
+    "to": 2812,
+    "amount": 1678,
+    "pct": 37.4
+  }
 }

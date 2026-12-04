@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 845
+    },
+    {
+      "date": "2026-12-04",
+      "price": 512
     }
   ],
   "salepage_id": "11965088",
   "url": "https://www.dot-st.tw/SalePage/Index/11965088",
-  "title": "LAKOLE女透膚雙排扣西裝外套-四色-889018",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11965088/0/639316296453000000?v=1",
-  "current_price": 845,
+  "title": "LAKOLE【網路限定12價】女透膚雙排扣西裝外套-四色-889018",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11965088/0/639319749261630000?v=1",
+  "current_price": 512,
   "original_price": 1690,
-  "min_price": 555,
+  "min_price": 512,
   "max_price": 1690,
   "listed_date": "2026-07-09",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 845,
+    "to": 512,
+    "amount": 333,
+    "pct": 39.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

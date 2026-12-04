@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12130492",
   "url": "https://www.dot-st.tw/SalePage/Index/12130492",
-  "title": "LOWRYS FARM女透膚羅紋亨利領長袖上衣-七色-638390",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12130492/0/639318337613670000?v=1",
-  "current_price": 1490,
+  "title": "LOWRYS FARM【網路限定12價】女透膚羅紋亨利領長袖上衣-七色-638390",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12130492/0/639319743298630000?v=1",
+  "current_price": 812,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 812,
   "max_price": 1490,
   "listed_date": "2026-03-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 812,
+    "amount": 678,
+    "pct": 45.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

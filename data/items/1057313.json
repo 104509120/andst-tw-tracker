@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 712
     }
   ],
   "salepage_id": "12256646",
   "url": "https://www.dot-st.tw/SalePage/Index/12256646",
   "title": "LAKOLE女雙面戴針織毛線帽-四色-1057313",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256646/0/639304428324400000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256646/0/639319749261630000?v=1",
+  "current_price": 712,
   "original_price": 890,
-  "min_price": 890,
+  "min_price": 712,
   "max_price": 890,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "表と裏で異なるカラーを楽しめる、着回し力抜群のリバーシブル仕様のニットワッチ。\n折り返し部分から覗く配色デザインがスタイリングのさりげないアクセントになり、気分やコーディネートに合わせて表情を変えられます。\n締め付け感の少ないやわらかな被り心地で頭を優しく包み込み、秋冬のデイリーなお出かけから防寒対策まで幅広く活躍します。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 890,
+    "to": 712,
+    "amount": 178,
+    "pct": 20.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2072
     }
   ],
   "salepage_id": "12176188",
   "url": "https://www.dot-st.tw/SalePage/Index/12176188",
   "title": "studio CLIP【官網/統一時代限定】Schiffli刺繡下擺長袖洋裝《natural by clip》-二色-1071549",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176188/0/639288927760930000?v=1",
-  "current_price": 2590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176188/0/639319749295000000?v=1",
+  "current_price": 2072,
   "original_price": 2590,
-  "min_price": 2590,
+  "min_price": 2072,
   "max_price": 2590,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2590,
+    "to": 2072,
+    "amount": 518,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12270213",
   "url": "https://www.dot-st.tw/SalePage/Index/12270213",
-  "title": "LOWRYS FARM女短版寬鬆立體打褶長袖上衣-四色-1079681",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270213/0/639318338261800000?v=1",
-  "current_price": 1990,
+  "title": "LOWRYS FARM【網路限定12價】女短版寬鬆立體打褶長袖上衣-四色-1079681",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270213/0/639319743298630000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "■素材■ トンプキン機という希少価値が高い編み機を使って編んだ綿100％の裏毛です。\n生地に負荷をかけずに時間をかけて編むことで、ふっくらと柔らかい風合いの生地に仕上がります。\n■デザイン■ 袖にタックを入れて立体感のあるシルエットに仕上げました。\n脇や袖下は裁ち切り始末でカジュアルさをプラス。\nゆったりとしたサイズ感ですがクロップド丈なので重くなりすぎず、ボトムとのバランスも取りやすいです。\n\n■スタイリング■ ワイドパンツやハーフパンツを合わせてカジュアルに着こなしたり、女性らしいサテンスカートやタイトスカートとの合わせもオススメ。\nキャミワンピの上に着用したり、シアーインナーとのレイヤードも◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1212,
+    "amount": 778,
+    "pct": 39.1
+  }
 }

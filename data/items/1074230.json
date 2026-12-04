@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12164289",
   "url": "https://www.dot-st.tw/SalePage/Index/12164289",
   "title": "repipi armario高腰拿破崙風鈕扣短褲-三色-1074230",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164289/0/639316296269870000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164289/0/639319752422270000?v=1",
+  "current_price": 990,
   "original_price": 2290,
   "min_price": 955,
   "max_price": 2290,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

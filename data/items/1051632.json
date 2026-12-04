@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 712
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12161452",
   "url": "https://www.dot-st.tw/SalePage/Index/12161452",
-  "title": "GLOBAL WORK童GOOD牛仔丹寧彈性微喇叭長褲(130cm-160cm)-二色-1051632",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161452/0/639318922585930000?v=1",
-  "current_price": 712,
+  "title": "GLOBAL WORK【網路限定12價】童GOOD牛仔丹寧彈性微喇叭長褲(130cm-160cm)-二色-1051632",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161452/0/639319826117230000?v=1",
+  "current_price": 412,
   "original_price": 890,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 890,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 712,
+    "to": 412,
+    "amount": 300,
+    "pct": 42.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

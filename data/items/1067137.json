@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1043
     }
   ],
   "salepage_id": "12317459",
   "url": "https://www.dot-st.tw/SalePage/Index/12317459",
   "title": "GLOBAL WORK女毛絨輕盈POLO領針織長袖上衣-三色-1067137",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317459/0/639311179862700000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317459/0/639318960372800000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "オンオフ使えるコンパクトなポロ襟ニット\n\n・デザイン ふわっとエアリーな、表情ある素材を使用したニット。\nクラシックなポロ襟で、トレンド感のあるスタイルを楽しめるアイテムです。\nコンパクト目なサイズ感で上品な印象になるので、オンでもオフでも着られます。\n・おすすめスタイリング ボタンを少し開けて、首元の抜け感を出すとこなれた着こなしになります。\nハイウエストボトムスと合わせると、スタイルアップ効果が期待できます。\nカラーニット レイヤード 短丈",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

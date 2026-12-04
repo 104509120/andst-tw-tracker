@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1463
     }
   ],
   "salepage_id": "12324639",
   "url": "https://www.dot-st.tw/SalePage/Index/12324639",
   "title": "studio CLIP梭織拼接長版套頭衫上衣-三色-1090273",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324639/0/639316422090330000?v=1",
-  "current_price": 2090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324639/0/639319749296430000?v=1",
+  "current_price": 1463,
   "original_price": 2090,
-  "min_price": 2090,
+  "min_price": 1463,
   "max_price": 2090,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "1枚でレイヤードスタイルが楽しめる 体型カバーもできるチュニックプルオーバー\n\n【素材】\n柔らかい裏毛生地に布帛生地をドッキングしたチュニック丈のプルオーバー。\n【デザイン】\n裾の布帛切替を段違いで配置し、動きを持たせています。\n後丈を長めにしているチュニックなので、低身長さんでも重たい印象にならず体型カバーしながら着用できます◎ トップス カットソー チュニック ドッキング\n\n【スタイリング】\nゆったりしたサイズ感で、パンツやIラインスカートとのコーデがおすすめです！",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2090,
+    "to": 1463,
+    "amount": 627,
+    "pct": 30.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1161
     }
   ],
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "salepage_id": "12256578",
   "url": "https://www.dot-st.tw/SalePage/Index/12256578",
   "title": "LAKOLE女造型針織連帽圍巾-三色-1052612",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256578/0/639312136022670000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256578/0/639319749261630000?v=1",
+  "current_price": 1161,
   "original_price": 1290,
   "first_seen": "2026-11-26",
-  "min_price": 1290,
+  "min_price": 1161,
   "max_price": 1290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1161,
+    "amount": 129,
+    "pct": 10.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

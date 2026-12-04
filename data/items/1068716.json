@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12197499",
   "url": "https://www.dot-st.tw/SalePage/Index/12197499",
-  "title": "LEPSIM【長度可選系列】微光澤柔軟垂墜感修身長褲-三色-1068716",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197499/0/639318069727700000?v=1",
-  "current_price": 1890,
+  "title": "LEPSIM【網路限定12價】【長度可選系列】微光澤柔軟垂墜感修身長褲-三色-1068716",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197499/0/639319752318170000?v=1",
+  "current_price": 1212,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1212,
   "max_price": 1890,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1212,
+    "amount": 678,
+    "pct": 35.9
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1068716/",

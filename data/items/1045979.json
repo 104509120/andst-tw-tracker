@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 693
     }
   ],
   "salepage_id": "12256573",
   "url": "https://www.dot-st.tw/SalePage/Index/12256573",
   "title": "LAKOLE男雙面大小格紋圍巾-四色-1045979",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256573/0/639293872120730000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256573/0/639319749284870000?v=1",
+  "current_price": 693,
   "original_price": 990,
-  "min_price": 990,
+  "min_price": 693,
   "max_price": 990,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "トラッドで存在感のあるチェック柄と千鳥格子柄の両方を楽しめる2WAYマフラー。\n首元にサッと巻くだけでスタイリングに華やかさと立体感をプラスしてくれます。\n巻き方次第で表情が変わり、カジュアルからきれいめまで幅広い装いのアクセントとして重宝します。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 990,
+    "to": 693,
+    "amount": 297,
+    "pct": 30.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1974
     }
   ],
   "salepage_id": "12317449",
   "url": "https://www.dot-st.tw/SalePage/Index/12317449",
   "title": "GLOBAL WORK女2WAY雙面穿羊羔毛麂皮外套-三色-681000",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317449/0/639318076135370000?v=1",
-  "current_price": 3290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317449/0/639318960372800000?v=1",
+  "current_price": 1974,
   "original_price": 3290,
-  "min_price": 3290,
+  "min_price": 1974,
   "max_price": 3290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "2つの表情で普段のコーデをアップデート\n\n・機能 リバーシブル マシンウォッシャブル\n・デザイン 表裏どちらも使いやすいカラーリングの、リバーシブルアウター。\nほどよい加工感のあるスエードと、粒の異なる2種類のボアをボンディングした素材を、部分的に使い分けています。\nパーツごとにボアの粒の大きさを使い分け、メリハリのある見え方に。\n少し大き目の襟がワンポイントで、顔回りを柔らかい印象にしてくれます。\nバスケットボタンもアクセントで、大人カジュアルが楽しめます。\n・おすすめスタイリング デニムやコーデュロイパンツで思い切りカジュアルに、レースアイテムで甘辛MIXに、と、普段のスタイリングをアップデートできるアイテムです。\n防寒 着映え お出かけ お洒落 ムートン 配色 バイカラー",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3290,
+    "to": 1974,
+    "amount": 1316,
+    "pct": 40.0
+  }
 }

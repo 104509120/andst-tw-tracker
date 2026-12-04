@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2290
     }
   ],
   "salepage_id": "12307165",
   "url": "https://www.dot-st.tw/SalePage/Index/12307165",
   "title": "JEANASIS光澤絲絨質感修身窄版長裙-二色-1106649",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307165/0/639301808951500000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307165/0/639319743227500000?v=1",
+  "current_price": 2290,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2290,
   "max_price": 2690,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "すっきりとしたシルエットと表情の豊かなベロア生地を使用♪ 着回し力抜群のナロースカート\n\n■Design シンプルなトップスと合わせてもサマになるキレイめスカートが登場。\nストレート寄りのナローシルエットですっきりしたシルエットに仕上げました。\n表情豊かなクラッシュベロア生地で、スタイリングに華やかさをプラスします。\nウエストゴムでストレスフリーな着心地も◎ バックスリットが入っているので、足さばきが良いところも魅力です。\n■Material 柔らかく肌さわりの良いベロア生地を使用。\n光の角度で表情が変わるクラッシュベロア生地なので、シンプルな着こなしでもサマになります。\nサラッとした裏地付きで、インナーが気になりにくく安心して着用できます。\n■Styling オーバーサイズトップスとの相性◎ ウラケやシャツの異素材アイテム合わせたメリハリのあるスタイリングがオススメです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
+  }
 }

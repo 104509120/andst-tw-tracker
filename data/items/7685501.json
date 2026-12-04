@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2640
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3080
     }
   ],
   "salepage_id": "12102459",
   "url": "https://www.dot-st.tw/SalePage/Index/12102459",
-  "title": "◎index女grove針織開襟衫拼接長袖洋裝-兩色-76855013 NT$2,640",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102459/0/639262958327130000?v=1",
-  "current_price": 2640,
+  "title": "◎index女grove針織開襟衫拼接長袖洋裝-兩色-76855013 NT$3,080",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102459/0/639319740493030000?v=1",
+  "current_price": 3080,
   "original_price": 4400,
   "min_price": 2640,
   "max_price": 4400,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "last_drop": null,

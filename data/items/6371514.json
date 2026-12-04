@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1908
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2226
     }
   ],
   "salepage_id": "12102633",
   "url": "https://www.dot-st.tw/SalePage/Index/12102633",
-  "title": "◎index女OPAQUE.CLIP多色條紋針織長袖上衣-兩色-63715140 NT$1,908",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102633/0/639262958711200000?v=1",
-  "current_price": 1908,
+  "title": "◎index女OPAQUE.CLIP多色條紋針織長袖上衣-兩色-63715140 NT$2,226",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102633/0/639319739625100000?v=1",
+  "current_price": 2226,
   "original_price": 3180,
   "min_price": 1908,
   "max_price": 3180,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "last_drop": null,

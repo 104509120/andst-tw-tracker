@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1912
     }
   ],
   "salepage_id": "12247806",
   "url": "https://www.dot-st.tw/SalePage/Index/12247806",
-  "title": "niko and女假兩件針織背心長袖襯衫上衣-三色-1071379",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12247806/0/639318159967800000?v=1",
-  "current_price": 1990,
+  "title": "niko and【網路限定12價】女假兩件針織背心長袖襯衫上衣-三色-1071379",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12247806/0/639319749342300000?v=1",
+  "current_price": 1912,
   "original_price": 2490,
-  "min_price": 1955,
+  "min_price": 1912,
   "max_price": 2490,
   "listed_date": "2026-10-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -27,5 +31,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1912,
+    "amount": 78,
+    "pct": 3.9
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12317447",
   "url": "https://www.dot-st.tw/SalePage/Index/12317447",
   "title": "GLOBAL WORK男Melty拼接針織長袖上衣-四色-680664",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317447/0/639312026146570000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317447/0/639318960372800000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "なめらかな肌触りがクセになる極上ニット\n\n・素材/機能 家庭洗濯可能 好評のメルティ素材です。\nなめらかな肌触りが特徴です。\nラインは天竺組織、ブロックはダブルジャカード組織でそれぞれ展開しています。\n・デザイン ブロック、ラインそれぞれ縦の切り替えもさりげなくデザインしています。\n\n・おすすめスタイリング きれいめボトムでもカジュアルボトムでも合わせられます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

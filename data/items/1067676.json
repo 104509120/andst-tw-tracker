@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2241
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "salepage_id": "12357434",
   "url": "https://www.dot-st.tw/SalePage/Index/12357434",
   "title": "GLOBAL WORK男女柔軟毛絨縫線針織長袖上衣-四色-1067676",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357434/0/639318208289330000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357434/0/639318960490570000?v=1",
+  "current_price": 2241,
   "original_price": 2490,
   "first_seen": "2026-12-03",
-  "min_price": 2490,
+  "min_price": 2241,
   "max_price": 2490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 2241,
+    "amount": 249,
+    "pct": 10.0
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

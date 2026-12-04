@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12265478",
   "url": "https://www.dot-st.tw/SalePage/Index/12265478",
-  "title": "LEPSIM防靜電褲管抽繩刷毛抓絨休閒長褲-三色-1068559",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265478/0/639318069727700000?v=1",
-  "current_price": 1990,
+  "title": "LEPSIM【網路限定12價】防靜電褲管抽繩刷毛抓絨休閒長褲-三色-1068559",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265478/0/639319752318170000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n暖かさや履き心地の良さが多くの方に評価されており、特にシルエットが美しいと感じる方が多いです。セットアップとしての活用や、他のアイテムとのコーディネートがしやすい点も好評です。デザインや素材感に満足する声が多く、リピート購入を検討する方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1212,
+    "amount": 778,
+    "pct": 39.1
+  }
 }

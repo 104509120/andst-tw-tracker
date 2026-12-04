@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1495
     }
   ],
   "salepage_id": "12285077",
   "url": "https://www.dot-st.tw/SalePage/Index/12285077",
   "title": "GLOBAL WORK女毛絨無領繭型大衣外套-三色-681002",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285077/0/639312832725170000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285077/0/639318960370670000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が暖かくて可愛いデザインを評価しており、特にシルエットや素材の良さが好評です。ゆったりとしたサイズ感や、コーディネートの幅広さも魅力的で、真冬でも着用できる点が支持されています。軽くて着やすいという意見も多く、長期間使用できるアウターとして重宝されることが期待されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2990,
+    "to": 1495,
+    "amount": 1495,
+    "pct": 50.0
+  }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 2694
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2512
     }
   ],
   "salepage_id": "12289888",
   "url": "https://www.dot-st.tw/SalePage/Index/12289888",
-  "title": "RAGEBLUE女2WAY燈芯絨領鋪棉工裝飛行外套-四色-1067048",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289888/0/639318190849930000?v=1",
-  "current_price": 2694,
+  "title": "RAGEBLUE【網路限定12價】女2WAY燈芯絨領鋪棉工裝飛行外套-四色-1067048",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289888/0/639319743332530000?v=1",
+  "current_price": 2512,
   "original_price": 4490,
-  "min_price": 2694,
+  "min_price": 2512,
   "max_price": 4490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 4490,
-    "to": 2694,
-    "amount": 1796,
-    "pct": 40.0
+    "date": "2026-12-04",
+    "from": 2694,
+    "to": 2512,
+    "amount": 182,
+    "pct": 6.8
   }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 745
     }
   ],
   "salepage_id": "12317467",
   "url": "https://www.dot-st.tw/SalePage/Index/12317467",
   "title": "GLOBAL WORK童亮粉針織外套與羅紋內搭長袖上衣二件組(100cm-120cm)-二色-1077567",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317467/0/639311249435070000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317467/0/639318960372800000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "羽織るだけでパッと華やぐラメニットセット\n\n・機能 マシンウォッシャブル\n・デザイン 繊細に輝くラメ糸を編み込んだニットカーディガンと、着回しに重宝するリブ長袖Tシャツのセットアイテム。\n羽織るだけで華やかさを添えるカーディガンは、キャンディのようなフロントボタンと控えめなきらめきが目を惹くアクセント。\nインナーのリブTシャツはシンプルで扱いやすく、それぞれ単品でも幅広く活躍します。\n\n・おすすめスタイリング ワイドデニムやカーゴパンツなどのカジュアルなパンツと合わせると、バランスの良いスタイリングが完成します。\n100-120cm商品一覧はこちら アプリの方はこちら 100-120cm商品一覧",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 745,
+    "amount": 745,
+    "pct": 50.0
+  }
 }

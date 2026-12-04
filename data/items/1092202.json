@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12260792",
   "url": "https://www.dot-st.tw/SalePage/Index/12260792",
-  "title": "Heather復古金釦蕾絲拼接絲絨短褲-三色-1092202",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260792/0/639301610303600000?v=1",
-  "current_price": 1990,
+  "title": "Heather【網路限定12價】復古金釦蕾絲拼接絲絨短褲-三色-1092202",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260792/0/639319743119730000?v=1",
+  "current_price": 912,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-10-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【デザイン】\n温かみのある上品なベロア素材に 裾の繊細なレースのトリミングが目を惹くショートパンツ。\nフロントにあしらったクラシカルな金ボタンがアクセントになり、 はくだけでヴィンテージライクな装いを演出します。\n広がりすぎないすっきりとしたコンパクトなシルエットと 絶妙な丈感で、腰まわりを華奢に見せつつ脚長効果を発揮。\nカラーは使い勝手の良いブラックに加え、 こっくりとした季節感をプラスするキャメル、ブラウンの3色展開です。\n\n【スタイリング】\nケーブルニットやリブニットなどレディライクなトップス合わせが おすすめです。\n旬のロングブーツや厚底シューズと合わせればバランス感も抜群！",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 912,
+    "amount": 1078,
+    "pct": 54.2
+  }
 }

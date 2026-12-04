@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1095
+    },
+    {
+      "date": "2026-12-04",
+      "price": 876
     }
   ],
   "salepage_id": "12161631",
   "url": "https://www.dot-st.tw/SalePage/Index/12161631",
   "title": "PAGEBOY荷葉邊抓皺長袖上衣-二色-1069621",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161631/0/639316296275100000?v=1",
-  "current_price": 1095,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161631/0/639319752423570000?v=1",
+  "current_price": 876,
   "original_price": 2190,
-  "min_price": 955,
+  "min_price": 876,
   "max_price": 2190,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1095,
+    "to": 876,
+    "amount": 219,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/pageboy/disp/item/1069621/",

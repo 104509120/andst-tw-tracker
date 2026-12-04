@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12264870",
   "url": "https://www.dot-st.tw/SalePage/Index/12264870",
-  "title": "JEANASIS休閒感抽繩刷毛長袖上衣-三色-1091304",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264870/0/639318338247170000?v=1",
-  "current_price": 1890,
+  "title": "JEANASIS【網路限定12價】休閒感抽繩刷毛長袖上衣-三色-1091304",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264870/0/639319743227500000?v=1",
+  "current_price": 1412,
   "original_price": 2490,
-  "min_price": 1890,
+  "min_price": 1412,
   "max_price": 2490,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n薄手でありながら暖かく、重ね着しやすいという点が多くの方に評価されています。軽くて着心地が良く、秋から冬にかけて長く着用できるという意見も多く、特にデザインや色合いについても好評です。ドローコードによるスタイルの調整が可能で、コーディネートの幅が広がる点も魅力的とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2490,
-    "to": 1890,
-    "amount": 600,
-    "pct": 24.1
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1412,
+    "amount": 478,
+    "pct": 25.3
   }
 }

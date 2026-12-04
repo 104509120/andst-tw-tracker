@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12306369",
   "url": "https://www.dot-st.tw/SalePage/Index/12306369",
   "title": "studio CLIP【官網/統一時代限定】斜紋格紋打褶長裙《natural by clip》-二色-1075667",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306369/0/639312048462130000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306369/0/639319749295000000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nしなやかで落ち感のあるレーヨン混のカルゼ素材を使用しています。\n【デザイン】\nたっぷりと入ったタックギャザーのロングスカートです。\n落ち感のある素材で着ぶくれせず、スッキリと着ることができます。\n軽やかに揺れ動くヘムも女性らしさを演出してくれます。\nどんな色味のトップスとも合わせやすい万能チェックスカートです。\n華美になりすぎない落ち着いた色味にこだわりましたので、この秋冬ぜひ使ってみてください。\n\n【スタイリング】\n同シリーズのブラウスと合わせてセットアップでワンピースのようにも着ることができます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

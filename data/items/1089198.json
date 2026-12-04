@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12284481",
   "url": "https://www.dot-st.tw/SalePage/Index/12284481",
-  "title": "studio CLIP抗菌防臭柔軟輕量樂福鞋-二色-1089198",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284481/0/639313970407570000?v=1",
-  "current_price": 2290,
+  "title": "studio CLIP 【網路限定12價】抗菌防臭柔軟輕量樂福鞋-二色-1089198",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284481/0/639319749296430000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n軽くて歩きやすいという点が多くの方に評価されています。長時間履いても疲れにくいという意見が多数あり、特に裏起毛のため暖かく、クッション性が高いことが好評です。デザインがシンプルで可愛らしく、スカートやワイドパンツにも合わせやすいとの声が多く、普段のコーディネートに取り入れやすいと感じる方が多いようです。脱ぎ履きがしやすい柔らかい素材も好評で、スニーカー感覚で履けるとのアドバイスも受けている方がいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1512,
+    "amount": 778,
+    "pct": 34.0
+  }
 }

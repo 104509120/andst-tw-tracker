@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1043
+    },
+    {
+      "date": "2026-12-04",
+      "price": 745
     }
   ],
   "salepage_id": "11985344",
   "url": "https://www.dot-st.tw/SalePage/Index/11985344",
   "title": "LAKOLE大容量撞色托特包-三色-641583",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985344/0/639300051028470000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985344/0/639319749201930000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-07-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

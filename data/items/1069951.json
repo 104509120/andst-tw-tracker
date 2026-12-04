@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2290
     }
   ],
   "salepage_id": "12290298",
   "url": "https://www.dot-st.tw/SalePage/Index/12290298",
   "title": "JEANASIS俐落彈性修身直筒緊身長褲-二色-1069951",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290298/0/639299180119670000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290298/0/639319743227500000?v=1",
+  "current_price": 2290,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2290,
   "max_price": 2690,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "トレンドの丈感とシルエット★ 今シーズン欠かせないスティックパンツ\n\n■Design シンプルながらもトレンドのシルエットで、スタイリングをワンランクアップさせてくれるアイテム。\n細身ながらも伸縮性のある生地で窮屈感が少ないところも◎ 程よくフィットするので、脚をまっすぐ綺麗に見せます。\nカジュアルにも綺麗めにも合わせやすく、オールシーズン穿きやすいパンツです。\n■Material 程よく薄手でさらっとした生地を使用しているので、着心地が良いところが◎ 伸縮性があり、細身ながらも動きやすい素材で仕上げました。\n■Styling オーバーサイズのトップスと合わせたスタイリングがオススメです。\n足元はショートブーツや女性らしいパンプスとの合わせが今年らしく◎\n※本製品は生産の過程で風合い、色味に個体差が生じます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
+  }
 }

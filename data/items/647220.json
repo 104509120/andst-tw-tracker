@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1995
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "11748871",
   "url": "https://www.dot-st.tw/SalePage/Index/11748871",
-  "title": "HARE女【ICY FEEL接觸涼感】下襬蕾絲網紗寬版長褲-三色-647220",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11748871/0/639319015325600000?v=1",
-  "current_price": 1995,
+  "title": "HARE【網路限定12價】女【ICY FEEL接觸涼感】下襬蕾絲網紗寬版長褲-三色-647220",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11748871/0/639319754327330000?v=1",
+  "current_price": 1812,
   "original_price": 3990,
-  "min_price": 1955,
+  "min_price": 1812,
   "max_price": 3990,
   "listed_date": "2026-04-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1995,
+    "to": 1812,
+    "amount": 183,
+    "pct": 9.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

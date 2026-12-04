@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1603
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "11574453",
   "url": "https://www.dot-st.tw/SalePage/Index/11574453",
-  "title": "niko and男古著加工素色花紋寬褲長褲-六色-637804",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11574453/0/639312242652100000?v=1",
-  "current_price": 1603,
+  "title": "niko and【網路限定12價】男古著加工素色花紋寬褲長褲-六色-637804",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11574453/0/639319749346100000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 1603,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-02-25",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1603,
+    "to": 1512,
+    "amount": 91,
+    "pct": 5.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

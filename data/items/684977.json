@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 290
     }
   ],
   "salepage_id": "12193967",
   "url": "https://www.dot-st.tw/SalePage/Index/12193967",
   "title": "LOWRYS FARM【My Sweet Piano聯名】垂墜迷你手機吊飾-二色-684977",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12193967/0/639264506330070000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12193967/0/639319743227500000?v=1",
+  "current_price": 290,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 290,
   "max_price": 490,
   "listed_date": "2026-10-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 490,
+    "to": 290,
+    "amount": 200,
+    "pct": 40.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

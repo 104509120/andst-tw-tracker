@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 845
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "11965084",
   "url": "https://www.dot-st.tw/SalePage/Index/11965084",
-  "title": "LAKOLE男文青手繪感條紋襯衫上衣-三色-741556",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11965084/0/639312242734300000?v=1",
-  "current_price": 845,
+  "title": "LAKOLE【網路限定12價】男文青手繪感條紋襯衫上衣-三色-741556",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11965084/0/639319877449770000?v=1",
+  "current_price": 612,
   "original_price": 1690,
-  "min_price": 845,
+  "min_price": 612,
   "max_price": 1690,
   "listed_date": "2026-07-09",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 845,
+    "to": 612,
+    "amount": 233,
+    "pct": 27.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

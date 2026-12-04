@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12124958",
   "url": "https://www.dot-st.tw/SalePage/Index/12124958",
   "title": "LEPSIM輕薄寬鬆版型後開岔西裝外套-三色-1051024",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124958/0/639316327626170000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124958/0/639319752314170000?v=1",
+  "current_price": 1290,
   "original_price": 2990,
   "min_price": 1255,
   "max_price": 2990,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1051024/",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1690
     }
   ],
   "salepage_id": "12256514",
   "url": "https://www.dot-st.tw/SalePage/Index/12256514",
   "title": "LOWRYS FARM女粗針鏤空長袖上衣-三色-1067160",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256514/0/639298233161270000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256514/0/639319743298630000?v=1",
+  "current_price": 1690,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1690,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "■素材■ アクリル、ウールのロービング糸で透かし感が出ているローゲージのニットプルオーバーです。\nスラブ糸なので糸の太さに強弱があるので、透かし感が出ているのが特徴です。\n■デザイン■ ローゲージの透かし感が可愛くボディ感も大きめの設定でざっくりと着る1枚です。\n\n■スタイリング■ トップスのデザインを生かしたシンプルなボトムがおすすめ！\n太めのシルエッパンツを合わせてウエストマークのバッグなどでアレンジを加えても可愛いです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1690,
+    "amount": 600,
+    "pct": 26.2
+  }
 }

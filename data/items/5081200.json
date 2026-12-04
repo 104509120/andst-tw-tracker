@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 2030
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12325530",
   "url": "https://www.dot-st.tw/SalePage/Index/12325530",
-  "title": "◎index女Couture Brooch溫柔不對稱羅紋針織上衣-二色-50812008 NT$2,030",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325530/0/639316297626570000?v=1",
-  "current_price": 2030,
+  "title": "◎index女Couture Brooch溫柔不對稱羅紋針織上衣-二色-50812008 NT$1,712",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325530/0/639319739275370000?v=1",
+  "current_price": 1712,
   "original_price": 2900,
-  "min_price": 1740,
+  "min_price": 1712,
   "max_price": 2900,
   "listed_date": "2026-11-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "jp": {
@@ -27,5 +31,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2030,
+    "to": 1712,
+    "amount": 318,
+    "pct": 15.7
+  }
 }

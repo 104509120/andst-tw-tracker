@@ -8,26 +8,30 @@
     {
       "date": "2026-11-26",
       "price": 1183
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12184250",
   "url": "https://www.dot-st.tw/SalePage/Index/12184250",
-  "title": "studio CLIP多口袋束口肩背托特包-三色-1052714",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184250/0/639312837508570000?v=1",
-  "current_price": 1183,
+  "title": "studio CLIP 【網路限定12價】多口袋束口肩背托特包-三色-1052714",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184250/0/639319749295000000?v=1",
+  "current_price": 912,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 912,
   "max_price": 1690,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1690,
-    "to": 1183,
-    "amount": 507,
-    "pct": 30.0
+    "date": "2026-12-04",
+    "from": 1183,
+    "to": 912,
+    "amount": 271,
+    "pct": 22.9
   },
   "jp": {
     "checked_at": "2026-12-01",

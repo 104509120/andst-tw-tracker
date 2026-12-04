@@ -12,18 +12,22 @@
     {
       "date": "2026-12-03",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12244505",
   "url": "https://www.dot-st.tw/SalePage/Index/12244505",
-  "title": "RAGEBLUE女雪尼爾柔軟光澤感立體麻花針織長袖短版上衣-四色-1043990",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244505/0/639318191541730000?v=1",
-  "current_price": 1290,
+  "title": "RAGEBLUE【網路限定12價】女雪尼爾柔軟光澤感立體麻花針織長袖短版上衣-四色-1043990",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244505/0/639319826428270000?v=1",
+  "current_price": 1112,
   "original_price": 1490,
-  "min_price": 1255,
+  "min_price": 1112,
   "max_price": 1490,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1490,
-    "to": 1290,
-    "amount": 200,
-    "pct": 13.4
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1112,
+    "amount": 178,
+    "pct": 13.8
   }
 }

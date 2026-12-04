@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1012
     }
   ],
   "salepage_id": "12322386",
   "url": "https://www.dot-st.tw/SalePage/Index/12322386",
-  "title": "LAKOLE男撞色車縫線麂皮設計上衣-四色-813008",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322386/0/639307644364600000?v=1",
-  "current_price": 1690,
+  "title": "LAKOLE【網路限定12價】男撞色車縫線麂皮設計上衣-四色-813008",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322386/0/639319749268230000?v=1",
+  "current_price": 1012,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1012,
   "max_price": 1690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1012,
+    "amount": 678,
+    "pct": 40.1
+  }
 }

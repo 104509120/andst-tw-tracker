@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 4190
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4012
     }
   ],
   "salepage_id": "11333196",
   "url": "https://www.dot-st.tw/SalePage/Index/11333196",
-  "title": "HARE男皮革綁帶厚底紳士鞋-一色-600810",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11333196/0/639319015325600000?v=1",
-  "current_price": 4190,
+  "title": "HARE【網路限定12價】男皮革綁帶厚底紳士鞋-一色-600810",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11333196/0/639319755528530000?v=1",
+  "current_price": 4012,
   "original_price": 5290,
-  "min_price": 4155,
+  "min_price": 4012,
   "max_price": 5290,
   "listed_date": "2025-11-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4190,
+    "to": 4012,
+    "amount": 178,
+    "pct": 4.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

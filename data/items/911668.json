@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2632
     }
   ],
   "salepage_id": "12278190",
   "url": "https://www.dot-st.tw/SalePage/Index/12278190",
   "title": "studio CLIP【官網/統一時代限定】浪漫網眼蕾絲領上衣《natural by clip》-二色-911668",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278190/0/639313821800430000?v=1",
-  "current_price": 3290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278190/0/639319749295000000?v=1",
+  "current_price": 2632,
   "original_price": 3290,
-  "min_price": 3290,
+  "min_price": 2632,
   "max_price": 3290,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nしなやかなインドのコットンレーヨンボイル素材を使用しています。\n【デザイン】\nメッシュレースカラーが目を引く華やかなブラウスです。\nヴィンテージ感のある繊細なレースを袖口と裾にもレースをあしらった贅沢なデザイン。\n裾はドロスト仕様で、絞ってシルエットを変えて楽しむことができます。\n前開きで羽織としても重宝します。\n\n【スタイリング】\n秋口は1枚で、冬はニットから襟を出してレイヤードするのがおすすめ。\n通年通して長く着ていただけるのも嬉しいポイントです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3290,
+    "to": 2632,
+    "amount": 658,
+    "pct": 20.0
+  }
 }

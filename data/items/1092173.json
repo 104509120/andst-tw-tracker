@@ -8,26 +8,30 @@
     {
       "date": "2026-12-03",
       "price": 1992
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "salepage_id": "12337387",
   "url": "https://www.dot-st.tw/SalePage/Index/12337387",
-  "title": "RAGEBLUE男麂皮半拉鍊翻領長袖上衣-三色-1092173",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337387/0/639318192743530000?v=1",
-  "current_price": 1992,
+  "title": "RAGEBLUE【網路限定12價】男麂皮半拉鍊翻領長袖上衣-三色-1092173",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337387/0/639319743332530000?v=1",
+  "current_price": 1812,
   "original_price": 2490,
   "first_seen": "2026-11-26",
-  "min_price": 1992,
+  "min_price": 1812,
   "max_price": 2490,
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2490,
-    "to": 1992,
-    "amount": 498,
-    "pct": 20.0
+    "date": "2026-12-04",
+    "from": 1992,
+    "to": 1812,
+    "amount": 180,
+    "pct": 9.0
   },
   "jp": {
     "checked_at": "2026-11-29",

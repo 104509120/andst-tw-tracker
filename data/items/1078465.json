@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2723
     }
   ],
   "salepage_id": "12278200",
   "url": "https://www.dot-st.tw/SalePage/Index/12278200",
   "title": "studio CLIP【官網/統一時代限定】短版蝙蝠袖風衣外套《natural by clip》-二色-1078465",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278200/0/639305076575600000?v=1",
-  "current_price": 3890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278200/0/639319749295000000?v=1",
+  "current_price": 2723,
   "original_price": 3890,
-  "min_price": 3890,
+  "min_price": 2723,
   "max_price": 3890,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nしなやかさと程よいハリのある綿混素材を使用しました。\n【デザイン】\nボリュームスリーブがかわいいBOXシルエットのショートトレンチです。\nバックフレアで後ろ姿も素敵にきまります。\n微光沢素材でカジュアル過ぎない印象に気を付けました。\n\n【スタイリング】\n同素材のタックパンツ(1078464)と合わせてセットアップでも楽しめます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3890,
+    "to": 2723,
+    "amount": 1167,
+    "pct": 30.0
+  }
 }

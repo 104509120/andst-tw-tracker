@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 1355
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1312
     }
   ],
   "salepage_id": "12284482",
   "url": "https://www.dot-st.tw/SalePage/Index/12284482",
-  "title": "studio CLIP【網路限定55價】混色鏤空花紋針織套頭衫上衣-三色-1090123",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284482/0/639318086112600000?v=1",
-  "current_price": 1355,
+  "title": "studio CLIP 【網路限定12價】混色鏤空花紋針織套頭衫上衣-三色-1090123",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284482/0/639319879346270000?v=1",
+  "current_price": 1312,
   "original_price": 1990,
-  "min_price": 1355,
+  "min_price": 1312,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n多くの方が透かし編みのデザインを素敵だと感じており、特にグレージュやグリーンの色合いが好評です。着用時のゆとりや、インナーによって変わる雰囲気を楽しめる点が評価されています。襟元のデザインや丈感も良いとの意見が多く、コーディネートの幅が広がることが喜ばれています。セールでの購入や、可愛いディスプレイに惹かれた方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1990,
-    "to": 1355,
-    "amount": 635,
-    "pct": 31.9
+    "date": "2026-12-04",
+    "from": 1355,
+    "to": 1312,
+    "amount": 43,
+    "pct": 3.2
   }
 }

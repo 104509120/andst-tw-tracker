@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 413
     }
   ],
   "salepage_id": "12291900",
   "url": "https://www.dot-st.tw/SalePage/Index/12291900",
   "title": "LEPSIM童可機洗柔軟親膚針織毛帽-三色-1093205",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12291900/0/639313850486170000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12291900/0/639319752314170000?v=1",
+  "current_price": 413,
   "original_price": 590,
-  "min_price": 590,
+  "min_price": 413,
   "max_price": 590,
   "listed_date": "2026-11-09",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -27,5 +31,11 @@
     "detail_ja": "洗濯機で洗えるニットワッチ\n柔らかく肌触りが良いニット素材なので、チクチクせず被っていただけます。\n男の子でも女の子でも被りやすいカラー展開になっています♪\n\n素材：アクリル100％",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 590,
+    "to": 413,
+    "amount": 177,
+    "pct": 30.0
+  }
 }

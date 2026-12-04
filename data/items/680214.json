@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12256494",
   "url": "https://www.dot-st.tw/SalePage/Index/12256494",
   "title": "LOWRYS FARM女彈性羅紋高領針織長袖上衣-六色-680214",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256494/0/639312242845100000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256494/0/639319743298630000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "■素材■ モチッとした肌さわりでストレッチ性があり着心地が良いトップス。\n優しい温かさのある定番ニットです。\n■デザイン■ カラーバリエーションが豊富で、何枚でも買え揃えたくなる定番ニット。\n首元がきちんと首に沿うようにサイズ感をこだわったアイテム。\n全体的にタイトすぎず、緩すぎないサイズにしているので着心地良くレイヤードしやすくなっています。\n\n■スタイリング■ 程よいフィット感があるリブ素材は、 重ね着しやすいサイズ感なので1枚ではもちろん コーディネートのポイントとして、 ワンピースやビスチェのインナーとしても着ていただけます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

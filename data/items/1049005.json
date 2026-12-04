@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12160320",
   "url": "https://www.dot-st.tw/SalePage/Index/12160320",
-  "title": "LOWRYS FARM童印花寬鬆長袖上衣T恤-四色-1049005",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160320/0/639304336156130000?v=1",
-  "current_price": 990,
+  "title": "LOWRYS FARM【網路限定12價】童印花寬鬆長袖上衣T恤-四色-1049005",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160320/0/639319743298630000?v=1",
+  "current_price": 412,
   "original_price": 990,
-  "min_price": 990,
+  "min_price": 412,
   "max_price": 990,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 990,
+    "to": 412,
+    "amount": 578,
+    "pct": 58.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

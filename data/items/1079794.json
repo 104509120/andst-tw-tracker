@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 2093
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1912
     }
   ],
   "salepage_id": "12289892",
   "url": "https://www.dot-st.tw/SalePage/Index/12289892",
-  "title": "RAGEBLUE男柔軟蓬鬆混羊毛POLO針織上衣-三色-1079794",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289892/0/639318192154270000?v=1",
-  "current_price": 2093,
+  "title": "RAGEBLUE【網路限定12價】男柔軟蓬鬆混羊毛POLO針織上衣-三色-1079794",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289892/0/639319743332530000?v=1",
+  "current_price": 1912,
   "original_price": 2990,
-  "min_price": 2093,
+  "min_price": 1912,
   "max_price": 2990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2990,
-    "to": 2093,
-    "amount": 897,
-    "pct": 30.0
+    "date": "2026-12-04",
+    "from": 2093,
+    "to": 1912,
+    "amount": 181,
+    "pct": 8.6
   }
 }

@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12020121",
   "url": "https://www.dot-st.tw/SalePage/Index/12020121",
-  "title": "PAGEBOY男女PBLIM系列【AIR QUICK DRY】抗UV吸水速乾刺繡LOGO口袋褲管抽繩休閒工裝長褲-二色-1045219",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12020121/0/639316296275100000?v=1",
-  "current_price": 1990,
+  "title": "PAGEBOY【網路限定12價】男女PBLIM系列【AIR QUICK DRY】抗UV吸水速乾刺繡LOGO口袋褲管抽繩休閒工裝長褲-二色-1045219",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12020121/0/639319752348100000?v=1",
+  "current_price": 1512,
   "original_price": 3490,
-  "min_price": 1955,
+  "min_price": 1512,
   "max_price": 3490,
   "listed_date": "2026-07-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1512,
+    "amount": 478,
+    "pct": 24.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/pageboy/disp/item/1045219/",

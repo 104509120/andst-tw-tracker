@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 596
     }
   ],
   "salepage_id": "12078484",
   "url": "https://www.dot-st.tw/SalePage/Index/12078484",
   "title": "LEPSIM透膚薄紗拼接羅紋長袖上衣-三色-1063237",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12078484/0/639312961376500000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12078484/0/639319752314170000?v=1",
+  "current_price": 596,
   "original_price": 1490,
-  "min_price": 790,
+  "min_price": 596,
   "max_price": 1490,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 596,
+    "amount": 194,
+    "pct": 24.6
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1063237/",

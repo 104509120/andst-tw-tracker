@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1393
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12062233",
   "url": "https://www.dot-st.tw/SalePage/Index/12062233",
-  "title": "GLOBAL WORK女GOOD DENIM系列牛仔丹寧工裝直筒長褲-三色-816527",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12062233/0/639318922585930000?v=1",
-  "current_price": 1393,
+  "title": "GLOBAL WORK【網路限定12價】女GOOD DENIM系列牛仔丹寧工裝直筒長褲-三色-816527",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12062233/0/639319825687530000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
   "min_price": 955,
   "max_price": 1990,
   "listed_date": "2026-08-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1393,
+    "to": 1212,
+    "amount": 181,
+    "pct": 13.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

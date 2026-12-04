@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2390
     }
   ],
   "salepage_id": "12140492",
   "url": "https://www.dot-st.tw/SalePage/Index/12140492",
   "title": "PAGEBOY男女PBLIM系列花朵圖案刺繡LOGO休閒長袖上衣-三色-1074935",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12140492/0/639316296275100000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12140492/0/639319752348100000?v=1",
+  "current_price": 2390,
   "original_price": 2690,
-  "min_price": 2455,
+  "min_price": 2390,
   "max_price": 2690,
   "listed_date": "2026-09-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2390,
+    "amount": 300,
+    "pct": 11.2
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/pageboy/disp/item/1074935/",

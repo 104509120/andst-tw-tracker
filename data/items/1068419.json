@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2392
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12237848",
   "url": "https://www.dot-st.tw/SalePage/Index/12237848",
-  "title": "LAKOLE女時髦麂皮短版夾克外套-三色-1068419",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237848/0/639316296453000000?v=1",
-  "current_price": 2392,
+  "title": "LAKOLE【網路限定12價】女時髦麂皮短版夾克外套-三色-1068419",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237848/0/639319749264700000?v=1",
+  "current_price": 1712,
   "original_price": 2990,
-  "min_price": 2255,
+  "min_price": 1712,
   "max_price": 2990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2392,
+    "to": 1712,
+    "amount": 680,
+    "pct": 28.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

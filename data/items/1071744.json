@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12278196",
   "url": "https://www.dot-st.tw/SalePage/Index/12278196",
   "title": "studio CLIP【官網/統一時代限定】燈芯絨短版蝙蝠袖襯衫上衣《natural by clip》-二色-1071744",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278196/0/639305076371870000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278196/0/639319749295000000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\n柔らかなコットン100%のシャツコール素材を使用しました。\n【デザイン】\n軽羽織にぴったりなショート丈のドルマンシャツです。\nゆったりとした身幅とアームでリラックス感のある着心地に仕上げました。\n比翼仕立てでカジュアル過ぎないデザインがポイントです。\n\n【スタイリング】\n同素材のスカーチョと合わせてセットアップでも楽しめます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

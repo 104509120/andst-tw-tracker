@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1014
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12300117",
   "url": "https://www.dot-st.tw/SalePage/Index/12300117",
-  "title": "LAKOLE男復古動物圖騰緹花針織上衣-五色-1052428",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300117/0/639318176108730000?v=1",
-  "current_price": 1014,
+  "title": "LAKOLE【網路限定12價】男復古動物圖騰緹花針織上衣-五色-1052428",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300117/0/639319749268230000?v=1",
+  "current_price": 812,
   "original_price": 1690,
-  "min_price": 855,
+  "min_price": 812,
   "max_price": 1690,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、可愛いデザインやわんちゃんの柄に魅了されており、特にお気に入りの一枚として評価されています。着心地の良さや暖かさも好評で、静電気に注意が必要との意見もあるものの、全体的には快適に着用できると感じる方が多いです。色味や手触りについても、画像通りで好みだというレビューが多数見受けられます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1014,
+    "to": 812,
+    "amount": 202,
+    "pct": 19.9
+  }
 }

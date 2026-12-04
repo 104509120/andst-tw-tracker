@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1592
     }
   ],
   "salepage_id": "12306368",
   "url": "https://www.dot-st.tw/SalePage/Index/12306368",
   "title": "studio CLIP【官網/統一時代限定】羊毛混毛圈V領針織外套《natural by clip》-三色-1075649",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306368/0/639313822015730000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306368/0/639319749295000000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nやわらかでふくらみのあるウール混のブークレ糸を使用しています。\n【デザイン】\nブークレならではの糸の表情を活かしたシンプルなカラーカーディガン。\n甘さのある糸なのでVネックでスッキリと縦長のシルエットに仕上げました。\nマットな質感のボタンで上品に、 また見た目より軽く、柔らかいのでボリュームを感じすぎず着やすい1枚になっています。\nカラー展開は、ナチュラルなモカベージュと顔回りが華やかになるピンクとティーブルーの3色展開。\nメランジ調のでカラーでもパキッっとですぎず、優しい印象にまとまります。\n色が苦手な方や大人の方もチャレンジしやすいカラーリングにこだわりました。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

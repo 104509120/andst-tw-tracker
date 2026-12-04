@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12208159",
   "url": "https://www.dot-st.tw/SalePage/Index/12208159",
   "title": "LOWRYS FARM女撞色滾邊針織背心上衣-四色-793326",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12208159/0/639316454183330000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12208159/0/639319743298630000?v=1",
+  "current_price": 1290,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1690,
   "listed_date": "2026-10-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

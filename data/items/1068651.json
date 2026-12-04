@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1043
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12237849",
   "url": "https://www.dot-st.tw/SalePage/Index/12237849",
-  "title": "LAKOLE女空氣棉半拉鍊大學T恤上衣-三色-1068651",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237849/0/639318175788730000?v=1",
-  "current_price": 1043,
+  "title": "LAKOLE【網路限定12價】女空氣棉半拉鍊大學T恤上衣-三色-1068651",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237849/0/639319749264700000?v=1",
+  "current_price": 812,
   "original_price": 1490,
-  "min_price": 855,
+  "min_price": 812,
   "max_price": 1490,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1043,
+    "to": 812,
+    "amount": 231,
+    "pct": 22.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 995
     }
   ],
   "salepage_id": "12285059",
   "url": "https://www.dot-st.tw/SalePage/Index/12285059",
   "title": "GLOBAL WORK女花卉刺繡絲絨寬版長褲-三色-1063826",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285059/0/639312026104800000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285059/0/639318960370670000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、ベロア素材のパンツのデザインや履き心地に満足しており、特にウエストのゴムや伸縮性が楽な着用感を提供していると評価されています。オシャレな印象を与えることができ、トップスとの相性も良いと感じる方が多いです。また、丈感については高身長の方にとっても好評で、他のパンツと組み合わせることでスタイルアップが期待できるとの意見が多数寄せられています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 995,
+    "amount": 995,
+    "pct": 50.0
+  }
 }

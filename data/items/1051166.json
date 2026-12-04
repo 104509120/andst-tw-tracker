@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1194
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12179401",
   "url": "https://www.dot-st.tw/SalePage/Index/12179401",
-  "title": "GLOBAL WORK男斜紋層次拼接長袖上衣-四色-1051166",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179401/0/639318922585930000?v=1",
-  "current_price": 1194,
+  "title": "GLOBAL WORK【網路限定12價】男斜紋層次拼接長袖上衣-四色-1051166",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179401/0/639319752254630000?v=1",
+  "current_price": 912,
   "original_price": 1990,
-  "min_price": 1055,
+  "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1194,
+    "to": 912,
+    "amount": 282,
+    "pct": 23.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

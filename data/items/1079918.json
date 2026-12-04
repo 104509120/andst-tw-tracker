@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12301390",
   "url": "https://www.dot-st.tw/SalePage/Index/12301390",
-  "title": "LEPSIM【MOUL系列】雪尼爾柔軟光澤感針織2WAY雙面兩穿上衣-五色-1079918",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301390/0/639318069727700000?v=1",
-  "current_price": 2290,
+  "title": "LEPSIM【網路限定12價】【MOUL系列】雪尼爾柔軟光澤感針織2WAY雙面兩穿上衣-五色-1079918",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301390/0/639319752318170000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人欣賞它的雙面性、輕盈性和溫暖性。許多人認為商場材質觸感柔軟，穿著舒適。可愛的配色和設計也很受歡迎，許多人對袖子和長度的變化特別滿意。它的魅力在於易於混搭，並擴大搭配範圍。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1512,
+    "amount": 778,
+    "pct": 34.0
+  }
 }

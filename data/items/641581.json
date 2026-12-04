@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 623
+    },
+    {
+      "date": "2026-12-04",
+      "price": 445
     }
   ],
   "salepage_id": "11985343",
   "url": "https://www.dot-st.tw/SalePage/Index/11985343",
   "title": "LAKOLE男透氣網布懶人拖鞋-二色-641581",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985343/0/639300051032570000?v=1",
-  "current_price": 623,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11985343/0/639319749282870000?v=1",
+  "current_price": 445,
   "original_price": 890,
-  "min_price": 623,
+  "min_price": 445,
   "max_price": 890,
   "listed_date": "2026-07-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 623,
+    "to": 445,
+    "amount": 178,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

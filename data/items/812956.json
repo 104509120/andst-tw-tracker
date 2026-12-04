@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1043
     }
   ],
   "salepage_id": "12298880",
   "url": "https://www.dot-st.tw/SalePage/Index/12298880",
   "title": "GLOBAL WORK女毛絨觸荷葉下擺針織外套-三色-812956",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298880/0/639318076104900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298880/0/639319826382200000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ふんわり軽く心地よい、カシミヤタッチ\n\n・機能 マシンウォッシャブル\n・デザイン やわらかくハリがある素材を使用したカーディガン。\n着心地が良く、リブ地でも身体のラインをきれいにカバーしてくれます。\nトレンドのペプラムにパールボタンがアクセント。\nボタンを閉じてプルオーバーのようにも着られます。\n・おすすめスタイリング ボリュームあるパンツや、細身のスカートとのスタイリングがおススメ。\n洗える 家庭洗濯 通勤 通学 トレンド 体型カバー お出かけ 旅行 きれいめ 羽織 ハオリ",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

@@ -8,21 +8,31 @@
     {
       "date": "2026-12-03",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12220179",
   "url": "https://www.dot-st.tw/SalePage/Index/12220179",
-  "title": "niko and男女【GORELAX x Bubbling BUBBLE聯名】長袖T恤上衣-三色-816288",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220179/0/639318167541430000?v=1",
-  "current_price": 1290,
+  "title": "niko and【網路限定12價】男女【GORELAX x Bubbling BUBBLE聯名】長袖T恤上衣-三色-816288",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220179/0/639319749343970000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
-  "min_price": 1255,
+  "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1212,
+    "amount": 78,
+    "pct": 6.0
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "status": "pending_render",

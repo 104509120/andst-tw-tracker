@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1183
+    },
+    {
+      "date": "2026-12-04",
+      "price": 845
     }
   ],
   "salepage_id": "11867297",
   "url": "https://www.dot-st.tw/SalePage/Index/11867297",
   "title": "LAKOLE女軟質皮革大容量肩背包-三色-666203",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11867297/0/639300051332930000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11867297/0/639319749261630000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-06-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

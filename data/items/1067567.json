@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 792
     }
   ],
   "salepage_id": "12322396",
   "url": "https://www.dot-st.tw/SalePage/Index/12322396",
   "title": "LAKOLE男縫線感格紋圖樣圍巾-三色-1067567",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322396/0/639307074504970000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322396/0/639319749282870000?v=1",
+  "current_price": 792,
   "original_price": 990,
-  "min_price": 990,
+  "min_price": 792,
   "max_price": 990,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 990,
+    "to": 792,
+    "amount": 198,
+    "pct": 20.0
+  }
 }

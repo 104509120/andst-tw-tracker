@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1312
     }
   ],
   "salepage_id": "12301396",
   "url": "https://www.dot-st.tw/SalePage/Index/12301396",
-  "title": "LEPSIM結粒紗亨利領寬鬆針織上衣-四色-1097205",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301396/0/639318069727700000?v=1",
-  "current_price": 1990,
+  "title": "LEPSIM【網路限定12價】結粒紗亨利領寬鬆針織上衣-四色-1097205",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301396/0/639319752318170000?v=1",
+  "current_price": 1312,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1312,
   "max_price": 1990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人對寬敞的尺寸和可愛的設計感到滿意。特別是，透過更換內層，可以從秋天到冬天長期穿著，並且很好地遮蓋臀部，因此很受歡迎。柔軟的質感和暗淡的顏色也很吸引人，很多人在試穿後看到可愛的樣子後立即購買。許多人發現它可以搭配多種服裝，因為它可以與牛仔布和裙子搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1312,
+    "amount": 678,
+    "pct": 34.1
+  }
 }

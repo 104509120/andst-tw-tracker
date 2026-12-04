@@ -8,26 +8,30 @@
     {
       "date": "2026-11-26",
       "price": 1183
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12090342",
   "url": "https://www.dot-st.tw/SalePage/Index/12090342",
-  "title": "studio CLIP質感2WAY手提束口斜背包-四色-1047622",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090342/0/639312839803500000?v=1",
-  "current_price": 1183,
+  "title": "studio CLIP 【網路限定12價】質感2WAY手提束口斜背包-四色-1047622",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090342/0/639319749296430000?v=1",
+  "current_price": 912,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 912,
   "max_price": 1690,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1690,
-    "to": 1183,
-    "amount": 507,
-    "pct": 30.0
+    "date": "2026-12-04",
+    "from": 1183,
+    "to": 912,
+    "amount": 271,
+    "pct": 22.9
   },
   "jp": {
     "checked_at": "2026-12-01",

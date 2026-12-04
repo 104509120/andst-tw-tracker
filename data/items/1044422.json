@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12304217",
   "url": "https://www.dot-st.tw/SalePage/Index/12304217",
-  "title": "LEPSIM輕盈毛絨腰線拼接中長版外套-三色-1044422",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12304217/0/639318069727700000?v=1",
-  "current_price": 2690,
+  "title": "LEPSIM【網路限定12價】輕盈毛絨腰線拼接中長版外套-三色-1044422",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12304217/0/639319752318170000?v=1",
+  "current_price": 1712,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1712,
   "max_price": 2690,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人都欣賞它的輕盈和溫暖。很多人說因為有襯裡，所以穿起來很順手，中長款、寬鬆款尤其受歡迎。很多人說它很容易搭配褲子或裙子，適合冬季搭配。說到顏色，摩卡色和象牙色特別受歡迎，有些人發現它們讓自己的臉看起來更好。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 1712,
+    "amount": 978,
+    "pct": 36.4
+  }
 }

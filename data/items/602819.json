@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 590
     }
   ],
   "salepage_id": "11465430",
   "url": "https://www.dot-st.tw/SalePage/Index/11465430",
   "title": "LOWRYS FARM【三麗鷗聯名】草莓新聞玩偶吊飾-十七色-602819",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11465430/0/639276172789630000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11465430/0/639319743301670000?v=1",
+  "current_price": 590,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 590,
   "max_price": 790,
   "listed_date": "2026-01-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 590,
+    "amount": 200,
+    "pct": 25.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

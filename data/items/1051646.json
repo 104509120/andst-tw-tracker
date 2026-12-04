@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12273041",
   "url": "https://www.dot-st.tw/SalePage/Index/12273041",
   "title": "PAGEBOY圓領濕防臭機能性袖部開衩拼色針織長袖上衣-四色-1051646",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273041/0/639318092055400000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273041/0/639319752348100000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1155,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n薄手であるため、着膨れ感がなく、インナーとしても使いやすいとの意見が多く見受けられます。デザインやカラーが可愛く、特にレッドが好評です。袖のデザインが可愛く、様々なトップスと合わせやすい点も評価されています。着心地が良く、シーズンを通して活用できるとの声も多く、特に秋や冬の重ね着に適しているとの意見が目立ちます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

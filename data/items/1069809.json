@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2412
     }
   ],
   "salepage_id": "12264853",
   "url": "https://www.dot-st.tw/SalePage/Index/12264853",
-  "title": "JEANASIS異材質大口袋寬版吊帶長褲-二色-1069809",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264853/0/639307647537770000?v=1",
-  "current_price": 2890,
+  "title": "JEANASIS【網路限定12價】異材質大口袋寬版吊帶長褲-二色-1069809",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264853/0/639319743227500000?v=1",
+  "current_price": 2412,
   "original_price": 3990,
-  "min_price": 2890,
+  "min_price": 2412,
   "max_price": 3990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、サロペットのデザインやシルエットの美しさを高く評価しており、特に可愛らしさと大人っぽさを兼ね備えている点が好評です。軽量で着やすく、調整可能な紐やベルトループが便利で、様々なインナーと合わせやすい点も魅力とされています。また、コーデュロイやレザーの素材選択肢があり、季節に応じた着用が可能で、特に秋冬に重宝されるとの声が多く寄せられています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2890,
+    "to": 2412,
+    "amount": 478,
+    "pct": 16.5
+  }
 }

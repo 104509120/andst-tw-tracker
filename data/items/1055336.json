@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 903
+    },
+    {
+      "date": "2026-12-04",
+      "price": 774
     }
   ],
   "salepage_id": "12151257",
   "url": "https://www.dot-st.tw/SalePage/Index/12151257",
   "title": "LAKOLE女羅紋假兩件撞色針織開襟衫-三色-1055336",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151257/0/639316296453000000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151257/0/639319749264700000?v=1",
+  "current_price": 774,
   "original_price": 1290,
   "min_price": 755,
   "max_price": 1290,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 903,
+    "to": 774,
+    "amount": 129,
+    "pct": 14.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

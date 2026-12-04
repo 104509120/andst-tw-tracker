@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 903
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "12124529",
   "url": "https://www.dot-st.tw/SalePage/Index/12124529",
-  "title": "GLOBAL WORK女美人系後鬆緊直筒西裝長褲-四色-817275",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124529/0/639318922585930000?v=1",
-  "current_price": 903,
+  "title": "GLOBAL WORK【網路限定12價】女美人系後鬆緊直筒西裝長褲-四色-817275",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124529/0/639319825710830000?v=1",
+  "current_price": 612,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 612,
   "max_price": 1290,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 903,
+    "to": 612,
+    "amount": 291,
+    "pct": 32.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

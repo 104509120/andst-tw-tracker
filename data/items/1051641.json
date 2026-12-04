@@ -8,21 +8,31 @@
     {
       "date": "2026-12-03",
       "price": 354
+    },
+    {
+      "date": "2026-12-04",
+      "price": 312
     }
   ],
   "listed_date": "2026-10-14",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "salepage_id": "12235607",
   "url": "https://www.dot-st.tw/SalePage/Index/12235607",
-  "title": "GLOBAL WORK童休閒亨利領長袖上衣(130cm-160cm)-二色-1051641",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235607/0/639318922585930000?v=1",
-  "current_price": 354,
+  "title": "GLOBAL WORK【網路限定12價】童休閒亨利領長袖上衣(130cm-160cm)-二色-1051641",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235607/0/639319826341470000?v=1",
+  "current_price": 312,
   "original_price": 590,
   "first_seen": "2026-11-28",
   "min_price": 255,
   "max_price": 590,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 354,
+    "to": 312,
+    "amount": 42,
+    "pct": 11.9
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

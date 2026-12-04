@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12270013",
   "url": "https://www.dot-st.tw/SalePage/Index/12270013",
-  "title": "LEPSIM安哥拉混紡開釦連帽亨利領短版針織上衣-四色-1067608",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270013/0/639318155507530000?v=1",
-  "current_price": 2290,
+  "title": "LEPSIM【網路限定12價】安哥拉混紡開釦連帽亨利領短版針織上衣-四色-1067608",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270013/0/639319752318170000?v=1",
+  "current_price": 1412,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1412,
   "max_price": 2290,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が、柔らかい生地や可愛いシルエットに満足されており、着心地の良さが評価されています。フード付きでカジュアルに着こなせる点や、短丈でボリュームのあるボトムスとの相性が良いと感じる方が多いです。また、色合いやデザインの可愛さに惹かれて購入された方もいらっしゃいます。レイヤードスタイルを楽しむことができる点も好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1412,
+    "amount": 878,
+    "pct": 38.3
+  }
 }

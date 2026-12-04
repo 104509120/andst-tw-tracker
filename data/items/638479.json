@@ -8,21 +8,31 @@
     {
       "date": "2026-11-25",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12170264",
   "url": "https://www.dot-st.tw/SalePage/Index/12170264",
   "title": "LOWRYS FARM女直條抓皺設計長袖襯衫-四色-638479",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12170264/0/639312863308970000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12170264/0/639319743298630000?v=1",
+  "current_price": 990,
   "original_price": 1990,
-  "min_price": 1355,
+  "min_price": 990,
   "max_price": 1990,
   "listed_date": "2026-02-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

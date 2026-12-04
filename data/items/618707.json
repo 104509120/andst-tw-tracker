@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 145
+    },
+    {
+      "date": "2026-12-04",
+      "price": 112
     }
   ],
   "salepage_id": "11540974",
   "url": "https://www.dot-st.tw/SalePage/Index/11540974",
-  "title": "GLOBAL WORK童彈性緊身內搭長褲(100cm-120cm)-三色-618707",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11540974/0/639318922585930000?v=1",
-  "current_price": 145,
+  "title": "GLOBAL WORK【網路限定12價】童彈性緊身內搭長褲(100cm-120cm)-三色-618707",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11540974/0/639319752166430000?v=1",
+  "current_price": 112,
   "original_price": 290,
-  "min_price": 145,
+  "min_price": 112,
   "max_price": 290,
   "listed_date": "2026-02-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 145,
+    "to": 112,
+    "amount": 33,
+    "pct": 22.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

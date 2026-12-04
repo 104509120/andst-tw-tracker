@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 507
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "11860196",
   "url": "https://www.dot-st.tw/SalePage/Index/11860196",
-  "title": "LAKOLE男時髦楊柳寬鬆長褲(另有上衣賣場)-四色-648306",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11860196/0/639300051480830000?v=1",
-  "current_price": 507,
+  "title": "LAKOLE【網路限定12價】男時髦楊柳寬鬆長褲(另有上衣賣場)-四色-648306",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11860196/0/639319749268230000?v=1",
+  "current_price": 412,
   "original_price": 1690,
-  "min_price": 507,
+  "min_price": 412,
   "max_price": 1690,
   "listed_date": "2026-06-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 507,
+    "to": 412,
+    "amount": 95,
+    "pct": 18.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

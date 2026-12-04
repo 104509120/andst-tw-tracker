@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12254102",
   "url": "https://www.dot-st.tw/SalePage/Index/12254102",
-  "title": "studio CLIP燈芯絨格紋打褶寬褲裙-三色-243727",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254102/0/639318085946970000?v=1",
-  "current_price": 2490,
+  "title": "studio CLIP 【網路限定12價】燈芯絨格紋打褶寬褲裙-三色-243727",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254102/0/639319749296430000?v=1",
+  "current_price": 1712,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1712,
   "max_price": 2490,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "チェックプリントで秋らしいスタイリングが完成 上品で大人カジュアルな着こなしが楽しめるスカーチョ\n\n【素材】\n軽く柔らかなコーデュロイ素材を使用。\n肌当たりの良い細コールは落ち感があるのも特徴です。\n【デザイン】\n秋らしいチェックプリントを施したスカーチョ。\nスカート見えするワイドシルエットながら、フロントのタックで広がりを抑えすっきりとしたシルエットに。\nダークトーンの落ち着いたチェック柄は上品で大人カジュアルな着こなしにおすすめです。\nボトム パンツ スカーチョ チェック\n\n【スタイリング】\nワイドシルエットなので、トップスはコンパクトなアイテムがおすすめ。\nブラウス合わせの綺麗めな着こなしや、スウェット合わせのカジュアルな着こなしなど幅広いスタイリングをお楽しみいただけます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1712,
+    "amount": 778,
+    "pct": 31.2
+  }
 }

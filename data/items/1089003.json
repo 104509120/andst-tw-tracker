@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "salepage_id": "12290301",
   "url": "https://www.dot-st.tw/SalePage/Index/12290301",
-  "title": "JEANASIS復古抽繩褲腳寬版燈芯絨長褲-四色-1089003",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290301/0/639318338281030000?v=1",
-  "current_price": 3490,
+  "title": "JEANASIS【網路限定12價】復古抽繩褲腳寬版燈芯絨長褲-四色-1089003",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290301/0/639319743227500000?v=1",
+  "current_price": 2212,
   "original_price": 3490,
-  "min_price": 3490,
+  "min_price": 2212,
   "max_price": 3490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "古着のようなビンテージライクな生地がポイント★ ほっこりしすぎないコーデュロイパンツ\n\n■Design ワイドシルエットで、身体のラインを拾いにくいパンツ。\nあえてウエストを緩めなサイズ感に設定しているので、腰まで落として穿くスタイルも◎ 裾にドロストを施しているので、シルエットや丈感の調節も叶います。\n■Material コーデュロイ生地の立体感を控えめにすることで、古着のようなドライタッチな肌触りに仕上げています。\n見た目以上に軽く、着やすいところも嬉しいポイント♪ ■Styling コンパクトなシルエットのトップスとの合わせがオススメです。\nカジュアルなトップスとの合わせはもちろん、モードなアイテムとの合わせも◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3490,
+    "to": 2212,
+    "amount": 1278,
+    "pct": 36.6
+  }
 }

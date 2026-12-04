@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "salepage_id": "12344524",
   "url": "https://www.dot-st.tw/SalePage/Index/12344524",
-  "title": "LAKOLE男女共穿開襟純色針織罩衫外套-五色-1080707",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344524/0/639316509335370000?v=1",
-  "current_price": 1690,
+  "title": "LAKOLE【網路限定12價】男女共穿開襟純色針織罩衫外套-五色-1080707",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344524/0/639319749261630000?v=1",
+  "current_price": 1212,
   "original_price": 1690,
   "first_seen": "2026-11-28",
-  "min_price": 1690,
+  "min_price": 1212,
   "max_price": 1690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1212,
+    "amount": 478,
+    "pct": 28.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

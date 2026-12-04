@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "salepage_id": "12264850",
   "url": "https://www.dot-st.tw/SalePage/Index/12264850",
-  "title": "JEANASIS撞色刷毛抽繩長版外套-四色-1051661",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264850/0/639312229737500000?v=1",
-  "current_price": 2690,
+  "title": "JEANASIS【網路限定12價】撞色刷毛抽繩長版外套-四色-1051661",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264850/0/639319743227500000?v=1",
+  "current_price": 2212,
   "original_price": 3990,
-  "min_price": 2690,
+  "min_price": 2212,
   "max_price": 3990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がウエストを絞れるデザインや軽さ、暖かさを評価しています。特に、スタイルアップ効果や着回しのしやすさが好評で、様々なコーディネートに合わせやすい点が支持されています。また、デザインの可愛さや色のバリエーションも魅力として挙げられています。着心地が良く、特に子供との公園遊びに適しているとの声も多く見られます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2212,
+    "amount": 478,
+    "pct": 17.8
+  }
 }

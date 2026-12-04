@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1590
     }
   ],
   "salepage_id": "12241619",
   "url": "https://www.dot-st.tw/SalePage/Index/12241619",
   "title": "repipi armario撞色線條LOGO針織短洋裝-三色-999573",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241619/0/639313859214070000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241619/0/639319752422670000?v=1",
+  "current_price": 1590,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1590,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン フロントロゴ、お袖部分のラインデザインがコーデの主役になる ミニ丈がかわいいニットワンピース。\nしっかりとしたお作りで、着るだけで自然に高見えするアイテム。\n1枚で着るのはもちろんですが、上にアウターを開けて羽織っても フロントロゴがコーデのアクセントになってくれます。\n◆素材 しっかりとしたニット素材。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング フリルショーパンやバルーンカーゴショーパン、 デニムプリーツスカートなどのミニボトムを合わせて ワンピース1枚で着ていただくのがオススメ。\n足元はニーハイやハイソックス、ルーズソックスに レースアップブーツやエンジニアブーツ、ウエスタンブーツなど ブーツ合わせのコーデがかわいい。\n上からアウターを合わせるのも◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1590,
+    "amount": 700,
+    "pct": 30.6
+  }
 }

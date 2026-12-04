@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 876
     }
   ],
   "salepage_id": "11900334",
   "url": "https://www.dot-st.tw/SalePage/Index/11900334",
   "title": "PAGEBOY兩穿2WAY花朵圖樣刺繡微透膚五分袖襯衫上衣-四色-798431",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11900334/0/639313859249400000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11900334/0/639319752423570000?v=1",
+  "current_price": 876,
   "original_price": 2190,
-  "min_price": 1290,
+  "min_price": 876,
   "max_price": 2190,
   "listed_date": "2026-06-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 876,
+    "amount": 414,
+    "pct": 32.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

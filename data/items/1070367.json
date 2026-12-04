@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1390
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12240664",
   "url": "https://www.dot-st.tw/SalePage/Index/12240664",
   "title": "LEPSIM抽象圖紋拼接短版針織上衣-三色-1070367",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240664/0/639317229604670000?v=1",
-  "current_price": 1390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240664/0/639319752314170000?v=1",
+  "current_price": 990,
   "original_price": 1990,
-  "min_price": 1390,
+  "min_price": 990,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\nデザインや配色が可愛いと多くの方が感じており、特に一目惚れしたという声が多数あります。着回しが楽しめる点や、様々なボトムスと合わせやすい点も好評です。着心地が良く、軽めのニットで秋にぴったりという意見も多く、存在感がありながらもチクチクしない点が評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1390,
+    "to": 990,
+    "amount": 400,
+    "pct": 28.8
+  }
 }

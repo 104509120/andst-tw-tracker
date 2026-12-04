@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1190
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12281717",
   "url": "https://www.dot-st.tw/SalePage/Index/12281717",
-  "title": "repipi armario【吸濕發熱】羅紋荷葉邊半高領上衣-五色-1088460",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281717/0/639301627793770000?v=1",
-  "current_price": 1190,
+  "title": "repipi armario【網路限定12價】【吸濕發熱】羅紋荷葉邊半高領上衣-五色-1088460",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281717/0/639319752423570000?v=1",
+  "current_price": 812,
   "original_price": 1190,
-  "min_price": 1190,
+  "min_price": 812,
   "max_price": 1190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン １枚持っておくととっても便利な、着回し力抜群のトップス。\nフロントのおとなっぽTwinRの刺繍ロゴがワンポイントに。\nメロウ処理をされたお袖、裾、首元が高見えする毎年大人気のアイテムですが、 今年は首元がレース仕様のデザインが新しく登場。\n秋冬のガーリーコーデに大活躍間違いなしのアイテムです。\n◆素材 伸縮性のあるテレコ素材。\n水分を吸収し、発熱する吸湿発熱素材で 寒い季節でも暖か◎ ◆サイズ感 ゆったりジャストコンパクト\n\n◆スタイリング 1枚でも、ニットやスウェットのインナーとしても ロングシーズン着用いただけるアイテムです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1190,
+    "to": 812,
+    "amount": 378,
+    "pct": 31.8
+  }
 }

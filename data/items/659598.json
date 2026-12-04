@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 3390
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1912
     }
   ],
   "salepage_id": "11667362",
   "url": "https://www.dot-st.tw/SalePage/Index/11667362",
-  "title": "HARE男金屬釦環袖部開衩針織上衣-三色-659598",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11667362/0/639319015325600000?v=1",
-  "current_price": 3390,
+  "title": "HARE【網路限定12價】男金屬釦環袖部開衩針織上衣-三色-659598",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11667362/0/639319755657100000?v=1",
+  "current_price": 1912,
   "original_price": 4290,
-  "min_price": 3355,
+  "min_price": 1912,
   "max_price": 4290,
   "listed_date": "2026-03-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3390,
+    "to": 1912,
+    "amount": 1478,
+    "pct": 43.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

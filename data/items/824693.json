@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "12198719",
   "url": "https://www.dot-st.tw/SalePage/Index/12198719",
   "title": "LEPSIM【Puff Air系列】大人氣輕盈蓬鬆中線壓褶鬆緊腰直筒長褲-三色-824693",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198719/0/639313850134730000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198719/0/639319752314170000?v=1",
+  "current_price": 990,
   "original_price": 1990,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1990,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/824693/",

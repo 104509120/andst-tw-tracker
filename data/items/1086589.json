@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1390
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12316163",
   "url": "https://www.dot-st.tw/SalePage/Index/12316163",
   "title": "studio CLIP【官網/統一時代限定】絲光生化酵素水洗純棉字母長袖T恤上衣《natural by clip》-三色-1086589",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316163/0/639306088947800000?v=1",
-  "current_price": 1390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316163/0/639319749295000000?v=1",
+  "current_price": 1112,
   "original_price": 1390,
-  "min_price": 1390,
+  "min_price": 1112,
   "max_price": 1390,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nシルキーバイオ加工を施したコットン100%の天竺素材を使用しています。\n【デザイン】\n大人気のロゴT長袖バージョン。\n体型を拾わない程よいゆとりのシルエットで、1枚でもレイヤードでもお使いいただけます。\n色によってロゴやフォントを変えています。\nスモークは、デザイナーが今回のために書き下ろしたオリジナルブランドロゴになっています。\nオフホワイト：Ｔhere is beautiful in ordinary days.(何気ない日々の中に美しさがある） スモーク：natural by clip モカブラウン：TAKE YOUR TIME.YOUARE GETTING THERE.(焦らなくて大丈夫、ちゃんと前へ進んでいる)",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1390,
+    "to": 1112,
+    "amount": 278,
+    "pct": 20.0
+  }
 }

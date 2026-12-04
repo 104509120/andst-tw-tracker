@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1012
     }
   ],
   "salepage_id": "12285029",
   "url": "https://www.dot-st.tw/SalePage/Index/12285029",
-  "title": "LEPSIM撞色立領層次感半拉鍊下擺抽繩短版上衣-三色-1077759",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285029/0/639318069727700000?v=1",
-  "current_price": 1290,
+  "title": "LEPSIM【網路限定12價】撞色立領層次感半拉鍊下擺抽繩短版上衣-三色-1077759",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285029/0/639319752318170000?v=1",
+  "current_price": 1012,
   "original_price": 1990,
-  "min_price": 1290,
+  "min_price": 1012,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "review_ja": "良い点\nデザインや配色が可愛く、特に襟元や裾のデザインがオシャレであると評価されています。丈が短めであるものの、重ね着をすることでスタイリングの幅が広がり、様々なボトムスとの相性も良いと感じる方が多いです。また、ドロスト機能があるため、着こなしのアレンジが楽しめる点も好評です。カジュアルなアイテムとしてだけでなく、キレイめにも着こなせる versatility が魅力とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1990,
-    "to": 1290,
-    "amount": 700,
-    "pct": 35.2
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1012,
+    "amount": 278,
+    "pct": 21.6
   }
 }

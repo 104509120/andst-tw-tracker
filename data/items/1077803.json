@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12260786",
   "url": "https://www.dot-st.tw/SalePage/Index/12260786",
-  "title": "Heather柔感修身微喇叭長褲-三色-1077803",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260786/0/639316352436930000?v=1",
-  "current_price": 1490,
+  "title": "Heather【網路限定12價】柔感修身微喇叭長褲-三色-1077803",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260786/0/639319826986100000?v=1",
+  "current_price": 912,
   "original_price": 1990,
-  "min_price": 1490,
+  "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-10-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【デザイン】\nずっと触っていたくなるような、とろける柔らかさが魅力的！着心地抜群なメルティシリーズ！\n美脚効果抜群のフレアパンツが登場。\n膝下からなだらかに広がるこだわりのフレアシルエットが、脚をすっきりと長く魅せてくれる「細見え」必至の一本です。\nリラックス感のある素材ながらも、だらしなく見えない絶妙な落ち感がポイント。\nストレスフリーな穿き心地で、トレンドのショート丈トップスと合わせたメリハリのあるスタイリングに大活躍します。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 912,
+    "amount": 578,
+    "pct": 38.8
+  }
 }

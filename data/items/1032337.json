@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 3090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2112
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "salepage_id": "12338967",
   "url": "https://www.dot-st.tw/SalePage/Index/12338967",
-  "title": "studio CLIP仿羊毛質感雙排扣大衣外套-三色-1032337",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338967/0/639318086177770000?v=1",
-  "current_price": 3090,
+  "title": "studio CLIP 【網路限定12價】仿羊毛質感雙排扣大衣外套-三色-1032337",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338967/0/639319749295000000?v=1",
+  "current_price": 2112,
   "original_price": 3090,
   "first_seen": "2026-11-27",
-  "min_price": 3090,
+  "min_price": 2112,
   "max_price": 3090,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3090,
+    "to": 2112,
+    "amount": 978,
+    "pct": 31.7
+  },
   "jp": {
     "checked_at": "2026-11-29",
     "status": "pending_render",

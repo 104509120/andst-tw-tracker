@@ -8,26 +8,30 @@
     {
       "date": "2026-11-26",
       "price": 1155
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12190544",
   "url": "https://www.dot-st.tw/SalePage/Index/12190544",
-  "title": "studio CLIP【網路限定55價】【品牌好友｜曾敬驊 江齊著用款】撞色車線畫家褲-四色-687388",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190544/0/639318085894730000?v=1",
-  "current_price": 1155,
+  "title": "studio CLIP 【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】撞色車線畫家褲-四色-687388",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190544/0/639319749295000000?v=1",
+  "current_price": 1112,
   "original_price": 2090,
-  "min_price": 1155,
+  "min_price": 1112,
   "max_price": 2090,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2090,
-    "to": 1155,
-    "amount": 935,
-    "pct": 44.7
+    "date": "2026-12-04",
+    "from": 1155,
+    "to": 1112,
+    "amount": 43,
+    "pct": 3.7
   },
   "jp": {
     "checked_at": "2026-12-01",

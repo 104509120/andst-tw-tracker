@@ -8,26 +8,30 @@
     {
       "date": "2026-11-26",
       "price": 1155
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12176172",
   "url": "https://www.dot-st.tw/SalePage/Index/12176172",
-  "title": "studio CLIP【網路限定55價】繭型貝克格紋長褲-四色-797126",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176172/0/639313843022370000?v=1",
-  "current_price": 1155,
+  "title": "studio CLIP 【網路限定12價】繭型貝克格紋長褲-四色-797126",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176172/0/639319749295000000?v=1",
+  "current_price": 1112,
   "original_price": 2090,
-  "min_price": 1155,
+  "min_price": 1112,
   "max_price": 2090,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1463,
-    "to": 1155,
-    "amount": 308,
-    "pct": 21.1
+    "date": "2026-12-04",
+    "from": 1155,
+    "to": 1112,
+    "amount": 43,
+    "pct": 3.7
   },
   "jp": {
     "checked_at": "2026-12-01",

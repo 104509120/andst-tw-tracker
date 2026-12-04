@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12265461",
   "url": "https://www.dot-st.tw/SalePage/Index/12265461",
   "title": "LEPSIM媽媽系列抽繩拼接寬版大學T上衣-四色-1068657",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265461/0/639313850445630000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265461/0/639319868866770000?v=1",
+  "current_price": 1290,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1290,
   "max_price": 1890,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が、裾が絞れるデザインや柔らかい着心地を評価しています。寒い季節に重ね着しやすく、スッキリとした見た目が好評です。お尻を隠すサイズ感が助かるとの声もあり、可愛い色味やデザインに対する満足度が高いです。特に、産後や妊娠中の方にも適していると感じる方が多いようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1290,
+    "amount": 600,
+    "pct": 31.7
+  }
 }

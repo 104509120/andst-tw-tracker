@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12273206",
   "url": "https://www.dot-st.tw/SalePage/Index/12273206",
-  "title": "Heather蕾絲拼接絲絨開襟上衣與細肩背心二件組-三色-1063887",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273206/0/639318045142830000?v=1",
-  "current_price": 1490,
+  "title": "Heather【網路限定12價】蕾絲拼接絲絨開襟上衣與細肩背心二件組-三色-1063887",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273206/0/639319826993970000?v=1",
+  "current_price": 912,
   "original_price": 2290,
-  "min_price": 1255,
+  "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "【ポイント】\n１．デザイン ベロアとレースが目を惹くトップス♪ セットのキャミソールはフロントのリボンがアクセントになり、シンプルになり過ぎないのもポイント！\n優秀な着回し力だけでなく、洗練されたレイヤードスタイルを叶えてくれるアイテムです◎ ２．スタイルアップ デコルテがきれいに見えるため、首元や顔周りをスッキリ見せてくれます。\n袖がピタッとしすぎず二の腕を華奢見えさせてくれます♪\n\n【スタイリング】\nぷりっとしたミニボトム合わせでトレンド感たっぷりの甘めスタイルが完成！\nデニム合わせで甘すぎない大人の抜け感あるコーデもおすすめ◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 912,
+    "amount": 578,
+    "pct": 38.8
+  }
 }

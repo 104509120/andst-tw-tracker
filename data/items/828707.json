@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12324573",
   "url": "https://www.dot-st.tw/SalePage/Index/12324573",
-  "title": "studio CLIP仿花呢打褶寬長褲-四色-828707",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324573/0/639307815916600000?v=1",
-  "current_price": 2090,
+  "title": "studio CLIP 【網路限定12價】仿花呢打褶寬長褲-四色-828707",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324573/0/639319749295000000?v=1",
+  "current_price": 1212,
   "original_price": 2090,
-  "min_price": 2090,
+  "min_price": 1212,
   "max_price": 2090,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "寒い時期にも大活躍の一着 脚のラインを拾いにくいゆったりシルエットのワイドパンツ\n\n【素材】\nなめらかな肌触りと柔らかな風合いのTR素材を使用。\n裏面に起毛を施しているので、寒い時期にも活躍します。\n【デザイン】\nかしこまらずにこなれた着こなしが楽しめるワイドパンツ。\nゆったりとしたワイドシルエットで、脚のラインを拾いにくく体型カバーが叶います。\nウエストはゴム＋紐で調節可能◎ 腰回りはタックで抑えてすっきりさせているので着ぶくれせずに着用できる一着です。\nボトム パンツ イージーパンツ ワイド\n\n【スタイリング】\nワイドシルエットなので、コンパクトなトップス合わせがおすすめ。\nボリュームのあるスウェットやニットを合わせたルーズな着こなしも素敵です。\n■同素材のストレートパンツはこちら ブラウザ版＞＞＞ アプリ版＞＞＞",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2090,
+    "to": 1212,
+    "amount": 878,
+    "pct": 42.0
+  }
 }

@@ -4,19 +4,23 @@
     {
       "date": "2026-11-25",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "salepage_id": "12333395",
   "url": "https://www.dot-st.tw/SalePage/Index/12333395",
-  "title": "Heather細緻蕾絲拼接高腰短褲-三色-1094294",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333395/0/639311344330070000?v=1",
-  "current_price": 1990,
+  "title": "Heather【網路限定12價】細緻蕾絲拼接高腰短褲-三色-1094294",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333395/0/639319827025730000?v=1",
+  "current_price": 912,
   "original_price": 1990,
   "first_seen": "2026-11-25",
-  "min_price": 1990,
+  "min_price": 912,
   "max_price": 1990,
   "jp": {
     "checked_at": "2026-11-29",
@@ -28,5 +32,11 @@
     "detail_ja": "【ポイント】\n１．デザイン 繊細なレースディテールをプラスした、着映え抜群のショートパンツ。\nハイウエストでもコンパクトに見えるようなシルエットにこだわりました。\n２．スタイルアップ 腰回りがスッキリとしたラインになっていて、腰回りを気にせずきれいに着用できます◎ 裾幅にゆとりがあり、太ももとの間に隙間ができるため、脚をスッキリ見せてくれます。\n\n【スタイリング】\nゆったりのトップスと合わせられるようなデザインなので、オーバーサイズのニットとの合わせは冬の定番でオススメです♪ コンパクトトップスと合わせればレースデザインに目が行き着映え間違いなし〇",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 912,
+    "amount": 1078,
+    "pct": 54.2
+  }
 }

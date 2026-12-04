@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "salepage_id": "12185006",
   "url": "https://www.dot-st.tw/SalePage/Index/12185006",
-  "title": "JEANASIS丹寧拼接空氣層鬆緊腰寬版長褲-四色-1069573",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12185006/0/639312242588170000?v=1",
-  "current_price": 2690,
+  "title": "JEANASIS【網路限定12價】丹寧拼接空氣層鬆緊腰寬版長褲-四色-1069573",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12185006/0/639319743227500000?v=1",
+  "current_price": 2212,
   "original_price": 3990,
-  "min_price": 2690,
+  "min_price": 2212,
   "max_price": 3990,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 3990,
-    "to": 2690,
-    "amount": 1300,
-    "pct": 32.6
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2212,
+    "amount": 478,
+    "pct": 17.8
   },
   "jp": {
     "checked_at": "2026-12-01",

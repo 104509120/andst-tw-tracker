@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 2890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2312
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "salepage_id": "12338995",
   "url": "https://www.dot-st.tw/SalePage/Index/12338995",
   "title": "studio CLIP鉤針風異材質拼接刺繡長裙-二色-1100240",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338995/0/639318086179670000?v=1",
-  "current_price": 2890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338995/0/639319749296430000?v=1",
+  "current_price": 2312,
   "original_price": 2890,
   "first_seen": "2026-11-27",
-  "min_price": 2890,
+  "min_price": 2312,
   "max_price": 2890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2890,
+    "to": 2312,
+    "amount": 578,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-11-29",
     "status": "pending_render",

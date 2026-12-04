@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "salepage_id": "12322398",
   "url": "https://www.dot-st.tw/SalePage/Index/12322398",
-  "title": "LAKOLE女毛呢排釦口袋大衣外套-三色-1080426",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322398/0/639307066438430000?v=1",
-  "current_price": 3290,
+  "title": "LAKOLE【網路限定12價】女毛呢排釦口袋大衣外套-三色-1080426",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322398/0/639319749264700000?v=1",
+  "current_price": 2212,
   "original_price": 3290,
-  "min_price": 3290,
+  "min_price": 2212,
   "max_price": 3290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3290,
+    "to": 2212,
+    "amount": 1078,
+    "pct": 32.8
+  }
 }

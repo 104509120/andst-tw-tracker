@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1995
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "11649002",
   "url": "https://www.dot-st.tw/SalePage/Index/11649002",
-  "title": "HARE女反褶寬版滾邊長褲-二色-653003",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11649002/0/639319015325600000?v=1",
-  "current_price": 1995,
+  "title": "HARE【網路限定12價】女反褶寬版滾邊長褲-二色-653003",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11649002/0/639319754555000000?v=1",
+  "current_price": 1812,
   "original_price": 3990,
-  "min_price": 1995,
+  "min_price": 1812,
   "max_price": 3990,
   "listed_date": "2026-03-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1995,
+    "to": 1812,
+    "amount": 183,
+    "pct": 9.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

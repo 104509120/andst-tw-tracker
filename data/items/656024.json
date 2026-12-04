@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1245
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "11755277",
   "url": "https://www.dot-st.tw/SalePage/Index/11755277",
-  "title": "GLOBAL WORK女高山直子聯名EiiS系列棉質抓褶蓬袖連身長裙-二色-656024",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11755277/0/639318922585930000?v=1",
-  "current_price": 1245,
+  "title": "GLOBAL WORK【網路限定12價】女高山直子聯名EiiS系列棉質抓褶蓬袖連身長裙-二色-656024",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11755277/0/639319752171700000?v=1",
+  "current_price": 912,
   "original_price": 2490,
-  "min_price": 1245,
+  "min_price": 912,
   "max_price": 2490,
   "listed_date": "2026-04-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1245,
+    "to": 912,
+    "amount": 333,
+    "pct": 26.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

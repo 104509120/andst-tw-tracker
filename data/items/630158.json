@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2545
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2312
     }
   ],
   "salepage_id": "11465746",
   "url": "https://www.dot-st.tw/SalePage/Index/11465746",
-  "title": "HARE女拼色百褶下擺不規則襯衫長版洋裝-三色-630158",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11465746/0/639319015325600000?v=1",
-  "current_price": 2545,
+  "title": "HARE【網路限定12價】女拼色百褶下擺不規則襯衫長版洋裝-三色-630158",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11465746/0/639319754705500000?v=1",
+  "current_price": 2312,
   "original_price": 5090,
-  "min_price": 2455,
+  "min_price": 2312,
   "max_price": 5090,
   "listed_date": "2026-01-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2545,
+    "to": 2312,
+    "amount": 233,
+    "pct": 9.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

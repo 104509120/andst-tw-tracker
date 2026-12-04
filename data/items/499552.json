@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "10905330",
   "url": "https://www.dot-st.tw/SalePage/Index/10905330",
-  "title": "LAKOLE【官網獨售】女微光則皺褶加工層次長裙-四色-499552",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10905330/0/639319052510200000?v=1",
-  "current_price": 790,
+  "title": "LAKOLE【網路限定12價】【官網獨售】女微光則皺褶加工層次長裙-四色-499552",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10905330/0/639319749201930000?v=1",
+  "current_price": 612,
   "original_price": 1690,
-  "min_price": 790,
+  "min_price": 612,
   "max_price": 1690,
   "listed_date": "2025-06-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 612,
+    "amount": 178,
+    "pct": 22.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

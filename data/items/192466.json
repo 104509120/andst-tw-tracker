@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 676
     }
   ],
   "salepage_id": "8895826",
   "url": "https://www.dot-st.tw/SalePage/Index/8895826",
   "title": "PAGEBOY大人氣定番款蕾絲鏤空雕花透膚短袖襯衫上衣-七色-192466",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/8895826/0/639313859219100000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/8895826/0/639319752423570000?v=1",
+  "current_price": 676,
   "original_price": 1690,
-  "min_price": 790,
+  "min_price": 676,
   "max_price": 1690,
   "listed_date": "2023-05-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 676,
+    "amount": 114,
+    "pct": 14.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

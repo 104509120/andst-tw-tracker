@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 245
     }
   ],
   "salepage_id": "10928343",
   "url": "https://www.dot-st.tw/SalePage/Index/10928343",
   "title": "LAKOLE女大理石風U字型耳針式耳環-二色-964407",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10928343/0/639306064121570000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10928343/0/639319749264700000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2025-07-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 490,
+    "to": 245,
+    "amount": 245,
+    "pct": 50.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

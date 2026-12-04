@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 245
+    },
+    {
+      "date": "2026-12-04",
+      "price": 147
     }
   ],
   "salepage_id": "11508020",
   "url": "https://www.dot-st.tw/SalePage/Index/11508020",
   "title": "LAKOLE女彩色珠珠手腕手機掛繩-三色-326467",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11508020/0/639300054362430000?v=1",
-  "current_price": 245,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11508020/0/639319877418930000?v=1",
+  "current_price": 147,
   "original_price": 490,
-  "min_price": 245,
+  "min_price": 147,
   "max_price": 490,
   "listed_date": "2026-01-23",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 245,
+    "to": 147,
+    "amount": 98,
+    "pct": 40.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 1655
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1612
     }
   ],
   "salepage_id": "12306387",
   "url": "https://www.dot-st.tw/SalePage/Index/12306387",
-  "title": "studio CLIP【網路限定55價】雙面穿LOGO拉鍊針織衫上衣【CLIP BY STAFF】-三色-1090219",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306387/0/639313843022370000?v=1",
-  "current_price": 1655,
+  "title": "studio CLIP 【網路限定12價】雙面穿LOGO拉鍊針織衫上衣【CLIP BY STAFF】-三色-1090219",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306387/0/639319749295000000?v=1",
+  "current_price": 1612,
   "original_price": 2490,
-  "min_price": 1655,
+  "min_price": 1612,
   "max_price": 2490,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2490,
-    "to": 1655,
-    "amount": 835,
-    "pct": 33.5
+    "date": "2026-12-04",
+    "from": 1655,
+    "to": 1612,
+    "amount": 43,
+    "pct": 2.6
   }
 }

@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12067702",
   "url": "https://www.dot-st.tw/SalePage/Index/12067702",
-  "title": "JEANASIS【品牌好友｜曾敬驊 江齊著用款】垂墜感格紋寬版襯衫-四色-1054891",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12067702/0/639312863824770000?v=1",
-  "current_price": 1290,
+  "title": "JEANASIS【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】垂墜感格紋寬版襯衫-四色-1054891",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12067702/0/639319743301670000?v=1",
+  "current_price": 1212,
   "original_price": 2690,
-  "min_price": 1290,
+  "min_price": 1212,
   "max_price": 2690,
   "listed_date": "2026-08-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1490,
-    "to": 1290,
-    "amount": 200,
-    "pct": 13.4
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1212,
+    "amount": 78,
+    "pct": 6.0
   },
   "jp": {
     "checked_at": "2026-12-01",

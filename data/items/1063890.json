@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 345
     }
   ],
   "salepage_id": "12237844",
   "url": "https://www.dot-st.tw/SalePage/Index/12237844",
   "title": "LAKOLE蓬鬆長毛絨尾巴吊飾-六色-1063890",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237844/0/639275945926330000?v=1",
-  "current_price": 690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237844/0/639319749284870000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 690,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 690,
+    "to": 345,
+    "amount": 345,
+    "pct": 50.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2072
     }
   ],
   "salepage_id": "12316140",
   "url": "https://www.dot-st.tw/SalePage/Index/12316140",
   "title": "studio CLIP【官網/統一時代限定】手織風針織外套《natural by clip》-二色-1075635",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316140/0/639313822049100000?v=1",
-  "current_price": 2590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316140/0/639319749295000000?v=1",
+  "current_price": 2072,
   "original_price": 2590,
-  "min_price": 2590,
+  "min_price": 2072,
   "max_price": 2590,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【素材】\nふっくらと柔らかな太番手の糸を使用しています。\n【デザイン】\nざっくりとした編地でハンドニットのようなニットジャケット。\nふくらみのあるエアリーな糸で軽めに仕上げ着やすくしました。\n柔らかくごわつきがないので、真冬はコートインも可能です。\nボタンの見えない比翼仕立てで、カジュアル過ぎないデザインもポイント。\nスナップは同色生地でくるんで、開けて着た時も金具が見えないスッキリとした仕様にしました。\nヴィンテージのような黄色味のあるアイボリーとシックなネイビーの2色展開で、 どんなアイテムとも合わせやすく企画しています。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2590,
+    "to": 2072,
+    "amount": 518,
+    "pct": 20.0
+  }
 }

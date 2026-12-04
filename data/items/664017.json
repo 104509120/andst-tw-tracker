@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2895
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2712
     }
   ],
   "salepage_id": "11777716",
   "url": "https://www.dot-st.tw/SalePage/Index/11777716",
-  "title": "HARE女假兩件襯衫綁結造型寬褲-二色-664017",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11777716/0/639319015325600000?v=1",
-  "current_price": 2895,
+  "title": "HARE【網路限定12價】女假兩件襯衫綁結造型寬褲-二色-664017",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11777716/0/639319754502670000?v=1",
+  "current_price": 2712,
   "original_price": 5790,
-  "min_price": 2895,
+  "min_price": 2712,
   "max_price": 5790,
   "listed_date": "2026-05-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2895,
+    "to": 2712,
+    "amount": 183,
+    "pct": 6.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

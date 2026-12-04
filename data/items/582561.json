@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 447
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "11127071",
   "url": "https://www.dot-st.tw/SalePage/Index/11127071",
-  "title": "LAKOLE【官網獨售】男竹節紗刺繡長袖T恤上衣-三色-582561",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11127071/0/639319052510200000?v=1",
-  "current_price": 447,
+  "title": "LAKOLE【網路限定12價】【官網獨售】男竹節紗刺繡長袖T恤上衣-三色-582561",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11127071/0/639319749201930000?v=1",
+  "current_price": 412,
   "original_price": 1490,
-  "min_price": 447,
+  "min_price": 412,
   "max_price": 1490,
   "listed_date": "2025-09-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 447,
+    "to": 412,
+    "amount": 35,
+    "pct": 7.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12237951",
   "url": "https://www.dot-st.tw/SalePage/Index/12237951",
-  "title": "LOWRYS FARM女毛海感羅紋背心迷你洋裝(不含針織帽)-三色-1069216",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237951/0/639317203329530000?v=1",
-  "current_price": 2290,
+  "title": "LOWRYS FARM【網路限定12價】女毛海感羅紋背心迷你洋裝(不含針織帽)-三色-1069216",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237951/0/639319743298630000?v=1",
+  "current_price": 1212,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1212,
+    "amount": 1078,
+    "pct": 47.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

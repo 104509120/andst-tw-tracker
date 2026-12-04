@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 645
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12111472",
   "url": "https://www.dot-st.tw/SalePage/Index/12111472",
-  "title": "LAKOLE男質感素色垂墜T恤上衣-三色-1050811",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12111472/0/639316296461870000?v=1",
-  "current_price": 645,
+  "title": "LAKOLE【網路限定12價】男質感素色垂墜T恤上衣-三色-1050811",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12111472/0/639319749282870000?v=1",
+  "current_price": 412,
   "original_price": 1290,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 1290,
   "listed_date": "2026-08-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 645,
+    "to": 412,
+    "amount": 233,
+    "pct": 36.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

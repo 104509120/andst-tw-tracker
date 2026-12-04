@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2290
     }
   ],
   "salepage_id": "12325700",
   "url": "https://www.dot-st.tw/SalePage/Index/12325700",
   "title": "JEANASIS幾何圖紋北歐風圓領寬鬆針織上衣-三色-1106658",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325700/0/639318338639000000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325700/0/639319743227500000?v=1",
+  "current_price": 2290,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2290,
   "max_price": 2690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "スタイリング映え間違いなし！\nシーズンムードを盛り上げるノルディック柄ニット\n\n■Design 程よくゆとりのあるサイズ感で、年代問わず楽しめるアイテム。\nオリジナルのノルディック柄は、直線的な幾何学模様と文字を入れることでJEANASISらしいエッジを効かせています。\n首元をクルーネックで仕上げ、1枚でも、シャツをレイヤードしてもサマになるデザインです。\n■Material ニット特有のチクチク感を感じにくい、アクリルニットを使用。\n伸縮性に優れているので、着用の際のストレスが少ないところが魅力です。\n■Styling デニムと合わせた定番スタイルが◎ シャツやロンTを合わせたレイヤードスタイルも今季気分。\nプリーツスカートやスラックスのクラシカルなアイテムを合わせたスタイルもオススメです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
+  }
 }

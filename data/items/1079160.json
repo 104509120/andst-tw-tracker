@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1212
     }
   ],
   "salepage_id": "12237963",
   "url": "https://www.dot-st.tw/SalePage/Index/12237963",
-  "title": "LOWRYS FARM女【日本人氣店員企劃】可拆荷葉領V領針織外套罩衫-三色-1079160",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237963/0/639293120968900000?v=1",
-  "current_price": 2490,
+  "title": "LOWRYS FARM【網路限定12價】女【日本人氣店員企劃】可拆荷葉領V領針織外套罩衫-三色-1079160",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237963/0/639319743298630000?v=1",
+  "current_price": 1212,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1212,
   "max_price": 2490,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1212,
+    "amount": 1278,
+    "pct": 51.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

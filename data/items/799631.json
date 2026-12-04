@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 9590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3812
     }
   ],
   "salepage_id": "12251792",
   "url": "https://www.dot-st.tw/SalePage/Index/12251792",
-  "title": "BARNYARDSTORM俐落寬版OVERSIZE寬版西裝外套-二色-799631",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251792/0/639318069727700000?v=1",
-  "current_price": 9590,
+  "title": "BARNYARDSTORM【網路限定12價】俐落寬版OVERSIZE寬版西裝外套-二色-799631",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251792/0/639319752318170000?v=1",
+  "current_price": 3812,
   "original_price": 9590,
-  "min_price": 6555,
+  "min_price": 3812,
   "max_price": 9590,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "今季のワードローブに絶対に欠かせない、大人のためのジャケット\n・今年はボクシーなシルエットのジャケットがトレンド。\n・肩パッドと裄綿を入れることで、肩周りがシャープになり、ハンサムな印象になっています。\n・毎日でも羽織りたくなる快適な着心地を両立した、クオリティの高い一着。\n・ゆったりと着崩していただきたい方は1号、少しコンパクトに着たい方には0号がおすすめです。\n\n【スタイリング】\nデニム合わせでカジュアルダウンもできますし、通勤には「ダブルクロスシリーズ」と合わせていただくのもおすすめ。\n【素材】\nお手入れ方法：クリーニング 秋らしさを取り入れられる合繊のシャークスキン。\nツイードライクな雰囲気ですが、軽やかで冬間近まで長く着ていただける素材感。\n着ていただくと非常に軽いので、長く着ていても疲れない一着です。\n【原産国】\n中国",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 9590,
+    "to": 3812,
+    "amount": 5778,
+    "pct": 60.3
+  }
 }

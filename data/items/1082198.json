@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 2690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1690
     }
   ],
   "salepage_id": "12244268",
   "url": "https://www.dot-st.tw/SalePage/Index/12244268",
   "title": "PAGEBOY帥氣打褶拉鍊口袋褲管抽繩工裝風棉質長褲-三色-1082198",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244268/0/639318092045100000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244268/0/639319752423570000?v=1",
+  "current_price": 1690,
   "original_price": 2690,
-  "min_price": 2455,
+  "min_price": 1690,
   "max_price": 2690,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n多くの方が、デザイン性や履き心地の良さを高く評価しています。特に、柔らかく動きやすい生地感や、体型カバーに役立つシルエットが好評です。カジュアルからキレイ目まで幅広く着回せる点や、オールシーズン対応の素材感も支持されています。ダボッとした余裕のあるデザインが可愛いと感じる方も多く、全体的に満足度が高いようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2690,
+    "to": 1690,
+    "amount": 1000,
+    "pct": 37.2
+  }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 1190
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12241638",
   "url": "https://www.dot-st.tw/SalePage/Index/12241638",
-  "title": "repipi armario童愛心布章鉚釘休閒棉褲-三色-1088378",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241638/0/639317230149570000?v=1",
-  "current_price": 1190,
+  "title": "repipi armario【網路限定12價】童愛心布章鉚釘休閒棉褲-三色-1088378",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241638/0/639319869486400000?v=1",
+  "current_price": 912,
   "original_price": 1690,
-  "min_price": 1190,
+  "min_price": 912,
   "max_price": 1690,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1690,
-    "to": 1190,
-    "amount": 500,
-    "pct": 29.6
+    "date": "2026-12-04",
+    "from": 1190,
+    "to": 912,
+    "amount": 278,
+    "pct": 23.4
   }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1316
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "11687678",
   "url": "https://www.dot-st.tw/SalePage/Index/11687678",
-  "title": "RAGEBLUE男魔鬼氈綁帶輕量運動鞋-二色-641339",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11687678/0/639312242515630000?v=1",
-  "current_price": 1316,
+  "title": "RAGEBLUE【網路限定12價】男魔鬼氈綁帶輕量運動鞋-二色-641339",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11687678/0/639319743332530000?v=1",
+  "current_price": 1112,
   "original_price": 3290,
-  "min_price": 1316,
+  "min_price": 1112,
   "max_price": 3290,
   "listed_date": "2026-04-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1316,
+    "to": 1112,
+    "amount": 204,
+    "pct": 15.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

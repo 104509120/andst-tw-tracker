@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1043
     }
   ],
   "salepage_id": "12274054",
   "url": "https://www.dot-st.tw/SalePage/Index/12274054",
   "title": "LAKOLE女日常時髦波士頓皮革手提肩背包-二色-1081930",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12274054/0/639317323771200000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12274054/0/639319749264700000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "コロンとした筒型フォルムで着こなしにこなれ感をプラスするボストンバッグ。\nハンドバッグとしても、ショルダーとしても使える2WAY仕様で、毎日のスタイリングに大活躍します。\n\n【素材】\n・長財布や大きめのポーチ、スマートフォンなども引っかかることなくスムーズに出し入れが可能です。\n・荷物をたくさん入れても肩や腕に負担がかかりにくいのが魅力です。\n【デザイン】\n・ミニ財布やスマートフォン、ポーチなどお出かけの必需品がしっかり収まります。\n・ダブルファスナー仕様で端まで大きく開くため、荷物の出し入れもスムーズです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

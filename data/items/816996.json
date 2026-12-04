@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1032
     }
   ],
   "salepage_id": "12317452",
   "url": "https://www.dot-st.tw/SalePage/Index/12317452",
   "title": "GLOBAL WORK女休閒刷毛保暖寬版長褲-三色-816996",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317452/0/639318901308000000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317452/0/639319826388730000?v=1",
+  "current_price": 1032,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1032,
   "max_price": 1290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "暖かさと楽ちんときれい見えを全て叶える\n\n・機能 マシンウォッシャブル 保温 2WAYストレッチ\n・デザイン ワイドストレートシルエットでスタイルアップできるイージーパンツ。\n圧縮ウール風素材を使用しながら、フロントフラットベルトとボタン付きで、キレイめに仕上げています。\n開き無しイージー仕様で着心地も着脱も楽ちん。\n保温機能に優れ暖かなはき心地です。\n・おすすめスタイリング ジャケットや、レザーブルゾン等少しハードなアイテムを少しラフな印象に抜いたスタイリングがおすすめ。\nラウンジウェア的におうちでのスタイルにも。\nデイリー使い 楽ちん 通勤 通学 お出かけ イージー 総ゴム ウエストゴム あったか 暖 防寒 冬",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1032,
+    "amount": 258,
+    "pct": 20.0
+  }
 }

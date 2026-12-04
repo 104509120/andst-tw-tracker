@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 2890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2212
     }
   ],
   "listed_date": "2026-12-01",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "salepage_id": "12353130",
   "url": "https://www.dot-st.tw/SalePage/Index/12353130",
-  "title": "studio CLIP麻花編織開襟針織外套-二色-1103820",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353130/0/639317191155000000?v=1",
-  "current_price": 2890,
+  "title": "studio CLIP 【網路限定12價】麻花編織開襟針織外套-二色-1103820",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353130/0/639319749296430000?v=1",
+  "current_price": 2212,
   "original_price": 2890,
   "first_seen": "2026-12-03",
-  "min_price": 2890,
+  "min_price": 2212,
   "max_price": 2890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2890,
+    "to": 2212,
+    "amount": 678,
+    "pct": 23.5
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

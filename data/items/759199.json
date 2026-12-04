@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1161
     }
   ],
   "salepage_id": "12298884",
   "url": "https://www.dot-st.tw/SalePage/Index/12298884",
   "title": "GLOBAL WORK女撞色袖毛絨感針織長袖上衣-五色-759199",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298884/0/639318076110470000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298884/0/639318960370670000?v=1",
+  "current_price": 1161,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1161,
   "max_price": 1290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ワイドスリーブと配色デザインが光る一着\n\n・機能 マシンウォッシャブル アンチピリング 毛玉になりにくい 静電気軽減\n・デザイン もっちりしてツヤ感のあるモール素材のクループルオーバー。\n太めのワイドスリーブで、袖口が折り返しで配色見えにできます。\nラグラン線がアウトリンキングになって、カジュアル感アップ。\n長めの後ろ着丈で、お尻周りもカバーできます。\n・おすすめスタイリング 前着丈が短くなっているため、ワイドなボトムスにもバランスよく合わせやすいです。\n洗える 家庭洗濯 バイカラー 配色 カラーニット お出かけ 短丈 クリスマス",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1161,
+    "amount": 129,
+    "pct": 10.0
+  }
 }

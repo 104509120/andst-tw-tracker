@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2295
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2112
     }
   ],
   "salepage_id": "12081154",
   "url": "https://www.dot-st.tw/SalePage/Index/12081154",
-  "title": "HARE女2WAY側邊抽繩短裙可拆造型長褲-二色-1051776",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12081154/0/639316296596200000?v=1",
-  "current_price": 2295,
+  "title": "HARE【網路限定12價】女2WAY側邊抽繩短裙可拆造型長褲-二色-1051776",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12081154/0/639319754416270000?v=1",
+  "current_price": 2112,
   "original_price": 4590,
-  "min_price": 2255,
+  "min_price": 2112,
   "max_price": 4590,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2295,
+    "to": 2112,
+    "amount": 183,
+    "pct": 8.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

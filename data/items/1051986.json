@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 2790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2490
     }
   ],
   "salepage_id": "12161621",
   "url": "https://www.dot-st.tw/SalePage/Index/12161621",
   "title": "PAGEBOY立體繭型丹寧外套-三色-1051986",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161621/0/639316296275100000?v=1",
-  "current_price": 2790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161621/0/639319752348100000?v=1",
+  "current_price": 2490,
   "original_price": 3990,
-  "min_price": 2555,
+  "min_price": 2490,
   "max_price": 3990,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2790,
+    "to": 2490,
+    "amount": 300,
+    "pct": 10.8
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/pageboy/disp/item/1051986/",

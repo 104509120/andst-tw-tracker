@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1832
     }
   ],
   "salepage_id": "12270877",
   "url": "https://www.dot-st.tw/SalePage/Index/12270877",
   "title": "studio CLIP【官網/統一時代限定】荷葉邊抓皺背心洋裝《natural by clip》-二色-1090086",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270877/0/639289544583570000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270877/0/639319749295000000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "【デザイン】\nニットと程よくツヤ感のある布帛を組み合わせたジレワンピースです。\n高めに切り替えたギャザーデザインがポイントで、体型カバーにもピッタリ。\nパンツやワンピースに合わせて裾の揺れ感を活かしたレイヤードスタイルがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

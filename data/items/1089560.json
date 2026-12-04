@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1412
     }
   ],
   "salepage_id": "12281724",
   "url": "https://www.dot-st.tw/SalePage/Index/12281724",
-  "title": "repipi armario童毛絨拼接2WAY針織背心外套-二色-1089560",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281724/0/639294032280770000?v=1",
-  "current_price": 2290,
+  "title": "repipi armario【網路限定12價】童毛絨拼接2WAY針織背心外套-二色-1089560",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281724/0/639319752422670000?v=1",
+  "current_price": 1412,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1412,
   "max_price": 2290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン お姉さんぎゃる見え間違いなしなアイテム。\nニットとファーの異素材MIXで存在感バツグン◎ WZIP仕様、お袖部分が取り外せてファーベストのみでの着用も可能なので お好きなシルエットで着ていただけるのがポイントです。\n◆素材 伸縮性のあるニット素材。\nふわふわで触り心地の良いフェイクファー素材。\n\n◆スタイリング ミニボトムともロングボトムとも相性の良いアイテム。\nお袖をはずしてパーカーやフーディの上から着るのもカワイイ！\nカラーアイテムや柄物アイテム合わせも、いつものコーデがより お洒落さん見えします◎ ☆お名前タグ付き お下がりやお譲りなどで長く着用いただけるよう 切り取り線付きのデザインにしております。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1412,
+    "amount": 878,
+    "pct": 38.3
+  }
 }

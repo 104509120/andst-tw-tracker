@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3412
     }
   ],
   "salepage_id": "12251796",
   "url": "https://www.dot-st.tw/SalePage/Index/12251796",
-  "title": "BARNYARDSTORM長捲毛針織開襟毛料外套-三色-813344",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251796/0/639318069727700000?v=1",
-  "current_price": 4790,
+  "title": "BARNYARDSTORM【網路限定12價】長捲毛針織開襟毛料外套-三色-813344",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251796/0/639319752318170000?v=1",
+  "current_price": 3412,
   "original_price": 4790,
-  "min_price": 4790,
+  "min_price": 3412,
   "max_price": 4790,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "毛足長めで華やかに、軽くて暖かな着映えニット 毛足の長いボリューム感のある素材が目を惹く、主役級のVネックカーディガン。\n程よくゆとりのあるシルエットがこなれ感を演出し、スタイリングに華やかさを添える一着です。\nアウターとしても気軽に活躍します。\n\n【スタイリング】\nデニムやキレイめパンツを合わせるだけで、 カーディガンの毛足感が引き立つ上品な大人カジュアルが完成します。\nVネックラインがすっきり見せてくれるので、 インナーにシンプルなTシャツやハイネックを合わせるスタイリングがおすすめです。\n【素材】\nより繊細で柔らかな肌触りのものへ素材をアップデートしました。\n起毛加工による、ふんわりとしたボリュームはそのままに更に軽い着心地になりました。\nカジュアルになりすぎない、品のある素材感です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 4790,
+    "to": 3412,
+    "amount": 1378,
+    "pct": 28.8
+  }
 }

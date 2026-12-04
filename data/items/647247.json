@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 290
     }
   ],
   "salepage_id": "11912564",
   "url": "https://www.dot-st.tw/SalePage/Index/11912564",
   "title": "LOWRYS FARM【三麗鷗聯名】束口收納包-二色-647247",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11912564/0/639299180378030000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11912564/0/639319743301670000?v=1",
+  "current_price": 290,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 290,
   "max_price": 490,
   "listed_date": "2026-07-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 490,
+    "to": 290,
+    "amount": 200,
+    "pct": 40.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

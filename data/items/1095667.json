@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1012
     }
   ],
   "salepage_id": "12301395",
   "url": "https://www.dot-st.tw/SalePage/Index/12301395",
-  "title": "LEPSIM異素材拼接翻蓋口袋抽繩上衣-三色-1095667",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301395/0/639318069727700000?v=1",
-  "current_price": 1890,
+  "title": "LEPSIM【網路限定12價】異素材拼接翻蓋口袋抽繩上衣-三色-1095667",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301395/0/639319752318170000?v=1",
+  "current_price": 1012,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1012,
   "max_price": 1890,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n設計很可愛，很多人第一眼就愛上了它。褶邊和口袋的設計特別受歡迎，他們說穿起來很舒服。它重量輕、版型寬鬆，因易於穿著而受到讚譽。洗滌後也能保持形狀，並且易於與裙子和褲子搭配，因此很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1890,
+    "to": 1012,
+    "amount": 878,
+    "pct": 46.5
+  }
 }

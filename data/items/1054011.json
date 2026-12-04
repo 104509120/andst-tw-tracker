@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 712
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "salepage_id": "12344510",
   "url": "https://www.dot-st.tw/SalePage/Index/12344510",
-  "title": "LAKOLE男漸層格紋雪尼爾襯衫上衣-三色-1054011",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344510/0/639314007542830000?v=1",
-  "current_price": 1690,
+  "title": "LAKOLE【網路限定12價】男漸層格紋雪尼爾襯衫上衣-三色-1054011",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344510/0/639319749268230000?v=1",
+  "current_price": 712,
   "original_price": 1690,
   "first_seen": "2026-11-28",
-  "min_price": 1690,
+  "min_price": 712,
   "max_price": 1690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 712,
+    "amount": 978,
+    "pct": 57.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

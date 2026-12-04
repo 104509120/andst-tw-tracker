@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2952
     }
   ],
   "salepage_id": "12324572",
   "url": "https://www.dot-st.tw/SalePage/Index/12324572",
   "title": "studio CLIP防潑水無領輕量保暖羽絨外套-三色-824695",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324572/0/639307815257870000?v=1",
-  "current_price": 3690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324572/0/639319749296430000?v=1",
+  "current_price": 2952,
   "original_price": 3690,
-  "min_price": 3690,
+  "min_price": 2952,
   "max_price": 3690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が軽くて暖かいと感じており、着心地の良さやシンプルなデザインが好評です。ノーカラーであるため、マフラーなどのアレンジがしやすく、さまざまなスタイルに対応できる点が評価されています。家庭で手洗いできることや、収納に困らない薄さも便利との意見が多く、コストパフォーマンスの良さも感じられています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3690,
+    "to": 2952,
+    "amount": 738,
+    "pct": 20.0
+  }
 }

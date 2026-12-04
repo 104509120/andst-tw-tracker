@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 534
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "salepage_id": "12161454",
   "url": "https://www.dot-st.tw/SalePage/Index/12161454",
-  "title": "GLOBAL WORK童腰帶造型工裝長褲(130cm-160cm)-三色-1054584",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161454/0/639318922585930000?v=1",
-  "current_price": 534,
+  "title": "GLOBAL WORK【網路限定12價】童腰帶造型工裝長褲(130cm-160cm)-三色-1054584",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161454/0/639319752254630000?v=1",
+  "current_price": 412,
   "original_price": 890,
   "first_seen": "2026-11-26",
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 534,
+    "to": 412,
+    "amount": 122,
+    "pct": 22.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

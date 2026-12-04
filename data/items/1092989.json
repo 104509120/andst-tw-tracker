@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1112
     }
   ],
   "salepage_id": "12322403",
   "url": "https://www.dot-st.tw/SalePage/Index/12322403",
-  "title": "LAKOLE女下襬雕花蕾絲直筒長褲(另有上身賣場)-三色-1092989",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322403/0/639313087960330000?v=1",
-  "current_price": 1690,
+  "title": "LAKOLE【網路限定12價】女下襬雕花蕾絲直筒長褲(另有上身賣場)-三色-1092989",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322403/0/639319749201930000?v=1",
+  "current_price": 1112,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1112,
   "max_price": 1690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1112,
+    "amount": 578,
+    "pct": 34.2
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1890
     }
   ],
   "salepage_id": "12265475",
   "url": "https://www.dot-st.tw/SalePage/Index/12265475",
   "title": "LEPSIM羅馬布拼接層次裙褲長褲-二色-1089536",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265475/0/639288815754400000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265475/0/639319752314170000?v=1",
+  "current_price": 1890,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1890,
   "max_price": 2490,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がこのスカートの暖かさを絶賛しており、寒い時期にぴったりのアイテムと感じています。デザインについても可愛く、オシャレ度が増すとの意見が多数寄せられています。履き心地に関しては、伸縮性があり快適であるとの声が多く、特にスエット生地のものは膝部分の伸びを気にせず履けると好評です。レイヤードスタイルにも適しており、普段着としても使いやすいとの意見が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1890,
+    "amount": 600,
+    "pct": 24.1
+  }
 }

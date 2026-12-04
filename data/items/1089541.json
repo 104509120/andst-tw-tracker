@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1890
     }
   ],
   "salepage_id": "12290307",
   "url": "https://www.dot-st.tw/SalePage/Index/12290307",
   "title": "JEANASIS翻領2WAY排釦高領細針織上衣-三色-1089541",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290307/0/639316454371700000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290307/0/639319743227500000?v=1",
+  "current_price": 1890,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1890,
   "max_price": 2290,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "今年らしいヘンリーネックデザインがポイント♪ モードなデイテールのハイネックニット\n\n■Design 1枚でもレイヤードでも楽しめる薄手ニットトップス。\n首元のボタンディテールがスタイリングにモードな印象をプラスします。\nボタンを開けてネック部分を折り返すと、ポロ襟風ニットとしても楽しめます。\n袖口は編地をチェックに切り替えており、細かいところまでこだわりました。\nボディラインを拾いすぎないすっきりとしたシルエットで、トレンドのボリュームボトムとの相性◎ ■Material フラットなハイゲージニットを使用。\nウールとカシミヤを少量加えることで、落ち感のある柔らかい風合いが魅力です。\nニット特有のチクチク感が少なく、素肌に当たっても着心地が良いところが◎ ■Styling デニムやスウェットのカジュアルボトムとのスタイリングが今年らしく◎ 上下のボタンを数個留めたまま、間のボタンを開け、インナーを見せた上級者向けの着こなしも新鮮です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1890,
+    "amount": 400,
+    "pct": 17.5
+  }
 }

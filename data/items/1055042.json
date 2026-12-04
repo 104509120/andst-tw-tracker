@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1390
+    },
+    {
+      "date": "2026-12-04",
+      "price": 812
     }
   ],
   "salepage_id": "12144562",
   "url": "https://www.dot-st.tw/SalePage/Index/12144562",
-  "title": "LEPSIM【長度可選系列】休閒繭型腰鬆緊西裝長褲-三色-1055042",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144562/0/639318069727700000?v=1",
-  "current_price": 1390,
+  "title": "LEPSIM【網路限定12價】【長度可選系列】休閒繭型腰鬆緊西裝長褲-三色-1055042",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144562/0/639319868792700000?v=1",
+  "current_price": 812,
   "original_price": 1990,
-  "min_price": 1390,
+  "min_price": 812,
   "max_price": 1990,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1390,
+    "to": 812,
+    "amount": 578,
+    "pct": 41.6
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1055042/",

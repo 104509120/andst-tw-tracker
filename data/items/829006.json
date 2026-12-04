@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 1555
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12284475",
   "url": "https://www.dot-st.tw/SalePage/Index/12284475",
-  "title": "studio CLIP【網路限定55價】抽繩荷葉邊領上衣-三色-829006",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284475/0/639318086110270000?v=1",
-  "current_price": 1555,
+  "title": "studio CLIP 【網路限定12價】抽繩荷葉邊領上衣-三色-829006",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284475/0/639319749295000000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 1555,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n多くの方がフリル付きフードのデザインを可愛いと感じており、特に重ね着やインナーとしての使い勝手が良いと評価されています。柔らかい生地で着心地が良く、フリルの調整ができるため、様々なスタイルに合わせやすい点が好評です。また、色味についても、ネイビーやモカの色合いが素敵で、他の色も欲しいと感じる方が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2290,
-    "to": 1555,
-    "amount": 735,
-    "pct": 32.1
+    "date": "2026-12-04",
+    "from": 1555,
+    "to": 1512,
+    "amount": 43,
+    "pct": 2.8
   }
 }

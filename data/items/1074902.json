@@ -12,18 +12,22 @@
     {
       "date": "2026-12-03",
       "price": 3090
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2912
     }
   ],
   "salepage_id": "12272868",
   "url": "https://www.dot-st.tw/SalePage/Index/12272868",
-  "title": "RAGEBLUE男復古刷色燈芯絨寬版繭型長褲-三色-1074902",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272868/0/639318192018370000?v=1",
-  "current_price": 3090,
+  "title": "RAGEBLUE【網路限定12價】男復古刷色燈芯絨寬版繭型長褲-三色-1074902",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272868/0/639319743332530000?v=1",
+  "current_price": 2912,
   "original_price": 3490,
-  "min_price": 3090,
+  "min_price": 2912,
   "max_price": 3490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 3490,
-    "to": 3090,
-    "amount": 400,
-    "pct": 11.5
+    "date": "2026-12-04",
+    "from": 3090,
+    "to": 2912,
+    "amount": 178,
+    "pct": 5.8
   }
 }

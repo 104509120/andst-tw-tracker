@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2061
     }
   ],
   "salepage_id": "12302943",
   "url": "https://www.dot-st.tw/SalePage/Index/12302943",
   "title": "GLOBAL WORK男柔軟質感燈芯絨寬版長褲-三色-1054496",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302943/0/639318076128400000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302943/0/639319826384200000?v=1",
+  "current_price": 2061,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 2061,
   "max_price": 2290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "快適な着心地と美しさを両立する服\n\n・素材/機能 2WAYストレッチ マシンウォッシャブル イージーケア シワ防止 コーデュロイの温かみのある表情はそのままに、 たて編みジャージ素材にすることで ノンストレスな着心地を実現。\n自宅の洗濯機で洗えて イージーケア機能付きシワ防止機能まで付いた高機能素材。\n・デザイン 2WAYストレッチ機能付きで動きやすく 快適な着心地です。\nマシンウォッシャブル対応で お手入れも簡単です。\n\n・おすすめスタイリング カジュアルからきれいめまで 幅広く合わせられる便利な1枚です。\nお持ちのボトムと合わせて さまざまなコーディネートをお楽しみいただけます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 2061,
+    "amount": 229,
+    "pct": 10.0
+  }
 }

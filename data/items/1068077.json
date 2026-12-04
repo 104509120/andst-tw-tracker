@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "12268786",
   "url": "https://www.dot-st.tw/SalePage/Index/12268786",
-  "title": "repipi armario童毛絨LOGO刺繡飛行帽-三色-1068077",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268786/0/639312845993130000?v=1",
-  "current_price": 890,
+  "title": "repipi armario【網路限定12價】童毛絨LOGO刺繡飛行帽-三色-1068077",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268786/0/639319752422670000?v=1",
+  "current_price": 612,
   "original_price": 1290,
-  "min_price": 890,
+  "min_price": 612,
   "max_price": 1290,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,10 +38,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1290,
-    "to": 890,
-    "amount": 400,
-    "pct": 31.0
+    "date": "2026-12-04",
+    "from": 890,
+    "to": 612,
+    "amount": 278,
+    "pct": 31.2
   }
 }

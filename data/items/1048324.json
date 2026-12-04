@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1323
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "12147496",
   "url": "https://www.dot-st.tw/SalePage/Index/12147496",
-  "title": "repipi armario網布口袋多功能後背包-三色-1048324",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147496/0/639318092443230000?v=1",
-  "current_price": 1323,
+  "title": "repipi armario【網路限定12價】網布口袋多功能後背包-三色-1048324",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147496/0/639319752422670000?v=1",
+  "current_price": 912,
   "original_price": 1890,
-  "min_price": 1323,
+  "min_price": 912,
   "max_price": 1890,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1323,
+    "to": 912,
+    "amount": 411,
+    "pct": 31.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

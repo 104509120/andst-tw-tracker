@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12270217",
   "url": "https://www.dot-st.tw/SalePage/Index/12270217",
-  "title": "LOWRYS FARM女不鏽鋼花卉珠鍊項鍊-二色-1090122",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270217/0/639312863740630000?v=1",
-  "current_price": 790,
+  "title": "LOWRYS FARM【網路限定12價】女不鏽鋼花卉珠鍊項鍊-二色-1090122",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270217/0/639319743298630000?v=1",
+  "current_price": 412,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 412,
   "max_price": 790,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "■デザイン■ 華奢なボールチェーンにさりげなく花モチーフを配置し、可憐さとモードな雰囲気を併せ持つデザインが特徴です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 790,
+    "to": 412,
+    "amount": 378,
+    "pct": 47.8
+  }
 }

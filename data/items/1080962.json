@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1161
     }
   ],
   "salepage_id": "12317471",
   "url": "https://www.dot-st.tw/SalePage/Index/12317471",
   "title": "GLOBAL WORK女磨毛細褶微喇叭長褲-三色-1080962",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317471/0/639318901314870000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317471/0/639318960372800000?v=1",
+  "current_price": 1161,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1161,
   "max_price": 1290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "体型カバーと美脚を両立するフレアシルエット\n\n・素材/機能 マシンウォッシャブル 2WAYストレッチ 起毛感と細畝プリーツにより、表情感のあるカットソー素材です。\n・デザイン 表情感のあるフレアパンツは、切り替え箇所もデザインポイントとなるようにこだわったオーバーロック仕様となっています。\nウエストはオールゴムのイージーなはき心地です。\nすっきりとしたフレアシルエットながら身体のラインを拾いすぎず、ほどよいゆとりを持たせています。\n・おすすめスタイリング ボリューム感のあるニットやカットソー、コンパクトめなトップスまで幅広くスタイリングいただけます。\n秋冬らしさのある素材で、トレンド感のあるボトムとしてマルチに活躍するアイテムです。\n通学 通勤 あったか 秋 冬 スタイルアップ お出かけ デイリー使い",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 1161,
+    "amount": 129,
+    "pct": 10.0
+  }
 }

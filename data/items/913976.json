@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 990
     }
   ],
   "salepage_id": "8187451",
   "url": "https://www.dot-st.tw/SalePage/Index/8187451",
   "title": "PAGEBOY人氣百搭小立領細針織長袖上衣-十色-913976",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/8187451/0/639318092014330000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/8187451/0/639319869959270000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1055,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/pageboy/disp/item/913976/",

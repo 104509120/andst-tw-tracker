@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 676
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "12041300",
   "url": "https://www.dot-st.tw/SalePage/Index/12041300",
-  "title": "repipi armario皮革金屬釘釦設計束口後背包-二色-910850",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041300/0/639318092411630000?v=1",
-  "current_price": 676,
+  "title": "repipi armario【網路限定12價】皮革金屬釘釦設計束口後背包-二色-910850",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041300/0/639319752422670000?v=1",
+  "current_price": 612,
   "original_price": 1690,
   "min_price": 555,
   "max_price": 1690,
   "listed_date": "2026-08-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 676,
+    "to": 612,
+    "amount": 64,
+    "pct": 9.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

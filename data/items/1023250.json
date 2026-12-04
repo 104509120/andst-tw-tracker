@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2790
     }
   ],
   "salepage_id": "12285026",
   "url": "https://www.dot-st.tw/SalePage/Index/12285026",
   "title": "LEPSIM保暖毛呢立領抓皺休閒外套-三色-1023250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285026/0/639295787694430000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285026/0/639319868883430000?v=1",
+  "current_price": 2790,
   "original_price": 3990,
-  "min_price": 3990,
+  "min_price": 2790,
   "max_price": 3990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が可愛らしいシルエットや軽やかな着心地を評価されています。スタンドネックやお尻を隠す丈感が防寒対策として好評で、厚手のインナーを着込むこともできるため、冬でも安心して着用できると感じる方が多いです。カジュアルにも綺麗目にも合わせやすいデザインが支持されており、軽さや動きやすさもポイントとして挙げられています。着回し力が高いと感じる方が多数いらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 3990,
+    "to": 2790,
+    "amount": 1200,
+    "pct": 30.1
+  }
 }

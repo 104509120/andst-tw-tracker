@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1494
     }
   ],
   "salepage_id": "12285060",
   "url": "https://www.dot-st.tw/SalePage/Index/12285060",
   "title": "GLOBAL WORK女人字紋細肩帶背心與腰鬆緊寬版長褲二件組-三色-1066835",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285060/0/639294929552230000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285060/0/639318960370670000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が可愛いデザインや着回しのしやすさを評価しています。ウエストがゴムで楽に着られることや、ペプラムの切り返しによって綺麗めなコーディネートができる点が好評です。インナー次第で印象が変わるため、着こなしの幅が広がるとの意見もあります。秋冬バージョンの登場を期待する方も多く、季節に応じた利用ができる点が魅力とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2490,
+    "to": 1494,
+    "amount": 996,
+    "pct": 40.0
+  }
 }

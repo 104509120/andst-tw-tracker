@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1590
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1390
     }
   ],
   "salepage_id": "12244257",
   "url": "https://www.dot-st.tw/SalePage/Index/12244257",
   "title": "PAGEBOY撞色假兩件針織開襟罩衫短版上衣-三色-1069602",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244257/0/639317229578800000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244257/0/639319752348100000?v=1",
+  "current_price": 1390,
   "original_price": 2290,
-  "min_price": 1455,
+  "min_price": 1390,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n多くの方がデザインや色合いの可愛さを評価しており、特に着心地の良さが好評です。薄手の生地でありながら、着こなしやすさがあり、秋のファッションにぴったりとの意見が多数寄せられています。また、ボタンのデザインが可愛いとの声も多く、レイヤードスタイルにも適していると感じる方が多いようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1590,
+    "to": 1390,
+    "amount": 200,
+    "pct": 12.6
+  }
 }

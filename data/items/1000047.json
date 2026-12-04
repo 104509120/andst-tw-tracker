@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 9890
+    },
+    {
+      "date": "2026-12-04",
+      "price": 7912
     }
   ],
   "salepage_id": "12251761",
   "url": "https://www.dot-st.tw/SalePage/Index/12251761",
-  "title": "BARNYARDSTORM皮革拉鍊下襬縮口短版夾克外套-二色-1000047",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251761/0/639318069727700000?v=1",
-  "current_price": 9890,
+  "title": "BARNYARDSTORM【網路限定12價】皮革拉鍊下襬縮口短版夾克外套-二色-1000047",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251761/0/639319752318170000?v=1",
+  "current_price": 7912,
   "original_price": 9890,
-  "min_price": 9890,
+  "min_price": 7912,
   "max_price": 9890,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "デイリーに使える、大人顔フェイクレザーブルゾン。\n・スイングトップ風のカジュアルなデザインも、フェイクレザーにすることで大人のカジュアル感に。\n・トレンドのフェイクレザーを使用し、ハードになりすぎずデイリーユースしやすいブルゾンに仕上げました。\n\n【スタイリング】\nピンタックのレーススカートと合わせて今年らしいレディなスタイリングや、ラフにデニム合わせでヘルシーにしても素敵。\n◆ピンタックレーススカートはこちら◆ 「1000045：ピンタックレーススカート」 》WEBでご覧の方はこちら 》アプリでご覧の方はこちら\n【素材】\nお手入れ方法：ハンドウォッシャブル トレンドのフェイクレザー素材。\n柔らかな質感といきすぎないしぼ感で、着心地の良いクオリティ。\nリアルと違って重くならないのと、ハードになりすぎないのでデイリーユースしやすいです。\n【原産国】\n中国",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 9890,
+    "to": 7912,
+    "amount": 1978,
+    "pct": 20.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1393
     }
   ],
   "salepage_id": "12322077",
   "url": "https://www.dot-st.tw/SalePage/Index/12322077",
   "title": "LEPSIM異材質羊羔絨拼接翻蓋斜背包-二色-1057414",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322077/0/639313850529770000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322077/0/639319869206530000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n很多人都覺得它輕巧易用，可愛的設計也很受歡迎。收納容量大，可容納折疊雨傘、塑膠瓶等各種物品，方便外出。我還喜歡肩帶很寬，不會傷到肩膀。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

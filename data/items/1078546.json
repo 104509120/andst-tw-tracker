@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1512
     }
   ],
   "salepage_id": "12324606",
   "url": "https://www.dot-st.tw/SalePage/Index/12324606",
-  "title": "studio CLIP復古燈芯絨寬長褲-四色-1078546",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324606/0/639307823244430000?v=1",
-  "current_price": 2290,
+  "title": "studio CLIP 【網路限定12價】復古燈芯絨寬長褲-四色-1078546",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324606/0/639319749295000000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "こなれ見えするヴィンテージ感が魅力 トレンド感のあるカーブシルエットのコールパンツ\n\n【素材】\nコーデュロイ素材に特殊な染料を使用。\nさらに製品で加工を施したヴィンテージ感漂う雰囲気も特徴です。\n【デザイン】\nヴィンテージ感がお洒落なコールパンツ。\n程よくゆとりがあり、膝から裾に掛けて緩やかなカーブを入れたシルエットがポイントです。\nウエストは嬉しいオールゴム仕様＋紐で調節も可能なので、ストレスフリーな穿き心地◎ ワーク感漂うハンマーループやベイカーポケットがデザインアクセントになっています。\nボトム パンツ カーブ バレル イージーパンツ\n\n【スタイリング】\nカジュアルながらも優しいニュアンスカラーなので、合わせるトップスを選ばずスタイリングが決まる一着。\nレースやフリルなどのレディライクなトップスと合わせたスタイリングがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 2290,
+    "to": 1512,
+    "amount": 778,
+    "pct": 34.0
+  }
 }

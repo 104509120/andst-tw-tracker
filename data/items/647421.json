@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1812
     }
   ],
   "salepage_id": "11730106",
   "url": "https://www.dot-st.tw/SalePage/Index/11730106",
-  "title": "HARE女《定番設計TOROMI系列》高級光澤感附腰帶西裝背心上衣-二色-647421",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11730106/0/639319015325600000?v=1",
-  "current_price": 1990,
+  "title": "HARE【網路限定12價】女《定番設計TOROMI系列》高級光澤感附腰帶西裝背心上衣-二色-647421",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11730106/0/639319754293400000?v=1",
+  "current_price": 1812,
   "original_price": 3990,
-  "min_price": 1990,
+  "min_price": 1812,
   "max_price": 3990,
   "listed_date": "2026-04-22",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1812,
+    "amount": 178,
+    "pct": 8.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

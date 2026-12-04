@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 412
     }
   ],
   "salepage_id": "12047500",
   "url": "https://www.dot-st.tw/SalePage/Index/12047500",
-  "title": "LAKOLE男涼感柔軟素色格紋襯衫上衣-四色-669032",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12047500/0/639316296447230000?v=1",
-  "current_price": 490,
+  "title": "LAKOLE【網路限定12價】男涼感柔軟素色格紋襯衫上衣-四色-669032",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12047500/0/639319749268230000?v=1",
+  "current_price": 412,
   "original_price": 1290,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 1290,
   "listed_date": "2026-08-07",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 490,
+    "to": 412,
+    "amount": 78,
+    "pct": 15.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

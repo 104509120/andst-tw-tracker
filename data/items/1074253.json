@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12164293",
   "url": "https://www.dot-st.tw/SalePage/Index/12164293",
   "title": "repipi armario附領帶Logo短版造型襯衫-三色-1074253",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164293/0/639300744083630000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164293/0/639319752422670000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

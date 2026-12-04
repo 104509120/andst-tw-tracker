@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 845
+    },
+    {
+      "date": "2026-12-04",
+      "price": 612
     }
   ],
   "salepage_id": "12166514",
   "url": "https://www.dot-st.tw/SalePage/Index/12166514",
-  "title": "LAKOLE【品牌好友｜曾敬驊 江齊著用款】男素色格紋不易皺西裝長褲-四色-1068000",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166514/0/639317323537600000?v=1",
-  "current_price": 845,
+  "title": "LAKOLE【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】男素色格紋不易皺西裝長褲-四色-1068000",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166514/0/639319877502130000?v=1",
+  "current_price": 612,
   "original_price": 1690,
-  "min_price": 755,
+  "min_price": 612,
   "max_price": 1690,
   "listed_date": "2026-09-18",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 845,
+    "to": 612,
+    "amount": 233,
+    "pct": 27.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

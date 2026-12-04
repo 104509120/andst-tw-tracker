@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 995
+    },
+    {
+      "date": "2026-12-04",
+      "price": 912
     }
   ],
   "salepage_id": "11544815",
   "url": "https://www.dot-st.tw/SalePage/Index/11544815",
-  "title": "niko and女機能防臭仿麂皮休閒便鞋-二色-636916",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544815/0/639317195009930000?v=1",
-  "current_price": 995,
+  "title": "niko and【網路限定12價】女機能防臭仿麂皮休閒便鞋-二色-636916",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544815/0/639319891856030000?v=1",
+  "current_price": 912,
   "original_price": 1990,
-  "min_price": 995,
+  "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-02-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 995,
+    "to": 912,
+    "amount": 83,
+    "pct": 8.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

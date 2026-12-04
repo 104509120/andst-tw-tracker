@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1290
     }
   ],
   "salepage_id": "12287606",
   "url": "https://www.dot-st.tw/SalePage/Index/12287606",
   "title": "LOWRYS FARM女可踩後跟蓬鬆鋪棉休閒鞋-三色-1057250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287606/0/639299953280530000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287606/0/639319743298630000?v=1",
+  "current_price": 1290,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がデザインの可愛さを評価しており、特にドット柄やヒョウ柄が人気です。履き心地が良く、軽くて暖かいという点も好評です。撥水加工が施されていることや、カジュアルコーデに合わせやすい点も魅力とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
+  }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1990
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1712
     }
   ],
   "salepage_id": "12285562",
   "url": "https://www.dot-st.tw/SalePage/Index/12285562",
-  "title": "Heather【品牌好友｜曾敬驊 江齊著用款】厚底增高貼合中筒靴-三色-1046903",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285562/0/639318045149930000?v=1",
-  "current_price": 1990,
+  "title": "Heather【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】厚底增高貼合中筒靴-三色-1046903",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285562/0/639319827009070000?v=1",
+  "current_price": 1712,
   "original_price": 2490,
-  "min_price": 1755,
+  "min_price": 1712,
   "max_price": 2490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がデザインの可愛さや履き心地の良さを評価しています。特に、厚底でありながら軽く、長時間歩いても疲れにくいという点が好評です。サイズ感についても、調整可能な靴紐があるため、自分の足に合わせやすいとの意見が多く、特に娘用に購入した方々からは満足の声が寄せられています。スタイルアップ効果を実感している方も多く、特にミニスカートやショートパンツとの相性が良いとのことです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-04",
+    "from": 1990,
+    "to": 1712,
+    "amount": 278,
+    "pct": 14.0
+  }
 }

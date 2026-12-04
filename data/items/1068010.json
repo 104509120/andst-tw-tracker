@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1155
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1254
     }
   ],
   "salepage_id": "12216486",
   "url": "https://www.dot-st.tw/SalePage/Index/12216486",
-  "title": "studio CLIP【網路限定55價】後開衩綁帶綁繩襯衫上衣-三色-1068010",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12216486/0/639313843022370000?v=1",
-  "current_price": 1155,
+  "title": "studio CLIP後開衩綁帶綁繩襯衫上衣-三色-1068010",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12216486/0/639319772382230000?v=1",
+  "current_price": 1254,
   "original_price": 2090,
   "min_price": 1155,
   "max_price": 2090,
   "listed_date": "2026-10-06",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": null,
