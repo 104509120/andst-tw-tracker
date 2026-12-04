@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1084795/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "厚底で履くだけでスタイルアップが叶うアイテム。\nフロントのTwinRのロゴチャームデザインがコーデのワンポイントに。\nミニ丈やプリーツ、フリル素材と合わせるGIRLYなスタイルはもちろん、\nデニムパンツやレザー素材と合わせてCOOLな着こなしもオススメ。\nニーハイやハイソックス、ルーズソックスと合わせると◎\n卒業式はもちろん、発表会やオケージョンシーンにも活躍するアイテムです。\n\n素材：甲材：合成皮革 底材：合成底",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

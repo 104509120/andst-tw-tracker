@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 540,
   "max_price": 540,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1044660/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "手軽にシーズンムードを盛り上げてくれるクリスマスオブジェ\nアンティーク風ランタンのようなデザインのスノードーム。\nそのまま飾っても素敵ですが、LEDを付けると中のスノーマンが照らされて、さらに雰囲気UP！\nツリーが置けない場所でも気軽にクリスマス気分を味わえます。\nプレゼントにもオススメです◎\n■使用電池：LR44 3個\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS\n＞＞クリスマスツリー\n＞＞ツリー装飾/リース\n＞＞ボールオーナメント\n＞＞モチーフオーナメント\n＞＞オブジェ/スノードーム\n＞＞【ブラウザ版はこちら】\nクリスマス インテリア ディスプレイ デコレーション 装飾 オブジェ 置き物 光る スノードーム スノーマン ランタン アンティーク\n\n素材：ABS樹脂 プラスチック",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

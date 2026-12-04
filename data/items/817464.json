@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/817464/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "◆デザイン\nセーラーカラーがコーデのアクセントになるワンピース。\n全体が大きめのシルエットでゆるっとカワイイ。\n深めのVネックでデコルテをキレイに見せつつ、ドロップショルダーで\n自然に華奢見えも叶っちゃうアイテムです。\n◆素材\n肌触りの良いニット素材。\n◆サイズ感\nゆったり\n◆スタイリング\nミニボトムス合わせで1枚のコーデがオススメ。\nインナーにテレコプチハイメロウやコンパクトTを合わせても。\n足元はニーハイやハイソックス、ルーズソックスに\n厚底スニーカーやボリュームのあるブーツやローファーがカワイイ♪\n\n素材：ポリエステル83% アクリル14% ポリウレタン3%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

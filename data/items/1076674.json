@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1076674/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\nボリュームたっぷりの滑らかなフェイクファーに、\nシックなベロアリボンをあしらった上品さ溢れるティペットです。\nつけるだけでいつものコーデをワンランク上にアップデートしてくれる主役級のアクセントアイテム！\n首元をしっかり暖めてくれる防寒対策としてはもちろん、\n顔まわりをパッと華やかに見せて小顔効果も抜群◎\nいつものニットやコートにプラスするだけで、\n手軽にトレンド感漂う大人フェミニンな雰囲気を楽しんでいただけます。\n\n素材：本体：ポリエステル100％ リボン：ナイロン100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

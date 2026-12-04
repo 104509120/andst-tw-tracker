@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 1190,
   "max_price": 1190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098152/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "◆デザイン\n着ぶくれせず暖かい裏起毛のロンT。\n胸元にはTwinRの刺繍ロコ入りでワンポイントに。\nシンプルなデザインなので、柄物やカラー物との相性もバツグン◎\n◆素材\n暖かくて肌触りの良い裏起毛の素材。\n◆サイズ感\nジャストコンパクト\n◆スタイリング\nリバーシブルファーフードMA-1と合わせるコーデがオススメ！\nホックデニムパンツやカーブデニムパンツ、スウェットパンツや\nフリルショーパンやプリーツスカート合わせなど\nどんなアイテムにも合わせやすいので万能にお使いいただけます。\n\n素材：ポリエステル64% 綿33% ポリウレタン3%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

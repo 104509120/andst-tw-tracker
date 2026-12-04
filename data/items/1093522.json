@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1093522/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "メタルパーツがアクセントのコードネックレス\n好きな長さにスライド調節OK。\n華奢なコードに歪みメタルパーツが映える、大人のロング＆チョーカーコードネックレス。\nカジュアルなデイリーコーデから、少しスパイシーに引き締めたい日のスタイリングまで幅広くマッチする万能アクセサリーです。\n■原産国：韓国\nネックレス チョーカー コードネックレス メタル モード シンプル\n\n素材：合成石 ナイロン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

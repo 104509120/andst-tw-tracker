@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1095921/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ほっこり温かみのあるフェイクファーシュシュ\n冬らしいふわふわとしたフェイクファーで仕立てた、ニュアンス感たっぷりのシュシュです。\nシンプルなヘアアレンジも一気に華やかな秋冬スタイルへとシフトしてくれます。\n締め付け感が少なくソフトなつけ心地で、デイリーのまとめ髪やちょっとしたお出かけにも重宝します。\n腕にブレスレット感覚でつけておくだけでも華やかです！\nヘアアクセ ヘアゴム シュシュ フェイクファー\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

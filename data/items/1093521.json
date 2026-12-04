@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1093521/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "大人っぽく上品に華やぐアシンメトリーネックレス\nつややかなメタルボールと、すっきりとしたロングパイプパーツを組み合わせたアシンメトリー調のロングネックレス。\nシンプルなトップスやワンピースに合わせるだけで、一気におしゃれ度がアップする万能アクセです。\nデイリー使いはもちろん、ちょっとしたお出かけやパーティースタイルの胸元を華やかに彩る万能アイテムです。\nネックレス メタル アシンメトリー モード シンプル\n\n素材：合金 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078508/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ヘアアレンジのワンポイントに手軽に付けられる\nハンドメイド感やクラフト感がありつつ、\nヴィンテージ、あるいはレトロ・韓国ストリートな雰囲気をあわせ持つ、お洒落で温かみのあるデザインです。\n前髪やサイドなど、幅広いスタイリングのアクセントにぴったり！\nぱちっと留めるだけの手軽さで、忙しい朝やアレンジが苦手な方にもおすすめです。\nアクセサリー ヘアピン セット レトロ モコモコ バイカラー\n\n素材：アクリル 鉄",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

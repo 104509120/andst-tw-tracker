@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1097093/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "高見え間違いなしなお財布。\nフロントデザイン×レピピロゴが大人っぽいアイテム。\nBAGとセットで合わせて頂けるデザイン。\nかさばらないのでとっても使いやすいミニサイズ◎\nプレゼントにも喜ばれるアイテムです！\n\n素材：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078507/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "秋冬のヘアアレンジのワンポイントに\n毎日のヘアアレンジが楽しくなるカラーヘアゴム。\n温かみのあるニットヤーンを丁寧に編み込み、ひとつひとつのファブリックにもこだわった、\n手のひらサイズの愛らしいミニヘアゴム3個セットです。\n1本でシンプルに結ぶのはもちろん、重ね付けしてボリューム感を出したり、\n腕にブレスレット感覚でつけておくだけでも華やかです！\nヘアゴム カラーヘアゴム セット ニット ミニ シンプル\n\n素材：アクリル ナイロン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

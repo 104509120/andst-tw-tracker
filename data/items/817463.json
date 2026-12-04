@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/817463/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "◆デザイン\nおおきめの編み目がカワイイ、ハート×ケーブルニットワンピース。\nお袖部分のリボンがコーデのアクセントに。\nミニ丈のボトムスがギリギリ見えるあざと丈で\nGIRLY好きにぴったりのアイテム。\n◆素材\nもちもち肌触りの良いニット素材。\n◆サイズ感\nゆったりジャスト\n◆スタイリング\nミニ丈のボトムスと合わせるあまめGIRLYなコーデがオススメ。\n足元はニーハイやハイソックス、ルーズソックスなどに\nレースアップブーツやエンジニアブーツ、ローファーを合わせると◎\nロゴなどないデザインなので、差し色になるカラーアイテムや\nチェック柄、ドット柄、バンビ柄などのトレンドの柄を取り入れて\n着こなすとお洒落さん見えしてカワイイ。\n\n素材：ポリエステル100%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

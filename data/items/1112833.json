@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1112833/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "お出かけをスマートにする機能派ロングネックレス\n存在感のある変形メタルパーツを、ナチュラルなコード紐で大人っぽく仕上げました。\nメタル調のスタイリッシュさとコードのカジュアル感が絶妙なバランスで、デイリー使いにぴったり。\n■原産国：中国\nコードネックレス メタルリング モード シンプル\n\n素材：真鍮 鉄 亜鉛合金 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

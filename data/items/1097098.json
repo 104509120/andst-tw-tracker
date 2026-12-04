@@ -18,5 +18,16 @@
   "first_seen": "2026-12-04",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-05",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1097098/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "大人カワイイミニ財布。\nスターのスタッズ×大人っぽいレピピロゴデザインがポイント。\nバッグを選ばずに使いやすいミニサイズ◎\nプレゼントにも喜ばれるアイテムです！\n\n素材：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
