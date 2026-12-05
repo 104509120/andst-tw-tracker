@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 555
+    },
+    {
+      "date": "2026-12-05",
+      "price": 745
     }
   ],
   "salepage_id": "11657898",
   "url": "https://www.dot-st.tw/SalePage/Index/11657898",
-  "title": "GLOBAL WORK【網路限定55價】女法式亞麻長袖襯衫上衣(標準/長版)-十色-601244",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11657898/0/639312242668930000?v=1",
-  "current_price": 555,
+  "title": "GLOBAL WORK女法式亞麻長袖襯衫上衣(標準/長版)-十色-601244",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11657898/0/639319845645900000?v=1",
+  "current_price": 745,
   "original_price": 1490,
   "min_price": 555,
   "max_price": 1490,
   "listed_date": "2026-03-25",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-05",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": null
