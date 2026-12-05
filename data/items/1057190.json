@@ -20,13 +20,15 @@
   "max_price": 690,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lepsim/disp/item/1057190/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "スタイリングのアクセントになるチェックマフラー\n\nお子様でもつけやすいように穴に通すだけで着用できるマフラーです！\n落ち着いた色味が増えてくる季節でも映える色合いがポイント◎",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "スタイリングのアクセントになるチェックマフラー\nお子様でもつけやすいように穴に通すだけで着用できるマフラーです！\n落ち着いた色味が増えてくる季節でも映える色合いがポイント◎\n\n素材：ポリエステル100％",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "格紋圍巾凸顯您的造型\n這款圍巾即使是兒童也可以輕鬆穿戴，只需將其從孔中滑過即可！\n關鍵是在沉穩色流行的季節也要使用引人注目的顏色◎\n\n材質：100%聚酯纖維"
   }
 }

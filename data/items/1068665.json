@@ -20,13 +20,14 @@
   "max_price": 990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lepsim/disp/item/1068665/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "大人とお揃いで着用できるBIGサイズの裏毛スウェット\n\nカラー展開・デザイン全て同じになるので、親子でお揃いコーデをお楽しみいただけます！\n1サイズ大きく着ると女の子はワンピースとしても着られるので成長に合わせて着用が可能！\nポケット付きなのでハンカチや小物を入れることができます。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "大人とお揃いで着用できるBIGサイズの裏毛スウェット\nカラー展開・デザイン全て同じになるので、親子でお揃いコーデをお楽しみいただけます！\n1サイズ大きく着ると女の子はワンピースとしても着られるので成長に合わせて着用が可能！\nポケット付きなのでハンカチや小物を入れることができます。\n\n素材：本体：綿72％ ポリエステル28％ リブ：綿98％ ポリウレタン2％\n洗濯表示：レッド35で計測しています。",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

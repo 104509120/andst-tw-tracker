@@ -20,13 +20,15 @@
   "max_price": 990,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lepsim/disp/item/1057121/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "両面が異なるカラー仕様のダブルフェイスストール\n\n・太フリンジで膨らみのある優しいタッチの素材のストールです。\n・ベーシックカラーとポイントカラーのセットで、さらにポイントカラーも馴染みやすいカラーなので2色がどちらも見えてくる巻き方でも使いやすいです◎",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "両面が異なるカラー仕様のダブルフェイスストール\n・太フリンジで膨らみのある優しいタッチの素材のストールです。\n・ベーシックカラーとポイントカラーのセットで、さらにポイントカラーも馴染みやすいカラーなので2色がどちらも見えてくる巻き方でも使いやすいです◎\n\n素材：本体：ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "雙面不同顏色規格的雙面披肩\n- 這款披肩採用厚流蘇和觸感柔和的凸起材料製成。\n・是基本色和重點色的組合，重點色也是容易習慣的顏色，所以即使以可以看到兩種顏色的方式包裝也很容易使用◎\n\n材質：主體：100% 聚酯纖維"
   }
 }
