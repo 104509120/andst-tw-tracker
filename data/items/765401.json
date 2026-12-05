@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/765401/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ダブルウォール構造のステンレスボウル。\n温かさ・冷たさを保ちやすく、結露しにくいので、冷麺やかき氷などの冷たい料理はもちろん、温かい料理も持っても熱くならず、温かいまま楽しめます。\n\n【容量】1130ml ▼同シリーズの他アイテムはこちら\n・ステンレススプーン&箸セット ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・ステンレスオーバルカレープレート ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

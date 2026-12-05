@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1073284/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お気に入りの洋服に穴を開けずに、華やかなアクセントをプラスできるマグネット仕様のブローチ。\n上品な雰囲気に仕上げるハートパール。\nバッグ、帽子、ストールなどの小物にプラスするだけで、手軽にワンランク上のスタイリングに◎",
+    "detail_source": "jsonld"
+  }
 }

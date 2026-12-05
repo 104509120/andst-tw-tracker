@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1087731/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "小粒のシックなビーズにパールを配したラインと、華奢でシンプルなスリムチェーンが2点セットになったネックレス。\nこれ1つでこなれ感のあるレイヤードスタイルが完成し、セット使いはもちろん単体でもスタイリングに合わせて楽しめます。\nTシャツやニットなどカジュアルな装いから、きれいめなスタイルまで首元に品のあるモダンな雰囲気をプラスしてくれます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -24,7 +24,13 @@
   "max_price": 1290,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-06",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1042903/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "レイヤード、マルチボーダーでトレンド感満載\n\n・デザイン 3色配色の奥行きのあるカラーリングが印象的なマルチボーダーポロ。\nレトロなボルドー、柔らかなピンク、抜け感のあるサックスの3色展開。\n襟元のレイヤードデザインがポイントでトレンド感があります。\nややゆとりのあるシルエットで今年らしい抜け感が出ます。\n・おすすめスタイリング トレンドのワイドパンツやナロースカート合わせのキレイ目スタイルがおすすめです。\n袖をたくし上げて、軽く着こなして。\nロンT 総柄 襟付き プレッピー 着映え",
+    "detail_source": "jsonld"
   }
 }

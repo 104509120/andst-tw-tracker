@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1075074/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ひらひらとしたメロウフリルとシアー素材の透け感がロマンティックな雰囲気を与えるシュシュ。\nパイピング部分の配色ステッチが、キュートな見た目にさりげないアクセントを添えてくれます。\nまとめ髪にサッと取り入れるだけで華やかな後ろ姿を作り出し、腕に付けてブレスレット代わりにしても映えるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

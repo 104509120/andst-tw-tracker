@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1112,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1103675/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スカートのように履ける 女性らしさとカジュアルさを取り入れたパンツ\n\n【素材】\nハリコシがあり、さりげない光沢感が特徴の素材を使用。\n【デザイン】\nヒップあたりから切り替えたギャザーデザインがポイント◎ スカートのようなシルエットなので女性らしい着こなしにまとまります。\nボトム スカーチョ ギャザー\n\n【スタイリング】\nワイドシルエットなので、トップスはコンパクトなアイテムがおすすめです。\nブラウス合わせの綺麗めな着こなしや、スウェット合わせのカジュアルな着こなしなど幅広いスタイリングをお楽しみいただけます。",
+    "detail_source": "jsonld"
+  }
 }

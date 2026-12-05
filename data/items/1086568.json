@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086568/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "すっきりとした細身のシルエットが、手元に繊細で洗練された印象を与えるスリムブレスレット。\n伸縮性のあるフリーサイズ仕様のため、留め具の手間がなく手首に通すだけで簡単に着用できます。\nデイリーのカジュアルスタイルからオフィスシーンまで、主張しすぎず上品に手元を彩ります。",
+    "detail_source": "jsonld"
+  }
 }

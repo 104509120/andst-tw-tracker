@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1077396/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "光の当たり方で表情が変わるクラッシュベロア生地が、髪元に華やかさと季節感を与えるシュシュ。\nさっとひとつ結びにするだけで存在感のある大人可愛いヘアスタイルが完成します。\n髪留めとしてはもちろん、使わないときは手首につけてコーディネートのアクセントとしても活躍します。",
+    "detail_source": "jsonld"
+  }
 }

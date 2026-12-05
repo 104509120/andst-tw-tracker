@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 510,
   "max_price": 510,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1084404/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お気に入りを持ち歩く◎ ユニークなスポーツモチーフガジェットアイテム バスケットボールとテニスボールをモチーフにした、遊び心あふれるAirPods Proケース。\nボールの表面の凹凸やラインまで表現し、スポーティーでポップな仕上がりに。\nバッグやベルトループなどに取り付けられるカラビナ付きで、持ち運びにも便利です。\nさらに、ミニボールのチャームがアクセントに！\n普段使いはもちろん、スポーツ好きな方へのちょっとしたギフトにもおすすめです。\n■対応機種： AirPods Pro(第1/第2世代)\n\nオリジナル ニコロゴ イヤホンケース エアポッズケース case AirPods pro スポーツ モバイルグッズ iPhone ガジェット",
+    "detail_source": "jsonld"
+  }
 }

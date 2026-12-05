@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/969653/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大きめサイズのトートバッグ。\nお仕事用はもちろん、推し活用にもおすすめの1点です。\n内側にはポケットも付き小分けの荷物も整理しやすく、マチもあるので収納力は〇 総柄がスタイリングのアクセントにもなるアイテムです。\nやわらかい素材なので、折りたたんで持ち運びいただけるのも便利。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 87,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/139702/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "カーブモチーフのピアス。\nシェルをあしらい、上品にもカジュアルにもお使いいただけるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

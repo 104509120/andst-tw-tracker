@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/251713/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "吸水力と速乾性に優れた、マイクロファイバー素材のバスグッズシリーズ。\n室内でのちょっとした手拭きに便利なハンドタオル。\nコンパクトなサイズ感なので、持ち歩きにもお使いいただけます。\nフックなどにかけておくことができるループタグ付きで、吊り下げて保管できます。\nいつでもカラっと清潔にお使いいただけます。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

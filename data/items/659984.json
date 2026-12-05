@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 621,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/659984/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "着丈がベーシックなカップ付きキャミソール、新作はサイズをご用意して登場。\nデコルテを綺麗に見せてくれるスクエアネックデザインもポイントのインナーはオールシーズン活躍の1枚。\n柔らかく肌触りもいいのでリラックス時間のインナーにもおすすめ。\n【素材】\n綿混の伸縮性のある素材。\n\n【スタイリング】\nベーシックなアイテムなのでデイリー使いはもちろん、シアーアイテムとのスタイリングも〇",
+    "detail_source": "jsonld"
+  }
 }

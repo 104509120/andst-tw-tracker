@@ -18,5 +18,15 @@
   "updated_at": "2026-12-05",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/171688/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "『毎日のお掃除に、お洗濯に、お片付け。いつもの時間をハッピーに。』\n\nstudio CLIPらしいナチュラルな木目調、そしてアルミ製の計量ステップの3段タイプ。\nHOUSEHOLD GOODSオリジナルのカラーをパーツ部分に採用し、爽やかなデザインに落とし込みました。\n《ポイント》\n・扱いやすい軽量のアルミ素材\n・出しっ放しにしてもインテリアに馴染みやすい木目調デザイン\n・折りたたんで隙間に収納できます\n・車の中に入れて洗車時に使用したり、花台として使ったりなど、様々な用途でお使いいただけます\n\n■耐荷重：100kg ■サイズ 組み立て時…W440*D640*H790mm 折り畳み時…W440*D150*H850mm 最上部ステップ部分…W265*D160mm、2段目…W300*70mm、最下段…335*70mm [HOUSEHOLD GOODS(ハウスホールドグッズ)] 「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」 HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nシンプルだけど使い心地やお部屋に馴染むルックス、揃えて使えるシリーズ感にこだわりました。",
+    "detail_source": "jsonld"
+  }
 }

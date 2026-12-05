@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086584/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "まるみのあるオーバルフォルムが、耳元に優気品のあるワンポイントを添えるカフイヤリング。\nピアスホールが開いていない方でも耳元に挟むだけで、手気軽に着けられてピアスのようなこなれた印象を楽しめます。\n程よいぷっくり感と存在感があり、普段使いからオフィス、お呼ばれシーンまで幅広く活躍します。",
+    "detail_source": "jsonld"
+  }
 }

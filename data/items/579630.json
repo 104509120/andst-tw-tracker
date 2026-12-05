@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 780,
   "max_price": 780,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/579630/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "落ち着きと個性を添えるレトロマット クラシックホテルを思わせる、niko and …オリジナルマット。\n深みのある配色とレトロなロゴグラフィックが、空間に程よいアクセントをプラスします。\n裏面は滑りにくい仕様で、玄関・ベッドサイド・デスク下など、さまざまなシーンにフィット。\n使いやすいコンパクトサイズで、気軽に模様替えを楽しみたい方にもおすすめです。\n\n敷物 マット リビング ダイニング レトロ ヴィンテージ インテリア 滑り止め 玄関マット 敷物",
+    "detail_source": "jsonld"
+  }
 }

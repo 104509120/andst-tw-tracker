@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1412,
   "max_price": 2090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1095694/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ザックリ感がコーデのアクセントに 温かみを感じるVネックベスト\n\n【素材】\nざっくりとしたふくらみが特徴のロービング素材を使用。\n軽くて暖かいのも特徴です。\n【デザイン】\n3ゲージで作成されたケーブル柄のVネックベスト。\nVネックに合わせて緩やかなV字状のケーブル柄がポイントです。\nシンプルながらも存在感があり、秋のスタイリングの主役にも◎ トップス ニット ジレ ベスト ケーブル\n\n【スタイリング】\nシャツやハイネックプルオーバーをインナーにしたザックリ感を活かしたスタイリングがおすすめ。\nカジュアルなスタイリングにはもちろん、ワンピースやチュニックなど女性らしいアイテムに合わせても素敵です。",
+    "detail_source": "jsonld"
+  }
 }

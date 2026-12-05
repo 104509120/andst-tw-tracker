@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 2190,
   "max_price": 2190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1095671/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【素材】\nもっちりとやわらかな風合いのウール混素材を使用しています。\n【デザイン】\n大きなアーガイルが目を引くBIGベスト。\nゆったりとしたデザインで、ナチュラルなコーデと好相性です。\nタートルネックは折り返しても、くしゅっとそのまま着てもかわいいく、防寒対策としてもおすすめ。\nいつものコーディネートに1枚重ねるだけでこなれた印象にまとまります。\n\n【スタイリング】\nパンツでもスカートでも合わせやすい長めの着丈もポイントになっています。",
+    "detail_source": "jsonld"
+  }
 }

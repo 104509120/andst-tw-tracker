@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 145,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/144598/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リボンモチーフとパールをあしらったヘアピン2点セット。\n細身のデザインで、甘くなりすぎず、上品な雰囲気でお使いいただけるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

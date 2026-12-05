@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1990,
   "max_price": 2690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/773985/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\n人気のシルエット「ハイウエストワイドフレアデニムパンツ 606097」の 形そのままに、アソートで装飾デザインをプラスした 主役になるデニムパンツ。\n腰回りをすっきりさせたワイドなフレアシルエットは 曲線美が際立ちスタイルアップも期待できます◎\n\n【スタイリング】\nロマンティックムードのブラウスやミニワンピースに重ねて◎ トレンドライクなスタイリングが完成します。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 273,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/242472/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "スリムな形状のバニティポーチ。\n蓋の内側には、ブラシなどの細長いものを収納できます。\n本体の内側にあるポケットには、リップなどの背が低い筒状の物の収納におすすめ。",
+    "detail_source": "jsonld"
+  }
 }

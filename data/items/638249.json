@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/638249/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ロープ使いがポイントのシリーズ。\nLサイズのバッグインバッグは小さなボトル収納もあり、あらゆる細かいものを収納できます。\n大きめのトートなどに最適なサイズ感。\nバッグから取り出してそのまま持ち運べるファスナータイプで、飛び出し防止になるのも◎\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

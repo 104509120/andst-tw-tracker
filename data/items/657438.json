@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/657438/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "効率よく全身ケアができるツイン構造のストレッチボール。\n小さくて軽量なためデスク周りや旅行にも携帯しやすく、気になるポイントにしっかりフィットしてセルフケアが手軽に行えます。\n\n▼その他、フィットネスグッズのランナップはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

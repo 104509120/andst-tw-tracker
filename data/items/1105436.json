@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 2790,
   "max_price": 2790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1105436/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ベロア素材に散りばめられた刺繍と、シックなシルバーチェーンがマッチした大人モードなショルダーバッグ\n\npoint □チェーンは長さを調整できる2WAY仕様 □ハンドバッグとしても、肩掛け・斜め掛けとしてもスタイリング可能 □見た目以上の収納力で、500mlのペットボトルや長財布がすっぽり入るサイズ感 □内側には小物を整理できるポケットが付いており、実用性も抜群 styling チェーンを短くして手持ちや肩掛けにすることで、ベロアの質感と刺繍の華やかさが際立ち、一気にドレッシーな印象になります。\n結婚式や二次会、お呼ばれシーンはもちろん、シックなロングコートやジャケットスタイルと相性抜群です。",
+    "detail_source": "jsonld"
+  }
 }

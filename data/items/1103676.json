@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1112,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1103676/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "3種類の素材を使用したデザイン パッチワークニット\n\n【素材】\n特徴のある3種類の糸を使用したニットプルオーバー。\n【デザイン】\nパッチワーク風に素材を切り替えた立体感のあるデザインがポイント◎ 様々な色や風合いが掛け合わされているので1枚で映えます。\n\n【スタイリング】\nゆったりとしたシルエットなのでトップスとのレイヤードも相性抜群です。",
+    "detail_source": "jsonld"
+  }
 }

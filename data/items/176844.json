@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/176844/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "コンパクトなA5サイズの、日本製カッティングボード3枚セット。\nカラーが異なり、お肉・魚・野菜&フルーツと、それぞれの用途に合わせたイラストをあしらいました。\n食材によって使い分けしやすいデザインに仕上げています。\nメモリ付きなので、均等な切り分けにも便利。\nフック穴がついているので、吊り下げ収納も可能です。\n\n■食洗機：可 ■耐熱温度：110℃",
+    "detail_source": "jsonld"
+  }
 }

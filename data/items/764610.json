@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/764610/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "オールステンレスのオーバルプレート。\n色・におい移りがしにくいのでカレーに最適な器です。\n軽量で重ねやすいのでアウトドアでの使用にもおすすめです。\n\n■容量：590ml ■食洗機、電子レンジ、オーブン、IH、直火：不可 ▼同シリーズの他アイテムはこちら\n・ステンレスダブルウォールボウル ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・ステンレススプーン&箸セット ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

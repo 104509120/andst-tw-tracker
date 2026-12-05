@@ -18,5 +18,15 @@
   "updated_at": "2026-12-05",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/286016/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "襟に挟んで着けるクリップ仕様のアクセサリー\n\npoint □シャツやジャケットなどの襟に挟んで装飾でき、ネックレスとは違った存在感のあるアクセサリー。\n□挟むだけで簡単に着脱ができるクリップ仕様。\n□シンプルながら、太さに差をつけた２種類のチェーンを使用。\n□シャツやジャケットなどの襟に着けるのはもちろん、バッグや腰回りにワンポイントとしてつけるのもおすすめ。",
+    "detail_source": "jsonld"
+  }
 }

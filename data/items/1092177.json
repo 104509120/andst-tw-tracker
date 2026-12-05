@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 2090,
   "max_price": 2090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1092177/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ストレスフリーに着られる カジュアルにも綺麗めにも使えるジャージパンツ\n\n【素材】\nカットソー素材ながら温かさを兼ね備えた上品な表面感とカジュアル過ぎない素材を使用。\n【デザイン】\n足のラインを拾いにくい程よいワイド感のあるシルエットがポイント◎ ポケットの縫い目のデザインもアクセントになっています！\nボトム パンツ カーブ バレル イージーパンツ\n\n【スタイリング】\n毛羽立ちを抑えた杢調の生地は大人のカジュアルコーデにおすすめです！\nカジュアルな着こなしにはもちろんきれいめコーデに抜け感をプラスした着こなしも◎",
+    "detail_source": "jsonld"
+  }
 }

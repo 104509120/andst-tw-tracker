@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 76,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/610626/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ラコレオリジナルのFRUITS AND BLOOMシリーズ。\n小物の整理にピッタリ、スクエア型クリアポーチ。\n中身が見えて水滴や汚れに強いPVC素材を使用しているので、旅行でも日常使いでもおすすめです。\n同シリーズで揃えたり、ギフトにもおすすめ。\n\n▼同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

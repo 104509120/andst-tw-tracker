@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1093523/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "秋冬コーデのワンポイントに！透かし編みのシュシュ 温かみのあるざっくりとした透かし編みが魅力的。\nふんわりとしたボリューム感で、後ろ姿を華やかに彩るニットシュシュです。\nシンプルなヘアアレンジも一気に華やかな秋冬スタイルへとシフトしてくれます。\n締め付け感が少なくソフトなつけ心地で、デイリーのまとめ髪やちょっとしたお出かけにも重宝します。\n髪を結ぶだけでなく、使わないときは手首につけておくだけでもコーデのさりげないワンポイントとして活躍する優秀アイテムです。\n\nニット シュシュ 透かし編み ヘアアレンジ ヘアゴム",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1095924/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "人気のお花ビーズのピアスセット キャッチーなビーズを主役にした、今季トレンドのフラワーモチーフのピアスセット。\nぷっくりとしたお花のビーズをメインに、色んなカラーの組み合わせで楽しめます◎ 顔まわりをパッと明るく彩りながらも、主張しすぎない上品なサイズ感に仕上げました。\nオフィスシーンのさりげないアクセントから、お出かけやオケージョンまで幅広く活躍。\nご自身へのご褒美にはもちろん、大切な方へのギフトにもおすすめのアイテムです。\n\nアクセサリー ピアス ガラス ビーズ フラワーモチーフ お花 セット",
+    "detail_source": "jsonld"
+  }
 }

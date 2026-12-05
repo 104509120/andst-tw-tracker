@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/659819/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "持ち運びに便利なカラビナ付きの折り畳み傘ケース。\n内側は吸水性の高いマイクロファイバー生地、外側は撥水加工生地を使用しています。\nカラビナや裏側のスナップボタンで、トートバッグの持ち手やバッグパックのショルダー部分などに取り付けて、便利に持ち運びいただけます。\n電車の乗り降りなど、傘を出し入れすることが多いシーンで重宝するアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

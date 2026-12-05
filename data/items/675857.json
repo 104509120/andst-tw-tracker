@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/675857/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "高台付きの日本製、美濃焼きのミニボウル。\nアイスやプリンなどデザートを盛りつけるのにぴったりなサイズ感です。\n食器としてはもちろん、アクセサリーなどの小物トレーとしてもお使いいただけます。\n\n■容量：200ml ■食洗機、電子レンジ：可 ■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。\nご使用にあたり問題はございません。\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

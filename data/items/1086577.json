@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086577/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メタルビーズと中央のパーツを緻密に組みあわせた、手元にヴィンテージライクな華やかさをプラスするブレスレット。\n伸縮性のあるフリーサイズのため、留め具を止める手間がなく、手首にサッと通すだけで簡単に着用できます。\n程よいボリューム感があり、いつものスタイリングにプラスするだけで手元を華奢に魅せてくれます。",
+    "detail_source": "jsonld"
+  }
 }

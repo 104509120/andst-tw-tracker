@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 245,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/187236/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "レトロでかわいい、アラーム機能付きの置き時計。\n背が高いので、遠くからでも文字盤が見やすいのもポイント。\n場所をとらないので、ベッドサイドや玄関先など、ちょっとしたスペースにもおすすめです。\n\n※こちらの商品は秒針のステップ音がしますが、本品には秒針はございません。\n短針はアラーム設定用の針となります ■対応電池：単3乾電池×1本(別売り)",
+    "detail_source": "jsonld"
+  }
 }

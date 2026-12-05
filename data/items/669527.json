@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/669527/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "濡れた傘を収納できる、伸縮タイプの傘ケース。\n暗いところで光る蓄光タイプで、夜道などで活躍します。\nお手持ちの傘の長さに応じて伸縮するので、折りたたみ傘にもお使いいただけます。\nコンパクトに縮めて、バッグなどへの取り付けに便利なボールチェーンも付いています。\n雨水は下のキャップを外して捨てることが出来ます。\n\n■対応傘サイズ：直径約5cm、長さ65cm以内(持ち手含まず)\n※対応サイズは目安です。\n※傘のサイズ・形状によっては使用できない場合があります。\n▼同シリーズの色違いはこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

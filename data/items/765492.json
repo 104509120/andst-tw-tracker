@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/765492/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "韓国風のステンレス製スプーンと箸のセット。\n平たい形の箸はおかずをつかみやすい伝統的な形です。\n柄の長いスプーンはビビンバなどを混ぜたり、スープをすくうのに最適なサイズです。\n\n■食洗機、電子レンジ、オーブン、IH、直火：不可 ▼同シリーズの他アイテムはこちら\n・ステンレスダブルウォールボウル ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・ステンレスオーバルカレープレート ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

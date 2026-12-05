@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1076436/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "やわらかな起毛感とスパイシーなヒョウ柄が映える、トレンド感溢れるヘアピン。\nさっと髪を留めるだけで、シンプルなヘアスタイルに旬なこなれ感と遊び心をプラスできます。\n手軽に装着できるため、前髪の固定やサイドのアクセントなどデイリーアレンジに幅広く重宝します。",
+    "detail_source": "jsonld"
+  }
 }

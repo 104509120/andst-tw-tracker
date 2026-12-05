@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1077401/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "上品な光沢感をもつサテン生地に小粒のドット柄をあしらった、クラシカルでフェミニンなシュシュ。\nさっと髪をまとめるだけで、上品で存在感のある大人可愛いヘアスタイルが完成します。\n髪留めとしてはもちろん、使わないときは手首につけてコーディネートのアクセントとしても楽しめます。",
+    "detail_source": "jsonld"
+  }
 }

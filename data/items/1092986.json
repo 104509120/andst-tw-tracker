@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 3790,
   "max_price": 3790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1092986/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "リップケース付き！フェイクファー×メタルパーツ ボストンバッグ\n\npoint □ふんわりとした毛足のあるフェイクファー素材 □ミドルサイズなのに500mlのペットボトルや長財布、ポーチもしっかり収まる納得の容量感で荷物が多くなりがちな日のお出かけにも大活躍 □背面にはICカードやカード類がぴったり入るポケット付き □チャーム感覚で使えるリップケースが付属しており、お気に入りのリップをサッと塗り直せるほか、取り外してシンプルに使うことも可能 styling バッグのメタルパーツと黒ファーの質感を活かし、全体をシックなトーンでまとめるスタイリングがおすすめです。バッグの重厚感とメタルのシャープさが、全体をスタイリッシュに引き締めます。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086479/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メインカラーとフチのパイピングラインのコントラストが目を引く、バイカラーデザインのニットシュシュ。\nさっとひとつ結びにするだけで旬なヘアスタイルが完成し、スタイリングのワンポイントとして映えます。\n使わないときは手首につけてアクセサリー感覚でも楽しめ、デイリーのアクセントにぴったりのアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

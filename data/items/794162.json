@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/794162/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ガラス製の涼しげな箸置き。\n吹きガラスならではの気泡と揺らぎが、食卓に柔らかな輝きをもたらします。\nホワイト・イエロー・ブルーの3色は、季節や器を問わず、どんなテーブルセッティングにも自然に溶け込みながら、さりげなく存在感を放ちます。\n毎日の食卓を、少しだけ特別な時間にしてくれるアイテムです。\nスプーン・フォーク・ナイフのレストとしてもおすすめ。\n\n■食洗機、電子レンジ：不可 ▼その他ガラスシリーズはこちら ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }

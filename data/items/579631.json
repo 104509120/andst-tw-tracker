@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 780,
   "max_price": 780,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/579631/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "旅するように、日常を彩るマット 旅のワンシーンを切り取ったような、バゲージタグ風デザインが目を惹くマット。\nお部屋のアクセントになるのはもちろん、玄関やキッチン、ベッドサイドにもおすすめの一枚です。\n裏面にはすべり止め付きで、使い勝手も◎ 遊び心がありながらも落ち着いた配色で、大人のインテリアにもしっくり馴染みます。\n\n玄関マット インテリア フロアマット 滑り止め タグ バゲージタグ ヴィンテージ",
+    "detail_source": "jsonld"
+  }
 }

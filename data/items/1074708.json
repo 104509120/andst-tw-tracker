@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1074708/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "大人可愛いハートモチーフ ベロア×ハートの大人可愛いピアス。\n程よいボリューム感で、お顔まわりをぱっと華やかな印象に。\nワントーンで幅広いシーンでお使いいただけます。\n▼新作＆おすすめアイテムを紹介しています！▼ >>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand スタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う セルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが 毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\n\ntiny tiny ティニーティニー アクセサリー ピアス ハート ベロア",
+    "detail_source": "jsonld"
+  }
 }

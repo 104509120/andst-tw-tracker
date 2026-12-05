@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1075082/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "エアリーなシアー素材にメタルハトメをあしらった、甘さと辛さのバランスが絶妙なシュシュ。\nさっと結ぶだけでボリューム感のある華やかな後姿が完成し、一気におしゃれ度を高めてくれます。\n普段のポニーテールやハーフアップにはもちろん、手首にブレスレット感覚でつけるアレンジもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

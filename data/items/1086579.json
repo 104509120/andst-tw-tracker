@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086579/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "メタルパーツをつなぎ合わせた立体感のあるデザインで、手元に華やかなアクセントを与えるブレスレット。\n伸縮性のあるフリーサイズ仕様のため、留め具の手間がなく手首に通すだけで簡単に着脱できます。\n程よいボリューム感があり、普段使いのカジュアルスタイルからきれいめな着こなしまで手元を華やかに魅せてくれます。",
+    "detail_source": "jsonld"
+  }
 }

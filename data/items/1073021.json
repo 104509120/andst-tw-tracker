@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1073021/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "繊細なガラスストーンを敷き詰めた星モチーフと、上品なパールキャッチを磁石で挟んで留めるマグネットブローチ。\n服地に穴を開けずに装着でき、ジャケットの胸元やストール、バッグのワンポイントとして手軽に華やかさをプラスできます。",
+    "detail_source": "jsonld"
+  }
 }

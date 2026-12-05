@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 2990,
   "max_price": 2990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1097980/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【素材】\n程よいハリのあるコットンナイロン素材を使用しています。\n【デザイン】\nフレアが素敵なジャンパースカートです。\n分量があるので首元はＶネックでスッキリとさせています。\nゆとりのあるアームホールで、ニットやドルマンブラウス等と合わせてももたつきません。\n微光沢の素材でカジュアルすぎず、普段使いはもちろん、学校行事やお出かけシーンにもぴったりです。\n季節問わず使えるのも嬉しいポイントです。",
+    "detail_source": "jsonld"
+  }
 }

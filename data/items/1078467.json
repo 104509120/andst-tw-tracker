@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078467/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【素材】\nメランジカラーのエアリーなウール混素材を使用しています。\n【デザイン】\nプルオーバー、ボレロ、ストールの3WAYでご利用いただけます。\n1着で何通りも楽しめる万能デザインです。\nプルオーバーはややショート丈で、裾のフリルがポイント。\nたっぷりとした身幅でショート丈でもリラックス感のあるシルエットに仕上げています。\n長めの袖リブでポワンとたゆむ袖がアクセントになっています。\nまた、ネック部分のボタンを留めるとボレロにも変身。\nぐるっと首元に巻くとフリルストールにもなります。",
+    "detail_source": "jsonld"
+  }
 }

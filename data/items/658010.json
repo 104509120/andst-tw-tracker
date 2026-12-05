@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/658010/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ハレらしいモードなパーツがポイントのメタルクリップ\n\npoint □シンプルな服装に映えるメタルクリップ □Vネックトップスやシャツの襟など、様々なアイテムに使えるマルチWAY □上品なデザインで作成している為、お呼ばれにもおすすめ □ネクタイやネックレスとは違うおしゃれな雰囲気に styling 前開きのカーディガンが広がらないよう胸元で留めたり、ストールを固定するのにもお使いいただけます。",
+    "detail_source": "jsonld"
+  }
 }

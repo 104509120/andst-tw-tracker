@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 2152,
   "max_price": 2690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1108303/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "柔らかな色味と素材を使った 大人の幾何学模様のニット\n\n【素材】\n3ゲージで作成されたフェアアイル柄のZIPニットコート。\n【デザイン】\nリングヤーンをダブルジャガートで編みたてし、しっかりと厚みのあるアウターに仕上げたニットコート。\nヤングカジュアルな印象になりがちなネイティブ柄を柔らかな素材・カラーでまとめ、大人ガーリーな印象に。\nニット カーデ カーディガン コーディガン\n\n【スタイリング】\n本格的なコートの前に軽アウターとして活躍。\nスタイリングに取り入れやすい落ち着いたカラーでまとめていますが、コーデの主役になる目を引く1枚です。",
+    "detail_source": "jsonld"
+  }
 }

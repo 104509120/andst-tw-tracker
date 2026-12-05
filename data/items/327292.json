@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/327292/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "日本製 オリジナル型から作成したジャガードネクタイ\n\npoint □程よく光沢感のあるジャガード生地を使ったネクタイ。\n□国内の信頼のおける工場で生産しており、本格的な作りのアイテムです。\n□定番の大きさで作成し、きれいめはもちろんカジュアルなスタイリングにも相性〇",
+    "detail_source": "jsonld"
+  }
 }

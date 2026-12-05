@@ -22,5 +22,15 @@
   "updated_at": "2026-12-05",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/798072/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "デニムの自分に、グッとくる ＧＯＯＤ ＤＥＮＩＭ\n\n・素材 6.5オンスのほどよい厚さのデニム素材\n・デザイン ゆったりとしたサイズ感で、着るだけでこなれたシルエットが完成するデニムシャツ。\n軽いアウター代わりとしても活躍します。\n後ろ着丈がやや長めで、どんなボトムとも合わせやすく体型カバーもできます。\n・おすすめスタイリング 近いカラーのデニムパンツと合わせてセットアップ風の着こなしがおすすめです。\nスカーフやレース使いのキャミソールをプラスすると、よりコーディネートが映えます。\n羽織 ハオリ ジーンズ ゆったり コットン",
+    "detail_source": "jsonld"
+  }
 }

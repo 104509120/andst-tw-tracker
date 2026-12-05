@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 1010,
   "max_price": 1010,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/492861/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "お部屋のアクセントに！レトロデザインのニコロゴ掛け時計 ニコロゴが入ったお部屋のワンポイントになる掛け時計。\n文字盤のメモリも見やすく、お子様がいるご家庭にも大変おすすめのデザイン◎ スイープムーブメント仕様のため静かで、寝室や書斎にもピッタリです。\n■使用電池：単三電池×1使用(別売)\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and STアプリの方はこちら ＞＞ブラウザの方はこちら\n\nウォールクロック 時計 掛け時計 クロック インテリア ニコロゴ 静音",
+    "detail_source": "jsonld"
+  }
 }

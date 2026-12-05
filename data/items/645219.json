@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 180,
   "max_price": 180,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/645219/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "見て、貼って、ときめく。\n図鑑気分で集めたい、ぷっくりシール 見て、貼って、集めて楽しい“図鑑風シール”が、立体感のあるぷっくり仕様になって登場！\nちゅるんとしたクリアカプセルは、どこか懐かしくも新しい雰囲気です。\nシリーズごとにイメージを合わせた金箔押し加工を施し、細部までこだわった仕上がりに。\nノートや手帳、スマホケース、ステーショナリーのデコレーションにはもちろん、コレクションして眺めるだけでも気分が上がるアイテムです。\n\nシール ステッカー ぷっくりシール 平成レトロ ボンボンドロップシール 立体シール",
+    "detail_source": "jsonld"
+  }
 }

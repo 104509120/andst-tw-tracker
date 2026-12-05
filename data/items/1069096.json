@@ -19,8 +19,14 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
-    "status": "not_found"
+    "checked_at": "2026-12-06",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1069096/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "ウッド×ステンレスのナチュラル カトラリーシリーズ ウッドとステンレスを組み合わせたあたたかみのあるカトラリーシリーズ。\n先端部分にはさりげなく「PICK」の彫刻を入れてデザイン性をプラス。\nウッド部分にはstudio CLIPのマークであるお家アイコンをさりげなく施してるのもポイントです。\nCLIPで販売している食器と合わせてテーブルコーディネートをお楽しみください。\nウッド×ステンレスシリーズはこちら ディナーナイフ＞＞ ケーキフォーク＞＞ ティースプーン＞＞ ディナーフォーク＞＞ ディナースプーン＞＞ ■食洗器：不可 ■原産国：中国\n\nステンレス ウッド ナチュラル カトラリー ディナー フォーク",
+    "detail_source": "jsonld"
   },
   "last_drop": null
 }

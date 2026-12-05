@@ -18,5 +18,15 @@
   "first_seen": "2026-12-05",
   "min_price": 90,
   "max_price": 90,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-06",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/907827/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "世界の名作をゆるいタッチでデザインした人気のシリーズ。\nマチ付きの巾着ポーチは、あえて薄手の生地を使用し、バッグの中でかさばりにくいようにしました。\n\nガジェット収納や、コスメ、女性のサニタリーなど…用途を選ばずお使いいただけるアイテム。\nちょっとしたギフトにもおすすめです。\n▼その他、同シリーズのラインナップはコチラ ＞ブラウザでご覧の方はコチラ ＞アプリでご覧の方はコチラ",
+    "detail_source": "jsonld"
+  }
 }
