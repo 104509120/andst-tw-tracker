@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1076437/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "立体的な畝模様がクラシカルなニュアンスを添える、大人カジュアルなヘアクリップ。\nパチンと挟むだけで手軽にスタイリングでき、サイドの髪を留めたり前髪の固定に重宝します。\n温かみのあるテクスチャーが季節感をプラスし、デイリーヘアアレンジのさりげないワンポイントとして活躍します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "立体的な畝模様がクラシカルなニュアンスを添える、大人カジュアルなヘアクリップ。\nパチンと挟むだけで手軽にスタイリングでき、サイドの髪を留めたり前髪の固定に重宝します。\n温かみのあるテクスチャーが季節感をプラスし、デイリーヘアアレンジのさりげないワンポイントとして活躍します。\n\n素材：鉄 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

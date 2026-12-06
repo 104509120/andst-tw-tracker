@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1087788/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "アウトラインで描かれたオープンワークのフラワーモチーフが、手元に可憐なアクセントを添えるファッションリング。\n抜け感のある透かしデザインで重たくならず、指元を華やかで女性らしい印象に魅せてくれます。\nアームの後ろ側に隙間のあるオープンリング仕様のため、指元に優しくフィットし快適な付け心地です。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "アウトラインで描かれたオープンワークのフラワーモチーフが、手元に可憐なアクセントを添えるファッションリング。\n抜け感のある透かしデザインで重たくならず、指元を華やかで女性らしい印象に魅せてくれます。\nアームの後ろ側に隙間のあるオープンリング仕様のため、指元に優しくフィットし快適な付け心地です。\n\n素材：合金",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

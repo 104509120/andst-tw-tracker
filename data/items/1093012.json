@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1093012/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "温もりが溢れる手編みのお花ブローチ 手編みならではの温もりを感じる、立体感たっぷりのクロシェのお花ブローチ。\nニットやコート、バッグや帽子などのワンポイントとしてつけるだけで、ほっこりとした癒やしとアクセントをプラス。\n\nブローチ ニット 手編み お花 フラワーモチーフ アクセサリー",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "温もりが溢れる手編みのお花ブローチ\n手編みならではの温もりを感じる、立体感たっぷりのクロシェのお花ブローチ。\nニットやコート、バッグや帽子などのワンポイントとしてつけるだけで、ほっこりとした癒やしとアクセントをプラス。\nブローチ ニット 手編み お花 フラワーモチーフ アクセサリー\n\n素材：アクリル 真鍮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

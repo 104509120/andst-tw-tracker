@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1087681/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "耳元に女性らしく上品な光沢感を添える、サークルフォルムのピアス。\nデイリー使いしやすいコンパクトなサイズ感で、オフィスシーンから休日のお出かけまで幅広く活躍します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "耳元に女性らしく上品な光沢感を添える、サークルフォルムのピアス。\nデイリー使いしやすいコンパクトなサイズ感で、オフィスシーンから休日のお出かけまで幅広く活躍します。\n\n素材：合金 真鍮 樹脂",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

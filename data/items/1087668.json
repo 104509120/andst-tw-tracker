@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1087668/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "程よいボリューム感のフープフォルムが、耳元に上品なワンポイントを添えるカフイヤリング。\nピアスホールが開いていない方でも、耳元に挟むだけで手軽にフープピアスのような洗練されたスタイリングを楽しめます。\nぷっくりとした小ぶりなサイズ感で、デイリー使いからオフィス、フォーマルなシーンまで幅広く活躍します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "程よいボリューム感のフープフォルムが、耳元に上品なワンポイントを添えるカフイヤリング。\nピアスホールが開いていない方でも、耳元に挟むだけで手軽にフープピアスのような洗練されたスタイリングを楽しめます。\nぷっくりとした小ぶりなサイズ感で、デイリー使いからオフィス、フォーマルなシーンまで幅広く活躍します。\n\n素材：合金 真鍮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

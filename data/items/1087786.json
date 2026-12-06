@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1087786/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "重なり合うダブルハートモチーフが、指元に可愛らしく上品なアクセントをプラスするファッションリング。\nオープンワーク仕様の軽やかなデザインで、手元をすっきりとこなれた印象に魅せてくれます。\nアームの後ろ側に隙間のあるオープンリング仕様のため、指元にほどよくフィットし、デイリー使いに重宝します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "重なり合うダブルハートモチーフが、指元に可愛らしく上品なアクセントをプラスするファッションリング。\nオープンワーク仕様の軽やかなデザインで、手元をすっきりとこなれた印象に魅せてくれます。\nアームの後ろ側に隙間のあるオープンリング仕様のため、指元にほどよくフィットし、デイリー使いに重宝します。\n\n素材：合金",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

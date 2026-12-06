@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1087671/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "小さなメタルの球体が幾重にも集まった、耳元に華やかな存在感を与えるピアス。\n顔周りをぱっと明るく彩り、身につけるだけで洗練されたフェミニンな雰囲気を演出します。\nデイリーのお出かけにはもちろん、パーティーシーンやドレスアップスタイルにもぴったりの華やかなアイテムです。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "小さなメタルの球体が幾重にも集まった、耳元に華やかな存在感を与えるピアス。\n顔周りをぱっと明るく彩り、身につけるだけで洗練されたフェミニンな雰囲気を演出します。\nデイリーのお出かけにはもちろん、パーティーシーンやドレスアップスタイルにもぴったりの華やかなアイテムです。\n\n素材：合金 真鍮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

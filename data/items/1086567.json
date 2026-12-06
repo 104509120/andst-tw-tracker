@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1086567/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "小粒のメタルビーズを連ねた細身のシルエットが、手元に繊細で華やかなアクセントを与えるスリムブレスレット。\n伸縮性のあるフリーサイズのため、留め具を外す手間がなく手首にサッと通すだけで簡単に着脱できます。\n華奢で主張しすぎないサイズ感で、普段使いから幅広いシーンで活躍します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "小粒のメタルビーズを連ねた細身のシルエットが、手元に繊細で華やかなアクセントを与えるスリムブレスレット。\n伸縮性のあるフリーサイズのため、留め具を外す手間がなく手首にサッと通すだけで簡単に着脱できます。\n華奢で主張しすぎないサイズ感で、普段使いから幅広いシーンで活躍します。\n\n素材：合金 真鍮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

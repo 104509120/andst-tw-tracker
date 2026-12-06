@@ -23,10 +23,12 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/601579/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "スクエアモチーフのバンスクリップ。\nもこもこしたデザインが可愛らしいアイテムです。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "スクエアモチーフのバンスクリップ。\nもこもこしたデザインが可愛らしいアイテムです。\n\n素材：ポリエステル 樹脂",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方が、モコモコ素材の可愛さや冬らしさを評価しており、サイズ感がちょうど良いと感じている方が多数いらっしゃいます。しっかりと髪を留める力があり、普段使いや仕事にも適しているとの意見が多く、コスパの良さも好評です。見た目が可愛く、友人や周囲からの評価も高いことが多く、特に冬のスタイルに合うデザインが喜ばれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

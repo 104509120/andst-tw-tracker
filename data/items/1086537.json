@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1086537/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "透け感のある繊細なシアーニット素材が、髪元にやわらかな抜け感と華やかさを与えるシュシュ。\nさっと結ぶだけで旬なヘアアレンジが完成し、普段使いからお出かけまで幅広く活躍します。\n髪を結ぶだけでなく、使わない時は腕に手首につけてアクセサリー感覚でも楽しめます。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "透け感のある繊細なシアーニット素材が、髪元にやわらかな抜け感と華やかさを与えるシュシュ。\nさっと結ぶだけで旬なヘアアレンジが完成し、普段使いからお出かけまで幅広く活躍します。\n髪を結ぶだけでなく、使わない時は腕に手首につけてアクセサリー感覚でも楽しめます。\n\n素材：ポリエステル 合成ゴム",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

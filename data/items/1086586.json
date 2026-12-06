@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1086586/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "無駄のないシンプルなサークルフォルムが、耳元にさりげない華やかさをプラスするカフイヤリング。\nピアスホールが開いていない方でも耳元に挟むだけで簡単に装着でき、日常使いに重宝します。\nミニマルで上品なデザインのため、普段使いからお仕事、ちょっとしたお出かけまでシーンを選ばず活躍します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "無駄のないシンプルなサークルフォルムが、耳元にさりげない華やかさをプラスするカフイヤリング。\nピアスホールが開いていない方でも耳元に挟むだけで簡単に装着でき、日常使いに重宝します。\nミニマルで上品なデザインのため、普段使いからお仕事、ちょっとしたお出かけまでシーンを選ばず活躍します。\n\n素材：合金 真鍮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

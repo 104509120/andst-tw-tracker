@@ -23,10 +23,11 @@
     "checked_at": "2026-12-06",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1080687/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "流れるようなループラインが後ろ姿に華やかさを添える、洗練されたメタルバンスクリップ。\nサッと髪を挟むだけで一瞬でおしゃれなまとめ髪が完成し、時短でこなれ感を演出します。\n普段使いからオフィススタイル、ドレスアップしたお出かけまでシーンを選ばず重宝します。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "流れるようなループラインが後ろ姿に華やかさを添える、洗練されたメタルバンスクリップ。\nサッと髪を挟むだけで一瞬でおしゃれなまとめ髪が完成し、時短でこなれ感を演出します。\n普段使いからオフィススタイル、ドレスアップしたお出かけまでシーンを選ばず重宝します。\n\n素材：合金",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }
