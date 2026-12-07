@@ -19,14 +19,15 @@
   "min_price": 590,
   "max_price": 590,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/heather/disp/item/1099415/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\n＜ハート・パール・サテンシリーズ＞ 華奢なミニハートとシンプルチェーンが2連になったネックレス。\nさり気ないフェミニンさと2連の程よい存在感がポイントのアイテムです。\nデイリー使いはもちろん、オフィスコーデにも◎",
-    "detail_source": "jsonld"
+    "detail_ja": "【デザイン】\n＜ハート・パール・サテンシリーズ＞\n華奢なミニハートとシンプルチェーンが2連になったネックレス。\nさり気ないフェミニンさと2連の程よい存在感がポイントのアイテムです。\nデイリー使いはもちろん、オフィスコーデにも◎\n\n素材：本体：真鍮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

@@ -20,13 +20,14 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1077206/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ムートン素材が高見えする手袋。\nRロゴの丸プレートがさり気ないアクセントに。\n手首部分のフェイクファーは幅広めで暖かさが逃げにくい◎",
-    "detail_source": "jsonld"
+    "detail_ja": "ムートン素材が高見えする手袋。\nRロゴの丸プレートがさり気ないアクセントに。\n手首部分のフェイクファーは幅広めで暖かさが逃げにくい◎\n\n素材：フェイクスエード部分：ポリエステル ポリウレタン ファー：ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

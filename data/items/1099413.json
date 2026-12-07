@@ -19,14 +19,15 @@
   "min_price": 590,
   "max_price": 590,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/heather/disp/item/1099413/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\nふんわりとしたボリューム感がポイントの チュールバンスクリップ。\n光の角度によってキラキラ感が変化する幻想的な生地なので デイリーからお呼ばれシーンまで幅広くお使いいただけます。",
-    "detail_source": "jsonld"
+    "detail_ja": "【デザイン】\nふんわりとしたボリューム感がポイントの\nチュールバンスクリップ。\n光の角度によってキラキラ感が変化する幻想的な生地なので\nデイリーからお呼ばれシーンまで幅広くお使いいただけます。\n\n素材：アクリル樹脂",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

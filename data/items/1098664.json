@@ -20,13 +20,14 @@
   "max_price": 590,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1098664/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 繊細なビーズチョーカーと、存在感のあるトップが映えるロングコードの2本セット。\nこれ一つで、トレンド感のあるこなれた重ね着けスタイルが完成します。\nそれぞれ単体でも使えるマルチウェイ仕様で、その日の気分や服装に合わせて幅広いスタイリングを楽しめます！",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n繊細なビーズチョーカーと、存在感のあるトップが映えるロングコードの2本セット。\nこれ一つで、トレンド感のあるこなれた重ね着けスタイルが完成します。\nそれぞれ単体でも使えるマルチウェイ仕様で、その日の気分や服装に合わせて幅広いスタイリングを楽しめます！\n\n素材：樹脂 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

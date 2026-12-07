@@ -19,14 +19,15 @@
   "min_price": 1390,
   "max_price": 1390,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/heather/disp/item/1107913/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\nサイドの金ボタンがリッチなアクセントを効かせる 大人可愛いキャスケット。\n丸みのあるふんわりとした立体的なシルエットが 頭の形をキレイに見せ、深すぎず浅すぎない絶妙な被り心地で 小顔効果も叶えてくれます。\nあたたかみのある風合いの生地が季節感をぐっと高めてくれ、 いつものスタイリングにプラスするだけで垢抜けた印象に◎",
-    "detail_source": "jsonld"
+    "detail_ja": "【デザイン】\nサイドの金ボタンがリッチなアクセントを効かせる\n大人可愛いキャスケット。\n丸みのあるふんわりとした立体的なシルエットが\n頭の形をキレイに見せ、深すぎず浅すぎない絶妙な被り心地で\n小顔効果も叶えてくれます。\nあたたかみのある風合いの生地が季節感をぐっと高めてくれ、\nいつものスタイリングにプラスするだけで垢抜けた印象に◎\n\n素材：本体：ポリエステル70% アクリル20% レーヨン10%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

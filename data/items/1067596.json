@@ -20,13 +20,14 @@
   "max_price": 1490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1067596/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "さっと手首に通すだけのデイリーウォッチ 着脱がしやすいジャバラベルトがポイントの腕時計。\nぱっと見やすいシンプルな文字盤に、さりげないニコロゴをプラス。\nベーシックカラーからアクセントカラーまで揃えた全3色展開で、オンオフ問わず幅広く活躍します。\n\n腕時計 アナログ時計 ニコロゴ",
-    "detail_source": "jsonld"
+    "detail_ja": "さっと手首に通すだけのデイリーウォッチ\n着脱がしやすいジャバラベルトがポイントの腕時計。\nぱっと見やすいシンプルな文字盤に、さりげないニコロゴをプラス。\nベーシックカラーからアクセントカラーまで揃えた全3色展開で、オンオフ問わず幅広く活躍します。\n腕時計 アナログ時計 ニコロゴ\n\n素材：合金 ガラス",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

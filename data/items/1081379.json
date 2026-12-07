@@ -20,13 +20,14 @@
   "max_price": 490,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1081379/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "トレンド感満載なお手軽ヘアアクセ フワフワのレオパード柄がこれからの季節にぴったりなシュシュ。\nさっと結ぶだけで、いつものまとめ髪も雰囲気を変えて楽しめます。\n程よいボリューム感のため普段使いしやすく、シンプルコーデのアクセントにもおすすめです。\n\nヘアアクセサリー シュシュ レオパード柄",
-    "detail_source": "jsonld"
+    "detail_ja": "トレンド感満載なお手軽ヘアアクセ\nフワフワのレオパード柄がこれからの季節にぴったりなシュシュ。\nさっと結ぶだけで、いつものまとめ髪も雰囲気を変えて楽しめます。\n程よいボリューム感のため普段使いしやすく、シンプルコーデのアクセントにもおすすめです。\nヘアアクセサリー シュシュ レオパード柄\n\n素材：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

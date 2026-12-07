@@ -20,13 +20,14 @@
   "max_price": 590,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-07",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1098674/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 華奢なコードにメタルリングやパーツをランダムにあしらった、ニュアンス感漂うロングラリエットネックレス。\n縦のラインを強調するY字デザインが、胸元をすっきりと上品に見せてくれます！",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n華奢なコードにメタルリングやパーツをランダムにあしらった、ニュアンス感漂うロングラリエットネックレス。\n縦のラインを強調するY字デザインが、胸元をすっきりと上品に見せてくれます！\n\n素材：合金 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }
