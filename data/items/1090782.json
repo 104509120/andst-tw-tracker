@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1883
     }
   ],
   "salepage_id": "12319614",
   "url": "https://www.dot-st.tw/SalePage/Index/12319614",
   "title": "niko and男【ANDSEWN品牌】針織羅紋POLO衫長袖上衣-二色-1090782",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319614/0/639307820686400000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319614/0/639322474466630000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1883,
   "max_price": 2690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2690,
+    "to": 1883,
+    "amount": 807,
+    "pct": 30.0
+  }
 }

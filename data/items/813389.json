@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1743
     }
   ],
   "salepage_id": "12319607",
   "url": "https://www.dot-st.tw/SalePage/Index/12319607",
   "title": "niko and【品牌好友｜曾敬驊 江齊著用款】男成熟感腰部鬆緊錐型長褲-五色-813389",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319607/0/639310445502730000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319607/0/639322546929530000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  }
 }

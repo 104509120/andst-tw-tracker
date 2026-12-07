@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1743
     }
   ],
   "salepage_id": "12269623",
   "url": "https://www.dot-st.tw/SalePage/Index/12269623",
   "title": "niko and女燈芯絨可調節吊帶連身裙-三色-816300",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269623/0/639317195076730000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269623/0/639322474233970000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がデザインや着心地に満足しており、特に体型をカバーしつつ可愛らしいシルエットを保つ点が評価されています。ゆったりとした着用感や、重ね着のしやすさが好評で、特に妊婦の方やぽっちゃり体型の方からも支持されています。店舗での試着を経て購入した方々は、サイズ感や丈の調整がしやすい点を挙げており、全体的に満足度が高いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  }
 }

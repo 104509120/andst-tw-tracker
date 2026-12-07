@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 2392
     }
   ],
   "salepage_id": "12209724",
   "url": "https://www.dot-st.tw/SalePage/Index/12209724",
   "title": "niko and男品牌NMR系列工裝風休閒長褲-二色-1050207",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209724/0/639318159800000000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209724/0/639322473965870000?v=1",
+  "current_price": 2392,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2392,
   "max_price": 2990,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2990,
+    "to": 2392,
+    "amount": 598,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

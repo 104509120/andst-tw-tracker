@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1612
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1512
     }
   ],
   "salepage_id": "12209737",
   "url": "https://www.dot-st.tw/SalePage/Index/12209737",
   "title": "niko and【網路限定12價】女時髦披肩造型針織長袖上衣-三色-638945",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209737/0/639319749343970000?v=1",
-  "current_price": 1612,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209737/0/639322473980730000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
-  "min_price": 1612,
+  "min_price": 1512,
   "max_price": 2290,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1612,
-    "amount": 78,
-    "pct": 4.6
+    "date": "2026-12-07",
+    "from": 1612,
+    "to": 1512,
+    "amount": 100,
+    "pct": 6.2
   },
   "jp": {
     "checked_at": "2026-12-01",

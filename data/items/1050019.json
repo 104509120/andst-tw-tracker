@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1612
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1312
     }
   ],
   "salepage_id": "12186474",
   "url": "https://www.dot-st.tw/SalePage/Index/12186474",
   "title": "niko and【網路限定12價】男【ANDSEWN品牌】燈芯絨復古工裝寬褲長褲-二色-1050019",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12186474/0/639319749343970000?v=1",
-  "current_price": 1612,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12186474/0/639322473805970000?v=1",
+  "current_price": 1312,
   "original_price": 2690,
-  "min_price": 1612,
+  "min_price": 1312,
   "max_price": 2690,
   "listed_date": "2026-09-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1612,
-    "amount": 78,
-    "pct": 4.6
+    "date": "2026-12-07",
+    "from": 1612,
+    "to": 1312,
+    "amount": 300,
+    "pct": 18.6
   },
   "jp": {
     "checked_at": "2026-12-01",

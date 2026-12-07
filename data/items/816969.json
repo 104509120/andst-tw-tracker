@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1612
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1312
     }
   ],
   "salepage_id": "12247809",
   "url": "https://www.dot-st.tw/SalePage/Index/12247809",
   "title": "niko and【網路限定12價】女丹寧牛仔流蘇拼接長裙-二色-816969",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12247809/0/639319749342300000?v=1",
-  "current_price": 1612,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12247809/0/639322474188900000?v=1",
+  "current_price": 1312,
   "original_price": 2290,
-  "min_price": 1612,
+  "min_price": 1312,
   "max_price": 2290,
   "listed_date": "2026-10-19",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,10 +32,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1612,
-    "amount": 78,
-    "pct": 4.6
+    "date": "2026-12-07",
+    "from": 1612,
+    "to": 1312,
+    "amount": 300,
+    "pct": 18.6
   }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1832
     }
   ],
   "salepage_id": "12264239",
   "url": "https://www.dot-st.tw/SalePage/Index/12264239",
   "title": "niko and女保暖絨面燈芯絨寬褲長褲-三色-816573",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264239/0/639310431975870000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264239/0/639322474204200000?v=1",
+  "current_price": 1832,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1832,
   "max_price": 2290,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、ピスタチオカラーや柔らかい素材に魅了されており、履き心地が良いと感じている方が多数いらっしゃいます。ウエストがゴムで楽に履ける点や、裾を絞ることでシルエットを変えられる点も好評です。デザインが可愛く、合わせやすいという意見も多く、特に一目惚れした方が多い印象です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2290,
+    "to": 1832,
+    "amount": 458,
+    "pct": 20.0
+  }
 }

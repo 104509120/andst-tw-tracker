@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1192
     }
   ],
   "salepage_id": "12290472",
   "url": "https://www.dot-st.tw/SalePage/Index/12290472",
   "title": "niko and女機能防臭拉舍爾編織圍巾-四色-1032258",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290472/0/639318160026570000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290472/0/639322474262900000?v=1",
+  "current_price": 1192,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1192,
   "max_price": 1490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "抗菌防臭機能付き マルチに使える定番人気のラッセル編みストール ニコアンド定番人気のラッセル編みストールが、今年も豊富なカラーバリエーションで登場！\nスタイリングを選ばず使えるシンプルなデザインで、長く愛用できる万能アイテムです。\nふっくらとしたボリューム感があり、首元に巻くのはもちろん、肩から羽織ったりオフィスや学校でのひざ掛けとしても大活躍。\nご自身用としてはもちろん、冬のギフトにもおすすめです。\n■抗菌防臭（DEODORANT） 繊維上の菌の増殖を抑制し、嫌な臭いの発生を軽減する効果があります。\n\nストール マフラー 巻き物 大判 ラッセル編み ひざ掛け 羽織り 抗菌防臭 デオドラント",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1490,
+    "to": 1192,
+    "amount": 298,
+    "pct": 20.0
+  }
 }

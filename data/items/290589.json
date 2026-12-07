@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1603
     }
   ],
   "salepage_id": "12319618",
   "url": "https://www.dot-st.tw/SalePage/Index/12319618",
   "title": "niko and女柔軟刷毛半拉鍊長袖連帽T恤上衣-三色-290589",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319618/0/639313835092970000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319618/0/639322474476430000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1603,
   "max_price": 2290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が軽くて暖かいと感じており、着心地の良さが高く評価されています。オーバーサイズのデザインが可愛く、様々なスタイルに合わせやすいとの声が多数寄せられています。裾のドローコードで長さを調整できる点も好評で、インナーとのレイヤードコーディネートが楽しめるという意見も多く見受けられます。特に、色味やデザインに関する満足度が高く、購入して良かったという声が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2290,
+    "to": 1603,
+    "amount": 687,
+    "pct": 30.0
+  }
 }

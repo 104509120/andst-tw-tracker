@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1743
     }
   ],
   "salepage_id": "12319627",
   "url": "https://www.dot-st.tw/SalePage/Index/12319627",
   "title": "niko and女個性織紋圖案針織罩衫長袖上衣-二色-1068009",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319627/0/639312977826500000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319627/0/639322474496930000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がデザインの可愛さを絶賛しており、特にレトロ感のあるデザインやカラーの選択肢が好評です。ゆったりとしたサイズ感や肌触りの良さが、敏感肌の方にも適しているとの声があります。コーディネートのしやすさや、旅行に持って行くのに適した暖かさも評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  }
 }

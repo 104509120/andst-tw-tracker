@@ -4,18 +4,22 @@
     {
       "date": "2026-11-23",
       "price": 1990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1393
     }
   ],
   "listed_date": "2026-11-23",
   "salepage_id": "12328089",
   "url": "https://www.dot-st.tw/SalePage/Index/12328089",
   "title": "niko and男品牌NMR系列柔軟華夫格長袖上衣-四色-1050220",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12328089/0/639310543375230000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12328089/0/639322474499970000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-23",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "しっかりとした厚みと、やわらかな着心地を兼ね備えたワッフルプルオーバー\n\n【DESIGN／DETAIL】\n凹凸のある生地が空気を含むことで暖かさを保ち、肌寒さを感じる季節も心地よく過ごせます。\n程よくゆとりのあるシルエットで身体の動きにも自然になじみ、長時間着てもストレスの少ない着用感をキープ。\n存在感のある肉厚な生地で一枚でも着映えし、季節の変わり目から気温が下がる時期まで、街歩きや休日など幅広いシーンで気軽に取り入れられる一着です。\n【SET-UP AVAILABLE】\n品名：[NUMERALS]EVERYDAY WARMTH WAFFLE PANTS 品番：1050222 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【FABRIC】\n表面感のある程よい肉感のワッフル素材。\n保温機能付きで体温を逃がさず暖かい状態を保ちます。\n【BENEFIT】\nNo.2 WEATHER RESISTANT｜影響されない\n\n【NUMERALS】\n都市生活をより快適に、スマートに楽しむためのブランド「NUMERALS」。\n洗練されたデザインと日常を快適にする機能を融合したアパレルやグッズを展開しています。\n私たちがデザインするのは、機能そのものではなく、都市生活を心地よくする体験。\n「快適さ」「自由さ」といった日常で感じる価値を“数字”をアイコンに表現しています。\n都市生活をもっと自由に、もっと快適にするライフスタイルを提案します。\nアイテムラインナップはこちら 公式Instagramはこちら →@numerals_official",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

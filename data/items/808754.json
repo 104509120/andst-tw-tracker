@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1393
     }
   ],
   "salepage_id": "12319623",
   "url": "https://www.dot-st.tw/SalePage/Index/12319623",
   "title": "niko and女休閒特色標籤長袖襯衫上衣-三色-808754",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319623/0/639319070591170000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319623/0/639322474487530000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、柔らかく着心地の良い素材感を評価しています。オールシーズン使えるため、重ね着にも最適で、特にニットの下に着てもゴワゴワしない点が好評です。デザインや色味に関しても、可愛らしさやスタイリングのしやすさが支持されています。また、洗濯後の乾きやすさや、タグのデザインが可愛いといった点も好まれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

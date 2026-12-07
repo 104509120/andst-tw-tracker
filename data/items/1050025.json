@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 3493
     }
   ],
   "salepage_id": "12269615",
   "url": "https://www.dot-st.tw/SalePage/Index/12269615",
   "title": "niko and男【ANDSEWN品牌】格紋保暖工裝夾克外套-二色-1050025",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269615/0/639313835046300000?v=1",
-  "current_price": 4990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269615/0/639322474225600000?v=1",
+  "current_price": 3493,
   "original_price": 4990,
-  "min_price": 4990,
+  "min_price": 3493,
   "max_price": 4990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 4990,
+    "to": 3493,
+    "amount": 1497,
+    "pct": 30.0
+  }
 }

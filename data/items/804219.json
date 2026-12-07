@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 2793
     }
   ],
   "salepage_id": "12319621",
   "url": "https://www.dot-st.tw/SalePage/Index/12319621",
   "title": "niko and女燈芯絨領成熟感大衣外套-四色-804219",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319621/0/639312977381700000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319621/0/639322623762370000?v=1",
+  "current_price": 2793,
   "original_price": 3990,
-  "min_price": 3990,
+  "min_price": 2793,
   "max_price": 3990,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がデザインの可愛さやシルエットの良さを評価しており、特にドルマン袖のゆったりした着心地が好評です。暖かく軽い素材感も支持されており、厚手の服を重ね着しても問題ないという意見が多く見られます。カジュアルからキレイめまで幅広いスタイルに合わせやすい点も好まれています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 3990,
+    "to": 2793,
+    "amount": 1197,
+    "pct": 30.0
+  }
 }

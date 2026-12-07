@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 2691
     }
   ],
   "salepage_id": "12306108",
   "url": "https://www.dot-st.tw/SalePage/Index/12306108",
   "title": "niko and女WARM BOA防寒保暖毛絨拼接夾克外套-四色-911356",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306108/0/639319892064600000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306108/0/639322546918530000?v=1",
+  "current_price": 2691,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2691,
   "max_price": 2990,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -23,5 +27,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2990,
+    "to": 2691,
+    "amount": 299,
+    "pct": 10.0
+  }
 }

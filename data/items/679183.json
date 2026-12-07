@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1603
     }
   ],
   "salepage_id": "12264237",
   "url": "https://www.dot-st.tw/SalePage/Index/12264237",
   "title": "niko and女2WAY雙面兩穿背心外套-三色-679183",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264237/0/639300002109130000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264237/0/639322474201970000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1603,
   "max_price": 2290,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がリバーシブルであることやレオパード柄の可愛さを評価しており、軽くて暖かいフリース素材が好評です。重ね着がしやすく、コーディネートの幅が広がる点が魅力的と感じる方が多いです。また、試着による満足感や、色の組み合わせの良さも評価されています。特に、デザインの可愛さや使い勝手の良さが高く評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2290,
+    "to": 1603,
+    "amount": 687,
+    "pct": 30.0
+  }
 }

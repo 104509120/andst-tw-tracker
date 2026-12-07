@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1883
     }
   ],
   "salepage_id": "12186479",
   "url": "https://www.dot-st.tw/SalePage/Index/12186479",
   "title": "niko and女工裝風夾克外套-三色-681613",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12186479/0/639319891904870000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12186479/0/639322473937570000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1883,
   "max_price": 2690,
   "listed_date": "2026-09-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2690,
+    "to": 1883,
+    "amount": 807,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

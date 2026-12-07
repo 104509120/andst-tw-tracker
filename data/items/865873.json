@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 912
+    },
+    {
+      "date": "2026-12-07",
+      "price": 812
     }
   ],
   "salepage_id": "12151132",
   "url": "https://www.dot-st.tw/SalePage/Index/12151132",
   "title": "niko and【網路限定12價】女荷葉邊線條長袖上衣-三色-865873",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151132/0/639319749343970000?v=1",
-  "current_price": 912,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151132/0/639322473725570000?v=1",
+  "current_price": 812,
   "original_price": 1690,
-  "min_price": 912,
+  "min_price": 812,
   "max_price": 1690,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 912,
-    "amount": 78,
-    "pct": 7.9
+    "date": "2026-12-07",
+    "from": 912,
+    "to": 812,
+    "amount": 100,
+    "pct": 11.0
   },
   "jp": {
     "checked_at": "2026-12-01",

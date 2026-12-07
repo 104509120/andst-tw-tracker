@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 891
+    },
+    {
+      "date": "2026-12-07",
+      "price": 693
     }
   ],
   "salepage_id": "11694261",
   "url": "https://www.dot-st.tw/SalePage/Index/11694261",
   "title": "niko and女復古風機能防臭刺繡棒球帽-三色-661603",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11694261/0/639183240178970000?v=1",
-  "current_price": 891,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11694261/0/639322473419000000?v=1",
+  "current_price": 693,
   "original_price": 990,
-  "min_price": 891,
+  "min_price": 693,
   "max_price": 990,
   "listed_date": "2026-04-09",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 891,
+    "to": 693,
+    "amount": 198,
+    "pct": 22.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-07",
+      "price": 903
     }
   ],
   "salepage_id": "12290474",
   "url": "https://www.dot-st.tw/SalePage/Index/12290474",
   "title": "niko and女仿麂皮毛茸茸拼接捲邊帽-二色-1067431",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290474/0/639318147678100000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290474/0/639322474265070000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "かぶるだけで季節感アップ スエードタッチな素材と、もこもこのボアを組み合わせたムートン風のロールキャップ。\n秋冬らしい温もりのあるデザインで、ツバのないすっきりとしたシルエットが特徴です。\nパイピングと折り返し部分のボリューム感で、さりげない小顔効果も期待！\nいつものコーディネートにプラスするだけで、一気に季節感のある雰囲気に仕上がります。\n\n帽子 ロールキャップ フィッシャーマンキャップ スエード調 ボア",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

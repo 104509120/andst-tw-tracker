@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1592
     }
   ],
   "salepage_id": "12241747",
   "url": "https://www.dot-st.tw/SalePage/Index/12241747",
   "title": "niko and男NATOKii條紋配色POLO衫長袖上衣-二色-1064066",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241747/0/639312160704400000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241747/0/639322474048870000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "クラシックな配色ボーダーを秋に纏う\n\n【デザイン】\n・フットボールTシャツをベースにした、太ボーダーが存在感を放つラガーシャツ。\n・ボディとアームの接地部分がカーブした特徴的なデザイン。\n・前立てでボタンを隠す仕様に。\n・ワークやミリタリーテイストのボトムやアウターと相性抜群です。\n【素材】\n・綿100％の天竺生地を使用した、柔らかく軽やかな素材感。\n【シルエット】\n・腕周り、身幅にゆとりを持たせたルーズシルエット。\n\n【コーディネート】\n・太めのデニムと合わせて、今どきのゆるっとした着こなしに。ローファーなどの革靴で雰囲気を引き締めると◎ ▽おすすめの合わせアイテム▽ 品名：Extra Wide Denim[niko and ...JEANS 26AW] 品番：824689 ＞＞アプリ版でこのアイテムをチェック ＞＞ブラウザ版でこのアイテムをチェック\n【NATOKii(ネイトゥーキー)】\nヨーロッパやアメリカの雰囲気を感じるWORK、TRAD、MILITARYのアイテムを〈niko and ...〉らしく仕上げたコレクションです。\n【NA TO Kii 26AW】その他のラインナップはこちら！\nアプリ版はこちら ブラウザ版はこちら",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1393
     }
   ],
   "salepage_id": "12151313",
   "url": "https://www.dot-st.tw/SalePage/Index/12151313",
   "title": "niko and女異色拼塊丹寧牛仔長裙-四色-1009949",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151313/0/639313901661870000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12151313/0/639322473730170000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-09-11",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "not_found",

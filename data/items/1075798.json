@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-07",
+      "price": 3192
     }
   ],
   "salepage_id": "12319612",
   "url": "https://www.dot-st.tw/SalePage/Index/12319612",
   "title": "niko and男休閒刺繡布貼連帽外套-二色-1075798",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319612/0/639312977364370000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319612/0/639322474463670000?v=1",
+  "current_price": 3192,
   "original_price": 3990,
-  "min_price": 3990,
+  "min_price": 3192,
   "max_price": 3990,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 3990,
+    "to": 3192,
+    "amount": 798,
+    "pct": 20.0
+  }
 }

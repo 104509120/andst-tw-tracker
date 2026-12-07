@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1192
     }
   ],
   "salepage_id": "12269622",
   "url": "https://www.dot-st.tw/SalePage/Index/12269622",
   "title": "niko and女蕾絲拼接假兩件長袖上衣-三色-814724",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269622/0/639316419447270000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269622/0/639322474231200000?v=1",
+  "current_price": 1192,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1192,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がレイヤードコーデに最適と感じており、可愛さと着心地の良さが高く評価されています。生地はサラサラしており、インナーとしての使用が推奨されています。丈感やシルエットが絶妙で、体型カバーにも役立つとの声が多く、特にお尻周りを隠す効果が好評です。レースのデザインも独特で、他では見られないスタイルが楽しめる点が魅力です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1490,
+    "to": 1192,
+    "amount": 298,
+    "pct": 20.0
+  }
 }

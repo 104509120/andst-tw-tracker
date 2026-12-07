@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1032
     }
   ],
   "salepage_id": "12244402",
   "url": "https://www.dot-st.tw/SalePage/Index/12244402",
   "title": "niko and女經典格紋靜電減輕流蘇圍巾-六色-1055200",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244402/0/639318159965130000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244402/0/639322474181700000?v=1",
+  "current_price": 1032,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 1032,
   "max_price": 1290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ハンドウォッシャブル可能・静電気軽減 毎年大人気！カラバリ豊富のチェック柄ストール ニコアンド定番のチェック柄ストールが、今年も豊富なカラーバリエーションで登場！\n薄すぎず厚すぎない程よいボリューム感に仕上げ、巻き方のアレンジ次第で幅広いスタイリングを楽んでいただけます。\n端にあしらわれた、さりげないニコロゴがポイント。\nご自身用としてはもちろん、冬のギフトとしても大好評のアイテムです。\n■ハンドウォッシャブル（HAND WASHABLE） この製品はご家庭で手洗いができる、お手入れ簡単素材です。手洗いの際は別途アテンションタグをご確認ください。\n■静電気軽減（ANTI-STATIC） 静電気を軽減させる素材を使用しています。\n\nストール マフラー 巻き物 大判 チェック柄 ひざ掛け 羽織り 静電気軽減 ハンドウォッシャブル 手洗い",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1290,
+    "to": 1032,
+    "amount": 258,
+    "pct": 20.0
+  }
 }

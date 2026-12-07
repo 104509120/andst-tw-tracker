@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1603
     }
   ],
   "salepage_id": "12264256",
   "url": "https://www.dot-st.tw/SalePage/Index/12264256",
   "title": "niko and女V領蕾絲設計細肩洋裝-三色-1078446",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264256/0/639310431981200000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264256/0/639322474212570000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1603,
   "max_price": 2290,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がレースデザインや色合いを高く評価しており、特にブルーとブラウンの組み合わせがオシャレで上品だと感じている方が多いです。後ろのリボンや紐での調整機能が便利で、体型をカバーできる点も好評です。触り心地が良く、シワになりにくいという意見もあり、重ね着や様々なコーディネートに使える万能さが魅力です。試着後の購入を決めた方も多く、年齢を問わず着やすいデザインとして支持されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2290,
+    "to": 1603,
+    "amount": 687,
+    "pct": 30.0
+  }
 }

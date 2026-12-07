@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1341
     }
   ],
   "salepage_id": "12269620",
   "url": "https://www.dot-st.tw/SalePage/Index/12269620",
   "title": "niko and女條紋拼接配色羅紋針織長袖上衣-四色-808724",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269620/0/639319892054530000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269620/0/639322474228030000?v=1",
+  "current_price": 1341,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1341,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、可愛い配色やデザインに魅力を感じており、特に袖のボーダーや首元のカラーが好評です。着心地が良く、チクチク感がないため、快適に着用できるという意見が多数寄せられています。また、サイズ感についても、程よいフィット感があり、インナーとしても使いやすいと感じる方が多いようです。洗濯後の型崩れが少ない点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1490,
+    "to": 1341,
+    "amount": 149,
+    "pct": 10.0
+  }
 }

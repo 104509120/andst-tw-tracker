@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1012
     }
   ],
   "salepage_id": "12209740",
   "url": "https://www.dot-st.tw/SalePage/Index/12209740",
   "title": "niko and【網路限定12價】女蕾絲拼接針織長袖上衣-三色-808437",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209740/0/639319749343970000?v=1",
-  "current_price": 1212,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209740/0/639322473986670000?v=1",
+  "current_price": 1012,
   "original_price": 1690,
-  "min_price": 1212,
+  "min_price": 1012,
   "max_price": 1690,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 1212,
-    "amount": 78,
-    "pct": 6.0
+    "date": "2026-12-07",
+    "from": 1212,
+    "to": 1012,
+    "amount": 200,
+    "pct": 16.5
   },
   "jp": {
     "checked_at": "2026-12-01",

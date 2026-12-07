@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-07",
+      "price": 1043
     }
   ],
   "salepage_id": "12264282",
   "url": "https://www.dot-st.tw/SalePage/Index/12264282",
   "title": "niko and女荷葉邊混羊毛針織背心上衣-二色-1086262",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264282/0/639318159987100000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264282/0/639322474214470000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、可愛らしいデザインや温かみのある素材を高く評価しています。特に、体型を美しく見せるシルエットが好評で、着用時の暖かさも感じられるとのことです。また、フレアデザインがウエストのぽっこりをカバーするため、着心地が良いと感じる方が多いようです。試着後に即決で購入した方もいらっしゃり、デニムやタイトスカートとのコーディネートの可能性を楽しんでいる様子が伺えます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

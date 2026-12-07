@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-07",
+      "price": 2421
     }
   ],
   "salepage_id": "12264240",
   "url": "https://www.dot-st.tw/SalePage/Index/12264240",
   "title": "niko and女【MODE NORM CORE】丹寧牛仔網格縫線寬褲長褲-三色-861251",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264240/0/639319070376200000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264240/0/639322474206800000?v=1",
+  "current_price": 2421,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 2421,
   "max_price": 2690,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がデザインの可愛さや個性的なスタイルを高く評価しています。丈感が低身長の方にぴったりで、裾を引きずる心配がないため、履きやすいとの声が多数寄せられています。また、ウエストのフィット感も好評で、後ろゴムのデザインが楽に着用できると感じる方が多いです。生地の質感やステッチのデザインも好評で、色違いを購入する方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-07",
+    "from": 2690,
+    "to": 2421,
+    "amount": 269,
+    "pct": 10.0
+  }
 }
