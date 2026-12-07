@@ -20,8 +20,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "resolver_version": 2,
-    "status": "not_found"
+    "status": "ok",
+    "url": "https://www.dot-st.com/studioclip/disp/item/681400/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "スマホやステーショナリーをぽっこしにアレンジ♪\nぱやぱやとプチンをぷっくり素材のシールにしました。\nスマホやノートなどお好きな場所に貼って、お手持ちのアイテムを簡単にアレンジできます。\n■原産国：韓国\n〈ぽっこし全アイテムはこちら〉\nブラウザの方はこちら＞＞＞\nアプリの方はこちら＞＞＞\n(C)KENELEPHANT\nぽっこし ぱやぱや プチン ステッカー シール\n\n素材：樹脂",
+    "detail_source": "rendered"
   }
 }
