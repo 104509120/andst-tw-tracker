@@ -19,14 +19,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/731781/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "天然木に鉄を組み合わせたシンプルなキッチントレー。\n気取らないデザインで、食器の持ち運びにはもちろん、インテリアの置き場所にもおすすめです。",
-    "detail_source": "jsonld"
+    "detail_ja": "天然木に鉄を組み合わせたシンプルなキッチントレー。\n気取らないデザインで、食器の持ち運びにはもちろん、インテリアの置き場所にもおすすめです。\n\n素材：天然木 鉄",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方がトレーのデザインやおしゃれさを評価しています。持ち手が付いているため、運びやすく便利との声が多く、日常使いやおもてなしに適していると感じる方が多数いらっしゃいます。木の模様やアイアンの取手がカフェ風で、インテリアとしても映えるとの意見が多く、使い勝手の良さが好評です。軽量であるため、扱いやすいとの声も多く、日々の食事やおやつタイムを楽しくするアイテムとして重宝されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": null
 }

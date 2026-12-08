@@ -19,14 +19,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1063138/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "秋冬コーデのポイントに 立体感のある風合いのボア生地を使用したＣAPです。\nアクセントとして端のほうに控えめに手書き文字風のイニシャルを刺繍しました。\nもこもことした見た目の可愛さはもちろん、かぶるだけでシーズンムードをぐっと高めてくれます。\n■原産国：中国\n\n帽子 キャップ ボア ロゴ 刺しゅう",
-    "detail_source": "jsonld"
+    "detail_ja": "秋冬コーデのポイントに\n立体感のある風合いのボア生地を使用したＣAPです。\nアクセントとして端のほうに控えめに手書き文字風のイニシャルを刺繍しました。\nもこもことした見た目の可愛さはもちろん、かぶるだけでシーズンムードをぐっと高めてくれます。\n■原産国：中国\n帽子 キャップ ボア ロゴ 刺しゅう\n\n素材：ポリエステル93％ 毛7％",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

@@ -19,14 +19,15 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1081719/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "シーズンレスで使いやすいシンプルアクセ メタル調のシンプルなハートモチーフのピアス。\nお顔まわりのさりげないアクセントにおすすめです。\n普段使いからオケージョンシーンまで幅広いシーンでお使いいただけます。\n\nアクセサリー ピアス ハート シンプル",
-    "detail_source": "jsonld"
+    "detail_ja": "シーズンレスで使いやすいシンプルアクセ\nメタル調のシンプルなハートモチーフのピアス。\nお顔まわりのさりげないアクセントにおすすめです。\n普段使いからオケージョンシーンまで幅広いシーンでお使いいただけます。\nアクセサリー ピアス ハート シンプル\n\n素材：合金 ポスト:チタン",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

@@ -19,14 +19,15 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1081720/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "選ぶのも楽しいピアスセット ニュアンス感のあるフォルムが大人カジュアルな印象のピアスセット。\nスタイリングによって、お好みの組み合わせを楽しんでいただけます。\nデイリーからオケージョンまで、幅広いシーンにおすすめです。\n\nアクセサリー ピアス ニュアンス セット",
-    "detail_source": "jsonld"
+    "detail_ja": "選ぶのも楽しいピアスセット\nニュアンス感のあるフォルムが大人カジュアルな印象のピアスセット。\nスタイリングによって、お好みの組み合わせを楽しんでいただけます。\nデイリーからオケージョンまで、幅広いシーンにおすすめです。\nアクセサリー ピアス ニュアンス セット\n\n素材：合金 ポスト:チタン",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

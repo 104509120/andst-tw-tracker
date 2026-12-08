@@ -19,14 +19,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1081491/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\n経糸と緯糸を配色にして織り上げたニュアンスのあるバルキーなマフラーです。\n細巾でコンパクトですがこしのあるバルキーな生地感のおかげで十分なボリューム感があり、毛混のメランジュ風の風合いが高見えさせてくれています。",
-    "detail_source": "jsonld"
+    "detail_ja": "【デザイン】\n経糸と緯糸を配色にして織り上げたニュアンスのあるバルキーなマフラーです。\n細巾でコンパクトですがこしのあるバルキーな生地感のおかげで十分なボリューム感があり、毛混のメランジュ風の風合いが高見えさせてくれています。\n\n素材：ポリエステル 80% ナイロン14% 羊毛 6%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

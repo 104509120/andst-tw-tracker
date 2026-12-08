@@ -19,14 +19,15 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1081706/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "手元を彩るビーズアクセ ニュアンスのあるビーズが大人カジュアルな印象のリングセット。\n程よい大きさのビーズがさりげなく手元を彩ります。\n単品使いはもちろん、重ね付けもおすすめ◎ キレイめからカジュアルまで、幅広いコーディネートと相性抜群です。\n\nアクセサリー 指輪 リング ビーズ",
-    "detail_source": "jsonld"
+    "detail_ja": "手元を彩るビーズアクセ\nニュアンスのあるビーズが大人カジュアルな印象のリングセット。\n程よい大きさのビーズがさりげなく手元を彩ります。\n単品使いはもちろん、重ね付けもおすすめ◎\nキレイめからカジュアルまで、幅広いコーディネートと相性抜群です。\nアクセサリー 指輪 リング ビーズ\n\n素材：ガラス 合金",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

@@ -23,14 +23,16 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-08",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1081448/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "【素材】\n裏起毛であたたかく、ふくらみのある柔らかなスウェット地を使用。\n【デザイン】\nゆったりとしたドルマンシルエットのスウェットにレースをあしらいました。\n杢グレーはフロントにチュールレースを、ブラウンは後ろに綿レースを。色に合わせて印象を変えています。\n裏起毛でやわらかく着心地のよい1枚に仕上がっています。\n重ね着なしでもあたたかく着られて、ニットが苦手な方にもおすすめです。",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "[材質]\n採用柔軟的吸汗布料製成，並配有溫暖蓬鬆的羊毛襯裡。\n【設計】\n這款運動衫採用寬鬆的蝙蝠輪廓，飾有蕾絲。\n石南灰色正面有薄紗蕾絲，棕色背面有棉質蕾絲。印象會根據顏色而改變。\n羊毛襯裡使其穿著柔軟舒適。\n不用疊穿也能保暖，所以也推薦給不喜歡針織衫的人。",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",
