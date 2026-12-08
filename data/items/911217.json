@@ -18,5 +18,16 @@
   "first_seen": "2026-12-08",
   "min_price": 550,
   "max_price": 550,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-09",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911217/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "COOLなシルバーチェーンに、ブラックハートと\n星のモチーフを合わせることで、可愛くなりすぎず使いやすいデザイン。\nチャームの少し上には、ドロップ型のフープパーツや、\n小ぶりの星パーツがデザインされていてさり気なくカワイイ。\n\n素材：表記なし",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

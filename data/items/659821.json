@@ -18,5 +18,16 @@
   "first_seen": "2026-12-08",
   "min_price": 180,
   "max_price": 450,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-09",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/659821/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ラメデザインがカワイイ、クリアミニポーチ。\nボタンとロゴテープは同色で、カラバリ豊富なので\nバッグやコーデに合わせて付け替えても。\nスムーズにお使いいただける伸縮性のあるスパイラルコード付き。\nポーチにはリップやイヤホン、鍵などはもちろん\nガチャガチャのチャームや推しITEMを入れるのもオススメ。\nじゃら付けするとかわいい！チャームはこちら\nアプリでご覧の方はこちら\nブラウザでご覧の方はこちら\n\n素材：本体:塩化ビニル樹脂 別布:ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

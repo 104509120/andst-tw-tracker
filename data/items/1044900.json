@@ -18,5 +18,16 @@
   "first_seen": "2026-12-08",
   "min_price": 1290,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-09",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1044900/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\nスタッズを効かせたキルティング素材に、\nゴールドのジッパーやロゴを上品に添えたバニティバッグ。\nスタイリングに合わせて取り外し可能な\n持ち手のリボンもポイントです。\nコンパクトながらマチがしっかりあるので\nリップやミニ財布など身の回りの必需品がすっきり収まるサイズ感◎\nお出かけやオケージョン、コスメポーチにもおすすめ！\n\n素材：表地 合成皮革 裏地 ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
