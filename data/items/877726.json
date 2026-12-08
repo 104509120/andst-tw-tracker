@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1196
+    },
+    {
+      "date": "2026-12-08",
+      "price": 812
     }
   ],
   "salepage_id": "11937915",
   "url": "https://www.dot-st.tw/SalePage/Index/11937915",
-  "title": "PAGEBOY接觸涼感口袋排釦縮腰西裝外套-三色-877726",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11937915/0/639319752423570000?v=1",
-  "current_price": 1196,
+  "title": "PAGEBOY【網路限定12價】接觸涼感口袋排釦縮腰西裝外套-三色-877726",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11937915/0/639323463102700000?v=1",
+  "current_price": 812,
   "original_price": 2990,
-  "min_price": 1196,
+  "min_price": 812,
   "max_price": 2990,
   "listed_date": "2026-06-30",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1495,
-    "to": 1196,
-    "amount": 299,
-    "pct": 20.0
+    "date": "2026-12-08",
+    "from": 1196,
+    "to": 812,
+    "amount": 384,
+    "pct": 32.1
   },
   "jp": {
     "checked_at": "2026-12-01",

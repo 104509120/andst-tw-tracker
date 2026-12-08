@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1490
+    },
+    {
+      "date": "2026-12-08",
+      "price": 1312
     }
   ],
   "salepage_id": "12177387",
   "url": "https://www.dot-st.tw/SalePage/Index/12177387",
-  "title": "PAGEBOY蕾絲不規則下襬亨利領長袖上衣-二色-1054498",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177387/0/639319752348100000?v=1",
-  "current_price": 1490,
+  "title": "PAGEBOY【網路限定12價】蕾絲不規則下襬亨利領長袖上衣-二色-1054498",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177387/0/639323464005530000?v=1",
+  "current_price": 1312,
   "original_price": 2290,
-  "min_price": 1455,
+  "min_price": 1312,
   "max_price": 2290,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1490,
-    "amount": 200,
-    "pct": 11.8
+    "date": "2026-12-08",
+    "from": 1490,
+    "to": 1312,
+    "amount": 178,
+    "pct": 11.9
   },
   "jp": {
     "checked_at": "2026-11-27",

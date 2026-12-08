@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1845
+    },
+    {
+      "date": "2026-12-08",
+      "price": 1512
     }
   ],
   "salepage_id": "12303886",
   "url": "https://www.dot-st.tw/SalePage/Index/12303886",
-  "title": "PAGEBOY後腰扣帶修身繭型連身長褲-二色-1084575",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303886/0/639319752348100000?v=1",
-  "current_price": 1845,
+  "title": "PAGEBOY【網路限定12價】後腰扣帶修身繭型連身長褲-二色-1084575",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303886/0/639323463102700000?v=1",
+  "current_price": 1512,
   "original_price": 3690,
-  "min_price": 1845,
+  "min_price": 1512,
   "max_price": 3690,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -38,10 +42,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1845,
-    "amount": 145,
-    "pct": 7.3
+    "date": "2026-12-08",
+    "from": 1845,
+    "to": 1512,
+    "amount": 333,
+    "pct": 18.0
   }
 }

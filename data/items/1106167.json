@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 995
+    },
+    {
+      "date": "2026-12-08",
+      "price": 812
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "salepage_id": "12343794",
   "url": "https://www.dot-st.tw/SalePage/Index/12343794",
-  "title": "PAGEBOY立體抓皺抽繩造型合身長袖上衣-二色-1106167",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343794/0/639319752423570000?v=1",
-  "current_price": 995,
+  "title": "PAGEBOY【網路限定12價】立體抓皺抽繩造型合身長袖上衣-二色-1106167",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343794/0/639323463690300000?v=1",
+  "current_price": 812,
   "original_price": 1990,
   "first_seen": "2026-11-28",
-  "min_price": 995,
+  "min_price": 812,
   "max_price": 1990,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 995,
-    "amount": 995,
-    "pct": 50.0
+    "date": "2026-12-08",
+    "from": 995,
+    "to": 812,
+    "amount": 183,
+    "pct": 18.4
   },
   "jp": {
     "checked_at": "2026-12-01",

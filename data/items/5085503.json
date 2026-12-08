@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 3416
+    },
+    {
+      "date": "2026-12-08",
+      "price": 3010
     }
   ],
-  "salepage_id": "12102629",
-  "url": "https://www.dot-st.tw/SalePage/Index/12102629",
-  "title": "◎index女Couture BroochLogo刺繡襯衫長袖洋裝-三色-50855030 NT$3,416",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102629/0/639319739663630000?v=1",
-  "current_price": 3416,
-  "original_price": 4880,
+  "salepage_id": "12102646",
+  "url": "https://www.dot-st.tw/SalePage/Index/12102646",
+  "title": "◎index女Couture Brooch丹寧風吊帶連身裙-兩色-50855031 NT$3,010",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102646/0/639322570913730000?v=1",
+  "current_price": 3010,
+  "original_price": 4300,
   "min_price": 2928,
-  "max_price": 4880,
+  "max_price": 4300,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-08",
+    "from": 3416,
+    "to": 3010,
+    "amount": 406,
+    "pct": 11.9
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

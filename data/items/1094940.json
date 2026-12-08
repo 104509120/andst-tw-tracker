@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 4990
+    },
+    {
+      "date": "2026-12-08",
+      "price": 4212
     }
   ],
   "salepage_id": "12316894",
   "url": "https://www.dot-st.tw/SalePage/Index/12316894",
-  "title": "PAGEBOY男女PBLIM系列2WAY毛領可拆雙頭拉鍊下擺抽繩軍裝短版外套-二色-1094940",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316894/0/639319752423570000?v=1",
-  "current_price": 4990,
+  "title": "PAGEBOY【網路限定12價】男女PBLIM系列2WAY毛領可拆雙頭拉鍊下擺抽繩軍裝短版外套-二色-1094940",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316894/0/639323463388130000?v=1",
+  "current_price": 4212,
   "original_price": 6990,
-  "min_price": 4990,
+  "min_price": 4212,
   "max_price": 6990,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -38,10 +42,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 6990,
-    "to": 4990,
-    "amount": 2000,
-    "pct": 28.6
+    "date": "2026-12-08",
+    "from": 4990,
+    "to": 4212,
+    "amount": 778,
+    "pct": 15.6
   }
 }

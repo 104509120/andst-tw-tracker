@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1796
+    },
+    {
+      "date": "2026-12-08",
+      "price": 1612
     }
   ],
   "salepage_id": "12222699",
   "url": "https://www.dot-st.tw/SalePage/Index/12222699",
-  "title": "PAGEBOY馬甲高腰2WAY丹寧寬褲-二色-1054711",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12222699/0/639319752423570000?v=1",
-  "current_price": 1796,
+  "title": "PAGEBOY【網路限定12價】馬甲高腰2WAY丹寧寬褲-二色-1054711",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12222699/0/639323464209330000?v=1",
+  "current_price": 1612,
   "original_price": 4490,
-  "min_price": 1796,
+  "min_price": 1612,
   "max_price": 4490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2245,
-    "to": 1796,
-    "amount": 449,
-    "pct": 20.0
+    "date": "2026-12-08",
+    "from": 1796,
+    "to": 1612,
+    "amount": 184,
+    "pct": 10.2
   },
   "jp": {
     "checked_at": "2026-11-27",

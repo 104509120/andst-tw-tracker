@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-08",
+      "price": 774
     }
   ],
   "salepage_id": "12288520",
   "url": "https://www.dot-st.tw/SalePage/Index/12288520",
   "title": "GLOBAL WORK【Harry Potter聯名】守護神圖案立式鏡子-一色-1017507",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288520/0/639295625531430000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288520/0/639323370141430000?v=1",
+  "current_price": 774,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 774,
   "max_price": 1290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "『ハリー・ポッター』スペシャルコレクション Start your journey to magical moments 魔法を味方に、新しい一歩を。\n毎日を前に進むための内なる力となるような 新しい変化を前向きにできる魔法のようなコレクションです。\n\n・デザイン 作品の世界観を凝縮した、繊細な装飾フレームが印象的なスタンドミラー。\nミラー部分には守護霊をプリントし、毎日の身支度の時間を特別なひとときに演出してくれます。\nお部屋のインテリアとしても美しく映える、特別なアイテムです。\n\n『ハリー・ポッター』コレクション アイテム一覧はこちら アプリの方はこちら アイテム一覧\n※一部店舗のみでの展開となります。\nアイテムごとに展開店舗が異なります。展開店舗は下記よりご確認ください。\n▼展開店舗一覧▼ 『GLOBAL WORK』『BAYFLOW』『PAGEBOY』『ALAND』の4ブランドが織りなす特別なHarry Potterコレクション。\n作中の印象的なモチーフや世界観を、日常でも。\n世代を超えて愛され続ける「Harry Potter」とともに、Play Fashion!",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-08",
+    "from": 1290,
+    "to": 774,
+    "amount": 516,
+    "pct": 40.0
+  }
 }

@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 2490
+    },
+    {
+      "date": "2026-12-08",
+      "price": 2312
     }
   ],
   "salepage_id": "12161621",
   "url": "https://www.dot-st.tw/SalePage/Index/12161621",
-  "title": "PAGEBOY立體繭型丹寧外套-三色-1051986",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161621/0/639319752348100000?v=1",
-  "current_price": 2490,
+  "title": "PAGEBOY【網路限定12價】立體繭型丹寧外套-三色-1051986",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161621/0/639323463695600000?v=1",
+  "current_price": 2312,
   "original_price": 3990,
-  "min_price": 2490,
+  "min_price": 2312,
   "max_price": 3990,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2790,
-    "to": 2490,
-    "amount": 300,
-    "pct": 10.8
+    "date": "2026-12-08",
+    "from": 2490,
+    "to": 2312,
+    "amount": 178,
+    "pct": 7.1
   },
   "jp": {
     "checked_at": "2026-11-27",

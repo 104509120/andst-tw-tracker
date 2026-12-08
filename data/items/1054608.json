@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1645
+    },
+    {
+      "date": "2026-12-08",
+      "price": 1512
     }
   ],
   "salepage_id": "12161624",
   "url": "https://www.dot-st.tw/SalePage/Index/12161624",
-  "title": "PAGEBOY口袋拉鍊寬版工裝長褲-二色-1054608",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161624/0/639319752348100000?v=1",
-  "current_price": 1645,
+  "title": "PAGEBOY【網路限定12價】口袋拉鍊寬版工裝長褲-二色-1054608",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12161624/0/639323463102700000?v=1",
+  "current_price": 1512,
   "original_price": 3290,
-  "min_price": 1645,
+  "min_price": 1512,
   "max_price": 3290,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1645,
-    "amount": 345,
-    "pct": 17.3
+    "date": "2026-12-08",
+    "from": 1645,
+    "to": 1512,
+    "amount": 133,
+    "pct": 8.1
   },
   "jp": {
     "checked_at": "2026-11-27",

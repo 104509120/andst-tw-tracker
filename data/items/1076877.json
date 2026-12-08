@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1590
+    },
+    {
+      "date": "2026-12-08",
+      "price": 1212
     }
   ],
   "salepage_id": "12190528",
   "url": "https://www.dot-st.tw/SalePage/Index/12190528",
-  "title": "PAGEBOY照片印花立體袖型短版大學T-三色-1076877",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190528/0/639319752423570000?v=1",
-  "current_price": 1590,
+  "title": "PAGEBOY【網路限定12價】照片印花立體袖型短版大學T-三色-1076877",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190528/0/639323463379970000?v=1",
+  "current_price": 1212,
   "original_price": 2290,
-  "min_price": 1590,
+  "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1590,
-    "amount": 700,
-    "pct": 30.6
+    "date": "2026-12-08",
+    "from": 1590,
+    "to": 1212,
+    "amount": 378,
+    "pct": 23.8
   },
   "jp": {
     "checked_at": "2026-11-27",

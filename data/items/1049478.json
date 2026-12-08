@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1145
+    },
+    {
+      "date": "2026-12-08",
+      "price": 812
     }
   ],
   "salepage_id": "12177384",
   "url": "https://www.dot-st.tw/SalePage/Index/12177384",
-  "title": "PAGEBOY袖部抓皺袖寬版大學T-二色-1049478",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177384/0/639319752423570000?v=1",
-  "current_price": 1145,
+  "title": "PAGEBOY【網路限定12價】袖部抓皺袖寬版大學T-二色-1049478",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177384/0/639323464047330000?v=1",
+  "current_price": 812,
   "original_price": 2290,
-  "min_price": 1145,
+  "min_price": 812,
   "max_price": 2290,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1590,
-    "to": 1145,
-    "amount": 445,
-    "pct": 28.0
+    "date": "2026-12-08",
+    "from": 1145,
+    "to": 812,
+    "amount": 333,
+    "pct": 29.1
   },
   "jp": {
     "checked_at": "2026-11-27",

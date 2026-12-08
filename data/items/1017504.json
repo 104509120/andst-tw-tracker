@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-08",
+      "price": 474
     }
   ],
   "salepage_id": "12288518",
   "url": "https://www.dot-st.tw/SalePage/Index/12288518",
   "title": "GLOBAL WORK【Harry Potter聯名】附杯蓋2WAY隨行杯-三色-1017504",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288518/0/639295625774800000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288518/0/639323370141430000?v=1",
+  "current_price": 474,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 474,
   "max_price": 790,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "『ハリー・ポッター』スペシャルコレクション Start your journey to magical moments 魔法を味方に、新しい一歩を。\n毎日を前に進むための内なる力となるような 新しい変化を前向きにできる魔法のようなコレクションです。\n\n・デザイン 映画の名シーンをデザインした、ファン必見のタンブラー。\n蓋付きで直接飲み物を入れられるのはもちろん、コンビニやカフェのテイクアウトカップをそのまま入れて使える便利な2WAY仕様です。\nデスクワークやドライブのお供など、毎日のドリンクタイムに魔法感を添えてくれる特別なアイテムです。\n\n『ハリー・ポッター』コレクション アイテム一覧はこちら アプリの方はこちら アイテム一覧\n※一部店舗のみでの展開となります。\nアイテムごとに展開店舗が異なります。展開店舗は下記よりご確認ください。\n▼展開店舗一覧▼ 『GLOBAL WORK』『BAYFLOW』『PAGEBOY』『ALAND』の4ブランドが織りなす特別なHarry Potterコレクション。\n作中の印象的なモチーフや世界観を、日常でも。\n世代を超えて愛され続ける「Harry Potter」とともに、Play Fashion!",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-08",
+    "from": 790,
+    "to": 474,
+    "amount": 316,
+    "pct": 40.0
+  }
 }

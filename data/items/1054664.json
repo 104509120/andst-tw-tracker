@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1490
+    },
+    {
+      "date": "2026-12-08",
+      "price": 812
     }
   ],
   "salepage_id": "12177395",
   "url": "https://www.dot-st.tw/SalePage/Index/12177395",
-  "title": "PAGEBOY蕾絲亨利領2WAY上衣-四色-1054664",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177395/0/639319175155500000?v=1",
-  "current_price": 1490,
+  "title": "PAGEBOY【網路限定12價】蕾絲亨利領2WAY上衣-四色-1054664",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177395/0/639323464013570000?v=1",
+  "current_price": 812,
   "original_price": 1490,
-  "min_price": 1355,
+  "min_price": 812,
   "max_price": 1490,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-08",
+    "from": 1490,
+    "to": 812,
+    "amount": 678,
+    "pct": 45.5
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/pageboy/disp/item/1054664/",

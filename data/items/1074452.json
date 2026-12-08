@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 3990
+    },
+    {
+      "date": "2026-12-08",
+      "price": 3812
     }
   ],
   "salepage_id": "12284123",
   "url": "https://www.dot-st.tw/SalePage/Index/12284123",
-  "title": "PAGEBOY羊羔毛翻領騎士夾克外套-二色-1074452",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284123/0/639319752423570000?v=1",
-  "current_price": 3990,
+  "title": "PAGEBOY【網路限定12價】羊羔毛翻領騎士夾克外套-二色-1074452",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284123/0/639323463729270000?v=1",
+  "current_price": 3812,
   "original_price": 5490,
-  "min_price": 3990,
+  "min_price": 3812,
   "max_price": 5490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 5490,
-    "to": 3990,
-    "amount": 1500,
-    "pct": 27.3
+    "date": "2026-12-08",
+    "from": 3990,
+    "to": 3812,
+    "amount": 178,
+    "pct": 4.5
   }
 }

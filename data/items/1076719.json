@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 2490
+    },
+    {
+      "date": "2026-12-08",
+      "price": 2312
     }
   ],
   "salepage_id": "12303883",
   "url": "https://www.dot-st.tw/SalePage/Index/12303883",
-  "title": "PAGEBOY鉚釘繭型後腰鬆緊寬鬆長褲-二色-1076719",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303883/0/639319752423570000?v=1",
-  "current_price": 2490,
+  "title": "PAGEBOY【網路限定12價】鉚釘繭型後腰鬆緊寬鬆長褲-二色-1076719",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303883/0/639323464126470000?v=1",
+  "current_price": 2312,
   "original_price": 3290,
-  "min_price": 2490,
+  "min_price": 2312,
   "max_price": 3290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -38,10 +42,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3290,
-    "to": 2490,
-    "amount": 800,
-    "pct": 24.3
+    "date": "2026-12-08",
+    "from": 2490,
+    "to": 2312,
+    "amount": 178,
+    "pct": 7.1
   }
 }

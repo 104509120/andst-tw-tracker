@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2156
+    },
+    {
+      "date": "2026-12-08",
+      "price": 1946
     }
   ],
-  "salepage_id": "12130837",
-  "url": "https://www.dot-st.tw/SalePage/Index/12130837",
-  "title": "◎index女OPAQUE.CLIP亞麻混紡薄紗荷葉下擺上衣-一色-63783002 NT$2,156",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12130837/0/639319739990570000?v=1",
-  "current_price": 2156,
-  "original_price": 3080,
-  "min_price": 2156,
-  "max_price": 3080,
+  "salepage_id": "12131096",
+  "url": "https://www.dot-st.tw/SalePage/Index/12131096",
+  "title": "◎index女OPAQUE.CLIP幾何印花法式袖開領襯衫-三色-63783007 NT$1,946",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131096/0/639322571002270000?v=1",
+  "current_price": 1946,
+  "original_price": 2780,
+  "min_price": 1946,
+  "max_price": 2780,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-08",
+    "from": 2156,
+    "to": 1946,
+    "amount": 210,
+    "pct": 9.7
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

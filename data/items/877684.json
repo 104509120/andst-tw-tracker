@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 916
+    },
+    {
+      "date": "2026-12-08",
+      "price": 812
     }
   ],
   "salepage_id": "11927928",
   "url": "https://www.dot-st.tw/SalePage/Index/11927928",
-  "title": "PAGEBOY接觸涼感下襬抽繩綁帶短版襯衫上衣-三色-877684",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11927928/0/639319752423570000?v=1",
-  "current_price": 916,
+  "title": "PAGEBOY【網路限定12價】接觸涼感下襬抽繩綁帶短版襯衫上衣-三色-877684",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11927928/0/639323463102700000?v=1",
+  "current_price": 812,
   "original_price": 2290,
-  "min_price": 916,
+  "min_price": 812,
   "max_price": 2290,
   "listed_date": "2026-06-25",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1145,
-    "to": 916,
-    "amount": 229,
-    "pct": 20.0
+    "date": "2026-12-08",
+    "from": 916,
+    "to": 812,
+    "amount": 104,
+    "pct": 11.4
   },
   "jp": {
     "checked_at": "2026-12-01",
