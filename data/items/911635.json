@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1045
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1012
     }
   ],
   "salepage_id": "12223310",
   "url": "https://www.dot-st.tw/SalePage/Index/12223310",
-  "title": "studio CLIP【品牌好友｜曾敬驊 江齊著用款】牛角扣蓬鬆羊羔毛背心-二色-911635",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12223310/0/639319772246430000?v=1",
-  "current_price": 1045,
+  "title": "studio CLIP 【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】牛角扣蓬鬆羊羔毛背心-二色-911635",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12223310/0/639324349154500000?v=1",
+  "current_price": 1012,
   "original_price": 2090,
   "min_price": 955,
   "max_price": 2090,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1463,
-    "to": 955,
-    "amount": 508,
-    "pct": 34.7
+    "date": "2026-12-10",
+    "from": 1045,
+    "to": 1012,
+    "amount": 33,
+    "pct": 3.2
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-04",
       "price": 2290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1690
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "salepage_id": "12360677",
   "url": "https://www.dot-st.tw/SalePage/Index/12360677",
   "title": "repipi armario內刷毛微喇叭丹寧褲-二色-1098557",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360677/0/639319124129670000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360677/0/639324206051070000?v=1",
+  "current_price": 1690,
   "original_price": 2290,
   "first_seen": "2026-12-04",
-  "min_price": 2290,
+  "min_price": 1690,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2290,
+    "to": 1690,
+    "amount": 600,
+    "pct": 26.2
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

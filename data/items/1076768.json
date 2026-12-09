@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 690
     }
   ],
   "salepage_id": "12265460",
   "url": "https://www.dot-st.tw/SalePage/Index/12265460",
   "title": "LEPSIM童蕾絲拼接設計感大學T上衣-三色-1076768",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265460/0/639319868864600000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265460/0/639324050468830000?v=1",
+  "current_price": 690,
   "original_price": 1290,
-  "min_price": 755,
+  "min_price": 690,
   "max_price": 1290,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "detail_ja": "レースをドッキングしたデザインスウェット\n今季トレンドのレースレイヤードのデザインなので、1枚で着映えが叶うスウェットです。\nフレアパンツと合わせるととても可愛く着こなすことが出来ます！\n\n素材：本体：ポリエステル70%、綿30% リブ：ポリエステル61%、綿31%、ポリウレタン8% 別布：ナイロン92%、ポリウレタン8%\n洗濯表示：ナチュラル08で計測しています。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 890,
+    "to": 690,
+    "amount": 200,
+    "pct": 22.5
+  }
 }

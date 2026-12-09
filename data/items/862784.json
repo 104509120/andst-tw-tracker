@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 516
+    },
+    {
+      "date": "2026-12-10",
+      "price": 412
     }
   ],
   "salepage_id": "11897472",
   "url": "https://www.dot-st.tw/SalePage/Index/11897472",
-  "title": "repipi armario童下擺流蘇設計破壞風牛仔丹寧短褲-四色-862784",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11897472/0/639319175030570000?v=1",
-  "current_price": 516,
+  "title": "repipi armario【網路限定12價】童下擺流蘇設計破壞風牛仔丹寧短褲-四色-862784",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11897472/0/639324213916270000?v=1",
+  "current_price": 412,
   "original_price": 1290,
-  "min_price": 455,
+  "min_price": 412,
   "max_price": 1290,
   "listed_date": "2026-06-16",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 516,
+    "to": 412,
+    "amount": 104,
+    "pct": 20.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

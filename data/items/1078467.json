@@ -4,21 +4,31 @@
     {
       "date": "2026-12-05",
       "price": 1990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1592
     }
   ],
   "listed_date": "2026-12-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "salepage_id": "12365146",
   "url": "https://www.dot-st.tw/SalePage/Index/12365146",
   "title": "studio CLIP【官網/統一時代限定】荷葉邊3WAY針織衫上衣《natural by clip》-三色-1078467",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12365146/0/639320006982270000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12365146/0/639324349187400000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
   "first_seen": "2026-12-05",
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-06",
     "resolver_version": 2,

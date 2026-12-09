@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 5290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 3990
     }
   ],
   "listed_date": "2026-11-17",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "salepage_id": "12314114",
   "url": "https://www.dot-st.tw/SalePage/Index/12314114",
   "title": "HARE女2WAY附短裙下襬拉鍊喇叭西裝長褲二件組-二色-653941",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12314114/0/639316296607900000?v=1",
-  "current_price": 5290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12314114/0/639324183921170000?v=1",
+  "current_price": 3990,
   "original_price": 5290,
   "first_seen": "2026-11-26",
-  "min_price": 5290,
+  "min_price": 3990,
   "max_price": 5290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 5290,
+    "to": 3990,
+    "amount": 1300,
+    "pct": 24.6
+  },
   "jp": {
     "checked_at": "2026-11-29",
     "status": "pending_render",

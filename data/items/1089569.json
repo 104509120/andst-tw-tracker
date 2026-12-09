@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1690
     }
   ],
   "salepage_id": "12301394",
   "url": "https://www.dot-st.tw/SalePage/Index/12301394",
   "title": "LEPSIM媽媽系列蕾絲假兩件式針織長版上衣-二色-1089569",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301394/0/639323336408470000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301394/0/639324050245830000?v=1",
+  "current_price": 1690,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1690,
   "max_price": 2490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "detail_zh": "由柔軟且略顯蓬鬆的針織物製成的針織長袍。\n【設計】\n這款針織長袍肯定會在下一季大受歡迎。\n由於它是由精緻的蕾絲製成的，因此您可以單獨穿戴，而不會顯得過於簡單。\n[造型]\n・由於是束腰外衣的長度，建議搭配喇叭褲！\n\n材質：主體：82% 聚酯纖維、15% 丙烯酸纖維、3% 聚氨酯。蕾絲部分：100% 聚酯纖維。\n洗滌說明：以米色 x 白色蕾絲 52 測量。",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2490,
+    "to": 1690,
+    "amount": 800,
+    "pct": 32.1
+  }
 }

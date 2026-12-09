@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1490
     }
   ],
   "salepage_id": "12285025",
   "url": "https://www.dot-st.tw/SalePage/Index/12285025",
   "title": "LEPSIM媽媽系列【滿足感針織系列】可機洗不易起毛球針織半拉鍊中長版上衣-四色-839127",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285025/0/639323336402700000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285025/0/639324049999370000?v=1",
+  "current_price": 1490,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1490,
   "max_price": 1890,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が暖かさや可愛らしいデザインを評価しており、特に体型をカバーするシルエットが好評です。着丈が長めでお尻や太ももを隠せる点がありがたいとの声が多く、ゆったりとした着心地が気に入られています。色違いを購入する方も多く、リピートする理由として、肌触りの良さや着回しの効きやすさが挙げられます。妊娠中の方にも適したデザインで、楽に着用できる点が評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
+  }
 }

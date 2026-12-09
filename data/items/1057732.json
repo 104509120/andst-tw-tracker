@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 3290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 2390
     }
   ],
   "salepage_id": "12179132",
   "url": "https://www.dot-st.tw/SalePage/Index/12179132",
   "title": "HARE【品牌好友｜曾敬驊 江齊著用款】男垂墜感寬版西裝長褲-二色-1057732",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179132/0/639319175155500000?v=1",
-  "current_price": 3290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179132/0/639324183910570000?v=1",
+  "current_price": 2390,
   "original_price": 3990,
-  "min_price": 3255,
+  "min_price": 2390,
   "max_price": 3990,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 3290,
+    "to": 2390,
+    "amount": 900,
+    "pct": 27.4
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1590
     }
   ],
   "salepage_id": "12322074",
   "url": "https://www.dot-st.tw/SalePage/Index/12322074",
   "title": "LEPSIM媽媽系列【滿足感針織系列】可機洗不易起毛球2WAY麻花針織長版上衣-三色-839130",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322074/0/639307629700370000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322074/0/639324049992500000?v=1",
+  "current_price": 1590,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1590,
   "max_price": 2290,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n很多人都說，快速下垂的輪廓和遮住臀部的長度很有吸引力，不用擔心體型，可以穿得可愛。雖然布料很堅固，但寬鬆的版型和下擺開衩的設計，使其看起來不會顯得過於笨重而廣受歡迎。許多人也欣賞它穿著舒適的事實，因為它具有良好的質感並且沒有刺痛感。有些人喜歡這種不太隨意的設計，並正在考慮購買不同顏色的它。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2290,
+    "to": 1590,
+    "amount": 700,
+    "pct": 30.6
+  }
 }

@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1490
     }
   ],
   "salepage_id": "12179757",
   "url": "https://www.dot-st.tw/SalePage/Index/12179757",
   "title": "LEPSIM媽媽系列燈芯絨前拉鍊吊帶洋裝-三色-1049014",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179757/0/639323336384330000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179757/0/639324117917170000?v=1",
+  "current_price": 1490,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1490,
   "max_price": 2690,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2690,
-    "to": 1890,
-    "amount": 800,
-    "pct": 29.7
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   },
   "jp": {
     "checked_at": "2026-11-27",

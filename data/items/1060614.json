@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 916
     }
   ],
   "salepage_id": "12144581",
   "url": "https://www.dot-st.tw/SalePage/Index/12144581",
   "title": "LEPSIM荷葉可調連帽薄款長袖襯衫上衣-三色-1060614",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144581/0/639319175119100000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144581/0/639324050781200000?v=1",
+  "current_price": 916,
   "original_price": 2290,
-  "min_price": 955,
+  "min_price": 916,
   "max_price": 2290,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 916,
+    "amount": 374,
+    "pct": 29.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1060614/",

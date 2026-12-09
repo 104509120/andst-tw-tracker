@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1045
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "12099235",
   "url": "https://www.dot-st.tw/SalePage/Index/12099235",
-  "title": "studio CLIP苧麻混紡2WAY開襟針織衫-三色-1043836",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099235/0/639319749078730000?v=1",
-  "current_price": 1045,
+  "title": "studio CLIP 【網路限定12價】苧麻混紡2WAY開襟針織衫-三色-1043836",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099235/0/639324350337730000?v=1",
+  "current_price": 912,
   "original_price": 2090,
   "min_price": 755,
   "max_price": 2090,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1045,
+    "to": 912,
+    "amount": 133,
+    "pct": 12.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

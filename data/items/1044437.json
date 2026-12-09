@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 916
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "12125237",
   "url": "https://www.dot-st.tw/SalePage/Index/12125237",
-  "title": "JEANASIS舒適寬鬆棉質中長短褲-二色-1044437",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125237/0/639312242782500000?v=1",
-  "current_price": 916,
+  "title": "JEANASIS【網路限定12價】舒適寬鬆棉質中長短褲-二色-1044437",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125237/0/639324353043830000?v=1",
+  "current_price": 912,
   "original_price": 2290,
-  "min_price": 916,
+  "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1290,
-    "to": 916,
-    "amount": 374,
-    "pct": 29.0
+    "date": "2026-12-10",
+    "from": 916,
+    "to": 912,
+    "amount": 4,
+    "pct": 0.4
   },
   "jp": {
     "checked_at": "2026-12-01",

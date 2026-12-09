@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 3390
     }
   ],
   "salepage_id": "12299938",
   "url": "https://www.dot-st.tw/SalePage/Index/12299938",
   "title": "HARE女毛絨提花厚底釦帶鞋-一色-1061643",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299938/0/639316296613170000?v=1",
-  "current_price": 4290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299938/0/639324183969900000?v=1",
+  "current_price": 3390,
   "original_price": 4290,
-  "min_price": 4290,
+  "min_price": 3390,
   "max_price": 4290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 4290,
+    "to": 3390,
+    "amount": 900,
+    "pct": 21.0
+  }
 }

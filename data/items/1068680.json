@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 712
     }
   ],
   "salepage_id": "12256172",
   "url": "https://www.dot-st.tw/SalePage/Index/12256172",
-  "title": "LEPSIM【Puff Air系列】輕盈蓬鬆背部拼接蕾絲太空棉上衣-四色-1068680",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256172/0/639323336396470000?v=1",
-  "current_price": 990,
+  "title": "LEPSIM【網路限定12價】【Puff Air系列】輕盈蓬鬆背部拼接蕾絲太空棉上衣-四色-1068680",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256172/0/639324117948700000?v=1",
+  "current_price": 712,
   "original_price": 1890,
-  "min_price": 855,
+  "min_price": 712,
   "max_price": 1890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n多くの方が後ろのレースデザインを可愛いと感じており、シンプルな前面に対して後ろ姿が華やかになる点が好評です。着心地が良く、普段使いに適しているとの意見が多数寄せられています。また、洗濯後の扱いやすさや、他のアイテムとのコーディネートのしやすさも評価されています。色違いを購入したいと考える方も多く、全体的に満足度が高い商品です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 990,
+    "to": 712,
+    "amount": 278,
+    "pct": 28.1
+  }
 }

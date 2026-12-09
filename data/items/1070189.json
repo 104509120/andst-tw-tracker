@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 623
     }
   ],
   "salepage_id": "12256182",
   "url": "https://www.dot-st.tw/SalePage/Index/12256182",
   "title": "LEPSIM釦環皮帶2WAY附萬用小包二件組-二色-1070189",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256182/0/639307858021200000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256182/0/639324050878500000?v=1",
+  "current_price": 623,
   "original_price": 890,
-  "min_price": 890,
+  "min_price": 623,
   "max_price": 890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がデザインの可愛さや実用性を評価しています。ウエストマークや斜め掛けができる点が特に好評で、コーディネートのアクセントとして活用できるとの声が多数寄せられています。また、軽量で使いやすく、持ち運びにも便利であることが評価されています。色味や素材感についても満足する方が多く、特にブラウンの色合いが好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 890,
+    "to": 623,
+    "amount": 267,
+    "pct": 30.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12322082",
   "url": "https://www.dot-st.tw/SalePage/Index/12322082",
   "title": "LEPSIM媽媽系列照片印花刺繡大學T上衣-二色-1079785",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322082/0/639319869208930000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322082/0/639324050041170000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1290,
   "max_price": 1990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n很多人都對這個設計表示讚賞，並得到了許多朋友的稱讚。它之所以受歡迎，是因為它的款式寬鬆，可以不用擔心自己的體型而穿著。很多人都說照片印花和logo很時尚，側邊的開衩讓它看起來很時尚。布料輕盈易穿的質感也是其魅力之一。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1990,
+    "to": 1290,
+    "amount": 700,
+    "pct": 35.2
+  }
 }

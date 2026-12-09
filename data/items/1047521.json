@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1145
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "12146893",
   "url": "https://www.dot-st.tw/SalePage/Index/12146893",
-  "title": "studio CLIP蕾絲拼接細肩帶長版上衣-二色-1047521",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146893/0/639319772559800000?v=1",
-  "current_price": 1145,
+  "title": "studio CLIP 【網路限定12價】蕾絲拼接細肩帶長版上衣-二色-1047521",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146893/0/639324350373930000?v=1",
+  "current_price": 912,
   "original_price": 2290,
-  "min_price": 1055,
+  "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1145,
+    "to": 912,
+    "amount": 233,
+    "pct": 20.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1890
     }
   ],
   "salepage_id": "12322084",
   "url": "https://www.dot-st.tw/SalePage/Index/12322084",
   "title": "LEPSIM媽媽系列【滿足感針織系列】撞色亨利領長袖針織長版洋裝-二色-1080838",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322084/0/639307633251230000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322084/0/639324050006400000?v=1",
+  "current_price": 1890,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1890,
   "max_price": 2490,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人都喜歡這樣的事實：即使在懷孕期間也可以穿著流線型的款式。很多人說它穿著舒適，方便活動，而且紐帶開口尤其受到哺乳婦女的歡迎。另一個魅力是設計可愛，很容易與皮草背心搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2490,
+    "to": 1890,
+    "amount": 600,
+    "pct": 24.1
+  }
 }

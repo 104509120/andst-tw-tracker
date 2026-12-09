@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1345
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1012
     }
   ],
   "salepage_id": "11589812",
   "url": "https://www.dot-st.tw/SalePage/Index/11589812",
-  "title": "studio CLIP俐落剪裁V領西裝外套-二色-637587",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11589812/0/639319749078730000?v=1",
-  "current_price": 1345,
+  "title": "studio CLIP 【網路限定12價】俐落剪裁V領西裝外套-二色-637587",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11589812/0/639324349318200000?v=1",
+  "current_price": 1012,
   "original_price": 2690,
-  "min_price": 1055,
+  "min_price": 1012,
   "max_price": 2690,
   "listed_date": "2026-03-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1345,
+    "to": 1012,
+    "amount": 333,
+    "pct": 24.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

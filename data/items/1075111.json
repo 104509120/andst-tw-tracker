@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 2090
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1890
     }
   ],
   "salepage_id": "12185007",
   "url": "https://www.dot-st.tw/SalePage/Index/12185007",
   "title": "JEANASIS半拉鍊異材質寬版大學T-四色-1075111",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12185007/0/639318337680300000?v=1",
-  "current_price": 2090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12185007/0/639324352420230000?v=1",
+  "current_price": 1890,
   "original_price": 2990,
-  "min_price": 2090,
+  "min_price": 1890,
   "max_price": 2990,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2990,
-    "to": 2090,
-    "amount": 900,
-    "pct": 30.1
+    "date": "2026-12-10",
+    "from": 2090,
+    "to": 1890,
+    "amount": 200,
+    "pct": 9.6
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 990
     }
   ],
   "salepage_id": "12256169",
   "url": "https://www.dot-st.tw/SalePage/Index/12256169",
   "title": "LEPSIM媽媽系列腰部鬆緊絨布直筒長褲-三色-1068659",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256169/0/639312139649270000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256169/0/639324050230930000?v=1",
+  "current_price": 990,
   "original_price": 1890,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,10 +36,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1890,
-    "to": 1290,
-    "amount": 600,
-    "pct": 31.7
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

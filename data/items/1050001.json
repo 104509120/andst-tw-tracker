@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 3190
+    },
+    {
+      "date": "2026-12-10",
+      "price": 2690
     }
   ],
   "salepage_id": "12127706",
   "url": "https://www.dot-st.tw/SalePage/Index/12127706",
   "title": "HARE男縫線設計皮革德訓鞋-一色-1050001",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12127706/0/639323214763930000?v=1",
-  "current_price": 3190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12127706/0/639324184049300000?v=1",
+  "current_price": 2690,
   "original_price": 5290,
-  "min_price": 3155,
+  "min_price": 2690,
   "max_price": 5290,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 3190,
+    "to": 2690,
+    "amount": 500,
+    "pct": 15.7
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

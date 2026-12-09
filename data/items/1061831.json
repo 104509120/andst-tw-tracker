@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-10",
+      "price": 553
     }
   ],
   "salepage_id": "12103608",
   "url": "https://www.dot-st.tw/SalePage/Index/12103608",
   "title": "repipi armario復古西部風愛心造型腰帶-一色-1061831",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12103608/0/639319124334000000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12103608/0/639324206262770000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-08-26",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

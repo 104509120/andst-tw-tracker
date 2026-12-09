@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 312
+    },
+    {
+      "date": "2026-12-10",
+      "price": 273
     }
   ],
   "salepage_id": "12280658",
   "url": "https://www.dot-st.tw/SalePage/Index/12280658",
   "title": "studio CLIP亮粉雪花吊飾3入組《CHRISTMAS 2026》-一色-1000061",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280658/0/639312837137430000?v=1",
-  "current_price": 312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280658/0/639324349279400000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 312,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 390,
-    "to": 312,
-    "amount": 78,
-    "pct": 20.0
+    "date": "2026-12-10",
+    "from": 312,
+    "to": 273,
+    "amount": 39,
+    "pct": 12.5
   }
 }

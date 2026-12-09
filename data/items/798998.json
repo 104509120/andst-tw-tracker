@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 2090
     }
   ],
   "salepage_id": "12220843",
   "url": "https://www.dot-st.tw/SalePage/Index/12220843",
   "title": "HARE女羅紋挖空造型金屬釦長袖上衣-四色-798998",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220843/0/639316296613170000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220843/0/639324183995870000?v=1",
+  "current_price": 2090,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 2090,
   "max_price": 2490,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2490,
+    "to": 2090,
+    "amount": 400,
+    "pct": 16.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

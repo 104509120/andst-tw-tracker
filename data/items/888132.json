@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 312
+    },
+    {
+      "date": "2026-12-10",
+      "price": 273
     }
   ],
   "salepage_id": "12316116",
   "url": "https://www.dot-st.tw/SalePage/Index/12316116",
   "title": "studio CLIP聖誕塑膠吊飾9件組40mm《CHRISTMAS 2026》-二色-888132",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316116/0/639313822024970000?v=1",
-  "current_price": 312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316116/0/639324350279970000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 312,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 390,
-    "to": 312,
-    "amount": 78,
-    "pct": 20.0
+    "date": "2026-12-10",
+    "from": 312,
+    "to": 273,
+    "amount": 39,
+    "pct": 12.5
   }
 }

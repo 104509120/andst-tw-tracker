@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1134
+    },
+    {
+      "date": "2026-12-10",
+      "price": 945
     }
   ],
   "salepage_id": "12144494",
   "url": "https://www.dot-st.tw/SalePage/Index/12144494",
   "title": "LEPSIM毛絨寬帶後扣涼鞋-二色-1049222",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144494/0/639307790301670000?v=1",
-  "current_price": 1134,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144494/0/639324050346070000?v=1",
+  "current_price": 945,
   "original_price": 1890,
-  "min_price": 1134,
+  "min_price": 945,
   "max_price": 1890,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1134,
+    "to": 945,
+    "amount": 189,
+    "pct": 16.7
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1049222/",

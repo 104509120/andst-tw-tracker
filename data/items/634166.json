@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 996
+    },
+    {
+      "date": "2026-12-10",
+      "price": 812
     }
   ],
   "salepage_id": "11662880",
   "url": "https://www.dot-st.tw/SalePage/Index/11662880",
-  "title": "LEPSIM下襬抽繩抓皺薄料短版外套-四色-634166",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11662880/0/639319174994400000?v=1",
-  "current_price": 996,
+  "title": "LEPSIM【網路限定12價】下襬抽繩抓皺薄料短版外套-四色-634166",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11662880/0/639324049825170000?v=1",
+  "current_price": 812,
   "original_price": 2490,
-  "min_price": 855,
+  "min_price": 812,
   "max_price": 2490,
   "listed_date": "2026-04-01",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 996,
+    "to": 812,
+    "amount": 184,
+    "pct": 18.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

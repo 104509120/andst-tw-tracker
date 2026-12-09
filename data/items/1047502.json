@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 755
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1045
     }
   ],
   "salepage_id": "12146892",
   "url": "https://www.dot-st.tw/SalePage/Index/12146892",
-  "title": "studio CLIP【網路限定55價】簡約V領2WAY針織外套-二色-1047502",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146892/0/639307653264600000?v=1",
-  "current_price": 755,
+  "title": "studio CLIP簡約V領2WAY針織外套-二色-1047502",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146892/0/639323363477130000?v=1",
+  "current_price": 1045,
   "original_price": 2090,
   "min_price": 755,
   "max_price": 2090,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": null

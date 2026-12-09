@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 4690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 3290
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "salepage_id": "12341000",
   "url": "https://www.dot-st.tw/SalePage/Index/12341000",
   "title": "LEPSIM毛絨漸層感下擺抽繩連帽外套-二色-1095033",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12341000/0/639313697198130000?v=1",
-  "current_price": 4690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12341000/0/639324050356230000?v=1",
+  "current_price": 3290,
   "original_price": 4690,
   "first_seen": "2026-11-27",
-  "min_price": 4690,
+  "min_price": 3290,
   "max_price": 4690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 4690,
+    "to": 3290,
+    "amount": 1400,
+    "pct": 29.9
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1095033/",

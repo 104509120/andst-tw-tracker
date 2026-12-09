@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12179769",
   "url": "https://www.dot-st.tw/SalePage/Index/12179769",
   "title": "LEPSIM媽媽系列舒適彈性百褶長裙-四色-1069222",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179769/0/639319868801600000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179769/0/639324050238730000?v=1",
+  "current_price": 1290,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1690,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1069222/",

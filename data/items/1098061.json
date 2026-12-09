@@ -4,21 +4,31 @@
     {
       "date": "2026-12-05",
       "price": 2090
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1412
     }
   ],
   "listed_date": "2026-12-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "salepage_id": "12365157",
   "url": "https://www.dot-st.tw/SalePage/Index/12365157",
-  "title": "studio CLIP保暖刷毛搖粒絨長褲-二色-1098061",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12365157/0/639323438468070000?v=1",
-  "current_price": 2090,
+  "title": "studio CLIP 【網路限定12價】保暖刷毛搖粒絨長褲-二色-1098061",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12365157/0/639324349326830000?v=1",
+  "current_price": 1412,
   "original_price": 2090,
   "first_seen": "2026-12-05",
-  "min_price": 2090,
+  "min_price": 1412,
   "max_price": 2090,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2090,
+    "to": 1412,
+    "amount": 678,
+    "pct": 32.4
+  },
   "jp": {
     "checked_at": "2026-12-06",
     "resolver_version": 2,

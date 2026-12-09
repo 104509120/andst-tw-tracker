@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1512
     }
   ],
   "salepage_id": "12270015",
   "url": "https://www.dot-st.tw/SalePage/Index/12270015",
-  "title": "LEPSIM【滿足感針織系列】可機洗不易起毛球翻領羅紋雙頭拉鍊針織罩衫上衣-五色-826786",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270015/0/639313850468000000?v=1",
-  "current_price": 2690,
+  "title": "LEPSIM【網路限定12價】【滿足感針織系列】可機洗不易起毛球翻領羅紋雙頭拉鍊針織罩衫上衣-五色-826786",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270015/0/639324049736700000?v=1",
+  "current_price": 1512,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1512,
   "max_price": 2690,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が、柔らかい生地感や着心地の良さを評価しており、ダブルジップデザインが便利であると感じています。ゆったりとしたサイズ感が身体のラインを気にせず着られる点が好評で、様々なボトムスとのコーディネートが楽しめるとされています。色合いの可愛さやデザインのオシャレさも多くの方に支持されています。肌触りの良さやチクチクしない点も高く評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 1512,
+    "amount": 1178,
+    "pct": 43.8
+  }
 }

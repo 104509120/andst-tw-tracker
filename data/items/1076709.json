@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "12196404",
   "url": "https://www.dot-st.tw/SalePage/Index/12196404",
-  "title": "repipi armario學院風半拉鍊T恤與休閒短褲二件組-三色-1076709",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12196404/0/639319752422670000?v=1",
-  "current_price": 1290,
+  "title": "repipi armario【網路限定12價】學院風半拉鍊T恤與休閒短褲二件組-三色-1076709",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12196404/0/639324213916270000?v=1",
+  "current_price": 912,
   "original_price": 2490,
-  "min_price": 1255,
+  "min_price": 912,
   "max_price": 2490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1290,
-    "amount": 200,
-    "pct": 13.4
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 912,
+    "amount": 378,
+    "pct": 29.3
   },
   "jp": {
     "checked_at": "2026-12-01",

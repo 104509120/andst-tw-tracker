@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12241618",
   "url": "https://www.dot-st.tw/SalePage/Index/12241618",
-  "title": "repipi armario復古刷破短版針織上衣-四色-911415",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241618/0/639319124287300000?v=1",
-  "current_price": 1890,
+  "title": "repipi armario【網路限定12價】復古刷破短版針織上衣-四色-911415",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241618/0/639324213916270000?v=1",
+  "current_price": 1212,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1212,
   "max_price": 1890,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン ヴィンテージ感のあるダメージニット。\n胸元のロゴプレートがアクセントに。\nショート丈でスタイルよく着こなせるのが魅力！\nお袖はリブ仕様でだらしなくなりずらいのもポイントです。\n◆素材 肉厚な生地感。\nマシンウォッシャブル対応なので洗濯機で洗うことができます。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング ホックデニムパンツやカーブデニムパンツ、スウェットパンツ合わせで ゆるっとカジュアルストリートスタイルがオススメ。\nデニムプリーツスカートやフリルショーパン、カーゴパンツなどに、 ルーズソックスやハイソックス、ニーハイにブーツを合わせる 甘辛MIXコーデもカワイイ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1212,
+    "amount": 678,
+    "pct": 35.9
+  }
 }

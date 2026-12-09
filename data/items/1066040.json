@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 990
     }
   ],
   "salepage_id": "12265452",
   "url": "https://www.dot-st.tw/SalePage/Index/12265452",
   "title": "LEPSIM媽媽系列格紋開襟領蓬袖長版上衣-二色-1066040",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265452/0/639312139614000000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265452/0/639324050027800000?v=1",
+  "current_price": 990,
   "original_price": 2290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 2290,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,10 +36,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1590,
-    "to": 1290,
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 990,
     "amount": 300,
-    "pct": 18.9
+    "pct": 23.3
   }
 }

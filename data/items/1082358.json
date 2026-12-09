@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1393
     }
   ],
   "salepage_id": "12322087",
   "url": "https://www.dot-st.tw/SalePage/Index/12322087",
   "title": "LEPSIM仿羊毛絨2WAY兩穿穆勒鞋-二色-1082358",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322087/0/639323336410200000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322087/0/639324049862970000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n可愛的設計和溫暖很受歡迎，很多人覺得穿起來很舒服。特別是，有人認為即使是寬腳的人也能穿得恰到好處，而且他們還欣賞腰帶是可調節的，不易脫落。它在不太輕和不太重之間取得了很好的平衡，很多人發現長時間使用它沒有問題。設計精美，作為冬季實用單品很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

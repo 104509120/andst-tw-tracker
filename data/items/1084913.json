@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4790
+    },
+    {
+      "date": "2026-12-10",
+      "price": 3990
     }
   ],
   "salepage_id": "12314117",
   "url": "https://www.dot-st.tw/SalePage/Index/12314117",
   "title": "HARE女綁帶側拉鍊高筒靴-一色-1084913",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12314117/0/639316296613170000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12314117/0/639324183983500000?v=1",
+  "current_price": 3990,
   "original_price": 4790,
-  "min_price": 4790,
+  "min_price": 3990,
   "max_price": 4790,
   "listed_date": "2026-11-17",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "モード感あふれるヴィンテージ調レースアップブーツ\n\npoint □ほどよいボリューム感のプラットフォームソールを採用 □ボリュームのわりに軽く、長時間履いても疲れにくい快適な履き心地 □ディテールにこだわった切り替えデザインで、さりげない素材のコントラストが洗練された印象 □プレートや金具にはメタルパーツを使用し、スタイリングのアクセントとして存在感を発揮 styling トレンドのミディ丈スカートやハーフパンツと合わせるスタイリングがおすすめです。足元にボリュームとモードなエッジをプラスし、今年らしい抜け感のあるコーディネートが完成します。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 4790,
+    "to": 3990,
+    "amount": 800,
+    "pct": 16.7
+  }
 }

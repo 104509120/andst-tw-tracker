@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1494
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12099230",
   "url": "https://www.dot-st.tw/SalePage/Index/12099230",
-  "title": "studio CLIP純棉襯衫防風防曬外套-三色-637599",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099230/0/639319749078730000?v=1",
-  "current_price": 1494,
+  "title": "studio CLIP 【網路限定12價】純棉襯衫防風防曬外套-三色-637599",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099230/0/639324350104700000?v=1",
+  "current_price": 1212,
   "original_price": 2490,
   "min_price": 1155,
   "max_price": 2490,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1494,
+    "to": 1212,
+    "amount": 282,
+    "pct": 18.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

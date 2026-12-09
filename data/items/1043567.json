@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 996
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "12099232",
   "url": "https://www.dot-st.tw/SalePage/Index/12099232",
-  "title": "studio CLIP牛仔波浪荷葉邊襯衫上衣-三色-1043567",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099232/0/639319772456900000?v=1",
-  "current_price": 996,
+  "title": "studio CLIP 【網路限定12價】牛仔波浪荷葉邊襯衫上衣-三色-1043567",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099232/0/639324349997570000?v=1",
+  "current_price": 912,
   "original_price": 2490,
-  "min_price": 955,
+  "min_price": 912,
   "max_price": 2490,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 996,
+    "to": 912,
+    "amount": 84,
+    "pct": 8.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

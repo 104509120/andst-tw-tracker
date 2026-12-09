@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 712
     }
   ],
   "salepage_id": "12240664",
   "url": "https://www.dot-st.tw/SalePage/Index/12240664",
-  "title": "LEPSIM抽象圖紋拼接短版針織上衣-三色-1070367",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240664/0/639319752314170000?v=1",
-  "current_price": 990,
+  "title": "LEPSIM【網路限定12價】抽象圖紋拼接短版針織上衣-三色-1070367",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240664/0/639324050279300000?v=1",
+  "current_price": 712,
   "original_price": 1990,
-  "min_price": 990,
+  "min_price": 712,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1390,
-    "to": 990,
-    "amount": 400,
-    "pct": 28.8
+    "date": "2026-12-10",
+    "from": 990,
+    "to": 712,
+    "amount": 278,
+    "pct": 28.1
   }
 }

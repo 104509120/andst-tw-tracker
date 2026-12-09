@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12241615",
   "url": "https://www.dot-st.tw/SalePage/Index/12241615",
-  "title": "repipi armario半開襟拉鍊拼色運動風針織上衣-三色 -818387",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241615/0/639323356123200000?v=1",
-  "current_price": 1890,
+  "title": "repipi armario【網路限定12價】半開襟拉鍊拼色運動風針織上衣-三色 -818387",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241615/0/639324213916270000?v=1",
+  "current_price": 1212,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1212,
   "max_price": 1890,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン サイドライン、配色カラーがスポーティーな印象のニット。\nバックのロゴデザインがオシャレ見えします。\nフロントは胸元の刺繍ロゴがワンポイントに◎ お袖はリブでしっかり留まるシルエット。\n程よくワイドで短丈のシルエットなので ボトムを選ばす、デイリーにお使いいただけます。\nメインとしてもアウターのインナーとしても大活躍するアイテム。\n◆素材 ちくちくしないニット素材。\n◆サイズ感 ゆったり\n\n◆スタイリング ホックデニムパンツや切り替えデニムパンツ、 スウェットパンツと合わせるストリートスタイルや、 デニムプリーツスカートでカジュアルに合せるのがオススメです。\nレースアップブーツや厚底スニーカー、エンジニアブーツなど ボリューム感のあるシューズを合わせると◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1212,
+    "amount": 678,
+    "pct": 35.9
+  }
 }

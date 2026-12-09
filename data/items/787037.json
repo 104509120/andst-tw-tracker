@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 645
+    },
+    {
+      "date": "2026-12-10",
+      "price": 516
     }
   ],
   "salepage_id": "11791823",
   "url": "https://www.dot-st.tw/SalePage/Index/11791823",
   "title": "studio CLIP拼接荷葉邊羅紋針織背心上衣-五色-787037",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11791823/0/639310380296330000?v=1",
-  "current_price": 645,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11791823/0/639324349798600000?v=1",
+  "current_price": 516,
   "original_price": 1290,
-  "min_price": 645,
+  "min_price": 516,
   "max_price": 1290,
   "listed_date": "2026-05-13",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 645,
+    "to": 516,
+    "amount": 129,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

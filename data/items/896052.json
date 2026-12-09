@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 232
+    },
+    {
+      "date": "2026-12-10",
+      "price": 203
     }
   ],
   "salepage_id": "12316117",
   "url": "https://www.dot-st.tw/SalePage/Index/12316117",
   "title": "studio CLIP可愛毛氈聖誕杯墊《CHRISTMAS 2026》-二色-896052",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316117/0/639319879505730000?v=1",
-  "current_price": 232,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316117/0/639324349506430000?v=1",
+  "current_price": 203,
   "original_price": 290,
-  "min_price": 232,
+  "min_price": 203,
   "max_price": 290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 290,
-    "to": 232,
-    "amount": 58,
-    "pct": 20.0
+    "date": "2026-12-10",
+    "from": 232,
+    "to": 203,
+    "amount": 29,
+    "pct": 12.5
   }
 }

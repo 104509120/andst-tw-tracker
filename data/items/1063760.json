@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 995
+    },
+    {
+      "date": "2026-12-10",
+      "price": 712
     }
   ],
   "salepage_id": "12097968",
   "url": "https://www.dot-st.tw/SalePage/Index/12097968",
-  "title": "JEANASIS碎花抓皺束口肩背包-二色-1063760",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12097968/0/639312240990100000?v=1",
-  "current_price": 995,
+  "title": "JEANASIS【網路限定12價】碎花抓皺束口肩背包-二色-1063760",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12097968/0/639324353043830000?v=1",
+  "current_price": 712,
   "original_price": 1990,
-  "min_price": 995,
+  "min_price": 712,
   "max_price": 1990,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1393,
-    "to": 995,
-    "amount": 398,
-    "pct": 28.6
+    "date": "2026-12-10",
+    "from": 995,
+    "to": 712,
+    "amount": 283,
+    "pct": 28.4
   },
   "jp": {
     "checked_at": "2026-12-01",

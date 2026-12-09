@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1190
+    },
+    {
+      "date": "2026-12-10",
+      "price": 890
     }
   ],
   "salepage_id": "12268788",
   "url": "https://www.dot-st.tw/SalePage/Index/12268788",
   "title": "repipi armario童格紋百褶短褲裙（附D型環）-五色-1073695",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268788/0/639319124266770000?v=1",
-  "current_price": 1190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268788/0/639324206807900000?v=1",
+  "current_price": 890,
   "original_price": 1190,
-  "min_price": 1190,
+  "min_price": 890,
   "max_price": 1190,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方が、スカートの可愛さやデザインに非常に満足されており、特に小学生のお子様にぴったりとの声が多いです。ウエスト調整ができるため、フィット感が良く、洗濯後も形が崩れない点が評価されています。インナーパンツが付いているため、履きやすさや動きやすさも好評です。ラメ入りの高級感があり、娘さんが喜んでいるというレビューも多く、色味や長さもお子様の好みに合っているとのことです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1190,
+    "to": 890,
+    "amount": 300,
+    "pct": 25.2
+  }
 }

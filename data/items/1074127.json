@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 812
     }
   ],
   "salepage_id": "12196403",
   "url": "https://www.dot-st.tw/SalePage/Index/12196403",
-  "title": "repipi armario鉚釘水鑽短版雙拉鍊帽T外套-三色-1074127",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12196403/0/639322472082200000?v=1",
-  "current_price": 1290,
+  "title": "repipi armario【網路限定12價】鉚釘水鑽短版雙拉鍊帽T外套-三色-1074127",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12196403/0/639324213916270000?v=1",
+  "current_price": 812,
   "original_price": 2290,
-  "min_price": 1055,
+  "min_price": 812,
   "max_price": 2290,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 812,
+    "amount": 478,
+    "pct": 37.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

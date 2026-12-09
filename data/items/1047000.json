@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1890
     }
   ],
   "salepage_id": "12265449",
   "url": "https://www.dot-st.tw/SalePage/Index/12265449",
   "title": "LEPSIM刺繡設計絲絨錐形長褲-二色-1047000",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265449/0/639288803960130000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265449/0/639324049933630000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が肌触りの良さや履き心地の良さを絶賛しています。デザインも可愛く、特に刺繍や色味が好評です。ゆったりとしたサイズ感が体型をカバーし、楽に着用できる点も評価されています。柔らかい生地や軽やかなシルエットが、これからの季節にぴったりだと感じる方が多いようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 1890,
+    "amount": 800,
+    "pct": 29.7
+  }
 }

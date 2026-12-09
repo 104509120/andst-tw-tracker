@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12322075",
   "url": "https://www.dot-st.tw/SalePage/Index/12322075",
-  "title": "LEPSIM【MOUL系列】雪尼爾柔軟光澤感針織異材質拼接拉克蘭袖上衣-四色-1055915",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322075/0/639313850525330000?v=1",
-  "current_price": 1990,
+  "title": "LEPSIM【網路限定12價】【MOUL系列】雪尼爾柔軟光澤感針織異材質拼接拉克蘭袖上衣-四色-1055915",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322075/0/639324049668270000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人欣賞這種針織品的輕盈、溫暖和可愛的設計。很多人覺得戴起來很舒服，因為它質地很好，而且不刺激皮膚。它因其寬鬆的版型和即使長時間穿著也不易疲勞而廣受歡迎，而且多種顏色可供選擇，很容易搭配個人品味。也有意見認為它與牛仔布、燈芯絨很相配，可以輕鬆搭配各種風格。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1990,
+    "to": 1212,
+    "amount": 778,
+    "pct": 39.1
+  }
 }

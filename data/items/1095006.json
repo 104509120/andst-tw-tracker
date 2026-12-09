@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1412
     }
   ],
   "salepage_id": "12285033",
   "url": "https://www.dot-st.tw/SalePage/Index/12285033",
-  "title": "LEPSIM腰部抓皺中長版針織開襟罩衫上衣-四色-1095006",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285033/0/639299994743170000?v=1",
-  "current_price": 2490,
+  "title": "LEPSIM【網路限定12價】腰部抓皺中長版針織開襟罩衫上衣-四色-1095006",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285033/0/639324050746100000?v=1",
+  "current_price": 1412,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1412,
   "max_price": 2490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がウエスト位置が高めで細見えするデザインを評価しており、体型カバーができる点が好評です。着心地が良く、温かさを感じるとの声も多数あり、お尻まで隠れる丈感が安心感を与えています。また、デザインが可愛く、シンプルなスタイルにも合わせやすいとの意見が多く見られます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2490,
+    "to": 1412,
+    "amount": 1078,
+    "pct": 43.3
+  }
 }

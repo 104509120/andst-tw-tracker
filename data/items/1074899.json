@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 400
+    },
+    {
+      "date": "2026-12-10",
+      "price": 280
     }
   ],
   "salepage_id": "12241634",
   "url": "https://www.dot-st.tw/SalePage/Index/12241634",
   "title": "repipi armario絲絨愛心波點大腸圈-三色-1074899",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241634/0/639319124277330000?v=1",
-  "current_price": 400,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241634/0/639324206968430000?v=1",
+  "current_price": 280,
   "original_price": 400,
-  "min_price": 400,
+  "min_price": 280,
   "max_price": 400,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ベロア仕様でとってもカワイイシュシュ。\nシルバーのハートドットがデザインされていて、コーデのワンポイントに。\nお姉さんなコーデやGIRLYコーデ、あまあまコーデに。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 400,
+    "to": 280,
+    "amount": 120,
+    "pct": 30.0
+  }
 }

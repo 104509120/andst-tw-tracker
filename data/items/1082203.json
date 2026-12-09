@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1323
     }
   ],
   "salepage_id": "12322085",
   "url": "https://www.dot-st.tw/SalePage/Index/12322085",
   "title": "LEPSIM金屬飾釦羊毛絨樂福休閒鞋-二色-1082203",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322085/0/639307633789800000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322085/0/639324050853400000?v=1",
+  "current_price": 1323,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1323,
   "max_price": 1890,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n羊毛皮材質的鞋子因保暖且造型可愛而受到許多人的稱讚。有些人對這個設計特別滿意，並稱之為自己的最愛。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1323,
+    "amount": 567,
+    "pct": 30.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 550
+    },
+    {
+      "date": "2026-12-10",
+      "price": 385
     }
   ],
   "salepage_id": "12041310",
   "url": "https://www.dot-st.tw/SalePage/Index/12041310",
   "title": "repipi armario金屬愛心造型墜飾手鍊-一色-911220",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041310/0/639319124377800000?v=1",
-  "current_price": 550,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041310/0/639324207152500000?v=1",
+  "current_price": 385,
   "original_price": 550,
-  "min_price": 550,
+  "min_price": 385,
   "max_price": 550,
   "listed_date": "2026-08-05",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 550,
+    "to": 385,
+    "amount": 165,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 855
+    },
+    {
+      "date": "2026-12-10",
+      "price": 990
     }
   ],
   "salepage_id": "12221314",
   "url": "https://www.dot-st.tw/SalePage/Index/12221314",
-  "title": "LOWRYS FARM【網路限定55價】女條紋連帽羅紋長袖上衣-三色-1074064",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221314/0/639313769945370000?v=1",
-  "current_price": 855,
+  "title": "LOWRYS FARM女條紋連帽羅紋長袖上衣-三色-1074064",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221314/0/639323354233800000?v=1",
+  "current_price": 990,
   "original_price": 1690,
   "min_price": 855,
   "max_price": 1690,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-10",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": null,

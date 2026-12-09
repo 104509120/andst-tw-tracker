@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1645
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1412
     }
   ],
   "salepage_id": "11555867",
   "url": "https://www.dot-st.tw/SalePage/Index/11555867",
-  "title": "studio CLIP優雅粗花呢無領口袋長袖外套《正式場合系列》-三色-622417",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11555867/0/639319749078730000?v=1",
-  "current_price": 1645,
+  "title": "studio CLIP 【網路限定12價】優雅粗花呢無領口袋長袖外套《正式場合系列》-三色-622417",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11555867/0/639324349394630000?v=1",
+  "current_price": 1412,
   "original_price": 3290,
-  "min_price": 1645,
+  "min_price": 1412,
   "max_price": 3290,
   "listed_date": "2026-02-10",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1855,
-    "to": 1645,
-    "amount": 210,
-    "pct": 11.3
+    "date": "2026-12-10",
+    "from": 1645,
+    "to": 1412,
+    "amount": 233,
+    "pct": 14.2
   },
   "jp": {
     "checked_at": "2026-12-01",

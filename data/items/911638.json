@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12281708",
   "url": "https://www.dot-st.tw/SalePage/Index/12281708",
   "title": "repipi armario品牌麻花編織針織上衣-三色-911638",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281708/0/639319124248270000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281708/0/639324206128900000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン ケーブル編みのデザインが高見えするニットトップス。\nフロント部分のおおきめTwinRワッペンロゴがコーデのアクセントに。\nゆるっと抜け感のあるドロップショルダーシルエットですが お袖部分はリブなのでしっかり留まってだらしなく見えないデザイン。\nGIRLYコーデにもカジュアルコーデにもお使いいただけます。\n◆素材 ケーブル編みで立体感のあるニット素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング ちょうど良い丈感でどんなボトムスとも合わせやすいアイテム。\nフレアデニムパンツやミニスカート合わせでGIRLYな着こなしや、 ホックデニムパンツやカーブデニムパンツ合わせでカジュアルなコーデが◎ 上からアウターを着たときもロゴが見えるので、 シンプルになりがちなアウターを着るコーデにもピッタリ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2290,
+    "to": 1290,
+    "amount": 1000,
+    "pct": 43.7
+  }
 }

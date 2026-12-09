@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 1590
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12256183",
   "url": "https://www.dot-st.tw/SalePage/Index/12256183",
-  "title": "LEPSIM緹花2WAY長絨毛混色針織開襟罩衫上衣-四色-1070370",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256183/0/639319175229200000?v=1",
-  "current_price": 1590,
+  "title": "LEPSIM【網路限定12價】緹花2WAY長絨毛混色針織開襟罩衫上衣-四色-1070370",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256183/0/639324050734600000?v=1",
+  "current_price": 1212,
   "original_price": 2290,
-  "min_price": 1455,
+  "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "review_ja": "良い点\n多くの方が、ふわふわの柔らかな生地や暖かさを評価しています。着心地が良く、チクチクしないという点も好評です。サイズ感がちょうど良く、特に172センチの方でもピッタリと感じる方が多いようです。セールでお得に購入できたことを喜ぶ声も多数あり、カーディガンとしての汎用性が高いことが評価されています。色味に関しても可愛らしいと感じる方が多く、特にグレーやアイボリーの色合いが人気です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1590,
+    "to": 1212,
+    "amount": 378,
+    "pct": 23.8
+  }
 }

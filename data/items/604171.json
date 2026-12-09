@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1645
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1312
     }
   ],
   "salepage_id": "11519651",
   "url": "https://www.dot-st.tw/SalePage/Index/11519651",
-  "title": "studio CLIP單釦口袋丹寧V領外套夾克《CLIP denim》-二色-604171",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11519651/0/639319749078730000?v=1",
-  "current_price": 1645,
+  "title": "studio CLIP 【網路限定12價】單釦口袋丹寧V領外套夾克《CLIP denim》-二色-604171",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11519651/0/639324349523500000?v=1",
+  "current_price": 1312,
   "original_price": 3290,
   "min_price": 1255,
   "max_price": 3290,
   "listed_date": "2026-01-28",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1645,
+    "to": 1312,
+    "amount": 333,
+    "pct": 20.2
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "resolver_version": 2,

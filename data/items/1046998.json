@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1396
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12124945",
   "url": "https://www.dot-st.tw/SalePage/Index/12124945",
-  "title": "LEPSIM異材質拼接抽繩透膚雙頭拉鍊薄外套-二色-1046998",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124945/0/639319175101270000?v=1",
-  "current_price": 1396,
+  "title": "LEPSIM【網路限定12價】異材質拼接抽繩透膚雙頭拉鍊薄外套-二色-1046998",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124945/0/639324050388430000?v=1",
+  "current_price": 1212,
   "original_price": 3490,
-  "min_price": 1255,
+  "min_price": 1212,
   "max_price": 3490,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1396,
+    "to": 1212,
+    "amount": 184,
+    "pct": 13.2
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1046998/",

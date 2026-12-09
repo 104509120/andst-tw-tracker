@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1890
     }
   ],
   "salepage_id": "12322099",
   "url": "https://www.dot-st.tw/SalePage/Index/12322099",
   "title": "LEPSIM復古花卉緹花V領長版針織開襟罩衫上衣-一色-1097691",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322099/0/639319869218930000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322099/0/639324050268300000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人欣賞可愛的設計，尤其是單色和大花卉圖案。在舒適度方面，很多人都覺得輕盈寬鬆的輪廓很舒服。很多人都說口袋和隱藏屁股的設計很方便。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 1890,
+    "amount": 800,
+    "pct": 29.7
+  }
 }

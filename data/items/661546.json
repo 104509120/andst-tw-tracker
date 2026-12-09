@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 2212
     }
   ],
   "salepage_id": "12091288",
   "url": "https://www.dot-st.tw/SalePage/Index/12091288",
-  "title": "JEANASIS【PERSON’S聯名】LOGO刺繡寬版外套-二色-661546",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12091288/0/639312242749830000?v=1",
-  "current_price": 2690,
+  "title": "JEANASIS【網路限定12價】【PERSON’S聯名】LOGO刺繡寬版外套-二色-661546",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12091288/0/639324353043830000?v=1",
+  "current_price": 2212,
   "original_price": 5290,
-  "min_price": 2690,
+  "min_price": 2212,
   "max_price": 5290,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 3290,
-    "to": 2690,
-    "amount": 600,
-    "pct": 18.2
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 2212,
+    "amount": 478,
+    "pct": 17.8
   },
   "jp": {
     "checked_at": "2026-12-01",

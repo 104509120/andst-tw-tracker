@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1883
     }
   ],
   "salepage_id": "12240647",
   "url": "https://www.dot-st.tw/SalePage/Index/12240647",
   "title": "LEPSIM防潑水側邊鬆緊厚底短靴-二色-1067352",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240647/0/639277709835530000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240647/0/639324050893900000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1883,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が、長時間履いても疲れにくく、履き心地が良いと感じています。特に、滑り止め機能が雪国での使用に適している点が評価されています。また、サイドジップが付いているため、脱ぎ履きがしやすいという意見も多く、デザインがオーソドックスでスタイリングに合わせやすい点も好評です。柔らかい素材で動きやすいという声もあり、全体的に満足度が高いようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 1883,
+    "amount": 807,
+    "pct": 30.0
+  }
 }

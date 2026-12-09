@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 676
+    },
+    {
+      "date": "2026-12-10",
+      "price": 512
     }
   ],
   "salepage_id": "11588534",
   "url": "https://www.dot-st.tw/SalePage/Index/11588534",
-  "title": "repipi armario拉長腿部線條剪裁喇叭長褲-三色-639007",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11588534/0/639319869467230000?v=1",
-  "current_price": 676,
+  "title": "repipi armario【網路限定12價】拉長腿部線條剪裁喇叭長褲-三色-639007",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11588534/0/639324213916270000?v=1",
+  "current_price": 512,
   "original_price": 1690,
-  "min_price": 555,
+  "min_price": 512,
   "max_price": 1690,
   "listed_date": "2026-03-03",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 676,
+    "to": 512,
+    "amount": 164,
+    "pct": 24.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

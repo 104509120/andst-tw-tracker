@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1612
     }
   ],
   "salepage_id": "12268768",
   "url": "https://www.dot-st.tw/SalePage/Index/12268768",
-  "title": "repipi armario高彈力修身喇叭丹寧褲-二色-1063408",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268768/0/639319124272500000?v=1",
-  "current_price": 2490,
+  "title": "repipi armario【網路限定12價】高彈力修身喇叭丹寧褲-二色-1063408",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268768/0/639324213916270000?v=1",
+  "current_price": 1612,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1612,
   "max_price": 2490,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2490,
+    "to": 1612,
+    "amount": 878,
+    "pct": 35.3
+  }
 }

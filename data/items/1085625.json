@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 412
     }
   ],
   "salepage_id": "12255797",
   "url": "https://www.dot-st.tw/SalePage/Index/12255797",
-  "title": "repipi armario品牌刺繡短版長袖上衣-三色-1085625",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255797/0/639323356138400000?v=1",
-  "current_price": 890,
+  "title": "repipi armario【網路限定12價】品牌刺繡短版長袖上衣-三色-1085625",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255797/0/639324213916270000?v=1",
+  "current_price": 412,
   "original_price": 1190,
-  "min_price": 755,
+  "min_price": 412,
   "max_price": 1190,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "◆デザイン 1枚はもちろん、カーディガンやパーカーなどの インナーとしても着ていただけるとっても便利なコンパクトトップス。\nフロント部分にはTwinRのロゴ刺繍入りでさり気ないワンポイントに。\nどんなボトムスとも合わせやすい絶妙な丈感で、 自然にスタイル良く見せてくれるアイテムです◎ ◆素材 綿100%の着心地の良い素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング ホックデニムパンツやカーブデニムパンツ、スウェットパンツ合わせで カジュアルストリートな着こなしが◎ ミニボトムと合わせてコンパクトなコーデもカワイイ。\nカーディガンやパーカーからちらっと見える着こなしも。\nシンプルなデザインなので、柄物やカラーのアイテムなどとも相性バツグン！",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 890,
+    "to": 412,
+    "amount": 478,
+    "pct": 53.7
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-04",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "salepage_id": "12360684",
   "url": "https://www.dot-st.tw/SalePage/Index/12360684",
   "title": "repipi armario童愛心蕾絲鏤空喇叭丹寧褲-二色-1106643",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360684/0/639319124112330000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360684/0/639324206799430000?v=1",
+  "current_price": 1290,
   "original_price": 1890,
   "first_seen": "2026-12-04",
-  "min_price": 1890,
+  "min_price": 1290,
   "max_price": 1890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1290,
+    "amount": 600,
+    "pct": 31.7
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

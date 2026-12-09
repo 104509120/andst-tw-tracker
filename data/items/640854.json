@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 996
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "11629480",
   "url": "https://www.dot-st.tw/SalePage/Index/11629480",
-  "title": "studio CLIP透膚不規則蕾絲平口連身襯裙-二色-640854",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629480/0/639319749078730000?v=1",
-  "current_price": 996,
+  "title": "studio CLIP 【網路限定12價】透膚不規則蕾絲平口連身襯裙-二色-640854",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629480/0/639324350508870000?v=1",
+  "current_price": 912,
   "original_price": 2490,
   "min_price": 855,
   "max_price": 2490,
   "listed_date": "2026-03-18",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 996,
+    "to": 912,
+    "amount": 84,
+    "pct": 8.4
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1883
     }
   ],
   "salepage_id": "12179763",
   "url": "https://www.dot-st.tw/SalePage/Index/12179763",
   "title": "LEPSIM柔軟舒適靴型運動鞋-二色-1057063",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179763/0/639295672782270000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179763/0/639324050329000000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1883,
   "max_price": 2690,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 1883,
+    "amount": 807,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1057063/",

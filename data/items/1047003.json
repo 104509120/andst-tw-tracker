@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1590
     }
   ],
   "salepage_id": "12265450",
   "url": "https://www.dot-st.tw/SalePage/Index/12265450",
   "title": "LEPSIM【長度可選系列】刺繡設計絲絨長裙-一色-1047003",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265450/0/639288803707570000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265450/0/639324049764630000?v=1",
+  "current_price": 1590,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1590,
   "max_price": 2290,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が、ベロア素材の柔らかさや肌触りの良さを評価しています。刺繍のデザインが可愛く、着痩せして見えるという意見も多く見受けられます。ウエストのゴムが楽で、オシャレに着回せる点が好評です。また、ストレッチ性があり、動きやすいと感じる方も多いようです。着丈やサイズ感についても、個々の体型に合わせた選び方ができる点が支持されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2290,
+    "to": 1590,
+    "amount": 700,
+    "pct": 30.6
+  }
 }

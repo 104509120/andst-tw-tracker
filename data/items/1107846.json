@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1832
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1512
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "salepage_id": "12339055",
   "url": "https://www.dot-st.tw/SalePage/Index/12339055",
-  "title": "studio CLIP假兩件異材質拼接針織毛衣上衣-三色-1107846",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12339055/0/639319749295000000?v=1",
-  "current_price": 1832,
+  "title": "studio CLIP 【網路限定12價】假兩件異材質拼接針織毛衣上衣-三色-1107846",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12339055/0/639324349338900000?v=1",
+  "current_price": 1512,
   "original_price": 2290,
   "first_seen": "2026-11-27",
-  "min_price": 1832,
+  "min_price": 1512,
   "max_price": 2290,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1832,
-    "amount": 458,
-    "pct": 20.0
+    "date": "2026-12-10",
+    "from": 1832,
+    "to": 1512,
+    "amount": 320,
+    "pct": 17.5
   },
   "jp": {
     "checked_at": "2026-12-01",

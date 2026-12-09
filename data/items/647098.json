@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 2023
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1612
     }
   ],
   "salepage_id": "12176168",
   "url": "https://www.dot-st.tw/SalePage/Index/12176168",
-  "title": "studio CLIP防潑水抗UV機能無領外套-三色-647098",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176168/0/639319772772070000?v=1",
-  "current_price": 2023,
+  "title": "studio CLIP 【網路限定12價】防潑水抗UV機能無領外套-三色-647098",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176168/0/639324350549130000?v=1",
+  "current_price": 1612,
   "original_price": 2890,
-  "min_price": 1955,
+  "min_price": 1612,
   "max_price": 2890,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2890,
-    "to": 1955,
-    "amount": 935,
-    "pct": 32.4
+    "date": "2026-12-10",
+    "from": 2023,
+    "to": 1612,
+    "amount": 411,
+    "pct": 20.3
   },
   "jp": {
     "checked_at": "2026-12-01",

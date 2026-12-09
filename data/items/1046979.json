@@ -8,18 +8,22 @@
     {
       "date": "2026-11-26",
       "price": 632
+    },
+    {
+      "date": "2026-12-10",
+      "price": 553
     }
   ],
   "salepage_id": "12316126",
   "url": "https://www.dot-st.tw/SalePage/Index/12316126",
   "title": "studio CLIP俄羅斯娃娃造型吊飾套組《插畫家松尾ミユキ》《CHRISTMAS 2026》-一色-1046979",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316126/0/639316422072270000?v=1",
-  "current_price": 632,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316126/0/639324349293470000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 632,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 790,
-    "to": 632,
-    "amount": 158,
-    "pct": 20.0
+    "date": "2026-12-10",
+    "from": 632,
+    "to": 553,
+    "amount": 79,
+    "pct": 12.5
   }
 }

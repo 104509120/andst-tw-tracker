@@ -8,18 +8,22 @@
     {
       "date": "2026-12-08",
       "price": 2023
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1612
     }
   ],
   "salepage_id": "12278194",
   "url": "https://www.dot-st.tw/SalePage/Index/12278194",
-  "title": "studio CLIP純棉刺繡短版小外套-二色-1063871",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278194/0/639323257975230000?v=1",
-  "current_price": 2023,
+  "title": "studio CLIP 【網路限定12價】純棉刺繡短版小外套-二色-1063871",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278194/0/639324350082770000?v=1",
+  "current_price": 1612,
   "original_price": 2890,
   "min_price": 1055,
   "max_price": 2890,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "贅沢なデザインが目をひくデザイン インナーコートとしても活躍するボレロジャケット\n\n【素材】\n柔らかなコットン素材を使用。\n薄手で軽い着心地ながら、2枚仕立てでしっかりとした作りです。\n【デザイン】\n幾何柄とフラワーモチーフを組み合わせた総柄刺繍が目をひくボレロジャケット。\n開きの羽織としてはもちろん、コートのインナーとしても長くお使いいただけます。\nややボリュームがありながら長すぎない着丈でバランスよく着こなせるのもポイントです。\nアウター ジャケット 刺繍\n\n【スタイリング】\nいつものスタイリングにさっと羽織っていただくのが◎ リボンを結んだり垂らしたりと、お好みやコーデに合わせてアレンジをお楽しみください。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2023,
+    "to": 1612,
+    "amount": 411,
+    "pct": 20.3
+  }
 }

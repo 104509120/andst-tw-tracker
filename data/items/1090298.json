@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1890
     }
   ],
   "salepage_id": "12315351",
   "url": "https://www.dot-st.tw/SalePage/Index/12315351",
   "title": "repipi armario刷毛側開衩蝴蝶結修身喇叭牛仔褲-二色-1090298",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315351/0/639319124218070000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315351/0/639324206058930000?v=1",
+  "current_price": 1890,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1890,
   "max_price": 2490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "◆デザイン 大人気のパンツが起毛素材になって登場。\n合わせるトップス次第でカジュアルも 大人っぽお姉さん見えもする万能フレアデニム。\nサイドスリット×リボンのデザインで さりげない肌見せをしながらフェミニンっぽさも叶えます。\n膝が絞られたデザイン＆膝の位置を高く設定することで、 履くだけで脚が長く見えるシルエットに。\n脚にフィットするストレッチ素材なのできつく感じますが 脚に馴染んでくれるのでキレイに着こなしていただけます。\n◆素材 柔らかくて履きやすく暖かい起毛素材。\n◆サイズ感 ジャスト\n\n◆スタイリング ZIPパーカーやシャツ合わせで大人めGIRLYな着こなしや、 スウェット合わせでカジュアルな着こなしが◎ 足元はパンプスやレースアップブーツ、厚底スニーカーがオススメ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2490,
+    "to": 1890,
+    "amount": 600,
+    "pct": 24.1
+  }
 }

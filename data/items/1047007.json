@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 812
     }
   ],
   "salepage_id": "12179755",
   "url": "https://www.dot-st.tw/SalePage/Index/12179755",
-  "title": "LEPSIM簡約質感寬版西裝長褲-三色-1047007",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179755/0/639319175155500000?v=1",
-  "current_price": 1290,
+  "title": "LEPSIM【網路限定12價】簡約質感寬版西裝長褲-三色-1047007",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179755/0/639324050509070000?v=1",
+  "current_price": 812,
   "original_price": 2290,
-  "min_price": 1055,
+  "min_price": 812,
   "max_price": 2290,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 812,
+    "amount": 478,
+    "pct": 37.1
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1047007/",

@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 812
     }
   ],
   "salepage_id": "12179762",
   "url": "https://www.dot-st.tw/SalePage/Index/12179762",
-  "title": "LEPSIM【滿足感針織系列】可機洗不易起毛球配色口袋復古針織開襟外套-四色-1055909",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179762/0/639319175155500000?v=1",
-  "current_price": 1290,
+  "title": "LEPSIM【網路限定12價】【滿足感針織系列】可機洗不易起毛球配色口袋復古針織開襟外套-四色-1055909",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179762/0/639324049743770000?v=1",
+  "current_price": 812,
   "original_price": 2290,
-  "min_price": 1155,
+  "min_price": 812,
   "max_price": 2290,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 812,
+    "amount": 478,
+    "pct": 37.1
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "url": "https://www.dot-st.com/lepsim/disp/item/1055909/",

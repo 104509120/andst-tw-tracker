@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1490
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12240662",
   "url": "https://www.dot-st.tw/SalePage/Index/12240662",
   "title": "LEPSIM亨利領針織上衣與針織短版背心二件組-三色-1070358",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240662/0/639319868850670000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240662/0/639324117942670000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1890,
-    "to": 1490,
-    "amount": 400,
-    "pct": 21.2
+    "date": "2026-12-10",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

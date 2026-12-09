@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12195807",
   "url": "https://www.dot-st.tw/SalePage/Index/12195807",
   "title": "repipi armario胸前字母標誌寬鬆落肩針織外套-四色-818135",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195807/0/639319124293170000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195807/0/639324206989100000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2290,
+    "to": 1290,
+    "amount": 1000,
+    "pct": 43.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

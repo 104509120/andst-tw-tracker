@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 3390
+    },
+    {
+      "date": "2026-12-10",
+      "price": 2590
     }
   ],
   "salepage_id": "12191204",
   "url": "https://www.dot-st.tw/SalePage/Index/12191204",
   "title": "HARE男縫線拼色花朵圖樣針織開襟外套-二色-1057175",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12191204/0/639319904910870000?v=1",
-  "current_price": 3390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12191204/0/639324184039630000?v=1",
+  "current_price": 2590,
   "original_price": 4290,
-  "min_price": 3355,
+  "min_price": 2590,
   "max_price": 4290,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 3390,
+    "to": 2590,
+    "amount": 800,
+    "pct": 23.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

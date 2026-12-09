@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2952
+    },
+    {
+      "date": "2026-12-10",
+      "price": 2583
     }
   ],
   "salepage_id": "12270867",
   "url": "https://www.dot-st.tw/SalePage/Index/12270867",
   "title": "studio CLIP聖誕樹90cm《CHRISTMAS 2026》-一色-1000093",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270867/0/639301903916830000?v=1",
-  "current_price": 2952,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270867/0/639324350307570000?v=1",
+  "current_price": 2583,
   "original_price": 3690,
-  "min_price": 2952,
+  "min_price": 2583,
   "max_price": 3690,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "コンパクトなお部屋にも飾りやすい90cmツリー studio CLIPならではの本物そっくりな松ぼっくり付きのクリスマスツリー。\n高さ90cm・幅50cmとすっきりとしたシルエットで飾る場所を選ばないコンパクトなサイズ感。\n展開している大きさの中では小さめなサイズですが、しっかりと存在感もございます。\n簡単に組み立てることが出来て、収納しやすいボックス付きなのも嬉しいポイント◎ 一緒に展開している足隠しやオーナメントでより華やかに仕上がります。\n■原産国：中国\n※サイズや形状、枝先の本数等に多少のばらつきがあります。製品の特性としてご理解ください。\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n〈ツリー全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas ツリー 90cm もみの木風 コンパクト",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2952,
+    "to": 2583,
+    "amount": 369,
+    "pct": 12.5
+  }
 }

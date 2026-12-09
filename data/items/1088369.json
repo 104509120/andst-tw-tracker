@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1490
     }
   ],
   "salepage_id": "12322093",
   "url": "https://www.dot-st.tw/SalePage/Index/12322093",
   "title": "LEPSIM【滿足感針織系列】可機洗不易起毛球簡約口袋針織長裙-三色-1088369",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322093/0/639307636209400000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322093/0/639324049729300000?v=1",
+  "current_price": 1490,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 1990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人喜歡舒適的彈性腰帶。它因其柔軟的質地和保暖性而受到歡迎，似乎作為適合冬季的物品特別有用。有口袋，很多人覺得這個設計很可愛，有些人考慮換不同的顏色。整體來說，配戴方便、顏值高，備受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
+  }
 }

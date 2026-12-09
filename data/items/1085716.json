@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12304232",
   "url": "https://www.dot-st.tw/SalePage/Index/12304232",
   "title": "LEPSIM柔軟仿麂皮A字短裙-二色-1085716",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12304232/0/639317229625830000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12304232/0/639324050312270000?v=1",
+  "current_price": 1290,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1290,
   "max_price": 1890,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n很多人都稱讚裙子的可愛和舒適。尤其是內襯是褲子的形狀，因此可以放心穿著而受到歡迎。另外，簡約的設計很容易搭配各種衣服，也有讓你看起來更苗條的效果。很多人說鬆緊腰帶方便穿著，而且臀部周圍不會有緊繃感，穿著很舒服。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1290,
+    "amount": 600,
+    "pct": 31.7
+  }
 }

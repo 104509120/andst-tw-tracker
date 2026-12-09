@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1112
     }
   ],
   "salepage_id": "12125254",
   "url": "https://www.dot-st.tw/SalePage/Index/12125254",
-  "title": "JEANASIS假兩件條紋寬鬆長袖上衣-三色-1067540",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125254/0/639323371439100000?v=1",
-  "current_price": 1290,
+  "title": "JEANASIS【網路限定12價】假兩件條紋寬鬆長袖上衣-三色-1067540",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125254/0/639324353043830000?v=1",
+  "current_price": 1112,
   "original_price": 2290,
-  "min_price": 1290,
+  "min_price": 1112,
   "max_price": 2290,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 1112,
+    "amount": 178,
+    "pct": 13.8
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

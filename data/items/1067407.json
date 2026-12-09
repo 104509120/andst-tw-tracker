@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1883
     }
   ],
   "salepage_id": "12240648",
   "url": "https://www.dot-st.tw/SalePage/Index/12240648",
   "title": "LEPSIM柔軟彈性皮革方頭短靴-二色-1067407",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240648/0/639277709662800000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240648/0/639324050323530000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1883,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がこのブーツの履き心地の良さを絶賛しています。クッションがしっかりしており、長時間歩いても疲れにくいと感じる方が多数いらっしゃいます。また、ヒールの高さが程よく、様々なスタイルに合わせやすいとの意見も多く見受けられます。軽量で履きやすい点や、滑り止め機能があることも評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2690,
+    "to": 1883,
+    "amount": 807,
+    "pct": 30.0
+  }
 }

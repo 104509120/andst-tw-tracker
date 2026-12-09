@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1463
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1412
     }
   ],
   "salepage_id": "12324639",
   "url": "https://www.dot-st.tw/SalePage/Index/12324639",
-  "title": "studio CLIP梭織拼接長版套頭衫上衣-三色-1090273",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324639/0/639322557386970000?v=1",
-  "current_price": 1463,
+  "title": "studio CLIP 【網路限定12價】梭織拼接長版套頭衫上衣-三色-1090273",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324639/0/639324349895630000?v=1",
+  "current_price": 1412,
   "original_price": 2090,
-  "min_price": 1463,
+  "min_price": 1412,
   "max_price": 2090,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人喜歡寬鬆的版型和隱藏臀部的設計。長A字設計無論是修身褲還是寬褲，都能輕鬆駕馭，擴大搭配範圍。 100%純棉布料手感柔軟，適合堆疊，所以很多人常穿著。有些人喜歡購買不同的顏色，並欣賞它們易於與各種風格搭配的事實。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2090,
-    "to": 1463,
-    "amount": 627,
-    "pct": 30.0
+    "date": "2026-12-10",
+    "from": 1463,
+    "to": 1412,
+    "amount": 51,
+    "pct": 3.5
   }
 }

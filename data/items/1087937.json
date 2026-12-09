@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1590
     }
   ],
   "salepage_id": "12281716",
   "url": "https://www.dot-st.tw/SalePage/Index/12281716",
   "title": "repipi armario荷葉邊層次褲裙-三色-1087937",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281716/0/639322472103600000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281716/0/639324207023470000?v=1",
+  "current_price": 1590,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1590,
   "max_price": 2290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "SETで着るとカワイイ！同素材のトップスはこちら ＞アプリでご覧の方はこちら ＞ブラウザでご覧の方はこちら\n\n◆デザイン ショートパンツにスカートを重ねたような トレンド感たっぷりのレイヤードデザインで全体に ラメが施されていてどこから見てもカワイイ！ティアードスカパン。\nフロントのウエスト部分にはREPIPIロゴのシルバープレート付きで さりげないワンポイントに。\nウエストはゴムになっているのでフィット感もバッチリ◎ ◆素材 着心地バツグンな伸縮性のある素材。\n◆サイズ感 ジャストコンパクト\n\n◆スタイリング 同素材のトップスと合わせるSETUP見せの着こなしがオススメ。\nミニ丈なので、ニーハイやハイソックス、ルーズソックスに レースアップブーツやエンジニアブーツ、ローファー、厚底の スニーカーを合わせるのがカワイイ。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 2290,
+    "to": 1590,
+    "amount": 700,
+    "pct": 30.6
+  }
 }

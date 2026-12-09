@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1090
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1012
     }
   ],
   "salepage_id": "11814445",
   "url": "https://www.dot-st.tw/SalePage/Index/11814445",
-  "title": "HARE女透膚蕾絲網紗側邊開衩上衣-三色-671860",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11814445/0/639316296719370000?v=1",
-  "current_price": 1090,
+  "title": "HARE【網路限定12價】女透膚蕾絲網紗側邊開衩上衣-三色-671860",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11814445/0/639324183819770000?v=1",
+  "current_price": 1012,
   "original_price": 2490,
-  "min_price": 1090,
+  "min_price": 1012,
   "max_price": 2490,
   "listed_date": "2026-05-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1090,
+    "to": 1012,
+    "amount": 78,
+    "pct": 7.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1590
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1290
     }
   ],
   "salepage_id": "12128434",
   "url": "https://www.dot-st.tw/SalePage/Index/12128434",
   "title": "repipi armario側邊星星圖樣造型休閒棉質長褲-二色-1057368",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128434/0/639319125024700000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128434/0/639324206008930000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1590,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

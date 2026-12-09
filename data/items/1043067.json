@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 2190
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1812
     }
   ],
   "salepage_id": "12060591",
   "url": "https://www.dot-st.tw/SalePage/Index/12060591",
-  "title": "HARE女側邊花朵蕾絲開衩直筒長褲-二色-1043067",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060591/0/639319755765200000?v=1",
-  "current_price": 2190,
+  "title": "HARE【網路限定12價】女側邊花朵蕾絲開衩直筒長褲-二色-1043067",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060591/0/639324183668730000?v=1",
+  "current_price": 1812,
   "original_price": 3690,
-  "min_price": 2190,
+  "min_price": 1812,
   "max_price": 3690,
   "listed_date": "2026-08-11",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2590,
-    "to": 2190,
-    "amount": 400,
-    "pct": 15.4
+    "date": "2026-12-10",
+    "from": 2190,
+    "to": 1812,
+    "amount": 378,
+    "pct": 17.3
   },
   "jp": {
     "checked_at": "2026-12-01",

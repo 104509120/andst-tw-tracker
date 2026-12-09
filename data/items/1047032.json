@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1395
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1212
     }
   ],
   "salepage_id": "12060595",
   "url": "https://www.dot-st.tw/SalePage/Index/12060595",
-  "title": "HARE女胸前皺褶設計造型上衣-二色-1047032",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060595/0/639316296613170000?v=1",
-  "current_price": 1395,
+  "title": "HARE【網路限定12價】女胸前皺褶設計造型上衣-二色-1047032",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060595/0/639324183773170000?v=1",
+  "current_price": 1212,
   "original_price": 2790,
-  "min_price": 1395,
+  "min_price": 1212,
   "max_price": 2790,
   "listed_date": "2026-08-11",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1395,
+    "to": 1212,
+    "amount": 183,
+    "pct": 13.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

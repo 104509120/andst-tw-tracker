@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1790
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1512
     }
   ],
   "salepage_id": "12060596",
   "url": "https://www.dot-st.tw/SalePage/Index/12060596",
-  "title": "HARE女蕾絲透膚雕花鏤空短袖襯衫上衣-二色-1049018",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060596/0/639316296613170000?v=1",
-  "current_price": 1790,
+  "title": "HARE【網路限定12價】女蕾絲透膚雕花鏤空短袖襯衫上衣-二色-1049018",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060596/0/639324183797030000?v=1",
+  "current_price": 1512,
   "original_price": 3090,
-  "min_price": 1790,
+  "min_price": 1512,
   "max_price": 3090,
   "listed_date": "2026-08-11",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 1790,
+    "to": 1512,
+    "amount": 278,
+    "pct": 15.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

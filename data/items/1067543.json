@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1012
     }
   ],
   "salepage_id": "12125255",
   "url": "https://www.dot-st.tw/SalePage/Index/12125255",
-  "title": "JEANASIS蕾絲開襟衫與背心二件組-四色-1067543",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125255/0/639312863230030000?v=1",
-  "current_price": 1290,
+  "title": "JEANASIS【網路限定12價】蕾絲開襟衫與背心二件組-四色-1067543",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125255/0/639324353043830000?v=1",
+  "current_price": 1012,
   "original_price": 2690,
-  "min_price": 1290,
+  "min_price": 1012,
   "max_price": 2690,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1890,
-    "to": 1290,
-    "amount": 600,
-    "pct": 31.7
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 1012,
+    "amount": 278,
+    "pct": 21.6
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1890
+    },
+    {
+      "date": "2026-12-10",
+      "price": 1612
     }
   ],
   "salepage_id": "12188703",
   "url": "https://www.dot-st.tw/SalePage/Index/12188703",
-  "title": "JEANASIS【品牌好友｜曾敬驊 江齊著用款】垂墜感雙排釦西裝外套-四色-634616",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188703/0/639312242815030000?v=1",
-  "current_price": 1890,
+  "title": "JEANASIS【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】垂墜感雙排釦西裝外套-四色-634616",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188703/0/639324353043830000?v=1",
+  "current_price": 1612,
   "original_price": 3990,
-  "min_price": 1890,
+  "min_price": 1612,
   "max_price": 3990,
   "listed_date": "2026-09-29",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2290,
-    "to": 1890,
-    "amount": 400,
-    "pct": 17.5
+    "date": "2026-12-10",
+    "from": 1890,
+    "to": 1612,
+    "amount": 278,
+    "pct": 14.7
   },
   "jp": {
     "checked_at": "2026-12-01",

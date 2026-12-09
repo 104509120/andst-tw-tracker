@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 990
+    },
+    {
+      "date": "2026-12-10",
+      "price": 712
     }
   ],
   "salepage_id": "12255805",
   "url": "https://www.dot-st.tw/SalePage/Index/12255805",
-  "title": "repipi armario復古刺繡水洗短版大學T-三色-1089547",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255805/0/639322472089600000?v=1",
-  "current_price": 990,
+  "title": "repipi armario【網路限定12價】復古刺繡水洗短版大學T-三色-1089547",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255805/0/639324213916270000?v=1",
+  "current_price": 712,
   "original_price": 1890,
-  "min_price": 855,
+  "min_price": 712,
   "max_price": 1890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_ja": "◆デザイン 胸元の刺繍デザインがワンポイントのトップス。\nお袖と裾部分はリブ仕様なのでルーズなシルエットですが ショート丈なのもあって、だらしなく見えずらいデザイン。\nレピピで大人気のAcidwashの加工感で、着るだけで こなれ感たっぷりなコーデが完成します◎ ◆素材 しっかりとしたデイリー使いできるスウェット素材。\n◆サイズ感 ゆったりジャスト\n\n◆スタイリング 丁度良い丈感でロングボトムともミニボトムとも相性バツグン！\nホックデニムパンツやカーブデニムパンツ合わせでカジュアルに、 裾プリーツスカートやフリルショーパン、カーゴショーパンなど ミニボトム合わせで甘辛MIXなコーデがオススメ。\n足元はレースアップブーツやエンジニアブーツ、ウエスタンブーツ、 ボリューム感のあるスニーカー合わせがトレンド感のある着こなしに◎",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-10",
+    "from": 990,
+    "to": 712,
+    "amount": 278,
+    "pct": 28.1
+  }
 }

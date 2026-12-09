@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-10",
+      "price": 912
     }
   ],
   "salepage_id": "12188715",
   "url": "https://www.dot-st.tw/SalePage/Index/12188715",
-  "title": "JEANASIS蕾絲拼接透膚針織上衣罩衫-三色-1070433",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188715/0/639322620148530000?v=1",
-  "current_price": 1290,
+  "title": "JEANASIS【網路限定12價】蕾絲拼接透膚針織上衣罩衫-三色-1070433",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188715/0/639324353043830000?v=1",
+  "current_price": 912,
   "original_price": 2490,
-  "min_price": 1290,
+  "min_price": 912,
   "max_price": 2490,
   "listed_date": "2026-09-29",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1890,
-    "to": 1290,
-    "amount": 600,
-    "pct": 31.7
+    "date": "2026-12-10",
+    "from": 1290,
+    "to": 912,
+    "amount": 378,
+    "pct": 29.3
   },
   "jp": {
     "checked_at": "2026-12-01",
