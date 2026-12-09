@@ -27,14 +27,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-09",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1101306/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "クリスマスが待ち遠しくなるカレンダー 1日1枚ずつイラストの数字をめくって、クリスマスまでのカウントダウンを楽しめるカレンダー。\n立てた状態で置いて飾れて、インテリアアイテムとしてもお使いいただけます。\n紙製でかさばらず、郵送でのプレゼントにもおすすめです。\n■原産国：\n\nクリスマスカード アドベントカレンダー",
-    "detail_source": "jsonld"
+    "detail_ja": "クリスマスが待ち遠しくなるカレンダー\n1日1枚ずつイラストの数字をめくって、クリスマスまでのカウントダウンを楽しめるカレンダー。\n立てた状態で置いて飾れて、インテリアアイテムとしてもお使いいただけます。\n紙製でかさばらず、郵送でのプレゼントにもおすすめです。\n■原産国：\nクリスマスカード アドベントカレンダー\n\n素材：紙",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",

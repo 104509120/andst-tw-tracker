@@ -27,14 +27,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-09",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1101300/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "プレゼントに添えたいミニカード 毎年人気の米津祐介さんのイラストが描かれたクリスマスカードが今年も登場。\n温かみのあるサンタさんや、動物たちのデザインがクリスマス気分を盛り上げてくれます。\nギフトに添えたり、ちょっとした季節のご挨拶にぴったりです。\n■セット内容：カード、封筒 ■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞ アプリの方はこちら＞＞＞\n\nクリスマス Christmas カード ギフト プレゼント 米津祐介",
-    "detail_source": "jsonld"
+    "detail_ja": "プレゼントに添えたいミニカード\n毎年人気の米津祐介さんのイラストが描かれたクリスマスカードが今年も登場。\n温かみのあるサンタさんや、動物たちのデザインがクリスマス気分を盛り上げてくれます。\nギフトに添えたり、ちょっとした季節のご挨拶にぴったりです。\n■セット内容：カード、封筒\n■原産国：中国\n〈クリスマス全アイテムはこちら〉\nブラウザの方はこちら＞＞＞\nアプリの方はこちら＞＞＞\nクリスマス Christmas カード ギフト プレゼント 米津祐介\n\n素材：紙",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",

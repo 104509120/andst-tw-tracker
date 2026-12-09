@@ -19,14 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-09",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1057222/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 花柄などのこ今年らしい花がかわいい、ボア風のコード付きミトンです。",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n花柄などのこ今年らしい花がかわいい、ボア風のコード付きミトンです。\n\n素材：表地：ポリエステル100% 裏地：ポリエステル100% コード：ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }
