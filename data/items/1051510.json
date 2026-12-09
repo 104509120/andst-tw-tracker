@@ -18,5 +18,15 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051510/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "女性らしく大人っぽい雰囲気のクロスビジューピアス。\nカジュアルな普段使いはもちろん、パーティーや特別な日のオケージョンコーデまで、幅広いスタイリングにマッチします。",
+    "detail_source": "jsonld"
+  }
 }

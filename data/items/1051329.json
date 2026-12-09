@@ -20,7 +20,8 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-10",
+    "status": "not_found",
+    "resolver_version": 2
   }
 }

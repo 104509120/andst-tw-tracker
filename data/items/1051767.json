@@ -18,5 +18,16 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051767/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シンプルな小ぶりのデザインのツインフープ樹脂ピアス。\nTシャツやデニム、ニットスタイルに合わせるだけで、手軽に上品さをプラスします。\n\n素材：合金 ポスト：樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

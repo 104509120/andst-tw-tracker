@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051422/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "立体的なラインが耳元に奥行きを与える、洗練された大人のリッジフープピアス。\nカジュアルからキレイめまで、どんなコーディネートにも品よく馴染みます。\n\n素材：鉄 ポスト:ステンレス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "精緻的成人脊形環形耳環，具有立體線條，增加耳朵的深度。\n它適合搭配任何服裝，從休閒到簡潔。\n\n材質：鐵 立柱：不鏽鋼"
+  }
 }

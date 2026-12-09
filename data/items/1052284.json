@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052284/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "マットでしっとりとしたヌバック調の質感が品のある、華奢なナローベルト。\nウエストマークやマークポイントとしてプラスするだけで、コーディネートに洗練されたアクセントを添えてくれます。\nデニムやスラックスなどのパンツスタイルから、ワンピースのシルエット引き締めまで幅広く重宝します。\n\n素材：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "精緻的窄腰帶，具有啞光和濕潤的牛巴革紋理。\n只需將其新增為腰部標記或標記點，即可為您的服裝增添精緻的氣息。\n它具有多種用途，從牛仔褲和休閒褲等褲子款式到收緊連身裙的輪廓。\n\n材質：合成革"
+  }
 }

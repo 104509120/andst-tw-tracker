@@ -18,5 +18,16 @@
   "first_seen": "2026-12-10",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052282/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "自由にサイズ調節ができる、スマートなスクエアバックルのピンレスベルト。\nビジネスシーンのスーツスタイルから、休日のきれいめカジュアル、デニムスタイルまで幅広くマッチします。\n\n素材：本体：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

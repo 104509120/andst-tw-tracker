@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051424/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "スパイラルラインが繊細にきらめく、品のある大人ミニフープピアス。\n耳元にさりげないアクセントとこなれ感をプラスします。\n\n素材：合金 ガラス ポスト:チタン",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が小さめのサイズ感を気に入っており、キラキラとしたデザインが美しいと感じています。お手頃価格でありながら、どんな服装にも合わせやすい点が好評です。オフィスでも使用できるサイズで、日常的に使いやすいという意見が多数寄せられています。リングタイプが動かないため、安心して着用できるという点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

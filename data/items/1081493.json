@@ -20,8 +20,13 @@
   "max_price": 1090,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-10",
     "resolver_version": 2,
-    "status": "not_found"
+    "status": "ok",
+    "url": "https://www.dot-st.com/studioclip/disp/item/1081493/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "ふんわりとしたチェック柄が温かみをプラス\n【素材】\nMIX調の糸を大胆な色合いのチェック柄に織り上げたニュアンスのあるバルキーなマフラー。\n【デザイン】\n細巾でコンパクトですがこしのあるバルキーな生地感のおかげで十分なボリューム感があり、\n毛混のメランジュ風の風合いが高見えさせてくれています。\n【スタイリング】\n暗くなりがちな秋冬のコートやアウターに合わせるだけで、顔回りを明るくアクセントになります。\n\n素材：ポリエステル80％ ナイロン14％ 羊毛6％",
+    "detail_source": "rendered"
   }
 }

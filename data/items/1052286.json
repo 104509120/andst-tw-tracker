@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052286/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "細身のベルトで主張しすぎず、上品にまとまるタッセルツキベルト。\nシンプルな服装にプラスするだけで、こなれ感を出せる万能なファッションアイテムです。\n\n素材：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "這款流蘇腰帶纖細，不會太過張揚，給人一種優雅的感覺。\n它是一款百搭的時尚單品，只需將它新增到簡單的服裝中即可為您帶來成熟的外觀。\n\n材質：合成革"
+  }
 }

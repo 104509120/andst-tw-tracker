@@ -22,5 +22,15 @@
   "updated_at": "2026-12-10",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/147181/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ジャケットのインナーにも最適なプリントTシャツ\n\n【素材/機能】\nサスティナビリティに配慮したUSAコットンを100％使用しながら、 美しい光沢感とシルクのようなしなやかさを叶えた肌触り抜群のポンチ素材。\n【デザイン】\nややゆったりしたリラックスシルエットで、脇のスリットがポイント。\n襟は洗濯を重ねてもダレにくいよう、表地のバインダー仕様となっています。\n前後に施されたクリーングラフィックがポイント。\n\n【お勧めスタイリング】\nアーバンスラックスなどのきれい目なボトムスやジャケット合わせはもちろん、 カジュアルなコーディネートを引き立てる1枚としてもおすすめで合わせるアイテムを選びません。\n程よい光沢感はテレワークの画面映えにもぴったり。",
+    "detail_source": "jsonld"
+  }
 }

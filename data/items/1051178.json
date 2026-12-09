@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051178/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "リンクルフリルがついた華やかなバンスクリップ。\nオンオフを問わずに使用していただけます。\nプレゼントにもおすすめのアイテムです。\n\n素材：プラスチック ポリエステル 鉄",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が可愛さや使いやすさを評価しており、特に華やかな印象を与える点が好評です。デザインやサイズ感がちょうど良く、浴衣にも合うとの意見が多く見られます。お手頃な価格でありながら、見た目のクオリティが高いと感じる方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

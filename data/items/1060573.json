@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1060573/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "優美に交差するメタルのカーブラインが、手元に繊細な華やかさをプラスするリング。\n1つ身につけるだけで華奢なリングを重ね付けしているようなこなれ感が生まれ、指先をスマートに魅せてくれます。\nシンプルで上品な佇まいのため、デイリー使いからオフィス、お出かけまで幅広く活躍する万能アイテムです。\n\n素材：合金",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "具有優雅交叉金屬曲線的戒指，為您的手增添精緻優雅。\n1つ身につけるだけで華奢侈なringuを重ね付けしているようなこなれ感が生まれ、指先をスマすトに魅せてくれます。\nシンプルで上品な佇まいのため、デイiriー使いからオィsu、お出かう\n\n材質：合金"
+  }
 }

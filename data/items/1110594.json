@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1110594/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ポケットやミニバッグにも収まりやすい配色ZIPウォレット。\nコンパクトなサイズ感でスマートに持ち歩けます。\nビジネスからカジュアルまでシーンを選ばず使えるデザインで、ご自身用にはもちろん、大切な方へのギフトにもおすすめです。\n\n素材：表地：合成皮革 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "顏色相符的 ZIP 錢包，可輕鬆放入您的口袋或迷你包中。\n其緊湊的尺寸使其易於攜帶。\n其設計適合從商務到休閒的任何場合，不僅適合自己使用，也適合作為送給心愛之人的禮物。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
+  }
 }

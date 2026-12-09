@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1060502/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "重なり合うラインにきらめくストーンを埋め込んだ、手元を華やかに魅せるレイヤードリング。\nさっと身につけるだけでリングを重ね付けしたかのようなこなれ感が生まれ、洗練された指元を演出します。\n普段使いはもちろん、オフィススタイルや特別なお出かけシーンまで幅広く重宝する万能アクセサリーです。\n\n素材：合金 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "分層戒指，重疊的線條中鑲嵌著閃閃發光的寶石，讓您的雙手看起來華麗。\nさっと身につけるだけでringuを重ね付けしたかのようなこながえ\n普段使いはもちろん、オfiisusutairuや特別なお出かけシーンまで幅広く重寶ける萬能ンまで幅広く重寶する萬能ンまで幅広チ。\n\n材質：合金玻璃"
+  }
 }

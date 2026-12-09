@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051557/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "耳元にリッチな華やかさとトレンド感をプラスするワンタッチピアス。\nニュアンスのあるいびつなラインや重ねづけ風の立体感を持たせたお洒落なフープデザインです。\n\n素材：ステンレス ポスト:ステンレス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方がシンプルで可愛いデザインを評価しており、特に存在感がある点が好評です。ゴールドの色味や小さめのサイズ感が気に入られており、着け外しの簡単さも高く評価されています。ステンレス製で変色の心配が少なく、手頃な価格で高見えする点が魅力とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

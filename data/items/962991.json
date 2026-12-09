@@ -18,5 +18,15 @@
   "first_seen": "2026-12-10",
   "min_price": 270,
   "max_price": 270,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/962991/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "男女問わずユニセックスで使えるキーホルダー おもちゃのスロットマシンのキーホルダー。\nなんとレバーを引くとスロットゲームも楽しめるユニークなアイテムです！\nお友達やカップルなどでお揃いで付けたり、プレゼントにもおすすめです。\n\nキーホルダー スロット キーチャーム キーリング キーチャーム",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2026-12-10",
   "min_price": 470,
   "max_price": 470,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/592863/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...の新たなバスシリーズ『バブリングバブル』 バスタイムが楽しくなるアイテムが登場！\n半透明のボディにカラフルなインクを散らしたような、ポップなデザインが目を惹くバスケット。\nランドリーやバスグッズの収納に使用したり、濡れてもOKなので、スパや旅行、ジムのシャワーなどの際にもピッタリです。\n洗面所やお風呂場以外にも、リビングなどで散らかりがちな小物を入れても◎ ぜひ同じシリーズアイテムと一緒にコーディネートしてお使いください！\n【Bubbling BUBBLE（バブリングバブル）】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【Bubbling BUBBLE（バブリングバブル）】\n石鹸の泡ってなんか幸せな気持ちにさせてくれて気分をリフレッシュさせてくれる。泡のようにライフスタイルも無限大で自分色にしてほしい。Bubbling bubbleはそれぞれのバスタイムをPOPでカラフルに彩るバスシリーズです。\n\nBubbling BUBBLE バブリングバブル オリジナル 小物入れ 収納 BOX インテリア かご スパ バスケット",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-10",
   "min_price": 510,
   "max_price": 510,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/850987/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "インテリアでもプレゼントでも◎\n音楽に合わせて動き出す！ユニークなおもちゃ\nユニークなクリスマスアイテムをお探しの方にピッタリ！\n頭に鈴をつけたツリーがジングルベルの音楽に合わせてトコトコ動き出します。\n動かさずにそのまま飾っても可愛いアイテムです◎\n■単4電池3本使用（別売り）\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS\n＞＞クリスマスツリー\n＞＞ツリー装飾/リース\n＞＞ボールオーナメント\n＞＞モチーフオーナメント\n＞＞オブジェ/スノードーム\n＞＞【ブラウザ版はこちら】\nクリスマス インテリア ディスプレイ デコレーション 装飾 おもちゃ オブジェ ギフト 飾り プレゼント ツリー\n\n素材：人形本体：ポリプロピレン 服装：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

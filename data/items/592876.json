@@ -18,5 +18,15 @@
   "first_seen": "2026-12-10",
   "min_price": 1360,
   "max_price": 1360,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/592876/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "niko and ...の新たなバスシリーズ『バブリングバブル』 バスタイムが楽しくなるアイテムが登場！\n半透明のボディにカラフルなインクを散らしたような、ポップなデザインが目を惹くバスチェアー。\nシンプルになりがちなお風呂場を華やかに彩ってくれるアイテムです。\n大人可愛いバスグッズをお探しの方にオススメ◎ ぜひ同じシリーズアイテムと一緒にお使い頂き、楽しいバスタイムをお過ごしください！\n■耐熱温度：120℃\n【Bubbling BUBBLE（バブリングバブル）】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【Bubbling BUBBLE（バブリングバブル）】\n石鹸の泡ってなんか幸せな気持ちにさせてくれて気分をリフレッシュさせてくれる。泡のようにライフスタイルも無限大で自分色にしてほしい。Bubbling bubbleはそれぞれのバスタイムをPOPでカラフルに彩るバスシリーズです。\n\nBubbling BUBBLE バブリングバブル オリジナル お風呂 イス バスチェアー 椅子 風呂椅子 風呂イス",
+    "detail_source": "jsonld"
+  }
 }

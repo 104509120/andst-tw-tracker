@@ -18,5 +18,16 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1060500/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "華奢なコードとぷっくりとしたメタルハートの組み合わせが大人っぽい、トレンド感漂うネックレス。\nデコルテにさっと添えるだけでこなれた抜け感が生まれ、コーディネートの印象的なワンポイントになります。\nTシャツやニットなどのカジュアルな装いから、綺麗めなスタイリングまで幅広く活躍します。\n\n素材：合金 鉄 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,17 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051543/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "上品で華やかなベビーパールフープピアス。\n動くたびにきらりと輝き、華やかさを引き立てます。\n\n素材：合金 プラスチック ガラス ポスト:チタン",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "優雅華麗的嬰兒珍珠圈耳環。\nEvery time you move, it sparkles and brings out your gorgeousness.\n\n材質：合金塑膠玻璃柱：鈦"
+  }
 }

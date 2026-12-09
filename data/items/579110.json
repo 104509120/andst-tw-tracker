@@ -18,5 +18,15 @@
   "first_seen": "2026-12-10",
   "min_price": 693,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/579110/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "トレンドに左右されない万能ニットワッチ ニコアンド定番のニットワッチ。\nシンプルで柔らかいかぶり心地のため、デイリーユースにぴったりのアイテムです。\nベーシックカラー展開で、幅広いスタイリングに合わせていただけます。\n\nニット帽 ワッチ ニコロゴ",
+    "detail_source": "jsonld"
+  }
 }

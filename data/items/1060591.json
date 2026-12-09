@@ -18,5 +18,16 @@
   "first_seen": "2026-12-10",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-10",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1060591/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "耳元に適度な華やかさとボリューム感をプラスするフローラルイヤリング。\nコーディネートにパッと華やかな明るさと優しげな大人の雰囲気を添えてくれます。\n\n素材：合金 止め具：合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
