@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 1990
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "LOWRYS FARM",
   "salepage_id": "12359106",
   "url": "https://www.dot-st.tw/SalePage/Index/12359106",
   "title": "LOWRYS FARM女鏤空繩結釦設計針織上衣-三色-1082418",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359106/0/639318325048800000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359106/0/639325242701030000?v=1",
+  "current_price": 1490,
   "original_price": 1990,
   "first_seen": "2026-12-03",
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 1990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
+  },
   "jp": {
     "checked_at": "2026-12-10",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-11",
+      "price": 990
     }
   ],
   "salepage_id": "12322062",
   "url": "https://www.dot-st.tw/SalePage/Index/12322062",
   "title": "LOWRYS FARM童輕量保暖刷毛束口休閒長褲-二色-1049911",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322062/0/639324319336430000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322062/0/639325242732770000?v=1",
+  "current_price": 990,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 990,
   "max_price": 1490,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "輕薄、溫暖、快乾！您每天都想穿的羊毛褲\n■材質■\n100% 滌綸抓絨褲，既輕便又保暖。\n憑藉聚酯特有的「高速乾性」和「抗皺性」，\n即使出汗或弄髒，也很容易清洗並快速乾燥，非常適合忙碌的一天穿著。\n■デザイン/sutaiiringu■\n保暖褲採用輕盈保暖的羊毛材質。\n窄下擺設計可防止風進入，讓您精力充沛地移動，而不會感到雙腳呆滯。\n腰部有彈性，方便穿脫。\n它配有一個拉鍊口袋，即使您將智慧型手機或其他小物品放入其中也不會掉落，非常適合日常通勤上學或在戶外玩耍。\n除了基本款、容易混搭的「黑」、「灰」之外，\n有 3 種顏色可供選擇：棕色，這是秋冬的強調色。\n■造型■\n同素材で展開している「\n抓絨拉鍊外套\n」と組み合わせることで、\n統一的設定風格就完成了！\n按此處檢視兒童尺寸指南\n點選此處檢視兒童商店\n\n材質：100%聚酯纖維\n洗滌說明：以灰色 (15) 測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
+  }
 }

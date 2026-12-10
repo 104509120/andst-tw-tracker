@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1290
     }
   ],
   "salepage_id": "12318480",
   "url": "https://www.dot-st.tw/SalePage/Index/12318480",
   "title": "LOWRYS FARM童溫暖柔軟毛絨感開襟上衣-三色-1042847",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318480/0/639315855276870000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318480/0/639325242724400000?v=1",
+  "current_price": 1290,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "一件讓你想觸控它的開襟衫。\n■設計■\n可愛的開襟衫，由蓬鬆的毛茸茸的材料製成。\n是為你的秋冬服裝提亮的好單品！\n您可以像扣上紐帶的上衣一樣穿著它，也可以直接疊戴以獲得迷人的外觀。\n它不僅看起來可愛，而且輕盈又保暖，適合從日常生活到外出等各種場合。\n按此處檢視兒童尺寸指南\n點選此處檢視兒童商店\n\n材質：100%聚酯纖維\n洗滌說明：粉紅色 (22)。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
+  }
 }

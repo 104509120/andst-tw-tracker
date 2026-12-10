@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 990
+    },
+    {
+      "date": "2026-12-11",
+      "price": 812
     }
   ],
   "salepage_id": "12128459",
   "url": "https://www.dot-st.tw/SalePage/Index/12128459",
-  "title": "LOWRYS FARM女透膚花朵蕾絲連帽上衣外套-二色-1063346",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128459/0/639319743298630000?v=1",
-  "current_price": 990,
+  "title": "LOWRYS FARM【網路限定12價】女透膚花朵蕾絲連帽上衣外套-二色-1063346",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128459/0/639325247240730000?v=1",
+  "current_price": 812,
   "original_price": 1990,
-  "min_price": 990,
+  "min_price": 812,
   "max_price": 1990,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 990,
-    "amount": 500,
-    "pct": 33.6
+    "date": "2026-12-11",
+    "from": 990,
+    "to": 812,
+    "amount": 178,
+    "pct": 18.0
   },
   "jp": {
     "checked_at": "2026-12-01",

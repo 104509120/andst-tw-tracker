@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1490
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1212
     }
   ],
   "salepage_id": "12141766",
   "url": "https://www.dot-st.tw/SalePage/Index/12141766",
-  "title": "Heather抓皺抽繩蝴蝶結造型鍊條肩背包-八色-129447",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12141766/0/639319826813730000?v=1",
-  "current_price": 1490,
+  "title": "Heather【網路限定12價】抓皺抽繩蝴蝶結造型鍊條肩背包-八色-129447",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12141766/0/639325195413130000?v=1",
+  "current_price": 1212,
   "original_price": 2290,
-  "min_price": 1255,
+  "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2024-06-12",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 1490,
+    "to": 1212,
+    "amount": 278,
+    "pct": 18.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

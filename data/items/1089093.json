@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-11",
+      "price": 2490
     }
   ],
   "salepage_id": "12318497",
   "url": "https://www.dot-st.tw/SalePage/Index/12318497",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列菱格紋寬鬆圓領針織上衣-二色-1089093",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318497/0/639312229963000000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318497/0/639325242609100000?v=1",
+  "current_price": 2490,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 2490,
   "max_price": 2990,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "■設計\n男女皆宜的圓領針織衫，將經典的菱形圖案與現代的大輪廓結合，男女皆宜。\n它非常適合女士的超大和精緻風格，以及男士的街頭/傳統組合。\n■造型\n它的穿搭方式多種多樣，從搭配牛仔布或斜紋棉布褲的經典休閒裝，到搭配休閒褲的更時尚造型，再到搭配襯衫的分層款式。\n\n材質：62% 丙烯酸、34% 尼龍、4% 聚氨酯\n洗滌說明：海軍藍 88 號尺寸。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 2990,
+    "to": 2490,
+    "amount": 500,
+    "pct": 16.7
+  }
 }

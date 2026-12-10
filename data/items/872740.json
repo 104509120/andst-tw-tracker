@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1812
     }
   ],
   "salepage_id": "12104793",
   "url": "https://www.dot-st.tw/SalePage/Index/12104793",
-  "title": "niko and女JEANS丹寧牛仔刷破感綁繩腰帶長褲-二色-872740",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12104793/0/639312242765570000?v=1",
-  "current_price": 1990,
+  "title": "niko and【網路限定12價】女JEANS丹寧牛仔刷破感綁繩腰帶長褲-二色-872740",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12104793/0/639324246789000000?v=1",
+  "current_price": 1812,
   "original_price": 2690,
-  "min_price": 1990,
+  "min_price": 1812,
   "max_price": 2690,
   "listed_date": "2026-08-26",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-11",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 1990,
+    "to": 1812,
+    "amount": 178,
+    "pct": 8.9
+  }
 }

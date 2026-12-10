@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1690
     }
   ],
   "salepage_id": "12318496",
   "url": "https://www.dot-st.tw/SalePage/Index/12318496",
   "title": "LOWRYS FARM女燈籠袖V領針織開襟上衣-四色-1074559",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318496/0/639319092609000000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318496/0/639325242671670000?v=1",
+  "current_price": 1690,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1690,
   "max_price": 2490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "■材質■\n具有壓縮感的針織棉混紡材質。這種材質給人一種張力感，創造出美麗的輪廓。\n這種紗線非常適合打造夾克般的外觀。\n■設計■\n袖子採用燈籠式線條，穿著時營造出休閒的輪廓。\n衣身長度足以搭在臀部，羅紋下擺較厚，賦予它略顯時尚的細節。\n由於它很薄，所以穿著時不會破壞你的輪廓，但由於它是針織的，所以具有堅挺的肉感，給人一種性感的感覺。\n■造型■\n針織開襟衫，適合搭配洋裝、半身裙和褲子。\n長度較短，設計上稍顯成人感，所以下裝是迷你裙和緊身衣，腳上搭配運動鞋。\n另一方面，我們推薦燈籠袖針織開襟衫，可以用它把運動鞋變成高跟鞋，讓造型更成熟。\n\n材質：51% 棉、42% 聚酯纖維、4% 羊毛、3% 聚氨酯\n洗滌說明：採用象牙色 08 測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 2490,
+    "to": 1690,
+    "amount": 800,
+    "pct": 32.1
+  }
 }

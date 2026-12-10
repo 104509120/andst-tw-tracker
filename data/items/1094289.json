@@ -4,21 +4,31 @@
     {
       "date": "2026-12-04",
       "price": 1590
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1212
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "Heather",
   "salepage_id": "12360537",
   "url": "https://www.dot-st.tw/SalePage/Index/12360537",
-  "title": "Heather拿破崙風金釦修身A字短裙-三色-1094289",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360537/0/639319743119730000?v=1",
-  "current_price": 1590,
+  "title": "Heather【網路限定12價】拿破崙風金釦修身A字短裙-三色-1094289",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360537/0/639325195413130000?v=1",
+  "current_price": 1212,
   "original_price": 1990,
   "first_seen": "2026-12-04",
-  "min_price": 1590,
+  "min_price": 1212,
   "max_price": 1990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-11",
+    "from": 1590,
+    "to": 1212,
+    "amount": 378,
+    "pct": 23.8
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

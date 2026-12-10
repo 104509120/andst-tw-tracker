@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1290
+    },
+    {
+      "date": "2026-12-11",
+      "price": 912
     }
   ],
   "salepage_id": "12285555",
   "url": "https://www.dot-st.tw/SalePage/Index/12285555",
-  "title": "Heather百搭喇叭袖合身羅紋針織上衣-二色-1084704",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285555/0/639319743119730000?v=1",
-  "current_price": 1290,
+  "title": "Heather【網路限定12價】百搭喇叭袖合身羅紋針織上衣-二色-1084704",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285555/0/639325195413130000?v=1",
+  "current_price": 912,
   "original_price": 1490,
-  "min_price": 1290,
+  "min_price": 912,
   "max_price": 1490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,10 +38,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1290,
-    "amount": 200,
-    "pct": 13.4
+    "date": "2026-12-11",
+    "from": 1290,
+    "to": 912,
+    "amount": 378,
+    "pct": 29.3
   }
 }

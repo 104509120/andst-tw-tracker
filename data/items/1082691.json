@@ -16,18 +16,22 @@
     {
       "date": "2026-12-08",
       "price": 1690
+    },
+    {
+      "date": "2026-12-11",
+      "price": 1512
     }
   ],
   "salepage_id": "12273056",
   "url": "https://www.dot-st.tw/SalePage/Index/12273056",
   "title": "PAGEBOY【網路限定12價】男女PBLIM系列復古混色花卉刺繡開襟罩衫上衣-二色-1082691",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273056/0/639323464235630000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273056/0/639325147301370000?v=1",
+  "current_price": 1512,
   "original_price": 2990,
   "min_price": 1512,
   "max_price": 2990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
+    "date": "2026-12-11",
+    "from": 1690,
     "to": 1512,
-    "amount": 478,
-    "pct": 24.0
+    "amount": 178,
+    "pct": 10.5
   }
 }
