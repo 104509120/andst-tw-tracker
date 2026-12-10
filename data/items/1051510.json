@@ -23,10 +23,12 @@
     "checked_at": "2026-12-10",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1051510/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "女性らしく大人っぽい雰囲気のクロスビジューピアス。\nカジュアルな普段使いはもちろん、パーティーや特別な日のオケージョンコーデまで、幅広いスタイリングにマッチします。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "女性らしく大人っぽい雰囲気のクロスビジューピアス。\nカジュアルな普段使いはもちろん、パーティーや特別な日のオケージョンコーデまで、幅広いスタイリングにマッチします。\n\n素材：合金 ガラス ポスト:チタン",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "十字串珠耳環，展現女性成熟氣質。\n它可與多種風格完美搭配，從日常休閒穿著到派對和特殊日子的場合搭配。\n\n材質：合金 玻璃柱：鈦"
   }
 }

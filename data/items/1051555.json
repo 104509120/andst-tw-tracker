@@ -23,10 +23,12 @@
     "checked_at": "2026-12-10",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1051555/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "甘くなりすぎないステンレスハートシェイプピアス。\nカジュアルから上品なスタイルまで幅広くマッチします。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "甘くなりすぎないステンレスハートシェイプピアス。\nカジュアルから上品なスタイルまで幅広くマッチします。\n\n素材：ステンレス ポスト:ステンレス",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "不鏽鋼心形耳環，不會太甜。\n它適合多種風格，從休閒到優雅。\n\n材質：不鏽鋼 立柱：不鏽鋼"
   }
 }
