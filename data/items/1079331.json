@@ -19,14 +19,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-11",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1079331/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "絵本のようなイラストを閉じ込めたエポオーバルネックレス 温かみのあるクラシカルなオーバルフレームの中に、愛らしいイラストを閉じ込めたエポ樹脂ネックレス。\n透明感のある上品な艶と、肌なじみの良いゴールドチェーンが、首元にやさしい華やかさをプラスしてくれます。\nご自身用はもちろん、動物好き・花好きな方へのプチギフトにもおすすめです。\n\n樹脂 ネックレス イラスト ナチュラル",
-    "detail_source": "jsonld"
+    "detail_ja": "絵本のようなイラストを閉じ込めたエポオーバルネックレス\n温かみのあるクラシカルなオーバルフレームの中に、愛らしいイラストを閉じ込めたエポ樹脂ネックレス。\n透明感のある上品な艶と、肌なじみの良いゴールドチェーンが、首元にやさしい華やかさをプラスしてくれます。\nご自身用はもちろん、動物好き・花好きな方へのプチギフトにもおすすめです。\n樹脂 ネックレス イラスト ナチュラル\n\n素材：真鍮 合金",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

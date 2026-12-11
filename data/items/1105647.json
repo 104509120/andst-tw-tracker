@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1105647/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\nトレンドのビジューアクセを手軽に取り入れられるセットアイテム！\nビジューの煌めきが目を惹くパッチンピンと、\n波打つデザインが可愛いゴールドのアメピン2本がセットになったアイテムです。\nセットで重ね付けすれば、顔まわりが一気に華やかで垢抜けた印象に◎\n\n素材：本体：合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

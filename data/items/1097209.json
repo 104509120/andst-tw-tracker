@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1097209/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "フェイクスエード素材を使用した2連チョーカー\n・簡単に取り付けられる仕様とロング部分はパーツを稼働できるので、お好みのバランスで調整できるのも◎\n\n素材：ポリエステル 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

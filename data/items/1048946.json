@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048946/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "省スペースでどこにでも置ける置き時計。\nインテリアを引き締めるミニマル＆レトロな外観です。\n【使用電池＋個数】\n単3電池1本\n【使用電池同梱の有無】\n無\n【スイープ秒針・ステップ秒針】\nステップ秒針\n1.本体底面（または背面）にある電池カバーを外します。\n2.単3形乾電池（別売）を極性（＋と－）を間違えないように正しくセットします。\n※アラーム誤差：設定時刻に対してプラスマイナス5分以内\n\n素材：鉄 ABS樹脂 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

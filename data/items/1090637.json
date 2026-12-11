@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1090637/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "キラキラ素材のがま口ポーチアイテム\n・ネックレスとして首に下げても、斜め掛けにもなる優れ物♪\n・リップや鍵など小物入れにぴったりなアイテムです。\n\n素材：【ブラック09，ゴールド52】 ポリエステル ガラス 【シルバー19】 合金 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

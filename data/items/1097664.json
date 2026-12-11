@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1097664/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "普段使いもしやすいスクエアトゥのヒールローファー\n・華やかさのあるメタルデザインと飽きのこないベルトデザインの2種類\n・安定感のあるヒール、グリップ感のあるソール、足馴染みの良い中敷きクッションでセレモニーでも快適な履き心地にこだわりました！\n・アッパー部分は撥水加工されており、消臭・抗菌テープ使用を使用しています。\n卒園式 卒業式 入園式 入学式 同窓会 謝恩会 結婚式\nフォーマル セレモニー オケージョン ローファー\n\n素材：甲材：合成皮革 底材：合成底",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

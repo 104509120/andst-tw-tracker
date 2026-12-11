@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/665478/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "あたたかく表情豊かなうさぎのチャーム。\nふわふわとしたうさぎの肌ざわりを再現しました。\nバッグやポーチ、鍵等につけやすいコンパクトなサイズ感です。\n▼その他、ベビー・キッズ向けアイテム\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：ポリエステル 鉄 プラスチック",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

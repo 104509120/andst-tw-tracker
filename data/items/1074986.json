@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1074986/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "やや薄手で軽量な大判ストールにレースをドッキングしたデザインストール\n・さらりと巻くだけでフェミニンで今年らしさの出る1枚\n・モードな辛さもありつつ、きちんとした雰囲気に◎\n\n素材：本体:ポリエステル100% レース部分:ナイロン100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

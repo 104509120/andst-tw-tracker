@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 890,
   "max_price": 890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1066836/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ペットの抱っこをサポートできるバッグです。中のフックで簡単にハーネスやリードの固定ができます。\n■耐荷重：5kg\n■洗濯機・手洗い・乾燥機：不可\n【その他お手入れ方法】\n●汚れた場合は、タオルなどを水でぬらし固く絞ってからかるく拭き取ってください。\n\n素材：ナイロン ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

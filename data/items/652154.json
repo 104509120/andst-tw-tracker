@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/652154/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "1000mlの容量があり、注ぎ口は錆びにくいステンレス素材のじょうろ。\n飾っておきたくなるようなフォルム。\nコンパクトながらも、たっぷり水を貯めることができます。\n■容量：1000ml\n※商品の性質上多少の塗装ムラが出る場合がございますので、予めご了承ください。\n\n素材：スチール",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1066838/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "お散歩用にぴったりのミニバッグ。\nゴミ袋を簡単に取り出す事が出来ペットボトルを入れるのはもちろん、前面ポケットにはスマートフォンがぴったり入るので取り出しやすいです。\n・耐荷重：2kg\n■ゴミ袋(1ロール15枚入り)：耐冷温度-20℃\n■洗濯機・手洗い・乾燥機：不可\n【その他お手入れ方法】\n●汚れた場合は、タオルなどを水でぬらし固く絞ってからかるく拭き取ってください。\n\n素材：〈バッグ〉 【材質】本体・表側：ナイロン100％ 裏側：ポリエステル100％ 〈マナーロール/ゴミ袋〉 【原料樹脂】ポリエチレン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

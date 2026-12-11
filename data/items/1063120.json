@@ -18,5 +18,17 @@
   "first_seen": "2026-12-11",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1063120/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "小さいミラーとコームが一緒になったチャーム。\nカバンにつけて気軽に身だしなみのチェックができます。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体：アクリル樹脂 金具：鉄",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が可愛らしさを評価しており、特に小学生や中学生の娘にぴったりのアイテムとして好評です。軽量で持ち運びやすく、使い勝手が良いとの声も多く、ミラーの映りが良い点も評価されています。クシと鏡のセットは便利で、特にお出かけ時に活用されているようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

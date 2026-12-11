@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1097210/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "両面異なるデザインのスライドネックレス\n・ロングネックレスなのでどんなスタイルでも簡単にワンポイントを演出♪\n・スライド式なので調節もスムーズ。\n\n素材：真鍮 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

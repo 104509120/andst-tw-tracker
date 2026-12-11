@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 890,
   "max_price": 890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1097211/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シルク100%の滑らかタッチのスカーフ\n・50cm四方で首元や鞄などアクセント使いにぴったりなサイズ感◎\n・ニットトップスの首元やアウターの首元にチラッと見えるだけで華やかな印象に。\n\n素材：シルク100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

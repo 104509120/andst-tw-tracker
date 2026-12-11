@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 1832,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1108312/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\nミックスカラーのニットとチュール混のニットをドッキングさせたニットプルオーバー。\n上身頃はケープ調に施したレーシーな透かし編みがポイント。\n長めの着丈なのでパンツはもちろん、ロングスカートとのバランスも相性抜群です！\n\n素材：本体:ポリエステル65% 綿17% ナイロン12% 羊毛5% ポリウレタン1% 別布:ポリエステル51% アクリル38% 羊毛11%\n洗濯表示：ライトベージュ(56)で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

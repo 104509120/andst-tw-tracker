@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1097207/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "チビコインがポイントのロングネックレス\n・大きめのコインが苦手な方でもさりげなくコインパーツを取り入れることができます♪\n\n素材：真鍮 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

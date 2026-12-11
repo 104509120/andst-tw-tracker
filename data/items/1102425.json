@@ -18,5 +18,15 @@
   "first_seen": "2026-12-11",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1102425/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "【デザイン】\n上品なツイード生地にたっぷりの裾フリルをあしらった、 とびきりフェミニンな主役級ショートパンツ。\nクラシカルで高級感漂うツイード素材がコーディネートを上品に格上げしてくれます。\n太もも周りにふんわりと広がるフリルの視覚効果で、 脚をぐっと華奢＆細長く見せるスタイルアップ効果も抜群です◎\n\n【スタイリング】\nコンパクトな丈感なので、コンパクトなトップスをインしたメリハリコーデはもちろん、オーバーサイズニットから裾のフリルをチラッと覗かせる着こなしもおすすめ！\n合わせるアイテム次第で甘めにも大人っぽくも着回せる、この冬持っておきたい映えボトムです。",
+    "detail_source": "jsonld"
+  }
 }

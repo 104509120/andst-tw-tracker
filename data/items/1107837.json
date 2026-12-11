@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1107837/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "アノラックデザインのフーディパーカーチュニック\n【デザイン】\nサイドにはポケットが付いていて、裾にドローコードも付属されているのでシルエットを変えて着用することができます！\n1枚で着たり、コートやジャケットを着るときにフードを出してカジュアルにも着こなせます！\n【スタイリング】\n・お腹が大きくなっても着用でき、フレアパンツやスカートと合わせるとバランス良くスタイルアップも叶います。\n\n素材：本体：ポリエステル65% 綿35% リブ：ポリエステル63% 綿33% ポリウレタン4%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

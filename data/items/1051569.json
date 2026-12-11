@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1051569/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "上品なブークレ素材と深みのある表情が魅力\n■ポイント\n立体感のあるブークレ素材で仕立てたシャンブレーマフラーが登場。\n複数色の糸で編み立てることで深みのある色合いと表情を創り上げ、ボリュームのあるフリンジが高級感を演出してくれます。\n今季注目の幅を細くしたデザインなので、洗練された印象に加え、スタイリングに馴染みやすいです。\nユニセックスで使っていただけるので、ご自身用はもちろん、ギフトにも最適です！\n\n素材：本体：ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

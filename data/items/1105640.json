@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1105640/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\n凹凸感が表情豊かな大人見えするボリュームシュシュ。\nなめらかなベロア素材ならではの光沢が上品な高見えを叶え、\n甘くなりすぎず落ち着いたフェミニンスタイルにマッチします。\nオフィスからお出かけ、デートシーンまで幅広く寄り添う万能ヘアアクセです。\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

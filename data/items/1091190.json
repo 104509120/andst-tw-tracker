@@ -19,14 +19,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-11",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1091190/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ほっこり温かみのあるネップニットシュシュ 冬らしいほっこりとしたニット生地で仕立てた、ニュアンス感たっぷりのシュシュです。\nぽこぽことしたネップの入った編み地が可愛らしく、シンプルなヘアアレンジも一気に華やかな秋冬スタイルへとシフトしてくれます。\n締め付け感が少なくソフトなつけ心地で、デイリーのまとめ髪やちょっとしたお出かけにも重宝します。\n\nニット シュシュ ネップ ヘアアレンジ ヘアゴム",
-    "detail_source": "jsonld"
+    "detail_ja": "ほっこり温かみのあるネップニットシュシュ\n冬らしいほっこりとしたニット生地で仕立てた、ニュアンス感たっぷりのシュシュです。\nぽこぽことしたネップの入った編み地が可愛らしく、シンプルなヘアアレンジも一気に華やかな秋冬スタイルへとシフトしてくれます。\n締め付け感が少なくソフトなつけ心地で、デイリーのまとめ髪やちょっとしたお出かけにも重宝します。\nニット シュシュ ネップ ヘアアレンジ ヘアゴム\n\n素材：ポリエステル ゴム",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

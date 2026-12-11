@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1105651/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\n上品な光沢感のあるベロア生地が秋冬のコーディネートに\nリッチな高見え感をプラスしてくれるアソートデザインのヘアピンセット。\nハーフアップの結び目やサイド留めにサッとつけるだけで、\n後ろ姿や横顔まで一気に映えるレディな雰囲気に。\nセットで重ね付けしてボリューム感を出すのはもちろん、\n単体でシンプルに効かせるなど、アレンジの幅も広がります。\n\n素材：本体：合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -23,14 +23,15 @@
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-11",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1075637/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【素材】\nヘアリーなモヘア混のＴＯＰ糸を使用しています。\n【デザイン】\n袖口と裾にあしらったさりげないスカラップがポイントのプルオーバー。\n甘すぎないスカラップの幅にこだわりました。\n緩めに編み立て、程よいシアー感を出すことで洗練された印象に仕上がっています。\n\n【スタイリング】\nＴシャツやブラウスとのレイヤードが楽しめる1枚です。",
-    "detail_source": "jsonld"
+    "detail_ja": "【素材】\nヘアリーなモヘア混のＴＯＰ糸を使用しています。\n【デザイン】\n袖口と裾にあしらったさりげないスカラップがポイントのプルオーバー。\n甘すぎないスカラップの幅にこだわりました。\n緩めに編み立て、程よいシアー感を出すことで洗練された印象に仕上がっています。\n【スタイリング】\nＴシャツやブラウスとのレイヤードが楽しめる1枚です。\n\n素材：ナイロン34% アクリル29% 羊毛23% モヘヤ14%\n洗濯表示：ライトベージュ(56)で計測しています。",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",

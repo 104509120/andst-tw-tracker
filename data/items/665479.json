@@ -18,5 +18,17 @@
   "first_seen": "2026-12-11",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/665479/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "コアラの毛足が長く、もこもこな触感を再現したキーホルダー。\nバッグやポーチ、鍵等につけやすいコンパクトなサイズ感です。\n\n素材：ポリエステル プラスチック 鉄",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方が手乗りコアラのかわいさやふわふわの手触りを高く評価しています。お値段に対しての満足感も高く、毎日の癒しを感じている方が多いです。サイズ感も適度で、自立する特性があることも好評です。子どもにも喜ばれており、使いやすさが魅力とされています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

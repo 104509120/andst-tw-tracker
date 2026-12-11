@@ -18,5 +18,16 @@
   "first_seen": "2026-12-11",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-11",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/801172/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "毎日の洗濯や日常の収納をスタイリッシュにサポートする、やわらかバスケット。\nやわらかな素材で使いやすく、持ち運びにも便利なランドリーバスケットです。\n※火のそばに置かないでください\n※直射日光による劣化・破損を防ぐため使用後は屋内に保管してください\n※たわしやみがき粉で磨くとキズがつきます\n\n素材：ポリエチレン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
