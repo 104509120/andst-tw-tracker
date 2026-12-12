@@ -19,14 +19,15 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-12",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/jeanasis/disp/item/1085180/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ウエストマークにピッタリ★ 今年らしいシルエットに仕上がる細ベルト\n\nジャケットやオーバーサイズのトップスのウエストマークとして使いやすいアイテム。\nシンプルながらも、トレンドのスタイルに仕上げてくれる万能アイテムです。",
-    "detail_source": "jsonld"
+    "detail_ja": "ウエストマークにピッタリ★\n今年らしいシルエットに仕上がる細ベルト\nジャケットやオーバーサイズのトップスのウエストマークとして使いやすいアイテム。\nシンプルながらも、トレンドのスタイルに仕上げてくれる万能アイテムです。\n\n素材：合成皮革",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

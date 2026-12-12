@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1114675/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\nリバーシブルで着用可能なニット。\n袖を少し折って、配色をちらっと見せて着るのもおすすめです。\n程よく、厚手の生地感でユニセックスならではのオーバーシルエットになっています。\n\n素材：ﾎﾟﾘｴｽﾃﾙ70% 綿20% ナイロン10%\n洗濯表示：グレー×チャコールグレー15で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

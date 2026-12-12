@@ -19,14 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-12",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1085741/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "触り心地バツグンの、季節感たっぷりなバッグ。\nREPIPIロゴのシルバープレートがさり気ないワンポイントに。\n取り外し可能なチェーン付きなのでショルダーバックとしても ハンドバッグとしてもお使いいただける優秀アイテムです。",
-    "detail_source": "jsonld"
+    "detail_ja": "触り心地バツグンの、季節感たっぷりなバッグ。\nREPIPIロゴのシルバープレートがさり気ないワンポイントに。\n取り外し可能なチェーン付きなのでショルダーバックとしても\nハンドバッグとしてもお使いいただける優秀アイテムです。\n\n素材：本体：ポリエステル 別布：合成皮革 裏地：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

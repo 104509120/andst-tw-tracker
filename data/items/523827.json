@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 395,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/523827/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ヴィンテージ調に仕上げたカードケース。\nシンプルでコンパクトなサイズ感なので、小さめバッグにいれやすく、デイリーにお使いいただけます。\n内側のLAKOLEの型押しロゴもポイント。\n同シリーズの財布やキーケースと合わせて、ギフトにもおすすめです。\n▼同シリーズのアイテムはこちら\n・クラッキングウォレット\nブラウザでご覧の方はこちら\nアプリでご覧の方はこちら\n・クラッキングキーケース\nブラウザでご覧の方はこちら\nアプリでご覧の方はこちら\n\n素材：表地：合成皮革 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

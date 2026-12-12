@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 483,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/911219/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "着脱簡単なお洒落見えブレスレット。\nシルバーカラーをベースに、クリアビーズや\n大人可愛いハートとリボン、星やキーのチャームを贅沢にあしらった、\nワイヤーにビーズやパーツが飾られたデザイン。\nカジュアルにもキレイめにも合わせやすいITEMです。\n\n素材：表記なし",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 845,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/645234/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "コンパクトなサイズ感のミニリュック。\nフロントには2つ、内側には1つポケットつきで、小物の整理も◎\n背面にもファスナー付きなので、メインポケットの荷物を楽に出し入れできます。\nカジュアルはもちろん、ワンピースなどのフェミニンにも合わせすいアイテムです。\n\n素材：表地:ポリエステル 裏地:ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 340,
   "max_price": 340,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1090227/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いつもの持ち物を可愛くアップデート\nリボンを付けたうさぎがとってもキュートなぬいぐるみチャーム。\nバッグやポーチなどに付けるだけで、簡単デコレーションが完成！\n単品使いはもちろん、他のチャームと組み合わせて自分だけのカスタマイズも楽しめます♪\nお友達とお揃いにしたり、ちょっとしたプレゼントにもおすすめです。\nアクセサリー チャーム ぬいぐるみ カスタム デコレーション うさぎ\n\n素材：ポリエステル 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

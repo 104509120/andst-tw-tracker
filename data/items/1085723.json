@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1085723/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "色と柄で魅せる。\nその日の気分で選びたい秋の1本\n▼ポイント\n・プリントにはない立体感と上品な艶感があり、Vゾーンに高級感を演出します。\n・シックなブラック（リーフ・花びら柄）、クラシカルなブラウン（ペイズリー柄）、レトロなグリーン（フラワー柄）と、カラーごとに全く異なる表情を楽しめます。\n・ ポリエステル100%を採用。シワになりにくく美しいディンプルを作りやすい、デイリーユースに最適な一本です。\nniko and ... mens 最新アイテムはここからCHECK\nアプリ版はこちら\nブラウザ版はこちら\nネクタイ 柄 ジャガード リーフ 花びら柄 ペイズリー フラワー\n\n素材：ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

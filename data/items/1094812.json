@@ -19,14 +19,16 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-12",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1094812/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "チェック生地がシーズンムード高まるシュシュ。\n大きいデザインなのでコーデのアクセントに。\n髪を結ぶのはもちろん、手首に付けたりバッグの持ち手に付けても◎",
-    "detail_source": "jsonld"
+    "detail_ja": "チェック生地がシーズンムード高まるシュシュ。\n大きいデザインなのでコーデのアクセントに。\n髪を結ぶのはもちろん、手首に付けたりバッグの持ち手に付けても◎\n\n素材：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "格紋布料製成的髮圈，增添季節氣息。\n大號設計使其成為您服裝的亮點。\n您不僅可以用它來紮頭髮，還可以將它掛在手腕或包包的手柄上。\n\n材質：聚酯纖維"
   },
   "last_drop": null
 }

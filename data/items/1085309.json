@@ -19,14 +19,15 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-12",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/jeanasis/disp/item/1085309/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ビンテージライクなデザインが魅力★ スタイリングにプラスワンしやすいメッシュベルト\n\nシンプル過ぎないデザインで、スタイリングのアクセントに♪ 甘めのスタイルの外しアイテムとしても活躍します。\nシーズンレスで使えるところも嬉しいポイントです。",
-    "detail_source": "jsonld"
+    "detail_ja": "ビンテージライクなデザインが魅力★\nスタイリングにプラスワンしやすいメッシュベルト\nシンプル過ぎないデザインで、スタイリングのアクセントに♪\n甘めのスタイルの外しアイテムとしても活躍します。\nシーズンレスで使えるところも嬉しいポイントです。\n\n素材：床皮",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

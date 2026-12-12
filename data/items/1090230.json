@@ -18,5 +18,16 @@
   "first_seen": "2026-12-12",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-12",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1090230/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "いつもの持ち物を可愛くアップデート\nフワフワ星モチーフがとってもキュートなぬいぐるみチャーム。\nバッグやポーチなどに付けるだけで、簡単デコレーションが完成！\n単品使いはもちろん、他のチャームと組み合わせて自分だけのカスタマイズも楽しめます♪\nお友達とお揃いにしたり、ちょっとしたプレゼントにもおすすめです。\nアクセサリー チャーム ぬいぐるみ カスタム デコレーション 星\n\n素材：ポリエステル 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -23,14 +23,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-12",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1094783/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ふわふわもこもこのハート型チャーム。\nイニシャルチャームとTwinRチャームがカワイイ。\nベルトループに付けたり、バッグにほかのチャームと合わせて じゃらじゃら付けるのがオススメです。\nお友達、姉妹でお揃いやプレゼントにも◎",
-    "detail_source": "jsonld"
+    "detail_ja": "ふわふわもこもこのハート型チャーム。\nイニシャルチャームとTwinRチャームがカワイイ。\nベルトループに付けたり、バッグにほかのチャームと合わせて\nじゃらじゃら付けるのがオススメです。\nお友達、姉妹でお揃いやプレゼントにも◎\n\n素材：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",

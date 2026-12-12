@@ -19,14 +19,15 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-29",
-    "status": "pending_render",
+    "checked_at": "2026-12-12",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1085739/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "レピピで大人気のリボンフラップショルダーから シーズンムード高まるボア素材が登場。\nフロント、サイド、内側にもポケット付きなので、 ごちゃ付かずに細かいITEMもしっかり収納できます。\n500mlのペットボトルも入るので 1日お出かけや遠出にもピッタリなサイズ感。\nDカン付きなので、チャームやキーホルダーで自分好みにアレンジも◎",
-    "detail_source": "jsonld"
+    "detail_ja": "レピピで大人気のリボンフラップショルダーから\nシーズンムード高まるボア素材が登場。\nフロント、サイド、内側にもポケット付きなので、\nごちゃ付かずに細かいITEMもしっかり収納できます。\n500mlのペットボトルも入るので\n1日お出かけや遠出にもピッタリなサイズ感。\nDカン付きなので、チャームやキーホルダーで自分好みにアレンジも◎\n\n素材：本体：合成皮革 別布：ポリエステル 裏地：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }
