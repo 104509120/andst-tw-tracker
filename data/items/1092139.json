@@ -27,7 +27,8 @@
     "parser_version": 3,
     "detail_ja": "シンプルでデーリーユースできる万能アイテム。\nどんなファッションにも合わせやすく、コーデのワンポイントに。\n\n素材：合金 樹脂 ガラス",
     "detail_source": "rendered",
-    "translator": "gtx"
+    "translator": "gtx",
+    "detail_zh": "簡單多功能的單品，適合日常使用。\n易於搭配任何時尚，使其成為您服裝的焦點。\n\n材質：合金樹脂玻璃"
   },
   "last_drop": null
 }
