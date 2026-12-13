@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 955
+    },
+    {
+      "date": "2026-12-13",
+      "price": 912
     }
   ],
   "listed_date": "2026-10-07",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-13",
   "brand": "niko and ...",
   "salepage_id": "12220238",
   "url": "https://www.dot-st.tw/SalePage/Index/12220238",
-  "title": "niko and【網路限定55價】女【MODE NORM CORE】緹花線條寬褲長褲-三色-672879",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220238/0/639312242829830000?v=1",
-  "current_price": 955,
+  "title": "niko and【網路限定12價】女【MODE NORM CORE】緹花線條寬褲長褲-三色-672879",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220238/0/639325997267630000?v=1",
+  "current_price": 912,
   "original_price": 2290,
   "first_seen": "2026-11-26",
-  "min_price": 955,
+  "min_price": 912,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-13",
+    "from": 955,
+    "to": 912,
+    "amount": 43,
+    "pct": 4.5
+  },
   "jp": {
     "checked_at": "2026-11-27",
     "status": "not_found"

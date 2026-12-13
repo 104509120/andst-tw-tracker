@@ -4,19 +4,29 @@
     {
       "date": "2026-11-24",
       "price": 745
+    },
+    {
+      "date": "2026-12-13",
+      "price": 712
     }
   ],
   "salepage_id": "11544835",
   "url": "https://www.dot-st.tw/SalePage/Index/11544835",
-  "title": "niko and女流行印花長袖T恤上衣-四色-633303",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544835/0/639312242634300000?v=1",
-  "current_price": 745,
+  "title": "niko and【網路限定12價】女流行印花長袖T恤上衣-四色-633303",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544835/0/639325998741270000?v=1",
+  "current_price": 712,
   "original_price": 1490,
-  "min_price": 745,
+  "min_price": 712,
   "max_price": 1490,
   "listed_date": "2026-02-05",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-13",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-13",
+    "from": 745,
+    "to": 712,
+    "amount": 33,
+    "pct": 4.4
+  }
 }
