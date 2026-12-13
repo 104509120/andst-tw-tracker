@@ -18,5 +18,17 @@
   "first_seen": "2026-12-13",
   "min_price": 450,
   "max_price": 450,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098678/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シーズンムード高まるツイードデザインのパッチンピン。\nラメ糸でさり気なくきらきらしてカワイイ。\nシンプルなものとTwinRのプレート付きの2個SETがポイント。\nキレイめやGIRLYなコーデにぴったりのアイテム。\n普段使いはもちろん、卒業式、発表会やオケージョンシーンにも活躍するアイテムです。\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "花呢設計貼片別針，提升季節氣氛。\n閃光線讓它閃閃發光，看起來很可愛。\n重點是 2 件套，包括一個簡單的和一個 TwinR 板。\n是打造乾淨少女裝扮的完美單品。\n不僅可以日常使用，還可以在畢業典禮、演奏會等場合使用。\n\n材質：聚酯纖維"
+  }
 }

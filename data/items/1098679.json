@@ -18,5 +18,17 @@
   "first_seen": "2026-12-13",
   "min_price": 550,
   "max_price": 550,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098679/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シーズンムード高まるツイードデザインのカチューシャ。\nキレイめやGIRLYなコーデにぴったりのアイテム。\nTwinRのプレート付きでコーデのアクセントに。\n普段使いはもちろん、卒業式、発表会やオケージョンシーンにも活躍するアイテムです。\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "花呢設計的頭帶增強了季節的氣氛。\n是打造乾淨少女裝扮的完美單品。\n附有 TwinR 板來凸顯您的服裝。\n不僅可以日常使用，還可以在畢業典禮、演奏會等場合使用。\n\n材質：聚酯纖維"
+  }
 }

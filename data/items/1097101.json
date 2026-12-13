@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1097101/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "フロント部分のチェーンとビジューデザインが高見えするリュック。\nショルダー部分はお好みの長さに調節が可能で\n斜め掛け、リュックの2way仕様で様々なシーンで活躍します◎\nフロント部分のチェーンは着脱可能です。\n高見えするお作りでプレゼントにも喜ばれるアイテムです！\n\n素材：本体：合成皮革 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

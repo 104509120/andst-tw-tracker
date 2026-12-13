@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086666/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ラスターの釉薬が塗られて、綺麗な形をしたお皿。\nちょっとした小物やアクセサリーを入れてもおしゃれになるボウルです。\n【容量】220ml\n■食洗機、電子レンジ：可\n■オーブン、IH、直火：不可\n▼同シリーズの柄違いはこちら\n・フルールオーバル小皿\nブラウザでご覧の方はこちら\nアプリでご覧の方はこちら\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体：ポーセリン（磁器）",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

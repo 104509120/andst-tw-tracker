@@ -18,5 +18,17 @@
   "first_seen": "2026-12-13",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/644040/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ぺたぺたとくっつく素材を使ったクロス。\nランチボックスはもちろん、果物やお菓子、ペットボトルなどを包んで持ち運ぶのに便利な商品です。\n\n素材：本体：ポリエステル ポリプロピレン PET",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方がこの商品を使いやすいと感じており、特に結ばずに包める点が好評です。保冷効果がしっかりしていることや、可愛いデザインも魅力的で、特にお弁当やペットボトルの持ち運びに便利との声が多数寄せられています。また、サイズ感や色味についても満足されている方が多く、リピート購入される方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 1690,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1102309/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "コンパクトですが大容量の季節感たっぷりなアイテム。\nTwinRのロゴ押しがさり気なくカワイイワンポイントに。\nペットボトルが入るサイズ感、サイドにもポケット付きで\n1日お出かけでも安心の、荷物がたっぷり入ります◎\n手持ち、斜め掛けの2way仕様で様々なシーンで活躍します。\nチャームやキーホルダーを付けてデコってもカワイイ。\n\n素材：本体：合成皮革 別布：ポリエステル 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 890,
   "max_price": 890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098681/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "チャームとしてかわいく持ち運べるエコバッグ。\nハート：ホワイト・ブラック・レッド\nハート型ポーチでドットの総柄デザイン。\n星：シルバー×ブラック・ピンク×ピンク・ブルー×ブルー\n星型ポーチで星の総柄デザイン。\nそれぞれTwinRのロゴ入りでさり気ないワンポイントに。\nお友達や姉妹とお揃い、プレゼントにもオススメです◎\n\n素材：本体:ポリエステル 別布:ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

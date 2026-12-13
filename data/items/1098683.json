@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 550,
   "max_price": 550,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098683/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "SETで使うとカワイイ☆RIBBONポーチはコチラ！\nアプリでご覧の方はこちら\nブラウザでご覧の方はこちら\nバッグやポーチに付けるられるミラーチャーム。\nハート型、ラメデザインのミラーと\nTwinRチャーム、パールチャームが1つになっていてカワイイ。\nフック部分もハート型でGIRLYな印象に。\nぬいぐるみチャームやキーホルダーとじゃら付けがオススメ。\n\n素材：樹脂・合金・鉄",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

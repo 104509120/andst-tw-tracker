@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 1196,
   "max_price": 2990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/648075/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "トレンド感抜群のスクエアトゥブーツが登場。\n■ポイント\n幅広いスタイルと相性の良いブーツが登場。\n太めのヒールなので、安心感のある履き心地◎\n筒にも余裕を持たせることで、ノンストレスで着用いただけます。\nセンターシームなので、すっきりとした印象に。\nきれいめからカジュアルまで、幅広く活躍してくれるアイテムです。\n\n素材：甲材:合成皮革 底材:合成底",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

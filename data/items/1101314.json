@@ -18,5 +18,17 @@
   "first_seen": "2026-12-13",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1101314/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "上品で高見え間違いなしのお財布。\nプレート、キルトデザインで大人っぽい印象に。\nコイン部分はがま口タイプで大きく開き使いやすい。\nプレゼントにも喜ばれるアイテムです！\n\n素材：合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "一款優雅且看起來肯定很昂貴的錢包。\n盤裝和被子的設計，給人一種成熟的感覺。\n硬幣部分採用袋式設計，開口大，使用方便。\n此商品也是很棒的禮物！\n\n材質：合成革"
+  }
 }

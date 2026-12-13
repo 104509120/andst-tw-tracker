@@ -18,5 +18,17 @@
   "first_seen": "2026-12-13",
   "min_price": 450,
   "max_price": 450,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1100720/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "大きめリボンがコーデのアクセントになるヘアゴム。\nシフォン素材、トレンドのドットデザインがカワイイ。\nGIRLYなコーデやオケージョンシーンにも活躍するアイテムです。\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "帶有大絲帶的髮帶可為您的服裝增添亮點。\n可愛的雪紡材質和時尚的圓點設計。\n此單品非常適合女性協調和場合。\n\n材質：聚酯纖維"
+  }
 }

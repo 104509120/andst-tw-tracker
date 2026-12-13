@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 400,
   "max_price": 400,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1113135/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "GIRLYさんやキレイめ、お姉さんなコーデにぴったりのバンス。\n大きめリボン×ビジューのあしらわれたデザインで、\nいつものコーデにプラスするだけで一気に華やかな印象に◎\n1つでくくったり、ハーフアップやサイドで留めるのがオススメです。\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

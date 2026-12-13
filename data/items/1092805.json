@@ -18,5 +18,17 @@
   "first_seen": "2026-12-13",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1092805/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "桜の形をしたガラスの小鉢。\n縁起のよいモチーフで食卓を華やかに彩ります。\n■食洗機、電子レンジ、オーブン、IH、直火：不可\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "櫻花形狀的小玻璃碗。\n用吉祥圖案點亮您的餐桌。\n■洗碗機、微波爐、烤箱、IH、明火：不可\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：玻璃"
+  }
 }

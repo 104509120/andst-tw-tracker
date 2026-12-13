@@ -18,5 +18,16 @@
   "first_seen": "2026-12-13",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-13",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1098682/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "SETで使うとカワイイ☆ラメハートミラーチャームはコチラ！\nアプリでご覧の方はこちら\nブラウザでご覧の方はこちら\nリボンシルエットがとってもGIRLYなポーチ。\nTwinRのロゴ刺繍がワンポイントに。\nリップや目薬、ミニコスメなどの収納にぴったりのサイズ◎\n別売りのラメハートミラーチャームを付けるのがオススメ。\nお友達、姉妹でお揃いやプレゼントにもピッタリです。\n\n素材：本体：ポリエステル 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
