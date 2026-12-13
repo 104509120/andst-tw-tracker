@@ -19,14 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-14",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1057292/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "落ち着いたカラーバリエーションのスエードロゴシシュウキャップ。\nコーディネートの差し色やアクセントとしてお使い頂けます。",
-    "detail_source": "jsonld"
+    "detail_ja": "落ち着いたカラーバリエーションのスエードロゴシシュウキャップ。\nコーディネートの差し色やアクセントとしてお使い頂けます。\n\n素材：本体：ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "絨面革徽標帽，色彩柔和。\n您可以將其用作協調的顏色或強調色。\n\n材質：主體：100% 聚酯纖維"
   },
   "last_drop": null
 }
