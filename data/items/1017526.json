@@ -19,14 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-14",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1017526/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "内側に保冷シートが施されたナップザック。\n外側のポケットは細々としたものを収納するのに最適、持ち手が長めなので、肩掛けできるのもうれしいポイントです。",
-    "detail_source": "jsonld"
+    "detail_ja": "内側に保冷シートが施されたナップザック。\n外側のポケットは細々としたものを収納するのに最適、持ち手が長めなので、肩掛けできるのもうれしいポイントです。\n\n素材：本体：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "一個揹包，裡面有散熱片。\n外袋非常適合存放小物品，長手柄可讓您將其挎在肩上。\n\n材質：主體：聚酯纖維"
   },
   "last_drop": null
 }

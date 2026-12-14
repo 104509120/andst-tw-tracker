@@ -19,14 +19,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-14",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1045680/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "シンプルなPCケース。\n持ち手などがないのでリュックなどに入れやすく、取り出しやすいのがポイント。",
-    "detail_source": "jsonld"
+    "detail_ja": "シンプルなPCケース。\n持ち手などがないのでリュックなどに入れやすく、取り出しやすいのがポイント。\n\n素材：【メタリック(01)】 表地：ポリエステル 裏地：ポリエステル 【ブラック(19)】 表地：ナイロン 裏地：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

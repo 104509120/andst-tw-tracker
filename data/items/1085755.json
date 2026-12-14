@@ -27,14 +27,16 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-14",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1085755/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "フロント部分にレピピロゴがデザインされたシンプルで使いやすいミニ財布。\nファスナータイプで大きく開くので使いやすい。\nお友達、姉妹でお揃いやプレゼントにもオススメです◎",
-    "detail_source": "jsonld"
+    "detail_ja": "フロント部分にレピピロゴがデザインされたシンプルで使いやすいミニ財布。\nファスナータイプで大きく開くので使いやすい。\nお友達、姉妹でお揃いやプレゼントにもオススメです◎\n\n素材：本体：合成皮革",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "簡單易用的迷你錢包，正面設計有 Repipi 標誌。\n拉鍊式開口大，使用方便。\n推薦作為送給朋友姊妹的配套禮物◎\n\n材質： 主體： 合成皮革"
   },
   "last_drop": {
     "date": "2026-12-10",

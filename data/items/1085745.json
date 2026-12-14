@@ -27,14 +27,16 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-14",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1085745/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ヴィンテージな風合いのこなれ感たっぷりなキャップ。\nツバ部分にはトレンドの、存在感ある月桂樹デザインが。\n後ろにはアジャスター付きでサイズ調整も楽ちんです。\n秋冬ムード高まる素材感もさり気なくてカワイイ◎",
-    "detail_source": "jsonld"
+    "detail_ja": "ヴィンテージな風合いのこなれ感たっぷりなキャップ。\nツバ部分にはトレンドの、存在感ある月桂樹デザインが。\n後ろにはアジャスター付きでサイズ調整も楽ちんです。\n秋冬ムード高まる素材感もさり気なくてカワイイ◎\n\n素材：綿100%",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "復古感十足的帽子。\n帽簷採用時尚的桂冠設計，存在感很強。\n背面有一個調節器，可以輕鬆調整尺寸。\n材質質感休閒可愛，提升秋冬情調◎\n\n材質：100% 棉"
   },
   "last_drop": {
     "date": "2026-12-10",

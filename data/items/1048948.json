@@ -19,14 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-14",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1048948/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "内ポケットに小さくしまえる保冷エコバック。\nファスナー付きの安心仕様です。\nサイドのポケットにはボトルやおりたたみ傘などを収納可能。\n長方形の底マチがしっかりあるので、物を入れやすいのもうれしいポイントです。",
-    "detail_source": "jsonld"
+    "detail_ja": "内ポケットに小さくしまえる保冷エコバック。\nファスナー付きの安心仕様です。\nサイドのポケットにはボトルやおりたたみ傘などを収納可能。\n長方形の底マチがしっかりあるので、物を入れやすいのもうれしいポイントです。\n\n素材：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "可以存放在小內袋中的冷生態袋。\n這是拉鍊的安全規格。\n側袋可存放瓶子、折疊雨傘等。\n另一個不錯的功能是矩形底部角撐板可以輕鬆放入物品。\n\n材質：聚酯纖維"
   },
   "last_drop": null
 }
