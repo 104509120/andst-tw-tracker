@@ -27,9 +27,14 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-08",
-    "status": "not_found",
-    "resolver_version": 2
+    "checked_at": "2026-12-15",
+    "status": "ok",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1092196/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "【デザイン】\nきれいめからカジュアルコーデの外しにも◎\n高見えデザインがポイントのキルティングバッグです。\n持ち手部分はギャザーで変化球をプラス、\nフロントの金具はお花のフォルムで\nアクセントになる甘さも可愛い♪\n\n素材：表地:合成皮革 裏地:ポリエステル100%",
+    "detail_source": "rendered"
   },
   "last_drop": {
     "date": "2026-12-04",
