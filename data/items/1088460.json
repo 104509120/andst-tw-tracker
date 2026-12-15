@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 890
     }
   ],
   "salepage_id": "12281717",
   "url": "https://www.dot-st.tw/SalePage/Index/12281717",
-  "title": "repipi armario【網路限定12價】【吸濕發熱】羅紋荷葉邊半高領上衣-五色-1088460",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281717/0/639325824356570000?v=1",
-  "current_price": 812,
+  "title": "repipi armario【吸濕發熱】羅紋荷葉邊半高領上衣-五色-1088460",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281717/0/639328392320400000?v=1",
+  "current_price": 890,
   "original_price": 1190,
   "min_price": 812,
   "max_price": 1190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {

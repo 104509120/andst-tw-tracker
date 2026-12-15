@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 350
+    },
+    {
+      "date": "2026-12-15",
+      "price": 245
     }
   ],
   "salepage_id": "12287562",
   "url": "https://www.dot-st.tw/SalePage/Index/12287562",
   "title": "niko and聖誕裝飾Xmas閃閃美式餐點玻璃吊飾-三色-1023621",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287562/0/639326147060130000?v=1",
-  "current_price": 350,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287562/0/639328380171200000?v=1",
+  "current_price": 245,
   "original_price": 350,
-  "min_price": 350,
+  "min_price": 245,
   "max_price": 350,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 350,
+    "to": 245,
+    "amount": 105,
+    "pct": 30.0
+  }
 }

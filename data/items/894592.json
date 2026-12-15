@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 540
+    },
+    {
+      "date": "2026-12-15",
+      "price": 270
     }
   ],
   "salepage_id": "12281439",
   "url": "https://www.dot-st.tw/SalePage/Index/12281439",
   "title": "niko and聖誕裝飾Xmas搖曳串珠吊飾-七款-894592",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281439/0/639326146613070000?v=1",
-  "current_price": 540,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281439/0/639328380073730000?v=1",
+  "current_price": 270,
   "original_price": 540,
-  "min_price": 540,
+  "min_price": 270,
   "max_price": 540,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "ビーズで豪華にクリスマスを彩ろう！\nクリスマスカラーのビーズを、ふんだんに使った刺繍が魅力的なオーナメント。\nユラユラと揺れるパーツのついたユニークなモチーフ展開で、個性的なアイテムをお探しの方にピッタリ◎ ツリーの装飾にはもちろん、ドアや壁面などに飾るのもおすすめです！\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 サンタ おもちゃ 飾り ガラス ビーズ スター ベル ツリー",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 540,
+    "to": 270,
+    "amount": 270,
+    "pct": 50.0
+  }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 2512
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2645
     }
   ],
   "salepage_id": "11924448",
   "url": "https://www.dot-st.tw/SalePage/Index/11924448",
-  "title": "HARE【網路限定12價】女細肩帶前拉鍊百褶荷葉長洋裝-三色-805820",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11924448/0/639324183756270000?v=1",
-  "current_price": 2512,
+  "title": "HARE女細肩帶前拉鍊百褶荷葉長洋裝-三色-805820",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11924448/0/639328392441130000?v=1",
+  "current_price": 2645,
   "original_price": 5290,
   "min_price": 2512,
   "max_price": 5290,
   "listed_date": "2026-06-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

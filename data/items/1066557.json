@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 512
+    },
+    {
+      "date": "2026-12-15",
+      "price": 790
     }
   ],
   "salepage_id": "12128629",
   "url": "https://www.dot-st.tw/SalePage/Index/12128629",
-  "title": "Heather【網路限定12價】荷葉滾邊亨利領長袖T恤上衣-三色-1066557",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128629/0/639324991931070000?v=1",
-  "current_price": 512,
+  "title": "Heather荷葉滾邊亨利領長袖T恤上衣-三色-1066557",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128629/0/639328479673200000?v=1",
+  "current_price": 790,
   "original_price": 1790,
   "min_price": 512,
   "max_price": 1790,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {

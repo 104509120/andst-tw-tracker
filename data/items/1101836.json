@@ -4,16 +4,20 @@
     {
       "date": "2026-12-13",
       "price": 4212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 4290
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "JEANASIS",
   "salepage_id": "12383660",
   "url": "https://www.dot-st.tw/SalePage/Index/12383660",
-  "title": "JEANASIS【網路限定12價】拿破崙風2WAY可拆式毛絨領鋪棉外套-三色-1101836",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12383660/0/639326092721500000?v=1",
-  "current_price": 4212,
+  "title": "JEANASIS拿破崙風2WAY可拆式毛絨領鋪棉外套-三色-1101836",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12383660/0/639328392224030000?v=1",
+  "current_price": 4290,
   "original_price": 5990,
   "first_seen": "2026-12-13",
   "min_price": 4212,

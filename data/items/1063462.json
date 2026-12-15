@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 894
     }
   ],
   "salepage_id": "12266531",
   "url": "https://www.dot-st.tw/SalePage/Index/12266531",
-  "title": "GLOBAL WORK【網路限定12價】男撞色車縫線拉鍊夾克外套-二色-1063462",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266531/0/639322414727370000?v=1",
-  "current_price": 1212,
+  "title": "GLOBAL WORK女俐落修身後拼接傘長裙-三色-814110",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266531/0/639328392703270000?v=1",
+  "current_price": 894,
   "original_price": 2490,
-  "min_price": 1212,
+  "min_price": 894,
   "max_price": 2490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -38,10 +42,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1494,
-    "to": 1212,
-    "amount": 282,
-    "pct": 18.9
+    "date": "2026-12-15",
+    "from": 1212,
+    "to": 894,
+    "amount": 318,
+    "pct": 26.2
   }
 }

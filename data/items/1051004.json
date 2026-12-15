@@ -16,18 +16,22 @@
     {
       "date": "2026-12-04",
       "price": 912
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1076
     }
   ],
   "salepage_id": "12145360",
   "url": "https://www.dot-st.tw/SalePage/Index/12145360",
-  "title": "RAGEBLUE【官網獨售】【網路限定12價】男鏤空葉片蕾絲編織長袖襯衫上衣-三色-1051004",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12145360/0/639324365790430000?v=1",
-  "current_price": 912,
+  "title": "RAGEBLUE【官網獨售】男鏤空葉片蕾絲編織長袖襯衫上衣-三色-1051004",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12145360/0/639328389094900000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
   "min_price": 912,
   "max_price": 2690,
   "listed_date": "2026-09-09",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {

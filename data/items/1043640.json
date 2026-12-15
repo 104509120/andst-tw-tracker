@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1112
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1374
     }
   ],
   "salepage_id": "12146888",
   "url": "https://www.dot-st.tw/SalePage/Index/12146888",
-  "title": "studio CLIP 【網路限定12價】輕盈隨性寬版卡其褲-三色-1043640",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146888/0/639325066987300000?v=1",
-  "current_price": 1112,
+  "title": "studio CLIP輕盈隨性寬版卡其褲-三色-1043640",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146888/0/639328436123400000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
   "min_price": 1112,
   "max_price": 2290,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {

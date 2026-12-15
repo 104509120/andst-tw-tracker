@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 510
+    },
+    {
+      "date": "2026-12-15",
+      "price": 357
     }
   ],
   "salepage_id": "12256426",
   "url": "https://www.dot-st.tw/SalePage/Index/12256426",
   "title": "niko and宇宙太空設計2027年桌曆行事曆-二色-1049441",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256426/0/639326146491800000?v=1",
-  "current_price": 510,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256426/0/639328379845330000?v=1",
+  "current_price": 357,
   "original_price": 510,
-  "min_price": 510,
+  "min_price": 357,
   "max_price": 510,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -23,5 +27,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 510,
+    "to": 357,
+    "amount": 153,
+    "pct": 30.0
+  }
 }

@@ -4,19 +4,23 @@
     {
       "date": "2026-11-25",
       "price": 310
+    },
+    {
+      "date": "2026-12-15",
+      "price": 217
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "salepage_id": "12333865",
   "url": "https://www.dot-st.tw/SalePage/Index/12333865",
   "title": "niko and聖誕裝飾Xmas可愛球形LED吊飾球-二色-826863",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333865/0/639326147100170000?v=1",
-  "current_price": 310,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333865/0/639328380360400000?v=1",
+  "current_price": 217,
   "original_price": 310,
   "first_seen": "2026-11-25",
-  "min_price": 310,
+  "min_price": 217,
   "max_price": 310,
   "jp": {
     "checked_at": "2026-12-07",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "帶 LED 燈的裝飾品，照亮聖誕節和派對\n以聖誕老人和雪人為主題的可愛球形裝飾品。\n這是透過安裝 LED 燈照亮鼻子和胃部的獨特商品！\n推薦給那些對標準裝飾品不滿意的人◎\n它使用 3 顆紐扣電池，沒有電線，因此您可以將其與其他裝飾品混合使用，並根據自己的喜好進行裝飾。\n■LR44型連結電池×3（附）\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾閃亮的聖誕老人雪人\n\n材質：聚乙烯泡沫"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 310,
+    "to": 217,
+    "amount": 93,
+    "pct": 30.0
+  }
 }

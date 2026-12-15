@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 470
+    },
+    {
+      "date": "2026-12-15",
+      "price": 329
     }
   ],
   "salepage_id": "12281416",
   "url": "https://www.dot-st.tw/SalePage/Index/12281416",
   "title": "niko and聖誕裝飾Xmas繽紛鈴鐺星星花圈裝飾吊飾-一色-779510",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281416/0/639326146559070000?v=1",
-  "current_price": 470,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281416/0/639328379900130000?v=1",
+  "current_price": 329,
   "original_price": 470,
-  "min_price": 470,
+  "min_price": 329,
   "max_price": 470,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "クリスマスを彩るリースオーナメント カラフルで小さな鈴で作られた星形のオーナメント！\nツリーのオーナメントとして装飾するのはもちろん、リースとして壁面やドアに飾るのも◎ 他のオーナメントと合わせて、自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 星 飾り",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 470,
+    "to": 329,
+    "amount": 141,
+    "pct": 30.0
+  }
 }

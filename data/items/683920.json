@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1170
+    },
+    {
+      "date": "2026-12-15",
+      "price": 819
     }
   ],
   "salepage_id": "12256419",
   "url": "https://www.dot-st.tw/SalePage/Index/12256419",
   "title": "niko and動物主題2027年曆桌曆-一款-683920",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256419/0/639326146483770000?v=1",
-  "current_price": 1170,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256419/0/639328379835200000?v=1",
+  "current_price": 819,
   "original_price": 1170,
-  "min_price": 1170,
+  "min_price": 819,
   "max_price": 1170,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "動物達がお部屋を飾る、ユニークな2027年版カレンダー のりやハサミなどを使わずに、簡単に組み立てることができるペーパーキットカレンダー。\n6種類の動物キットがセットされており、パーツを台紙から取り外して動物を組み立てると、2カ月表記のカレンダーになります。\nカラフルな動物たちが、お部屋を彩り、インテリアのアクセントに◎ ■2027年1月始まり ■日曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー ダイカット 卓上 インテリア アニマル カラフル 動物",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 1170,
+    "to": 819,
+    "amount": 351,
+    "pct": 30.0
+  }
 }

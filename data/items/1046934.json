@@ -4,16 +4,20 @@
     {
       "date": "2026-12-04",
       "price": 2412
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2590
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "repipi armario",
   "salepage_id": "12360663",
   "url": "https://www.dot-st.tw/SalePage/Index/12360663",
-  "title": "repipi armario【網路限定12價】領口刷毛鋪棉外套-三色-1046934",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360663/0/639325824602170000?v=1",
-  "current_price": 2412,
+  "title": "repipi armario領口刷毛鋪棉外套-三色-1046934",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360663/0/639328392334400000?v=1",
+  "current_price": 2590,
   "original_price": 3290,
   "first_seen": "2026-12-04",
   "min_price": 2412,

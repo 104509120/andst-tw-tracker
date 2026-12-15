@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 990
     }
   ],
   "salepage_id": "12181968",
   "url": "https://www.dot-st.tw/SalePage/Index/12181968",
-  "title": "LOWRYS FARM【網路限定12價】女可斜背2WAY腰包-三色-640622",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181968/0/639319770091800000?v=1",
-  "current_price": 812,
+  "title": "LOWRYS FARM女可斜背2WAY腰包-三色-640622",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181968/0/639328392224030000?v=1",
+  "current_price": 990,
   "original_price": 1290,
   "min_price": 812,
   "max_price": 1290,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {

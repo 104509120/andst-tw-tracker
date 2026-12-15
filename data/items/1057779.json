@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 1612
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2023
     }
   ],
   "salepage_id": "12176184",
   "url": "https://www.dot-st.tw/SalePage/Index/12176184",
-  "title": "studio CLIP 【網路限定12價】荷葉領襯衫夾克外套-三色-1057779",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176184/0/639324350342730000?v=1",
-  "current_price": 1612,
+  "title": "studio CLIP荷葉領襯衫夾克外套-三色-1057779",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176184/0/639328436002100000?v=1",
+  "current_price": 2023,
   "original_price": 2890,
   "min_price": 1612,
   "max_price": 2890,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {

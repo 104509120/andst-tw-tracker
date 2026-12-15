@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 510
+    },
+    {
+      "date": "2026-12-15",
+      "price": 357
     }
   ],
   "salepage_id": "12256445",
   "url": "https://www.dot-st.tw/SalePage/Index/12256445",
   "title": "niko and【FLAVORS聯名】2027年桌曆月曆-一款-1056385",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256445/0/639326146524500000?v=1",
-  "current_price": 510,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256445/0/639328379877970000?v=1",
+  "current_price": 357,
   "original_price": 510,
-  "min_price": 510,
+  "min_price": 357,
   "max_price": 510,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "鹿児島発ソフビフィギュアシリーズ「FLAVORS」とニコアンドがコラボレーション！\n「FLAVORS」のキャラクターが、可愛いカレンダーになって登場！\nボリューミーなハンバーガーやスイーツのダイカットデザインが目を引く一冊。\nカラフルな仕上がりで、見るたびに楽しい気分にしてくれそうです。\n■2027年1月始まり ■日曜始まり\n【FLAVORS】コラボアイテムはこちら！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 マンスリー カレンダー インテリア ハンバーガー ドーナツ ソフトクリーム 卓上カレンダー",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 510,
+    "to": 357,
+    "amount": 153,
+    "pct": 30.0
+  }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 912
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1290
     }
   ],
   "salepage_id": "12273206",
   "url": "https://www.dot-st.tw/SalePage/Index/12273206",
-  "title": "Heather【網路限定12價】蕾絲拼接絲絨開襟上衣與細肩背心二件組-三色-1063887",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273206/0/639319826993970000?v=1",
-  "current_price": 912,
+  "title": "Heather蕾絲拼接絲絨開襟上衣與細肩背心二件組-三色-1063887",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273206/0/639328389218800000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {

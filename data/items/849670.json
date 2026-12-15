@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 612
+    },
+    {
+      "date": "2026-12-15",
+      "price": 845
     }
   ],
   "salepage_id": "11846367",
   "url": "https://www.dot-st.tw/SalePage/Index/11846367",
-  "title": "LAKOLE【網路限定12價】女天然肌理材質方領無袖洋裝-三色-849670",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11846367/0/639319749264700000?v=1",
-  "current_price": 612,
+  "title": "LAKOLE女天然肌理材質方領無袖洋裝-三色-849670",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11846367/0/639328392509270000?v=1",
+  "current_price": 845,
   "original_price": 1690,
   "min_price": 612,
   "max_price": 1690,
   "listed_date": "2026-05-29",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {

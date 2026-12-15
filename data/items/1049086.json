@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 990
     }
   ],
   "salepage_id": "12100537",
   "url": "https://www.dot-st.tw/SalePage/Index/12100537",
-  "title": "LOWRYS FARM【網路限定12價】女異材質菱格鞋墊芭蕾平底鞋-三色-1049086",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12100537/0/639324319398270000?v=1",
-  "current_price": 812,
+  "title": "LOWRYS FARM女異材質菱格鞋墊芭蕾平底鞋-三色-1049086",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12100537/0/639328392222530000?v=1",
+  "current_price": 990,
   "original_price": 1690,
   "min_price": 812,
   "max_price": 1690,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {

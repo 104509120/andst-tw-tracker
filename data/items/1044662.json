@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 580
+    },
+    {
+      "date": "2026-12-15",
+      "price": 406
     }
   ],
   "salepage_id": "12282330",
   "url": "https://www.dot-st.tw/SalePage/Index/12282330",
   "title": "niko and聖誕裝飾Xmas聖誕雪人LED裝飾擺飾-一色-1044662",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282330/0/639326147014870000?v=1",
-  "current_price": 580,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282330/0/639328380112700000?v=1",
+  "current_price": 406,
   "original_price": 580,
-  "min_price": 580,
+  "min_price": 406,
   "max_price": 580,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 580,
+    "to": 406,
+    "amount": 174,
+    "pct": 30.0
+  }
 }

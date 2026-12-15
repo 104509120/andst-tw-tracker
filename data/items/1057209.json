@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 3812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3990
     }
   ],
   "salepage_id": "12169934",
   "url": "https://www.dot-st.tw/SalePage/Index/12169934",
-  "title": "HARE【網路限定12價】女OCCASION立體荷葉邊馬甲背心上衣與微透膚長袖洋裝二件組-二色-1057209",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169934/0/639319754431330000?v=1",
-  "current_price": 3812,
+  "title": "HARE女OCCASION立體荷葉邊馬甲背心上衣與微透膚長袖洋裝二件組-二色-1057209",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169934/0/639328392441130000?v=1",
+  "current_price": 3990,
   "original_price": 6090,
   "min_price": 3812,
   "max_price": 6090,
   "listed_date": "2026-09-18",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 712
+    },
+    {
+      "date": "2026-12-15",
+      "price": 990
     }
   ],
   "salepage_id": "12260785",
   "url": "https://www.dot-st.tw/SalePage/Index/12260785",
-  "title": "Heather【網路限定12價】柔感蕾絲拼接修身短褲裙-三色-1077800",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260785/0/639324118203170000?v=1",
-  "current_price": 712,
+  "title": "Heather柔感蕾絲拼接修身短褲裙-三色-1077800",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260785/0/639328389218800000?v=1",
+  "current_price": 990,
   "original_price": 1990,
   "min_price": 712,
   "max_price": 1990,
   "listed_date": "2026-10-23",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 660
+    },
+    {
+      "date": "2026-12-15",
+      "price": 462
     }
   ],
   "salepage_id": "12282333",
   "url": "https://www.dot-st.tw/SalePage/Index/12282333",
   "title": "niko and聖誕裝飾Xmas迷你裝飾吊飾六入組-二色-1049185",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282333/0/639326147020430000?v=1",
-  "current_price": 660,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282333/0/639328380117770000?v=1",
+  "current_price": 462,
   "original_price": 660,
-  "min_price": 660,
+  "min_price": 462,
   "max_price": 660,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 660,
+    "to": 462,
+    "amount": 198,
+    "pct": 30.0
+  }
 }

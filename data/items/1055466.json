@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 380
+    },
+    {
+      "date": "2026-12-15",
+      "price": 266
     }
   ],
   "salepage_id": "12256444",
   "url": "https://www.dot-st.tw/SalePage/Index/12256444",
   "title": "niko and迷你小屋收納2027年桌曆-二款-1055466",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256444/0/639326146522900000?v=1",
-  "current_price": 380,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256444/0/639328379876230000?v=1",
+  "current_price": 266,
   "original_price": 380,
-  "min_price": 380,
+  "min_price": 266,
   "max_price": 380,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -23,5 +27,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 380,
+    "to": 266,
+    "amount": 114,
+    "pct": 30.0
+  }
 }

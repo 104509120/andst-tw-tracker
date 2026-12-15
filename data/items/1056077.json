@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 512
+    },
+    {
+      "date": "2026-12-15",
+      "price": 534
     }
   ],
   "salepage_id": "12237832",
   "url": "https://www.dot-st.tw/SalePage/Index/12237832",
-  "title": "LAKOLE【網路限定12價】女微透膚絲絨設計上衣-四色-1056077",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237832/0/639319877657870000?v=1",
-  "current_price": 512,
+  "title": "LAKOLE女微透膚絲絨設計上衣-四色-1056077",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237832/0/639328392505100000?v=1",
+  "current_price": 534,
   "original_price": 890,
   "min_price": 512,
   "max_price": 890,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {

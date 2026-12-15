@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1750
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1225
     }
   ],
   "salepage_id": "12283264",
   "url": "https://www.dot-st.tw/SalePage/Index/12283264",
   "title": "niko and聖誕裝飾Xmas天然纖維聖誕老人花圈吊飾-一色-902054",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283264/0/639326147028430000?v=1",
-  "current_price": 1750,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283264/0/639328380127470000?v=1",
+  "current_price": 1225,
   "original_price": 1750,
-  "min_price": 1750,
+  "min_price": 1225,
   "max_price": 1750,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 1750,
+    "to": 1225,
+    "amount": 525,
+    "pct": 30.0
+  }
 }

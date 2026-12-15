@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 894
     }
   ],
   "salepage_id": "12181263",
   "url": "https://www.dot-st.tw/SalePage/Index/12181263",
-  "title": "LAKOLE【網路限定12價】女自然舒適彈力針織設計上衣-五色-747679",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181263/0/639323396087730000?v=1",
-  "current_price": 812,
+  "title": "LAKOLE女自然舒適彈力針織設計上衣-五色-747679",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181263/0/639328392505100000?v=1",
+  "current_price": 894,
   "original_price": 1490,
   "min_price": 812,
   "max_price": 1490,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {

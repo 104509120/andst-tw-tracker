@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1990
     }
   ],
   "salepage_id": "11791580",
   "url": "https://www.dot-st.tw/SalePage/Index/11791580",
-  "title": "Heather【網路限定12價】百搭皮革綁帶中長靴-一款-907442",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11791580/0/639319743119730000?v=1",
-  "current_price": 1812,
+  "title": "Heather百搭皮革綁帶中長靴-一款-907442",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11791580/0/639328389218800000?v=1",
+  "current_price": 1990,
   "original_price": 2990,
   "min_price": 1812,
   "max_price": 2990,
   "listed_date": "2023-09-19",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -8,16 +8,20 @@
     {
       "date": "2026-12-04",
       "price": 1512
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1790
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "salepage_id": "12333397",
   "url": "https://www.dot-st.tw/SalePage/Index/12333397",
-  "title": "Heather【網路限定12價】閃鑽高腰直筒打褶西裝長褲-二色-1097661",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333397/0/639324118407570000?v=1",
-  "current_price": 1512,
+  "title": "Heather閃鑽高腰直筒打褶西裝長褲-二色-1097661",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333397/0/639328389218800000?v=1",
+  "current_price": 1790,
   "original_price": 2490,
   "first_seen": "2026-11-25",
   "min_price": 1512,

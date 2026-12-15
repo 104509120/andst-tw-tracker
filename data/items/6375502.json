@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 3346
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3107
     }
   ],
   "salepage_id": "12102579",
   "url": "https://www.dot-st.tw/SalePage/Index/12102579",
-  "title": "◎index女OPAQUE.CLIP幾何印花襯衫長袖洋裝-兩色-63755028 NT$3,346",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102579/0/639319739570200000?v=1",
-  "current_price": 3346,
+  "title": "◎index女OPAQUE.CLIP幾何印花襯衫長袖洋裝-兩色-63755028 NT$3,107",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102579/0/639328606101930000?v=1",
+  "current_price": 3107,
   "original_price": 4780,
   "min_price": 2868,
   "max_price": 4780,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 3346,
+    "to": 3107,
+    "amount": 239,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

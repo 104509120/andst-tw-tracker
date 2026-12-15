@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 540
+    },
+    {
+      "date": "2026-12-15",
+      "price": 378
     }
   ],
   "salepage_id": "12256449",
   "url": "https://www.dot-st.tw/SalePage/Index/12256449",
   "title": "niko and可愛插畫羊2027年月記事手帳B6-二色-1063246",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256449/0/639326146540430000?v=1",
-  "current_price": 540,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256449/0/639328379884500000?v=1",
+  "current_price": 378,
   "original_price": 540,
-  "min_price": 540,
+  "min_price": 378,
   "max_price": 540,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -23,5 +27,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 540,
+    "to": 378,
+    "amount": 162,
+    "pct": 30.0
+  }
 }

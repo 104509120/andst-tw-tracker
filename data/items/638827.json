@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1290
     }
   ],
   "salepage_id": "12188704",
   "url": "https://www.dot-st.tw/SalePage/Index/12188704",
-  "title": "JEANASIS【網路限定12價】垂墜感抽繩繭型西裝長褲-四色-638827",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188704/0/639324353043830000?v=1",
-  "current_price": 1212,
+  "title": "JEANASIS垂墜感抽繩繭型西裝長褲-四色-638827",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188704/0/639328392224030000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
   "min_price": 1212,
   "max_price": 2690,
   "listed_date": "2026-09-29",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {

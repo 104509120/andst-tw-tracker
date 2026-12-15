@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 3112
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3290
     }
   ],
   "salepage_id": "12191211",
   "url": "https://www.dot-st.tw/SalePage/Index/12191211",
-  "title": "HARE【網路限定12價】男異材質拼接設計連帽拉鍊休閒外套-三色-1068196",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12191211/0/639319904913370000?v=1",
-  "current_price": 3112,
+  "title": "HARE男異材質拼接設計連帽拉鍊休閒外套-三色-1068196",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12191211/0/639328392449030000?v=1",
+  "current_price": 3290,
   "original_price": 5590,
   "min_price": 3112,
   "max_price": 5590,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

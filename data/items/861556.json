@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 612
+    },
+    {
+      "date": "2026-12-15",
+      "price": 596
     }
   ],
   "listed_date": "2026-07-03",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "salepage_id": "11947473",
   "url": "https://www.dot-st.tw/SalePage/Index/11947473",
-  "title": "LAKOLE【網路限定12價】女機能涼感混亞麻V領襯衫上衣-四色-861556",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11947473/0/639319749264700000?v=1",
-  "current_price": 612,
+  "title": "LAKOLE女機能涼感混亞麻V領襯衫上衣-四色-861556",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11947473/0/639328392509270000?v=1",
+  "current_price": 596,
   "original_price": 1490,
   "first_seen": "2026-11-26",
-  "min_price": 612,
+  "min_price": 596,
   "max_price": 1490,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 745,
-    "to": 612,
-    "amount": 133,
-    "pct": 17.9
+    "date": "2026-12-15",
+    "from": 612,
+    "to": 596,
+    "amount": 16,
+    "pct": 2.6
   },
   "jp": {
     "checked_at": "2026-12-01",

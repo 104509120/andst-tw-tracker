@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1012
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1134
     }
   ],
   "salepage_id": "12237795",
   "url": "https://www.dot-st.tw/SalePage/Index/12237795",
-  "title": "LAKOLE【網路限定12價】男亨利領雪尼爾針織上衣-三色-819722",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237795/0/639319749261630000?v=1",
-  "current_price": 1012,
+  "title": "LAKOLE男亨利領雪尼爾針織上衣-三色-819722",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237795/0/639328392505100000?v=1",
+  "current_price": 1134,
   "original_price": 1890,
   "min_price": 1012,
   "max_price": 1890,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {

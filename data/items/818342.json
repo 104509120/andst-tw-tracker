@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 912
+    },
+    {
+      "date": "2026-12-15",
+      "price": 990
     }
   ],
   "salepage_id": "12241614",
   "url": "https://www.dot-st.tw/SalePage/Index/12241614",
-  "title": "repipi armario【網路限定12價】英文LOGO針織上衣-十一色-818342",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241614/0/639324213916270000?v=1",
-  "current_price": 912,
+  "title": "repipi armario英文LOGO針織上衣-十一色-818342",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241614/0/639328392334400000?v=1",
+  "current_price": 990,
   "original_price": 1890,
   "min_price": 912,
   "max_price": 1890,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {

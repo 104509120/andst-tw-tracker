@@ -12,26 +12,30 @@
     {
       "date": "2026-12-08",
       "price": 3010
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2795
     }
   ],
   "salepage_id": "12102646",
   "url": "https://www.dot-st.tw/SalePage/Index/12102646",
-  "title": "◎index女Couture Brooch丹寧風吊帶連身裙-兩色-50855031 NT$3,010",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102646/0/639322570913730000?v=1",
-  "current_price": 3010,
+  "title": "◎index女Couture Brooch丹寧風吊帶連身裙-兩色-50855031 NT$2,795",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102646/0/639328606302100000?v=1",
+  "current_price": 2795,
   "original_price": 4300,
-  "min_price": 2928,
+  "min_price": 2795,
   "max_price": 4300,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-08",
-    "from": 3416,
-    "to": 3010,
-    "amount": 406,
-    "pct": 11.9
+    "date": "2026-12-15",
+    "from": 3010,
+    "to": 2795,
+    "amount": 215,
+    "pct": 7.1
   },
   "jp": {
     "checked_at": "2026-12-08",

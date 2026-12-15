@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1290
     }
   ],
   "salepage_id": "12256157",
   "url": "https://www.dot-st.tw/SalePage/Index/12256157",
-  "title": "LEPSIM【網路限定12價】仿麂皮感彈性長褲-二色-1061798",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256157/0/639319752318170000?v=1",
-  "current_price": 1212,
+  "title": "LEPSIM仿麂皮感彈性長褲-二色-1061798",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256157/0/639328392751470000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
   "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {

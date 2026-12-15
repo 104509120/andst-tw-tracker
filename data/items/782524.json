@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-15",
+      "price": 95
     }
   ],
   "salepage_id": "12282315",
   "url": "https://www.dot-st.tw/SalePage/Index/12282315",
   "title": "niko and聖誕裝飾Xmas條紋圓球裝飾吊飾5cm-五色-782524",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282315/0/639326147002630000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282315/0/639328582356470000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 190,
+    "to": 95,
+    "amount": 95,
+    "pct": 50.0
+  }
 }

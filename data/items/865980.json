@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1012
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1245
     }
   ],
   "salepage_id": "11922852",
   "url": "https://www.dot-st.tw/SalePage/Index/11922852",
-  "title": "RAGEBLUE【網路限定12價】男夏日輕透花卉襯衫上衣-三色-865980",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11922852/0/639319826405970000?v=1",
-  "current_price": 1012,
+  "title": "RAGEBLUE男夏日輕透花卉襯衫上衣-三色-865980",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11922852/0/639328479555630000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
   "min_price": 1012,
   "max_price": 2490,
   "listed_date": "2026-06-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {

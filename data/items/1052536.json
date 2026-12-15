@@ -16,18 +16,22 @@
     {
       "date": "2026-12-10",
       "price": 1612
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1645
     }
   ],
   "salepage_id": "12190551",
   "url": "https://www.dot-st.tw/SalePage/Index/12190551",
-  "title": "studio CLIP 【網路限定12價】復古花卉拼接夾克-三色-1052536",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190551/0/639324349607430000?v=1",
-  "current_price": 1612,
+  "title": "studio CLIP復古花卉拼接夾克-三色-1052536",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12190551/0/639328621677800000?v=1",
+  "current_price": 1645,
   "original_price": 3290,
   "min_price": 1555,
   "max_price": 3290,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {

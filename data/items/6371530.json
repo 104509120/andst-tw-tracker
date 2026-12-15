@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1806
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1677
     }
   ],
   "salepage_id": "12102572",
   "url": "https://www.dot-st.tw/SalePage/Index/12102572",
-  "title": "◎index女OPAQUE.CLIP下擺雙層荷葉拼接長袖上衣-三色-63715304 NT$1,806",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102572/0/639319739508730000?v=1",
-  "current_price": 1806,
+  "title": "◎index女OPAQUE.CLIP下擺雙層荷葉拼接長袖上衣-三色-63715304 NT$1,677",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102572/0/639328606215770000?v=1",
+  "current_price": 1677,
   "original_price": 2580,
   "min_price": 1548,
   "max_price": 2580,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 1806,
+    "to": 1677,
+    "amount": 129,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

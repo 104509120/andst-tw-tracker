@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 3512
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3690
     }
   ],
   "salepage_id": "12060597",
   "url": "https://www.dot-st.tw/SalePage/Index/12060597",
-  "title": "HARE【網路限定12價】女直紋雙釦下襬褲管抽繩西裝長褲-二色-1049101",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060597/0/639323214761270000?v=1",
-  "current_price": 3512,
+  "title": "HARE女直紋雙釦下襬褲管抽繩西裝長褲-二色-1049101",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060597/0/639328392441130000?v=1",
+  "current_price": 3690,
   "original_price": 4590,
   "min_price": 3512,
   "max_price": 4590,
   "listed_date": "2026-08-11",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -4,16 +4,20 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1590
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "salepage_id": "12360546",
   "url": "https://www.dot-st.tw/SalePage/Index/12360546",
-  "title": "Heather【網路限定12價】北歐風狗狗圖紋澎袖針織排釦上衣-三色-1103210",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360546/0/639324118420730000?v=1",
-  "current_price": 1212,
+  "title": "Heather北歐風狗狗圖紋澎袖針織排釦上衣-三色-1103210",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360546/0/639328479739470000?v=1",
+  "current_price": 1590,
   "original_price": 1990,
   "first_seen": "2026-12-04",
   "min_price": 1212,

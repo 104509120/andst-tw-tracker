@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 712
+    },
+    {
+      "date": "2026-12-15",
+      "price": 774
     }
   ],
   "salepage_id": "12237867",
   "url": "https://www.dot-st.tw/SalePage/Index/12237867",
-  "title": "LAKOLE【網路限定12價】女可愛素色圓點絨布長裙-四色-1093714",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237867/0/639325999747070000?v=1",
-  "current_price": 712,
+  "title": "LAKOLE女可愛素色圓點絨布長裙-四色-1093714",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237867/0/639328646182930000?v=1",
+  "current_price": 774,
   "original_price": 1290,
   "min_price": 712,
   "max_price": 1290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {

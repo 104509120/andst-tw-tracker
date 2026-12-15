@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1490
     }
   ],
   "salepage_id": "12241491",
   "url": "https://www.dot-st.tw/SalePage/Index/12241491",
-  "title": "Heather【網路限定12價】造型鍊條行李箱套式波士頓包-三色-1074657",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241491/0/639324118195000000?v=1",
-  "current_price": 1212,
+  "title": "Heather造型鍊條行李箱套式波士頓包-三色-1074657",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241491/0/639328389218800000?v=1",
+  "current_price": 1490,
   "original_price": 2290,
   "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {

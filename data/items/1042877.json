@@ -16,18 +16,22 @@
     {
       "date": "2026-12-04",
       "price": 1012
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1196
     }
   ],
   "salepage_id": "12080342",
   "url": "https://www.dot-st.tw/SalePage/Index/12080342",
-  "title": "RAGEBLUE【網路限定12價】男緞面寬版工裝長褲-二色-1042877",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12080342/0/639319743332530000?v=1",
-  "current_price": 1012,
+  "title": "RAGEBLUE男緞面寬版工裝長褲-二色-1042877",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12080342/0/639328389094900000?v=1",
+  "current_price": 1196,
   "original_price": 2990,
   "min_price": 1012,
   "max_price": 2990,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 700
+    },
+    {
+      "date": "2026-12-15",
+      "price": 490
     }
   ],
   "salepage_id": "12287568",
   "url": "https://www.dot-st.tw/SalePage/Index/12287568",
   "title": "niko and聖誕裝飾Xmas復古火車LED擺飾-一色-1044661",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287568/0/639326147077970000?v=1",
-  "current_price": 700,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287568/0/639328380318570000?v=1",
+  "current_price": 490,
   "original_price": 700,
-  "min_price": 700,
+  "min_price": 490,
   "max_price": 700,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "手軽にシーズンムードを盛り上げてくれるクリスマスオブジェ レトロな汽車に乗ったサンタとトナカイが可愛いスノードーム。\nそのまま飾っても素敵ですが、LEDを付けると中が照らされて、さらに雰囲気UP！\nツリーが置けない場所でも気軽にクリスマス気分を味わえます。\nプレゼントにもオススメです◎ ■使用電池：LR44 3個 ★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 オブジェ 置き物 光る スノードーム サンタ 汽車 レトロ",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 700,
+    "to": 490,
+    "amount": 210,
+    "pct": 30.0
+  }
 }

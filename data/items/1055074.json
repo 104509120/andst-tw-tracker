@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 3712
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3890
     }
   ],
   "salepage_id": "12079787",
   "url": "https://www.dot-st.tw/SalePage/Index/12079787",
-  "title": "HARE【網路限定12價】男【晴祭GOSHOW&#215;HARE【網路限定12價】】水墨暈染設計側邊編織襯衫上衣-二色-1055074",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12079787/0/639319755208100000?v=1",
-  "current_price": 3712,
+  "title": "HARE男【晴祭GOSHOW&#215;HARE】水墨暈染設計側邊編織襯衫上衣-二色-1055074",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12079787/0/639328392441130000?v=1",
+  "current_price": 3890,
   "original_price": 4590,
   "min_price": 3712,
   "max_price": 4590,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

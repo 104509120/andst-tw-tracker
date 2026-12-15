@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-15",
+      "price": 133
     }
   ],
   "salepage_id": "12283275",
   "url": "https://www.dot-st.tw/SalePage/Index/12283275",
   "title": "niko and聖誕裝飾Xmas閃亮小熊玻璃吊飾-四色-1009860",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283275/0/639326147044670000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283275/0/639328380152270000?v=1",
+  "current_price": 133,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 133,
   "max_price": 190,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がグミベアのオーナメントの可愛さを絶賛しており、リーズナブルな価格で購入できる点が好評です。程よい大きさやカラフルなフレークのデザインが魅力で、ツリーを可愛く飾ることができると感じる方が多数いらっしゃいます。また、家族や友人からも好評を得ているという声も多く、満足度が高い商品です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 190,
+    "to": 133,
+    "amount": 57,
+    "pct": 30.0
+  }
 }

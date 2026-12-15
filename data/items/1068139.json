@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1612
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1883
     }
   ],
   "salepage_id": "12235486",
   "url": "https://www.dot-st.tw/SalePage/Index/12235486",
-  "title": "studio CLIP 【網路限定12價】荷葉邊層次長版洋裝-三色-1068139",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235486/0/639319749296430000?v=1",
-  "current_price": 1612,
+  "title": "studio CLIP荷葉邊層次長版洋裝-三色-1068139",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235486/0/639328435989430000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
   "min_price": 1612,
   "max_price": 2690,
   "listed_date": "2026-10-14",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 712
+    },
+    {
+      "date": "2026-12-15",
+      "price": 990
     }
   ],
   "salepage_id": "12160957",
   "url": "https://www.dot-st.tw/SalePage/Index/12160957",
-  "title": "Heather【網路限定12價】【品牌好友｜曾敬驊 江齊著用款】甜美層次荷葉蛋糕迷你短裙-三色-1063911",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160957/0/639324991933770000?v=1",
-  "current_price": 712,
+  "title": "Heather【品牌好友｜曾敬驊 江齊著用款】甜美層次荷葉蛋糕迷你短裙-三色-1063911",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160957/0/639328389218800000?v=1",
+  "current_price": 990,
   "original_price": 1990,
   "min_price": 712,
   "max_price": 1990,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {

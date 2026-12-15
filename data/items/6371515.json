@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1806
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1677
     }
   ],
   "salepage_id": "12222253",
   "url": "https://www.dot-st.tw/SalePage/Index/12222253",
-  "title": "◎index女OPAQUE.CLIP荷葉邊亨利領針織上衣-三色-63715151 NT$1,806",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12222253/0/639319738855770000?v=1",
-  "current_price": 1806,
+  "title": "◎index女OPAQUE.CLIP荷葉邊亨利領針織上衣-三色-63715151 NT$1,677",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12222253/0/639328606784500000?v=1",
+  "current_price": 1677,
   "original_price": 2580,
   "min_price": 1548,
   "max_price": 2580,
   "listed_date": "2026-10-06",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 1806,
+    "to": 1677,
+    "amount": 129,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

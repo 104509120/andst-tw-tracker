@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1290
     }
   ],
   "salepage_id": "12224860",
   "url": "https://www.dot-st.tw/SalePage/Index/12224860",
-  "title": "JEANASIS【網路限定12價】抓皺感木耳邊長袖襯衫-三色-1075117",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224860/0/639319743227500000?v=1",
-  "current_price": 1212,
+  "title": "JEANASIS抓皺感木耳邊長袖襯衫-三色-1075117",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224860/0/639328392224030000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
   "min_price": 1212,
   "max_price": 2490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {

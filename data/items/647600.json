@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1312
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1545
     }
   ],
   "salepage_id": "11887562",
   "url": "https://www.dot-st.tw/SalePage/Index/11887562",
-  "title": "HARE【網路限定12價】【ICY FEEL接觸涼感】男立體剪裁寬版長褲-三色-647600",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11887562/0/639319754257600000?v=1",
-  "current_price": 1312,
+  "title": "HARE【ICY FEEL接觸涼感】男立體剪裁寬版長褲-三色-647600",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11887562/0/639328392441130000?v=1",
+  "current_price": 1545,
   "original_price": 3090,
   "min_price": 1312,
   "max_price": 3090,
   "listed_date": "2026-06-12",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

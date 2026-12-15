@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 350
+    },
+    {
+      "date": "2026-12-15",
+      "price": 245
     }
   ],
   "salepage_id": "12281441",
   "url": "https://www.dot-st.tw/SalePage/Index/12281441",
   "title": "niko and聖誕裝飾Xmas天然木冰晶吊飾-一色-894594",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281441/0/639326147000200000?v=1",
-  "current_price": 350,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281441/0/639328380077770000?v=1",
+  "current_price": 245,
   "original_price": 350,
-  "min_price": 350,
+  "min_price": 245,
   "max_price": 350,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "クリスマスを彩るウッドオーナメント 煌びやかなクリスタルをモチーフにした木製オーナメント！\nツリーのオーナメントとして装飾するのはもちろん、壁面やドアに飾るのも◎ 他のオーナメントと合わせて、自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 星 ツリー オーナメント 木製",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 350,
+    "to": 245,
+    "amount": 105,
+    "pct": 30.0
+  }
 }

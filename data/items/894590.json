@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 580
+    },
+    {
+      "date": "2026-12-15",
+      "price": 406
     }
   ],
   "salepage_id": "12281437",
   "url": "https://www.dot-st.tw/SalePage/Index/12281437",
   "title": "niko and聖誕裝飾Xmas閃閃金邊吊飾-三款-894590",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281437/0/639326146603530000?v=1",
-  "current_price": 580,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281437/0/639328380068530000?v=1",
+  "current_price": 406,
   "original_price": 580,
-  "min_price": 580,
+  "min_price": 406,
   "max_price": 580,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "刺繍で彩られたクリスマスオーナメント ガラスビーズや刺繍で描かれたサンタや雪だるまが個性的なオーナメント！\nユニークなデザインで、個性的なアイテムをお探しのか何もぴったり◎ niko and ...のツリーやインテリアと合わせて自分だけのデコレーションをお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 サンタクロース スノーマン ツリー 飾り 刺繍 ガラス ビーズ",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 580,
+    "to": 406,
+    "amount": 174,
+    "pct": 30.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 310
+    },
+    {
+      "date": "2026-12-15",
+      "price": 217
     }
   ],
   "salepage_id": "12283272",
   "url": "https://www.dot-st.tw/SalePage/Index/12283272",
   "title": "niko and聖誕裝飾Xmas星星雪人雪花玻璃吊飾L-二色-903635",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283272/0/639326147038870000?v=1",
-  "current_price": 310,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283272/0/639328380139670000?v=1",
+  "current_price": 217,
   "original_price": 310,
-  "min_price": 310,
+  "min_price": 217,
   "max_price": 310,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 310,
+    "to": 217,
+    "amount": 93,
+    "pct": 30.0
+  }
 }

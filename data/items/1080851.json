@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1212
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1345
     }
   ],
   "salepage_id": "12284125",
   "url": "https://www.dot-st.tw/SalePage/Index/12284125",
-  "title": "PAGEBOY【網路限定12價】蕾絲拼接羅紋長袖開襟罩衫上衣-二色-1080851",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284125/0/639319752348100000?v=1",
-  "current_price": 1212,
+  "title": "PAGEBOY蕾絲拼接羅紋長袖開襟罩衫上衣-二色-1080851",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284125/0/639328392319730000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
   "min_price": 1212,
   "max_price": 2690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {

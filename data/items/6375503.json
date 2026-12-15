@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 2926
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2717
     }
   ],
   "salepage_id": "12102564",
   "url": "https://www.dot-st.tw/SalePage/Index/12102564",
-  "title": "◎index女OPAQUE.CLIP層次感短裙長袖洋裝-兩色-63755030 NT$2,926",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102564/0/639319739571400000?v=1",
-  "current_price": 2926,
+  "title": "◎index女OPAQUE.CLIP層次感短裙長袖洋裝-兩色-63755030 NT$2,717",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102564/0/639328606151130000?v=1",
+  "current_price": 2717,
   "original_price": 4180,
   "min_price": 2508,
   "max_price": 4180,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 2926,
+    "to": 2717,
+    "amount": 209,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

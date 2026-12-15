@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 510
+    },
+    {
+      "date": "2026-12-15",
+      "price": 357
     }
   ],
   "salepage_id": "12281425",
   "url": "https://www.dot-st.tw/SalePage/Index/12281425",
   "title": "niko and聖誕裝飾Xmas復古風彩繪吊飾-二款-799641",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281425/0/639326146580500000?v=1",
-  "current_price": 510,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281425/0/639328379919330000?v=1",
+  "current_price": 357,
   "original_price": 510,
-  "min_price": 510,
+  "min_price": 357,
   "max_price": 510,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "クリスマスムードを高めるサンタオーナメント どこに飾っても映える、アンティーク調のサンタオーナメント。\n自由に揺られるサンタが心をほっこりさせてくれるユーモアあふれるアイテムです◎ niko and ...のツリーやインテリアと合わせて自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 ツリー サンタクロース レトロ",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 510,
+    "to": 357,
+    "amount": 153,
+    "pct": 30.0
+  }
 }

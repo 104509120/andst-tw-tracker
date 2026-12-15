@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2412
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2645
     }
   ],
   "salepage_id": "11690296",
   "url": "https://www.dot-st.tw/SalePage/Index/11690296",
-  "title": "HARE【網路限定12價】女直紋縮腰法國袖襯衫蓬袖小外套二件組-二色-661539",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11690296/0/639319754781730000?v=1",
-  "current_price": 2412,
+  "title": "HARE女直紋縮腰法國袖襯衫蓬袖小外套二件組-二色-661539",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11690296/0/639328392441130000?v=1",
+  "current_price": 2645,
   "original_price": 5290,
   "min_price": 2412,
   "max_price": 5290,
   "listed_date": "2026-04-08",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2712
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2860
     }
   ],
   "salepage_id": "12131267",
   "url": "https://www.dot-st.tw/SalePage/Index/12131267",
-  "title": "◎index女grove工裝襯衫短袖洋裝-三色-76853020 NT$2,712",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131267/0/639319739763670000?v=1",
-  "current_price": 2712,
+  "title": "◎index女grove工裝襯衫短袖洋裝-三色-76853020 NT$2,860",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12131267/0/639328606383300000?v=1",
+  "current_price": 2860,
   "original_price": 4400,
   "min_price": 2712,
   "max_price": 4400,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 310
+    },
+    {
+      "date": "2026-12-15",
+      "price": 217
     }
   ],
   "salepage_id": "12282331",
   "url": "https://www.dot-st.tw/SalePage/Index/12282331",
   "title": "niko and聖誕裝飾Xmas聖誕帽LED吊飾擺飾-四色-1044663",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282331/0/639326147016670000?v=1",
-  "current_price": 310,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282331/0/639328380114200000?v=1",
+  "current_price": 217,
   "original_price": 310,
-  "min_price": 310,
+  "min_price": 217,
   "max_price": 310,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 310,
+    "to": 217,
+    "amount": 93,
+    "pct": 30.0
+  }
 }

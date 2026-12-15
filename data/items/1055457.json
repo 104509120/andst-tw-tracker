@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 700
+    },
+    {
+      "date": "2026-12-15",
+      "price": 490
     }
   ],
   "salepage_id": "12308068",
   "url": "https://www.dot-st.tw/SalePage/Index/12308068",
   "title": "niko and設計師CHALKBOY插畫2027年壁掛月曆-一色-1055457",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12308068/0/639326147096770000?v=1",
-  "current_price": 700,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12308068/0/639328380355100000?v=1",
+  "current_price": 490,
   "original_price": 700,
-  "min_price": 700,
+  "min_price": 490,
   "max_price": 700,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "2027年版，讓你每天都期待的掛曆。\nChalk Boy先生設計的以「押勝」為主題的日曆。\n它採用金箔裝飾的奢華設計。\n每個月都會變化的獨特插畫，讓你瞭解每個月如何度過時光◎\n■2027年1月開始\n■週日開始\n【2027日記&日曆】檢視系列商品！\n>>點選此處檢視 ST 應用程式\n>>瀏覽器請點這裡\n[粉筆字]\n我最初是一名粉筆圖形藝術家，在我工作的咖啡館的黑板上畫選單的圖片。\n他居住在東京，負責處理各種專案，包括咖啡館和商店的室內設計和空間方向以及活動。\n日記 2027 年曆壁掛室內海報粉筆男孩插畫 Oshikatsu 凸版印刷金箔\n\n材質： 主體：紙 環：鋼絲"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 700,
+    "to": 490,
+    "amount": 210,
+    "pct": 30.0
+  }
 }

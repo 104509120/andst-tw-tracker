@@ -8,16 +8,20 @@
     {
       "date": "2026-12-04",
       "price": 1012
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1183
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "salepage_id": "12344530",
   "url": "https://www.dot-st.tw/SalePage/Index/12344530",
-  "title": "LAKOLE【網路限定12價】男素色條紋柔美垂墜西裝長褲-四色-1090036",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344530/0/639324257933670000?v=1",
-  "current_price": 1012,
+  "title": "LAKOLE男素色條紋柔美垂墜西裝長褲-四色-1090036",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344530/0/639328392507630000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
   "first_seen": "2026-11-28",
   "min_price": 1012,

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 612
+    },
+    {
+      "date": "2026-12-15",
+      "price": 774
     }
   ],
   "salepage_id": "12209851",
   "url": "https://www.dot-st.tw/SalePage/Index/12209851",
-  "title": "GLOBAL WORK【網路限定12價】童拼接燈芯絨領工裝夾克外套(130cm-160cm)-二色-1051692",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209851/0/639325808147970000?v=1",
-  "current_price": 612,
+  "title": "GLOBAL WORK童拼接燈芯絨領工裝夾克外套(130cm-160cm)-二色-1051692",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209851/0/639328392686400000?v=1",
+  "current_price": 774,
   "original_price": 1290,
   "min_price": 612,
   "max_price": 1290,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {

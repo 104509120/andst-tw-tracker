@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 620
+    },
+    {
+      "date": "2026-12-15",
+      "price": 434
     }
   ],
   "salepage_id": "12256450",
   "url": "https://www.dot-st.tw/SalePage/Index/12256450",
   "title": "niko and【湯姆貓與傑利鼠聯名】2027年月記事手帳-一款-1063310",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256450/0/639326146542800000?v=1",
-  "current_price": 620,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256450/0/639328379885930000?v=1",
+  "current_price": 434,
   "original_price": 620,
-  "min_price": 620,
+  "min_price": 434,
   "max_price": 620,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -23,5 +27,11 @@
     "status": "not_found",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 620,
+    "to": 434,
+    "amount": 186,
+    "pct": 30.0
+  }
 }

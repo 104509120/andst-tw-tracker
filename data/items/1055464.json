@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 620
+    },
+    {
+      "date": "2026-12-15",
+      "price": 434
     }
   ],
   "salepage_id": "12256442",
   "url": "https://www.dot-st.tw/SalePage/Index/12256442",
   "title": "niko and活字印刷2027年桌曆月曆卡片-二款-1055464",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256442/0/639326146518970000?v=1",
-  "current_price": 620,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256442/0/639328379873000000?v=1",
+  "current_price": 434,
   "original_price": 620,
-  "min_price": 620,
+  "min_price": 434,
   "max_price": 620,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "2027年版、インテリアに馴染む卓上カレンダー 活版印刷のやさしい風合いが楽しめる卓上カレンダー。\nインテリアに馴染む木製スタンド付きです◎ 推し活や月の満ち欠けなど、毎月楽しいイラストを全ページフルカラーで楽しめます。\n■2027年1月始まり ■日曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー 卓上 インテリア 活版印刷 デスクカレンダー イラストレーター チョークボーイ ミロコマチコ 木製スタンド付",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 620,
+    "to": 434,
+    "amount": 186,
+    "pct": 30.0
+  }
 }

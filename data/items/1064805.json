@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 412
+    },
+    {
+      "date": "2026-12-15",
+      "price": 490
     }
   ],
   "salepage_id": "12179766",
   "url": "https://www.dot-st.tw/SalePage/Index/12179766",
-  "title": "LEPSIM【網路限定12價】柔軟天鵝絨抓皺袖內搭上衣-四色-1064805",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179766/0/639325122089630000?v=1",
-  "current_price": 412,
+  "title": "LEPSIM柔軟天鵝絨抓皺袖內搭上衣-四色-1064805",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179766/0/639328519302230000?v=1",
+  "current_price": 490,
   "original_price": 990,
   "min_price": 412,
   "max_price": 990,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {

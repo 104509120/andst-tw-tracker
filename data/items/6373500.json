@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 2576
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2392
     }
   ],
   "salepage_id": "12102561",
   "url": "https://www.dot-st.tw/SalePage/Index/12102561",
-  "title": "◎index女OPAQUE.CLIP仿花呢拉鍊針織長袖開襟衫-兩色-63735008 NT$2,576",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102561/0/639319739600970000?v=1",
-  "current_price": 2576,
+  "title": "◎index女OPAQUE.CLIP仿花呢拉鍊針織長袖開襟衫-兩色-63735008 NT$2,392",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102561/0/639328606168570000?v=1",
+  "current_price": 2392,
   "original_price": 3680,
   "min_price": 2208,
   "max_price": 3680,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 2576,
+    "to": 2392,
+    "amount": 184,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-08",
     "status": "not_found",

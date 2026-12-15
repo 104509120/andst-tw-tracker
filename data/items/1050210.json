@@ -4,19 +4,23 @@
     {
       "date": "2026-11-25",
       "price": 230
+    },
+    {
+      "date": "2026-12-15",
+      "price": 161
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "salepage_id": "12333868",
   "url": "https://www.dot-st.tw/SalePage/Index/12333868",
   "title": "niko and聖誕裝飾Xmas懷舊金屬明信片壁掛擺飾-三色-1050210",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333868/0/639326147106730000?v=1",
-  "current_price": 230,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333868/0/639328380367930000?v=1",
+  "current_price": 161,
   "original_price": 230,
   "first_seen": "2026-11-25",
-  "min_price": 230,
+  "min_price": 161,
   "max_price": 230,
   "jp": {
     "checked_at": "2026-12-07",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "復古設計的金屬明信片，裝飾聖誕節。\n帶有迷人復古插圖的金屬明信片。\n背面採用明信片設計，可以寫下留言，也推薦作為聖誕賀卡送給心愛的人。\n四個角上有孔，因此您可以將繩子穿過它以將其展示在牆上，或將其用作聖誕節展示的裝飾。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾留言卡聖誕賀卡禮品禮物裝飾\n\n材質：金屬"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 230,
+    "to": 161,
+    "amount": 69,
+    "pct": 30.0
+  }
 }

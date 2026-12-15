@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2512
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2690
     }
   ],
   "salepage_id": "11814437",
   "url": "https://www.dot-st.tw/SalePage/Index/11814437",
-  "title": "HARE【網路限定12價】女緞面光澤感袖部抽繩縮腰外套-二色-665508",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11814437/0/639319754919800000?v=1",
-  "current_price": 2512,
+  "title": "HARE女緞面光澤感袖部抽繩縮腰外套-二色-665508",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11814437/0/639328392441130000?v=1",
+  "current_price": 2690,
   "original_price": 5290,
   "min_price": 2512,
   "max_price": 5290,
   "listed_date": "2026-05-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 2900
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2030
     }
   ],
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "salepage_id": "12287579",
   "url": "https://www.dot-st.tw/SalePage/Index/12287579",
   "title": "niko and聖誕裝飾Xmas閃閃LED燈條聖誕樹70cm-一色-1043926",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287579/0/639326147088130000?v=1",
-  "current_price": 2900,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287579/0/639328380336170000?v=1",
+  "current_price": 2030,
   "original_price": 2900,
   "first_seen": "2026-11-26",
-  "min_price": 2900,
+  "min_price": 2030,
   "max_price": 2900,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 2900,
+    "to": 2030,
+    "amount": 870,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-30",
     "status": "pending_render",

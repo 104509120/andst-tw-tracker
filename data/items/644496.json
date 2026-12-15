@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2045
     }
   ],
   "salepage_id": "11600213",
   "url": "https://www.dot-st.tw/SalePage/Index/11600213",
-  "title": "HARE【網路限定12價】男刺繡雕花設計打褶西裝長褲-二色-644496",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11600213/0/639319755419200000?v=1",
-  "current_price": 1812,
+  "title": "HARE男刺繡雕花設計打褶西裝長褲-二色-644496",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11600213/0/639328392441130000?v=1",
+  "current_price": 2045,
   "original_price": 4090,
   "min_price": 1812,
   "max_price": 4090,
   "listed_date": "2026-03-09",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-07",
       "price": 1012
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1014
     }
   ],
   "salepage_id": "11977893",
   "url": "https://www.dot-st.tw/SalePage/Index/11977893",
-  "title": "niko and【網路限定12價】女格紋雙肩後背包-三色-666268",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11977893/0/639325977940770000?v=1",
-  "current_price": 1012,
+  "title": "niko and女格紋雙肩後背包-三色-666268",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11977893/0/639328581633600000?v=1",
+  "current_price": 1014,
   "original_price": 1690,
   "min_price": 1012,
   "max_price": 1690,
   "listed_date": "2026-07-15",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {

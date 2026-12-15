@@ -12,16 +12,20 @@
     {
       "date": "2026-12-08",
       "price": 2012
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2190
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "PAGEBOY",
   "salepage_id": "12343787",
   "url": "https://www.dot-st.tw/SalePage/Index/12343787",
-  "title": "PAGEBOY【網路限定12價】男女PBLIM系列洗舊感美式圖印花大學T上衣-二色-1099744",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343787/0/639323463551130000?v=1",
-  "current_price": 2012,
+  "title": "PAGEBOY男女PBLIM系列洗舊感美式圖印花大學T上衣-二色-1099744",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343787/0/639328392319730000?v=1",
+  "current_price": 2190,
   "original_price": 2690,
   "first_seen": "2026-11-28",
   "min_price": 2012,

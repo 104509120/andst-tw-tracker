@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 540
+    },
+    {
+      "date": "2026-12-15",
+      "price": 378
     }
   ],
   "salepage_id": "12256423",
   "url": "https://www.dot-st.tw/SalePage/Index/12256423",
   "title": "niko and素描本設計2027年壁掛月曆-一色-1023775",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256423/0/639326146487130000?v=1",
-  "current_price": 540,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256423/0/639328379840700000?v=1",
+  "current_price": 378,
   "original_price": 540,
-  "min_price": 540,
+  "min_price": 378,
   "max_price": 540,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "2027年版、カレンダーを日記や思い出のアルバムに◎ 世界にひとつのカレンダーが作れる、スケッチブック風のシンプルでオシャレなカレンダー。\nたくさん描けるフリーページが特徴で、イラストも描きやすい、さらりとした書き心地の良い紙を使用しています。\nペットやお気に入りの写真を飾ったり、推し活の記録や日記、アルバムのように作って後から読み返したりなど、使い方はあなた次第◎ ■2027年1月始まり ■月曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー インテリア ノート メモ 壁掛け スケッチ",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 540,
+    "to": 378,
+    "amount": 162,
+    "pct": 30.0
+  }
 }

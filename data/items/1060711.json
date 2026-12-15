@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 812
+    },
+    {
+      "date": "2026-12-15",
+      "price": 990
     }
   ],
   "salepage_id": "12103605",
   "url": "https://www.dot-st.tw/SalePage/Index/12103605",
-  "title": "repipi armario【網路限定12價】街頭風寬版連帽長袖襯衫外套-三色-1060711",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12103605/0/639324213916270000?v=1",
-  "current_price": 812,
+  "title": "repipi armario街頭風寬版連帽長袖襯衫外套-三色-1060711",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12103605/0/639328392334400000?v=1",
+  "current_price": 990,
   "original_price": 2290,
   "min_price": 812,
   "max_price": 2290,
   "listed_date": "2026-08-26",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {

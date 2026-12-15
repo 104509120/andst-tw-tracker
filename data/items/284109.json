@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 2412
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2645
     }
   ],
   "salepage_id": "10473378",
   "url": "https://www.dot-st.tw/SalePage/Index/10473378",
-  "title": "HARE【網路限定12價】男復古刷色縫線造型繭型丹寧褲-八色-284109",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10473378/0/639319755460700000?v=1",
-  "current_price": 2412,
+  "title": "HARE男復古刷色縫線造型繭型丹寧褲-八色-284109",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10473378/0/639328392441130000?v=1",
+  "current_price": 2645,
   "original_price": 5290,
   "min_price": 2412,
   "max_price": 5290,
   "listed_date": "2025-01-20",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {

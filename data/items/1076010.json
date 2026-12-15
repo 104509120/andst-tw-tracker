@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 412
+    },
+    {
+      "date": "2026-12-15",
+      "price": 507
     }
   ],
   "salepage_id": "12256594",
   "url": "https://www.dot-st.tw/SalePage/Index/12256594",
-  "title": "LAKOLE【網路限定12價】男V字三角車縫大學T恤上衣-三色-1076010",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256594/0/639325099659170000?v=1",
-  "current_price": 412,
+  "title": "LAKOLE男V字三角車縫大學T恤上衣-三色-1076010",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256594/0/639328646209830000?v=1",
+  "current_price": 507,
   "original_price": 1690,
   "min_price": 412,
   "max_price": 1690,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {

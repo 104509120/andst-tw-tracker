@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-15",
+      "price": 133
     }
   ],
   "salepage_id": "12281414",
   "url": "https://www.dot-st.tw/SalePage/Index/12281414",
   "title": "niko and聖誕裝飾Xmas復古金屬造型裝飾吊飾-四色-779497",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281414/0/639326146554200000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281414/0/639328379896870000?v=1",
+  "current_price": 133,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 133,
   "max_price": 190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "アンティーク風デザインで大人なクリスマス シルバー、ゴールドのアンティークデザインなオーナメント。\n光沢のある質感で、シンプルだけど存在感のあるアイテムです◎ ツリーにはもちろん、壁面やドアの飾りつけにもおすすめ！\nniko and ...のオブジェやオーナメントと合わせて自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 飾り アンティーク レトロ シンプル",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-15",
+    "from": 190,
+    "to": 133,
+    "amount": 57,
+    "pct": 30.0
+  }
 }
