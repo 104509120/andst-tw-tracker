@@ -19,14 +19,16 @@
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-15",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/jeanasis/disp/item/1093017/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "シンプルスタイルのアクセントに♪ 単体でもセットでも付けられるヘアピン\n\nモードなスタイルにも、甘めスタイルの外しアイテムとしても合わせやすいアイテム。\n大きすぎないサイズ感で、幅広いスタイルに馴染みます。",
-    "detail_source": "jsonld"
+    "detail_ja": "シンプルスタイルのアクセントに♪\n単体でもセットでも付けられるヘアピン\nモードなスタイルにも、甘めスタイルの外しアイテムとしても合わせやすいアイテム。\n大きすぎないサイズ感で、幅広いスタイルに馴染みます。\n\n素材：合金 鉄",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方がデザインのかわいさやユニークさを高く評価しており、特に気に入っているという声が多いです。また、帽子止めとしての利用ができる点も好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": null
 }
