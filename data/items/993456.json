@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 553
+    },
+    {
+      "date": "2026-12-16",
+      "price": 790
     }
   ],
   "salepage_id": "10546902",
   "url": "https://www.dot-st.tw/SalePage/Index/10546902",
-  "title": "LAKOLE保溫保冷手提字母圖樣保溫瓶(1L)-三色-993456",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10546902/0/639209463599200000?v=1",
-  "current_price": 553,
+  "title": "LAKOLE【買一送一】保溫保冷手提字母圖樣保溫瓶(1L)-三色-993456",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10546902/0/639329245600700000?v=1",
+  "current_price": 790,
   "original_price": 790,
   "min_price": 553,
   "max_price": 790,
   "listed_date": "2025-02-26",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

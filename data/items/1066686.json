@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 553
     }
   ],
   "salepage_id": "12256162",
   "url": "https://www.dot-st.tw/SalePage/Index/12256162",
   "title": "LEPSIM不鏽鋼珠飾短項鍊-二色-1066686",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256162/0/639324117947130000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256162/0/639329468487870000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がデザインに一目惚れし、可愛らしさや存在感を評価しています。軽量でお手入れが楽なステンレス製であることが嬉しいポイントとして挙げられています。カジュアルなスタイルに合わせやすく、どんなネックラインにもフィットするため、日常的に身につけたいとの意見が多数寄せられています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  }
 }

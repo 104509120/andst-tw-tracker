@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 4490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2990
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "salepage_id": "12340988",
   "url": "https://www.dot-st.tw/SalePage/Index/12340988",
   "title": "LEPSIM異材質立體毛絨拼接短版外套-二色-1095035",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340988/0/639319869228570000?v=1",
-  "current_price": 4490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340988/0/639329469040170000?v=1",
+  "current_price": 2990,
   "original_price": 4490,
   "first_seen": "2026-11-27",
-  "min_price": 4490,
+  "min_price": 2990,
   "max_price": 4490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 4490,
+    "to": 2990,
+    "amount": 1500,
+    "pct": 33.4
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1095035/",

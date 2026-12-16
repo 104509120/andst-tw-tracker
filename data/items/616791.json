@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 145
+    },
+    {
+      "date": "2026-12-16",
+      "price": 290
     }
   ],
   "salepage_id": "11526147",
   "url": "https://www.dot-st.tw/SalePage/Index/11526147",
-  "title": "LAKOLE閃耀亮粉雙色層次塗裝木筷-三色-616791",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11526147/0/639292252397900000?v=1",
-  "current_price": 145,
+  "title": "LAKOLE【買一送一】閃耀亮粉雙色層次塗裝木筷-三色-616791",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11526147/0/639329245658830000?v=1",
+  "current_price": 290,
   "original_price": 290,
   "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-01-30",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

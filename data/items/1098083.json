@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1590
     }
   ],
   "salepage_id": "12322100",
   "url": "https://www.dot-st.tw/SalePage/Index/12322100",
   "title": "LEPSIM微光澤側邊抽繩雙頭拉鍊中長版針織罩衫上衣-四色-1098083",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322100/0/639325863732130000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322100/0/639329468912430000?v=1",
+  "current_price": 1590,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1590,
   "max_price": 2290,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人欣賞其輕薄、柔軟和輕盈的感覺。很多人覺得閃閃發光的設計很可愛，很多人說雙拉鍊和側抽繩很方便。它以其柔軟的手感和寬鬆的尺寸而廣受歡迎，而且還因為可以與各種下裝搭配而吸引人。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2290,
+    "to": 1590,
+    "amount": 700,
+    "pct": 30.6
+  }
 }

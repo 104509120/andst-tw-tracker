@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 133
+    },
+    {
+      "date": "2026-12-16",
+      "price": 190
     }
   ],
   "salepage_id": "10353426",
   "url": "https://www.dot-st.tw/SalePage/Index/10353426",
-  "title": "LAKOLE日本製天然木環保筷-五色-156726",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10353426/0/639292252773830000?v=1",
-  "current_price": 133,
+  "title": "LAKOLE【買一送一】日本製天然木環保筷-五色-156726",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10353426/0/639329245635070000?v=1",
+  "current_price": 190,
   "original_price": 190,
   "min_price": 133,
   "max_price": 190,
   "listed_date": "2024-11-29",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

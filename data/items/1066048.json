@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1690
     }
   ],
   "salepage_id": "12301384",
   "url": "https://www.dot-st.tw/SalePage/Index/12301384",
   "title": "LEPSIM微刷毛腰褲腳可調式寬褲-三色-1066048",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301384/0/639325863675130000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301384/0/639329468919200000?v=1",
+  "current_price": 1690,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1690,
   "max_price": 2490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人覺得它們很容易穿著，柔軟的布料和漂亮的輪廓很受歡迎。它的腰部和下擺設有可調式紐扣，方便您改變版型以適合您的體型。溫暖的材質質感和高品質的設計也受到了許多人的支援。特別是，許多人似乎發現透過下擺紐扣改變輪廓的能力很有吸引力。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2490,
+    "to": 1690,
+    "amount": 800,
+    "pct": 32.1
+  }
 }

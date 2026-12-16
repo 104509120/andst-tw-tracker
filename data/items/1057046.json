@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 990
     }
   ],
   "salepage_id": "12197485",
   "url": "https://www.dot-st.tw/SalePage/Index/12197485",
   "title": "LEPSIM媽媽系列壓褶線條設計牛仔丹寧喇叭褲-三色-1057046",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197485/0/639319868809030000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197485/0/639329468714230000?v=1",
+  "current_price": 990,
   "original_price": 1990,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1990,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1990,
-    "to": 1290,
-    "amount": 700,
-    "pct": 35.2
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   },
   "jp": {
     "checked_at": "2026-11-27",

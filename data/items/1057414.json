@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1393
+    },
+    {
+      "date": "2026-12-16",
+      "price": 995
     }
   ],
   "salepage_id": "12322077",
   "url": "https://www.dot-st.tw/SalePage/Index/12322077",
   "title": "LEPSIM異材質羊羔絨拼接翻蓋斜背包-二色-1057414",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322077/0/639319869206530000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322077/0/639329469048530000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1393,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1393,
-    "amount": 597,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 1393,
+    "to": 995,
+    "amount": 398,
+    "pct": 28.6
   }
 }

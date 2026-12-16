@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1194
+    },
+    {
+      "date": "2026-12-16",
+      "price": 796
     }
   ],
   "salepage_id": "10091557",
   "url": "https://www.dot-st.tw/SalePage/Index/10091557",
   "title": "GLOBAL WORK女經典抗菌防臭防潑水輕量運動鞋-九色-135751",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10091557/0/639298200933830000?v=1",
-  "current_price": 1194,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10091557/0/639330192373070000?v=1",
+  "current_price": 796,
   "original_price": 1990,
-  "min_price": 1194,
+  "min_price": 796,
   "max_price": 1990,
   "listed_date": "2024-08-22",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1194,
+    "to": 796,
+    "amount": 398,
+    "pct": 33.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

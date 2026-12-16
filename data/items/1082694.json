@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12285031",
   "url": "https://www.dot-st.tw/SalePage/Index/12285031",
   "title": "LEPSIM多款圖案照片印花刷毛T恤上衣-四色-1082694",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285031/0/639328392751470000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285031/0/639329468653730000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
   "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-16",
     "from": 1490,
-    "to": 1212,
-    "amount": 278,
-    "pct": 18.7
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

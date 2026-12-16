@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 145
+    },
+    {
+      "date": "2026-12-16",
+      "price": 290
     }
   ],
   "salepage_id": "11526105",
   "url": "https://www.dot-st.tw/SalePage/Index/11526105",
-  "title": "LAKOLE日本福福井縣小浜市木筷-三色-607634",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11526105/0/639292252435170000?v=1",
-  "current_price": 145,
+  "title": "LAKOLE【買一送一】日本福福井縣小浜市木筷-三色-607634",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11526105/0/639329245623370000?v=1",
+  "current_price": 290,
   "original_price": 290,
   "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-01-30",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

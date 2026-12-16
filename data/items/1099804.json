@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1890
     }
   ],
   "salepage_id": "12322102",
   "url": "https://www.dot-st.tw/SalePage/Index/12322102",
   "title": "LEPSIM復古拿破崙風雙頭拉鍊高領針織罩衫上衣-三色-1099804",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322102/0/639313850668270000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322102/0/639329468893670000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人對設計和顏色感到滿意，尤其是海軍藍和卡其色。這種材料的長度和穿著方便性也受到了讚揚，一些高中年齡的女兒試穿了它，發現它非常合身。雙拉鍊和樸素的設計很吸引人，而且可以搭配多種服裝，備受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2690,
+    "to": 1890,
+    "amount": 800,
+    "pct": 29.7
+  }
 }

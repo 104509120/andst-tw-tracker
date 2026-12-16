@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1690
     }
   ],
   "salepage_id": "12301382",
   "url": "https://www.dot-st.tw/SalePage/Index/12301382",
   "title": "LEPSIM媽媽系列2WAY前後兩穿絲絨肩帶可調吊帶連身長裙-二色-1063565",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301382/0/639319868893870000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301382/0/639329468700770000?v=1",
+  "current_price": 1690,
   "original_price": 2990,
-  "min_price": 1990,
+  "min_price": 1690,
   "max_price": 2990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,10 +38,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2990,
-    "to": 1990,
-    "amount": 1000,
-    "pct": 33.4
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1690,
+    "amount": 300,
+    "pct": 15.1
   }
 }

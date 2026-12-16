@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1890
     }
   ],
   "salepage_id": "12256153",
   "url": "https://www.dot-st.tw/SalePage/Index/12256153",
   "title": "LEPSIM丹寧拼接燈芯絨工裝外套-三色-1055036",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256153/0/639325863630000000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256153/0/639329468512830000?v=1",
+  "current_price": 1890,
   "original_price": 3690,
-  "min_price": 2290,
+  "min_price": 1890,
   "max_price": 3690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2590,
-    "to": 2290,
-    "amount": 300,
-    "pct": 11.6
+    "date": "2026-12-16",
+    "from": 2290,
+    "to": 1890,
+    "amount": 400,
+    "pct": 17.5
   }
 }

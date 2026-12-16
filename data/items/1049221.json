@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12165865",
   "url": "https://www.dot-st.tw/SalePage/Index/12165865",
   "title": "LEPSIM媽媽系列彈性緞面傘裙-三色-1049221",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165865/0/639319752314170000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165865/0/639329468720270000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 1990,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1490,
-    "amount": 500,
-    "pct": 25.1
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-11-27",

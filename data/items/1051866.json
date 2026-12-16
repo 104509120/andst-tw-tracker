@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 553
     }
   ],
   "salepage_id": "12144529",
   "url": "https://www.dot-st.tw/SalePage/Index/12144529",
   "title": "LEPSIM不鏽鋼份量感雙層項鍊-二色-1051866",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144529/0/639324117914700000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144529/0/639329468480530000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1051866/",

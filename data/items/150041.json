@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 712
+    },
+    {
+      "date": "2026-12-16",
+      "price": 534
     }
   ],
   "salepage_id": "10180686",
   "url": "https://www.dot-st.tw/SalePage/Index/10180686",
   "title": "repipi armario字母扣環個性皮革腰帶-三色-150041",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10180686/0/639319128736000000?v=1",
-  "current_price": 712,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10180686/0/639330188231270000?v=1",
+  "current_price": 534,
   "original_price": 890,
-  "min_price": 712,
+  "min_price": 534,
   "max_price": 890,
   "listed_date": "2024-09-26",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 712,
+    "to": 534,
+    "amount": 178,
+    "pct": 25.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

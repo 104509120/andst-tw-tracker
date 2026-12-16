@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 413
     }
   ],
   "salepage_id": "12256179",
   "url": "https://www.dot-st.tw/SalePage/Index/12256179",
   "title": "LEPSIM天鵝絨緞面造型頸鍊-三色-1070186",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256179/0/639289634193400000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256179/0/639329468685070000?v=1",
+  "current_price": 413,
   "original_price": 590,
-  "min_price": 590,
+  "min_price": 413,
   "max_price": 590,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方がベロアのチョーカーのデザインや軽さ、付け心地を高く評価しています。シンプルな装いに可愛さを加えられる点や、アレンジが可能であることが特に好評です。また、店舗での発見や理想に近い商品との出会いに喜びを感じている方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 590,
+    "to": 413,
+    "amount": 177,
+    "pct": 30.0
+  }
 }

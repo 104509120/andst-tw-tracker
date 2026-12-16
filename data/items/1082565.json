@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1393
     }
   ],
   "salepage_id": "12301393",
   "url": "https://www.dot-st.tw/SalePage/Index/12301393",
   "title": "LEPSIM方頭皺褶設計低跟休閒鞋-二色-1082565",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301393/0/639319869186470000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301393/0/639329468948300000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人發現它們由於柔軟的材料和緩衝墊而穿戴舒適。設計很時尚，很多人都說它非常適合俐落的服裝，而方形和褶皺的設計尤其受歡迎。另外，有人說自己的腳看起來很漂亮，整體滿意度似乎很高。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

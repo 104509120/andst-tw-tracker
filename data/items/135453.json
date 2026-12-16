@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 133
+    },
+    {
+      "date": "2026-12-16",
+      "price": 190
     }
   ],
   "salepage_id": "10546676",
   "url": "https://www.dot-st.tw/SalePage/Index/10546676",
-  "title": "LAKOLE美濃燒長形筷架-五色-135453",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10546676/0/639292252673770000?v=1",
-  "current_price": 133,
+  "title": "LAKOLE【買一送一】美濃燒長形筷架-五色-135453",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10546676/0/639329245652400000?v=1",
+  "current_price": 190,
   "original_price": 190,
   "min_price": 133,
   "max_price": 190,
   "listed_date": "2025-02-26",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": null,

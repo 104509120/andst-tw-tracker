@@ -4,21 +4,31 @@
     {
       "date": "2026-12-12",
       "price": 3290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2303
     }
   ],
   "listed_date": "2026-12-10",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "niko and ...",
   "salepage_id": "12379673",
   "url": "https://www.dot-st.tw/SalePage/Index/12379673",
   "title": "niko and女防寒保暖柔軟毛絨下襬抽繩外套-三色-1078496",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12379673/0/639326849373530000?v=1",
-  "current_price": 3290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12379673/0/639329502324570000?v=1",
+  "current_price": 2303,
   "original_price": 3290,
   "first_seen": "2026-12-12",
-  "min_price": 3290,
+  "min_price": 2303,
   "max_price": 3290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3290,
+    "to": 2303,
+    "amount": 987,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-12",
     "resolver_version": 2,

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2290
     }
   ],
   "salepage_id": "12285026",
   "url": "https://www.dot-st.tw/SalePage/Index/12285026",
   "title": "LEPSIM保暖毛呢立領抓皺休閒外套-三色-1023250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285026/0/639319868883430000?v=1",
-  "current_price": 2790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285026/0/639329468558500000?v=1",
+  "current_price": 2290,
   "original_price": 3990,
-  "min_price": 2790,
+  "min_price": 2290,
   "max_price": 3990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -33,10 +37,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 2790,
-    "amount": 1200,
-    "pct": 30.1
+    "date": "2026-12-16",
+    "from": 2790,
+    "to": 2290,
+    "amount": 500,
+    "pct": 17.9
   }
 }

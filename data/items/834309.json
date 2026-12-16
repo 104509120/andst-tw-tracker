@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12301380",
   "url": "https://www.dot-st.tw/SalePage/Index/12301380",
   "title": "LEPSIM媽媽系列【滿足感針織系列】可機洗不易起毛球木耳邊修身針織長褲-三色-834309",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301380/0/639319868891900000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301380/0/639329468692930000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1290,
   "max_price": 1990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "detail_zh": "採用LEPSIM流行的填充針織布料製成的喇叭褲\n【設計】\n這些喇叭褲不易起毛球且可清洗，因此易於護理。\n它具有可根據胃部大小調節鬆緊度的功能，因此從產前到產後都可以穿著！\n[造型]\n・搭配長版束腰外衣，更顯時尚♪\n\n材質：主體：100% 亞克力\n洗滌說明：使用 Natural 08 測量。",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1290,
+    "amount": 700,
+    "pct": 35.2
+  }
 }

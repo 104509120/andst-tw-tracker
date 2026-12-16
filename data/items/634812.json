@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1393
     }
   ],
   "salepage_id": "11544836",
   "url": "https://www.dot-st.tw/SalePage/Index/11544836",
   "title": "niko and女假兩件刺繡長袖上衣-四色-634812",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544836/0/639325087706230000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544836/0/639329502285600000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-02-05",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

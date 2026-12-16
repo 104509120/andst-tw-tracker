@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 890
     }
   ],
   "salepage_id": "12240663",
   "url": "https://www.dot-st.tw/SalePage/Index/12240663",
   "title": "LEPSIM蓬鬆圈圈紗條紋針織長袖短版上衣-三色-1070365",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240663/0/639319752314170000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240663/0/639329469150900000?v=1",
+  "current_price": 890,
   "original_price": 1890,
-  "min_price": 1055,
+  "min_price": 890,
   "max_price": 1890,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 1090,
+    "date": "2026-12-16",
+    "from": 1090,
+    "to": 890,
     "amount": 200,
-    "pct": 15.5
+    "pct": 18.3
   }
 }

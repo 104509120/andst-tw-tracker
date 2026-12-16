@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12301388",
   "url": "https://www.dot-st.tw/SalePage/Index/12301388",
   "title": "LEPSIM撞色縫線毛圈布落肩休閒上衣-三色-1068712",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301388/0/639325863682530000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301388/0/639329468941530000?v=1",
+  "current_price": 1290,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1290,
   "max_price": 1890,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n很多人覺得脖子和袖子上的縫線設計很可愛，而且穿著舒適。很多人說開衩方便活動，可以享受與褲子或裙子搭配的樂趣。有人說，無論什麼季節，它都很容易混搭，因為它穿著輕便舒適，而且沒有拉絲襯裡，而好的設計似乎正在擴大搭配的範圍。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1890,
+    "to": 1290,
+    "amount": 600,
+    "pct": 31.7
+  }
 }

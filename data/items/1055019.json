@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12240638",
   "url": "https://www.dot-st.tw/SalePage/Index/12240638",
   "title": "LEPSIM撞色滾邊合身針織長袖上衣-四色-1055019",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240638/0/639325124324000000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240638/0/639329468927370000?v=1",
+  "current_price": 1290,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "review_ja": "良い点\n多くの方が柔らかくて暖かい着心地を気に入っており、重ね着にも適した厚さが評価されています。肌触りが良く、チクチクしないため、インナーとしても快適に着用できるとのことです。シンプルなデザインや配色の可愛さも好評で、色違いを購入する方も多くいらっしゃいます。特にカシミア混の素材が柔らかさを引き立てており、着心地の良さが際立っています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
+  }
 }

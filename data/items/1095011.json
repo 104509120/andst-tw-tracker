@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 1890
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brand": "LEPSIM",
   "salepage_id": "12340999",
   "url": "https://www.dot-st.tw/SalePage/Index/12340999",
   "title": "LEPSIM透膚蕾絲疊層毛圈棉T恤上衣-三色-1095011",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340999/0/639325864095370000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340999/0/639329469189930000?v=1",
+  "current_price": 1290,
   "original_price": 1890,
   "first_seen": "2026-11-27",
-  "min_price": 1890,
+  "min_price": 1290,
   "max_price": 1890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1890,
+    "to": 1290,
+    "amount": 600,
+    "pct": 31.7
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1095011/",
