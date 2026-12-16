@@ -18,5 +18,16 @@
   "first_seen": "2026-12-16",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-17",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1114026/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "2WAYで着用できるニットワンピース\n【デザイン】\nボタンを留めるとハイネックでも着られて、ボタンを外すと襟仕様になり2WAYでお使いいただけます！\nふっくらとしたニット素材なので、寒い季節たくさん着用することができます。\n【スタイリング】\n・ベーシックな中綿アウターと合わせてカジュアルな着こなしに。\n・ウールライクなアウターで綺麗めなスタイリングもおすすめです！\n\n素材：ポリエステル35％ アクリル33％ 毛28％ ポリウレタン4％\n洗濯表示：杢ブラウン58で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

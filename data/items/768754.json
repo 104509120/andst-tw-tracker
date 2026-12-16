@@ -20,8 +20,13 @@
   "max_price": 890,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-17",
     "resolver_version": 2,
-    "status": "not_found"
+    "status": "ok",
+    "url": "https://www.dot-st.com/studioclip/disp/item/768754/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "コロンとしたレトロデザイン\n懐かしいレトロシルエットのアラーム機能付き置き時計。\n実際に鐘を鳴らすベルタイプのアラームで、しっかりと音が鳴り響くため目覚まし効果はばっちり！\n優しいイエローカラーと文字盤の配色は、お部屋のさりげない差し色になってくれます。\n新生活のギフトなどにもおすすめです。\n■仕様電池：単三電池×1本(別売り)\n■原産国：中国\n■仕様\nアラーム機能：あり\nスヌーズ機能：なし\nライト機能：なし\nアラーム 時計 クロック 置き時計 ベル音 目覚まし レトロ\n\n素材：鉄 ガラス",
+    "detail_source": "rendered"
   }
 }

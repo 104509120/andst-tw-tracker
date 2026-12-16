@@ -18,5 +18,16 @@
   "first_seen": "2026-12-16",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-17",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1050100/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シンプルに佇むブランドロゴがアクセント\n【DESIGN／DETAIL】\n上品さが漂うダンボール生地に、ブランドロゴを中央に配置したシンプルながら品のあるプルオーバー。\nゆとりを持たせたサイジングでリラックス感のある着心地を演出。\n街歩きにはもちろんのこと、アクティブシーンなど体を動かす場面でも、体の動きに馴染みやすくストレスフリーな着心地です。\n【SET-UP AVAILABLE】\n品名：[NUMERALS]NO WORRIES CENTER CREASE JERSY PANTS\n品番：1050103\n＞＞アプリ版でこのアイテムをチェック\n＞＞ブラウザ版でこのアイテムをチェック\n【FABRIC】\n軽やかなハリ感と上品な表情を持つダンボールニット素材。\n抗菌防臭機能も兼ね備えており、臭いが気になりにくいです。\n【BENEFIT】\nNo.5 NO WORRIES | 気にしなくていい\n【NUMERALS】\n都市生活をより快適に、スマートに楽しむためのブランド「NUMERALS」。\n洗練されたデザインと日常を快適にする機能を融合したアパレルやグッズを展開しています。\n私たちがデザインするのは、機能そのものではなく、都市生活を心地よくする体験。\n「快適さ」「自由さ」といった日常で感じる価値を“数字”をアイコンに表現しています。\n都市生活をもっと自由に、もっと快適にするライフスタイルを提案します。\nアイテムラインナップはこちら\n公式Instagramはこちら\n→\n@numerals_official\n\n素材：本体：ポリエステル95% ：ポリウレタン5% リブ：ポリエステル98% ：ポリウレタン2%\n洗濯表示：グレー15で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
