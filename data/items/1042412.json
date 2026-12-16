@@ -18,5 +18,16 @@
   "first_seen": "2026-12-16",
   "min_price": 1245,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-16",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1042412/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "トレンド感抜群のボストンバッグが登場◎\n■ポイント\nナイロン素材を使用した、ミリタリー感満載のボストンバッグ。\n持ち手は長めにデザインしているので、身に付けるだけで今年らしいスタイリングが叶います。\n全面に中綿を入れることで、立体感のあるアイテムに◎\nポケットやステッチデザインを施すことで、お洒落見えするアイテム仕上がりました。\n\n素材：表面:ナイロン100% 裏面:ナイロン100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

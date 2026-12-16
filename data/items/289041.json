@@ -18,5 +18,17 @@
   "first_seen": "2026-12-16",
   "min_price": 445,
   "max_price": 890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-16",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/289041/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "パラコードを編んだ、スマホショルダー。\n落ち着いたカラーリングでまとめているので、スタイリングを選ばないアイテム。\nストラップシート付きなので、お使いのスマホケースに挟み込んでご使用いただけます。\n\n素材：本体：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "智慧型手機肩部由傘繩製成。\n該單品採用沉穩的配色方案，因此可以搭配任何風格。\n配有錶帶，因此您可以將其夾在智慧型手機外殼上使用。\n\n材質：主體：聚酯纖維"
+  }
 }
