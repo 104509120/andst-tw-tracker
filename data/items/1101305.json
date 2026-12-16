@@ -12,15 +12,19 @@
     {
       "date": "2026-12-04",
       "price": 203
+    },
+    {
+      "date": "2026-12-16",
+      "price": 145
     }
   ],
   "salepage_id": "12316176",
   "url": "https://www.dot-st.tw/SalePage/Index/12316176",
   "title": "studio CLIP聖誕可愛動物毛毛卡片《CHRISTMAS 2026》-二色-1101305",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316176/0/639325067069000000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316176/0/639330391523970000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -39,10 +43,10 @@
     "detail_zh": "忍不住想撫摸它\n蓬鬆的聖誕卡\n推出可愛的聖誕卡，上面有戴著聖誕老人棍子的動物。\n肚子由蓬鬆的人造毛皮製成。\n柔和的質地會讓您感到舒緩，就像撫摸真正的動物一樣。\n請透過留言「WARM WISHES TO YOU」來表達您的溫暖之情。\n■套裝內容：卡片、信封\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕節 聖誕卡 蓬鬆的禮物\n\n材質：紙張/聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 232,
-    "to": 203,
-    "amount": 29,
-    "pct": 12.5
+    "date": "2026-12-16",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

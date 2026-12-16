@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 916
+    },
+    {
+      "date": "2026-12-16",
+      "price": 825
     }
   ],
   "salepage_id": "12109418",
   "url": "https://www.dot-st.tw/SalePage/Index/12109418",
-  "title": "RAGEBLUE【官網獨售】女條紋無袖POLO上衣與細肩背心二件組-二色-1051825",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12109418/0/639324366226500000?v=1",
-  "current_price": 916,
+  "title": "RAGEBLUE【網路限定價】【官網獨售】女條紋無袖POLO上衣與細肩背心二件組-二色-1051825",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12109418/0/639330166834800000?v=1",
+  "current_price": 825,
   "original_price": 2290,
-  "min_price": 855,
+  "min_price": 825,
   "max_price": 2290,
   "listed_date": "2026-08-27",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 916,
+    "to": 825,
+    "amount": 91,
+    "pct": 9.9
+  },
   "jp": {
     "checked_at": "2026-12-15",
     "status": "not_found",

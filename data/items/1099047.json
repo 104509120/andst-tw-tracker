@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1890
     }
   ],
   "salepage_id": "12290315",
   "url": "https://www.dot-st.tw/SalePage/Index/12290315",
   "title": "JEANASIS後腰鬆緊打褶寬版中長褲-三色-1099047",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290315/0/639328392224030000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290315/0/639330394467370000?v=1",
+  "current_price": 1890,
   "original_price": 2990,
   "min_price": 1812,
   "max_price": 2990,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都對這個長度感到滿意，我們聽說很多身材矮小的人特別欣賞它。許多人透過試穿找到適合自己的款式，條紋圖案和顏色的選擇也很受歡迎。特別是，手感光滑的材質和不會讓臀部突出的設計被認為是關鍵。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 2290,
-    "to": 1812,
-    "amount": 478,
-    "pct": 20.9
+    "to": 1890,
+    "amount": 400,
+    "pct": 17.5
   }
 }

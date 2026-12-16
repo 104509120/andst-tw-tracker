@@ -20,15 +20,19 @@
     {
       "date": "2026-12-15",
       "price": 2190
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1990
     }
   ],
   "salepage_id": "12316900",
   "url": "https://www.dot-st.tw/SalePage/Index/12316900",
   "title": "PAGEBOY男女PBLIM系列復古狗狗圖樣大學T長袖上衣-二色-1100770",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316900/0/639328392319730000?v=1",
-  "current_price": 2190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316900/0/639330394467370000?v=1",
+  "current_price": 1990,
   "original_price": 2690,
-  "min_price": 2012,
+  "min_price": 1990,
   "max_price": 2690,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -46,10 +50,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "from": 2190,
-    "to": 2012,
-    "amount": 178,
-    "pct": 8.1
+    "to": 1990,
+    "amount": 200,
+    "pct": 9.1
   }
 }

@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 1743
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1494
     }
   ],
   "salepage_id": "12306387",
   "url": "https://www.dot-st.tw/SalePage/Index/12306387",
   "title": "studio CLIP雙面穿LOGO拉鍊針織衫上衣【CLIP BY STAFF】-三色-1090219",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306387/0/639328436263000000?v=1",
-  "current_price": 1743,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306387/0/639330394467370000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 1612,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-11-13",
   "updated_at": "2026-12-16",
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人覺得這個設計很可愛，其中標誌和邊框圖案特別受歡迎。因其溫暖、輕盈的手感而受到讚譽，材質的柔軟質感也備受青睞。許多人發現雙拉鍊易於整理，並且可以方便地以正面和背面兩種方式穿戴。它因可用作開襟衫或針織衫而受到高度讚揚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1655,
-    "to": 1612,
-    "amount": 43,
-    "pct": 2.6
+    "date": "2026-12-16",
+    "from": 1743,
+    "to": 1494,
+    "amount": 249,
+    "pct": 14.3
   }
 }

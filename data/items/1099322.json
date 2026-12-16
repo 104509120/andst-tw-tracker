@@ -4,6 +4,10 @@
     {
       "date": "2026-12-03",
       "price": 2190
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1690
     }
   ],
   "listed_date": "2026-12-02",
@@ -12,13 +16,19 @@
   "salepage_id": "12359037",
   "url": "https://www.dot-st.tw/SalePage/Index/12359037",
   "title": "PAGEBOY【網路限定販售】混金蔥光澤感毛料短版針織上衣-四色-1099322",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359037/0/639326050262000000?v=1",
-  "current_price": 2190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359037/0/639330187939300000?v=1",
+  "current_price": 1690,
   "original_price": 2190,
   "first_seen": "2026-12-03",
-  "min_price": 2190,
+  "min_price": 1690,
   "max_price": 2190,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2190,
+    "to": 1690,
+    "amount": 500,
+    "pct": 22.8
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

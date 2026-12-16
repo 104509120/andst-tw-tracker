@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1190
+    },
+    {
+      "date": "2026-12-16",
+      "price": 833
     }
   ],
   "salepage_id": "12241630",
   "url": "https://www.dot-st.tw/SalePage/Index/12241630",
   "title": "repipi armario蝴蝶結兩用針織手套-三色-1060706",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241630/0/639325824163230000?v=1",
-  "current_price": 1190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241630/0/639330188808270000?v=1",
+  "current_price": 833,
   "original_price": 1190,
-  "min_price": 1190,
+  "min_price": 833,
   "max_price": 1190,
   "listed_date": "2026-10-16",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "リボンデザイン＆REPIPIロゴのレースタグがGIRLYなミトン。\nフィンガーレスでもお使いいただける2wayタイプです◎ この冬大活躍すること間違いなし！",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1190,
+    "to": 833,
+    "amount": 357,
+    "pct": 30.0
+  }
 }

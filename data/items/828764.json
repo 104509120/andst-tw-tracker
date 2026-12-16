@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 3912
+    },
+    {
+      "date": "2026-12-16",
+      "price": 3423
     }
   ],
   "salepage_id": "12298764",
   "url": "https://www.dot-st.tw/SalePage/Index/12298764",
   "title": "studio CLIP雙面羊絨連帽外套-二色-828764",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298764/0/639325835610000000?v=1",
-  "current_price": 3912,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298764/0/639330392102270000?v=1",
+  "current_price": 3423,
   "original_price": 4890,
-  "min_price": 3912,
+  "min_price": 3423,
   "max_price": 4890,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "長度均衡，適合搭配任何底部\n易於穿上的食物外套\n[材質]\n採用柔軟輕盈的羅紋羊毛混紡布料製成。\n它的另一個特點是舒適。\n【設計】\n寬鬆版型、穿著舒適的美食廣場。\n長度易於平衡，可搭配多種風格。\n兜帽可包裹您的臉部，其尺寸適合舒適地貼合在裡面。\n袖子有襯裡，因此您可以在裡面搭配冬季上衣穿著，而不會顯得僵硬。\n外罩\n[造型]\n適合搭配裙子、寬褲等寬鬆下裝。\n我們建議將其與休閒造型搭配。\n\n材質：外層材質：65% 聚酯纖維、28% 羊毛、3% 腈綸、2% 人造絲、2% 尼龍，袖襯：100% 聚酯纖維\n洗滌說明：以淺米色 56 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 4890,
-    "to": 3912,
-    "amount": 978,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 3912,
+    "to": 3423,
+    "amount": 489,
+    "pct": 12.5
   }
 }

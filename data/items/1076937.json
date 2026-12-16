@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1525
     }
   ],
   "salepage_id": "12272873",
   "url": "https://www.dot-st.tw/SalePage/Index/12272873",
-  "title": "RAGEBLUE女2WAY可拆後帶厚底毛絨穆勒鞋-二色-1076937",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272873/0/639325828281970000?v=1",
-  "current_price": 2690,
+  "title": "RAGEBLUE【網路限定價】女2WAY可拆後帶厚底毛絨穆勒鞋-二色-1076937",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272873/0/639330166990170000?v=1",
+  "current_price": 1525,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1525,
   "max_price": 2690,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "ストラップが取り外し可能な2WAY仕様\n\n■ポイント ふわふわなファーとムートンを組み合わせた、存在感のあるアイテム。\nしっかりとボリュームのある厚底仕様なので、脚長効果も抜群。\nヒールとの高低差が少ないので、疲れにくいのもポイント◎ バックストラップは取り外し可能なので、その日の気分やスタイリングに合わせてアレンジ可能です。\n幅広いアイテムと相性が良いので、ロングシーズン活躍すること間違いなしです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2690,
+    "to": 1525,
+    "amount": 1165,
+    "pct": 43.3
+  }
 }

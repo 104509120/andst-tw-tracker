@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 385
+    },
+    {
+      "date": "2026-12-16",
+      "price": 275
     }
   ],
   "salepage_id": "12315355",
   "url": "https://www.dot-st.tw/SalePage/Index/12315355",
   "title": "repipi armario愛心字母毛絨吊飾-十六色-1094783",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315355/0/639325824405930000?v=1",
-  "current_price": 385,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315355/0/639330188279070000?v=1",
+  "current_price": 275,
   "original_price": 550,
-  "min_price": 385,
+  "min_price": 275,
   "max_price": 550,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "蓬鬆的心型吊飾。\n初始飾品和TwinR飾品都很可愛。\n將其掛在腰帶環上或與其他飾物一起放入包中。\n建議您加入 jangle。\n非常適合作為送給朋友和姐妹的配套禮物！\n\n材質：聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 550,
-    "to": 385,
-    "amount": 165,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 385,
+    "to": 275,
+    "amount": 110,
+    "pct": 28.6
   }
 }

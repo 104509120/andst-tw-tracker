@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 225
+    },
+    {
+      "date": "2026-12-16",
+      "price": 180
     }
   ],
   "salepage_id": "11654208",
   "url": "https://www.dot-st.tw/SalePage/Index/11654208",
   "title": "repipi armario可愛圖案印花創意吊飾-二色-647554",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11654208/0/639319126429870000?v=1",
-  "current_price": 225,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11654208/0/639330188157970000?v=1",
+  "current_price": 180,
   "original_price": 450,
-  "min_price": 225,
+  "min_price": 180,
   "max_price": 450,
   "listed_date": "2026-03-25",
   "updated_at": "2026-12-16",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 225,
+    "to": 180,
+    "amount": 45,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

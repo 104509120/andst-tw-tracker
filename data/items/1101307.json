@@ -12,15 +12,19 @@
     {
       "date": "2026-12-04",
       "price": 203
+    },
+    {
+      "date": "2026-12-16",
+      "price": 145
     }
   ],
   "salepage_id": "12316183",
   "url": "https://www.dot-st.tw/SalePage/Index/12316183",
   "title": "studio CLIP聖誕立體光澤貼紙卡片《CHRISTMAS 2026》-四色-1101307",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316183/0/639325067070870000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316183/0/639330391542730000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -39,10 +43,10 @@
     "detail_zh": "傳送有趣、接收快樂的聖誕卡\n貼紙和卡片合而為一！ 「豐滿貼紙卡」現已上市。\n封面上有一張豐滿而有光澤的貼紙，所以你當然可以將它作為卡片贈送，但你也可以將它一張一張地撕下來用作貼紙。\n即使撕下貼紙後也會列印插圖，因此即使撕下後也仍然很可愛。\n可用作筆記型電腦或智慧型手機外殼的裝飾，或作為送給孩子的禮物。\n卡片本身是一個不錯的物品，可以用作小禮物。\n■套裝內容：貼紙卡、信封\n■原產地：韓國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕節聖誕卡貼紙禮物禮物\n\n材質：PVC、PET、紙"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 232,
-    "to": 203,
-    "amount": 29,
-    "pct": 12.5
+    "date": "2026-12-16",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

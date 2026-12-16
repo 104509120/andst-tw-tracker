@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 825
     }
   ],
   "salepage_id": "12318501",
   "url": "https://www.dot-st.tw/SalePage/Index/12318501",
-  "title": "LOWRYS FARM女毛絨皮革質感百搭腰包-三色-1092240",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318501/0/639306194057070000?v=1",
-  "current_price": 1290,
+  "title": "LOWRYS FARM【網路限定價】女毛絨皮革質感百搭腰包-三色-1092240",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318501/0/639330393737530000?v=1",
+  "current_price": 825,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 825,
   "max_price": 1290,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "■設計■\n這款腰包有兩種材質可供選擇：溫暖的蟒蛇材質增強秋冬氣氛，而人造皮革則給人精緻成熟的印象。\n雖然它的尺寸極簡緊湊，但它可以整齊地存放短途外出所需的智慧型手機和迷你錢包等小物品。\n■造型■\n它不僅可以搭配您平常的休閒風格，還可以用作連身裙和半身裙等女性服裝的配件。\n該單品可以以多種方式佈置，例如將其穿在外套外面作為腰部標記。\n\n材質：[Boa 08] 外部材質：聚酯纖維 襯裡：聚酯纖維 [人造皮革 09/58] 外部材質：合成皮革 襯裡：聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 825,
+    "amount": 465,
+    "pct": 36.0
+  }
 }

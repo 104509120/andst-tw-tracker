@@ -8,15 +8,19 @@
     {
       "date": "2026-12-03",
       "price": 995
+    },
+    {
+      "date": "2026-12-16",
+      "price": 925
     }
   ],
   "salepage_id": "12272878",
   "url": "https://www.dot-st.tw/SalePage/Index/12272878",
-  "title": "RAGEBLUE女打褶綁帶後鬆緊寬版短褲-二色-1080256",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272878/0/639325828283800000?v=1",
-  "current_price": 995,
+  "title": "RAGEBLUE【網路限定價】女打褶綁帶後鬆緊寬版短褲-二色-1080256",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272878/0/639330167423630000?v=1",
+  "current_price": 925,
   "original_price": 1990,
-  "min_price": 995,
+  "min_price": 925,
   "max_price": 1990,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1390,
-    "to": 995,
-    "amount": 395,
-    "pct": 28.4
+    "date": "2026-12-16",
+    "from": 995,
+    "to": 925,
+    "amount": 70,
+    "pct": 7.0
   }
 }

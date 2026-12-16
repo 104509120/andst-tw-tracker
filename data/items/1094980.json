@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12290313",
   "url": "https://www.dot-st.tw/SalePage/Index/12290313",
   "title": "JEANASIS斜紋拼接羅紋針織上衣-三色-1094980",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290313/0/639325980229900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290313/0/639330377060470000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 2490,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人發現輕質材料易於穿著，較長的長度增添了時尚的外觀。線條完美，有顯瘦的效果，所以被評價為時尚造型。據說它的用途非常廣泛，可以隨意穿著，也可以整齊穿著。顏色方面，柔和的色調很受歡迎，很多人都說它們很容易與各種搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1890,
-    "to": 1490,
-    "amount": 400,
-    "pct": 21.2
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

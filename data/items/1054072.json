@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 312
+    },
+    {
+      "date": "2026-12-16",
+      "price": 234
     }
   ],
   "salepage_id": "12318662",
   "url": "https://www.dot-st.tw/SalePage/Index/12318662",
   "title": "LAKOLE冬日氣息聖誕玻璃球吊飾B款【LIVING WITH X’MAS】-一色-1054072",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318662/0/639316296438370000?v=1",
-  "current_price": 312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318662/0/639330301028230000?v=1",
+  "current_price": 234,
   "original_price": 390,
-  "min_price": 312,
+  "min_price": 234,
   "max_price": 390,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "玻璃的透明度和串珠圖案使其成為奢華的冬季裝飾。\n為整棵樹增添了優雅的立體感和華麗感。\n燈光照射下，美麗得令人著迷◎\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：玻璃"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 390,
-    "to": 312,
+    "date": "2026-12-16",
+    "from": 312,
+    "to": 234,
     "amount": 78,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

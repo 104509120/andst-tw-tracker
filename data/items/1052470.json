@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1125
     }
   ],
   "salepage_id": "12287604",
   "url": "https://www.dot-st.tw/SalePage/Index/12287604",
-  "title": "LOWRYS FARM女麻花編織翻領針織開襟衫上衣-三色-1052470",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287604/0/639324319145430000?v=1",
-  "current_price": 1690,
+  "title": "LOWRYS FARM【網路限定價】女麻花編織翻領針織開襟衫上衣-三色-1052470",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287604/0/639330393737530000?v=1",
+  "current_price": 1125,
   "original_price": 2290,
-  "min_price": 1690,
+  "min_price": 1125,
   "max_price": 2290,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚開襟衫的輕盈和柔軟，穿著舒適。很多人都說設計簡單，很容易搭配褲子或裙子，而且領口設計特別乾淨，即使扣上連結也不會顯得格格不入。他們也喜歡它寬鬆的輪廓但不過大，許多人說長度很完美。可以用洗衣機清洗也很方便，而且可以以多種方式穿戴而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1690,
-    "amount": 600,
-    "pct": 26.2
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1125,
+    "amount": 565,
+    "pct": 33.4
   }
 }

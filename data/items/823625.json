@@ -12,15 +12,19 @@
     {
       "date": "2026-12-15",
       "price": 4790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2395
     }
   ],
   "salepage_id": "12251804",
   "url": "https://www.dot-st.tw/SalePage/Index/12251804",
   "title": "BARNYARDSTORM馬海毛羅紋毛料針織上衣-四色-823625",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251804/0/639328392751470000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251804/0/639330394418430000?v=1",
+  "current_price": 2395,
   "original_price": 4790,
-  "min_price": 4312,
+  "min_price": 2395,
   "max_price": 4790,
   "listed_date": "2026-11-10",
   "updated_at": "2026-12-16",
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人喜歡柔和的設計和可愛的色彩，稱讚造型的舒適和美觀。很多人都覺得領口線條和長度剛剛好，我們也收到很多評論說很容易搭配褲子或裙子的款式。輕薄保暖的材質很受歡迎，很多人都期待它在春天也能派上用場。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 4790,
-    "to": 4312,
-    "amount": 478,
-    "pct": 10.0
+    "to": 2395,
+    "amount": 2395,
+    "pct": 50.0
   }
 }

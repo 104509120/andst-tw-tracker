@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 825
     }
   ],
   "salepage_id": "12063830",
   "url": "https://www.dot-st.tw/SalePage/Index/12063830",
-  "title": "LOWRYS FARM女輕量多口袋波士頓包-三色-890535",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12063830/0/639325980329900000?v=1",
-  "current_price": 1690,
+  "title": "LOWRYS FARM【網路限定價】女輕量多口袋波士頓包-三色-890535",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12063830/0/639330393737530000?v=1",
+  "current_price": 825,
   "original_price": 2290,
-  "min_price": 1555,
+  "min_price": 825,
   "max_price": 2290,
   "listed_date": "2026-08-12",
   "updated_at": "2026-12-16",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1690,
-    "amount": 600,
-    "pct": 26.2
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 825,
+    "amount": 865,
+    "pct": 51.2
   },
   "jp": {
     "checked_at": "2026-12-01",

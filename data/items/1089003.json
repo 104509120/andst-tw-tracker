@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 2490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2290
     }
   ],
   "salepage_id": "12290301",
   "url": "https://www.dot-st.tw/SalePage/Index/12290301",
   "title": "JEANASIS復古抽繩褲腳寬版燈芯絨長褲-四色-1089003",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290301/0/639328392224030000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290301/0/639330394467370000?v=1",
+  "current_price": 2290,
   "original_price": 3490,
   "min_price": 2212,
   "max_price": 3490,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都稱讚燈芯絨褲的柔軟舒適。我們收到了很多評論，認為輪廓很漂亮，可以收緊下擺的設計很方便，可以享受多種穿著方式。它還有多種顏色可供選擇，其中黑色、象牙色和棕色尤其受歡迎。較長的長度對於個子較高的人來說也是一個優點，而且很多人都說可調節的下擺非常實用。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3490,
-    "to": 2212,
-    "amount": 1278,
-    "pct": 36.6
+    "date": "2026-12-16",
+    "from": 2490,
+    "to": 2290,
+    "amount": 200,
+    "pct": 8.0
   }
 }

@@ -4,6 +4,10 @@
     {
       "date": "2026-12-03",
       "price": 3983
+    },
+    {
+      "date": "2026-12-16",
+      "price": 3414
     }
   ],
   "listed_date": "2026-12-02",
@@ -12,13 +16,19 @@
   "salepage_id": "12356844",
   "url": "https://www.dot-st.tw/SalePage/Index/12356844",
   "title": "RAGEBLUE男復古刷色迷彩立領連帽夾克外套-二色-1088464",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12356844/0/639319017978200000?v=1",
-  "current_price": 3983,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12356844/0/639330168011000000?v=1",
+  "current_price": 3414,
   "original_price": 5690,
   "first_seen": "2026-12-03",
-  "min_price": 3983,
+  "min_price": 3414,
   "max_price": 5690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3983,
+    "to": 3414,
+    "amount": 569,
+    "pct": 14.3
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

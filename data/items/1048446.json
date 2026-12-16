@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 232
+    },
+    {
+      "date": "2026-12-16",
+      "price": 174
     }
   ],
   "salepage_id": "12318624",
   "url": "https://www.dot-st.tw/SalePage/Index/12318624",
   "title": "LAKOLE拐杖糖造型迷你聖誕吊飾【LIVING WITH X’MAS】-一色-1048446",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318624/0/639316296438370000?v=1",
-  "current_price": 232,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318624/0/639330301117970000?v=1",
+  "current_price": 174,
   "original_price": 290,
-  "min_price": 232,
+  "min_price": 174,
   "max_price": 290,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "柺杖糖形狀的迷你裝飾品。\n對於一棵小樹來說，它的尺寸非常完美。\n這將是樹上可愛又引人注目的口音◎\n・請掛在小樹或花環上進行裝飾。\n*由於製造過程的原因，長度可能會略有不同。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：塑膠"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 290,
-    "to": 232,
+    "date": "2026-12-16",
+    "from": 232,
+    "to": 174,
     "amount": 58,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 3294
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2745
     }
   ],
   "salepage_id": "12285050",
   "url": "https://www.dot-st.tw/SalePage/Index/12285050",
   "title": "GLOBAL WORK男GUARDTECH輕盈保暖羽絨混合大衣外套-一色-681183",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285050/0/639318960370670000?v=1",
-  "current_price": 3294,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285050/0/639330192368700000?v=1",
+  "current_price": 2745,
   "original_price": 5490,
-  "min_price": 3294,
+  "min_price": 2745,
   "max_price": 5490,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -34,10 +38,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 5490,
-    "to": 3294,
-    "amount": 2196,
-    "pct": 40.0
+    "date": "2026-12-16",
+    "from": 3294,
+    "to": 2745,
+    "amount": 549,
+    "pct": 16.7
   }
 }

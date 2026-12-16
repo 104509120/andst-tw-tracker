@@ -4,6 +4,10 @@
     {
       "date": "2026-12-04",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "listed_date": "2026-12-03",
@@ -12,13 +16,19 @@
   "salepage_id": "12360673",
   "url": "https://www.dot-st.tw/SalePage/Index/12360673",
   "title": "repipi armario水洗半拉鍊大學T-三色-1097672",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360673/0/639325824625970000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360673/0/639330188481130000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "first_seen": "2026-12-04",
-  "min_price": 2290,
+  "min_price": 1290,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2290,
+    "to": 1290,
+    "amount": 1000,
+    "pct": 43.7
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 996
+    },
+    {
+      "date": "2026-12-16",
+      "price": 925
     }
   ],
   "salepage_id": "12221927",
   "url": "https://www.dot-st.tw/SalePage/Index/12221927",
-  "title": "RAGEBLUE【品牌好友｜曾敬驊 江齊著用款】女雙打褶皮革五分褲-二色-1066695",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221927/0/639324991864230000?v=1",
-  "current_price": 996,
+  "title": "RAGEBLUE【網路限定價】【品牌好友｜曾敬驊 江齊著用款】女雙打褶皮革五分褲-二色-1066695",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221927/0/639330166673870000?v=1",
+  "current_price": 925,
   "original_price": 2490,
-  "min_price": 996,
+  "min_price": 925,
   "max_price": 2490,
   "listed_date": "2026-10-08",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1245,
-    "to": 996,
-    "amount": 249,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 996,
+    "to": 925,
+    "amount": 71,
+    "pct": 7.1
   },
   "jp": {
     "checked_at": "2026-12-01",

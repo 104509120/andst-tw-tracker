@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 1393
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1194
     }
   ],
   "salepage_id": "12284482",
   "url": "https://www.dot-st.tw/SalePage/Index/12284482",
   "title": "studio CLIP混色鏤空花紋針織套頭衫上衣-三色-1090123",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284482/0/639329289625100000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284482/0/639330394450870000?v=1",
+  "current_price": 1194,
   "original_price": 1990,
-  "min_price": 1312,
+  "min_price": 1194,
   "max_price": 1990,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -43,10 +47,10 @@
     "review_ja": "良い点\n多くの方が透かし編みのデザインを素敵だと感じており、特にグレージュやグリーンの色合いが好評です。着用時のゆとりや、インナーによって変わる雰囲気を楽しめる点が評価されています。襟元のデザインや丈感も良いとの意見が多く、コーディネートの幅が広がることが喜ばれています。セールでの購入や、可愛いディスプレイに惹かれた方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1355,
-    "to": 1312,
-    "amount": 43,
-    "pct": 3.2
+    "date": "2026-12-16",
+    "from": 1393,
+    "to": 1194,
+    "amount": 199,
+    "pct": 14.3
   }
 }

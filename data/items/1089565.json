@@ -12,6 +12,10 @@
     {
       "date": "2026-12-15",
       "price": 890
+    },
+    {
+      "date": "2026-12-16",
+      "price": 690
     }
   ],
   "listed_date": "2026-11-26",
@@ -20,18 +24,18 @@
   "salepage_id": "12336845",
   "url": "https://www.dot-st.tw/SalePage/Index/12336845",
   "title": "repipi armario童立體品牌字母水鑽刺繡大學T-四色-1089565",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336845/0/639328392334400000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336845/0/639330394483530000?v=1",
+  "current_price": 690,
   "original_price": 1290,
   "first_seen": "2026-11-27",
-  "min_price": 712,
+  "min_price": 690,
   "max_price": 1290,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 712,
-    "amount": 578,
-    "pct": 44.8
+    "date": "2026-12-16",
+    "from": 890,
+    "to": 690,
+    "amount": 200,
+    "pct": 22.5
   },
   "jp": {
     "checked_at": "2026-12-07",

@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 483
     }
   ],
   "salepage_id": "12302581",
   "url": "https://www.dot-st.tw/SalePage/Index/12302581",
   "title": "studio CLIP日本製2027動物大遊行壁掛月曆-一色-1050554",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302581/0/639325067040530000?v=1",
-  "current_price": 690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302581/0/639330391031900000?v=1",
+  "current_price": 483,
   "original_price": 690,
-  "min_price": 690,
+  "min_price": 483,
   "max_price": 690,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "每年熱門的動物巡遊系列\n每年都非常受歡迎！中島亮司繪製的「動物遊行」系列掛曆。\n每個月都會出現不同的動物，讓翻閱日曆變得有趣。\n最後一週將有當月和下個月的動物遊行。\n簡單可愛的經典日曆，大人也可以使用。\n■原產地：日本\n■規格\n・一月開始\n・週一開始\n壁掛日曆 週一開始 緊湊型動物遊行 Ryoji Nakajima\n\n材質：紙"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 690,
+    "to": 483,
+    "amount": 207,
+    "pct": 30.0
+  }
 }

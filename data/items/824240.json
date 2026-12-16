@@ -20,13 +20,17 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 425
     }
   ],
   "salepage_id": "12128450",
   "url": "https://www.dot-st.tw/SalePage/Index/12128450",
-  "title": "LOWRYS FARM女2WAY兩穿漸層格紋襯衫-四色-824240",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128450/0/639328594106730000?v=1",
-  "current_price": 590,
+  "title": "LOWRYS FARM【網路限定價】女2WAY兩穿漸層格紋襯衫-四色-824240",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128450/0/639330394298770000?v=1",
+  "current_price": 425,
   "original_price": 1990,
   "min_price": 412,
   "max_price": 1990,
@@ -35,11 +39,11 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-11",
+    "date": "2026-12-16",
     "from": 590,
-    "to": 412,
-    "amount": 178,
-    "pct": 30.2
+    "to": 425,
+    "amount": 165,
+    "pct": 28.0
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 6090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2436
     }
   ],
   "salepage_id": "12251793",
   "url": "https://www.dot-st.tw/SalePage/Index/12251793",
   "title": "BARNYARDSTORM混色織紋口袋西裝背心外套-二色-799632",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251793/0/639328392751470000?v=1",
-  "current_price": 6090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251793/0/639330394418430000?v=1",
+  "current_price": 2436,
   "original_price": 6090,
   "min_price": 2412,
   "max_price": 6090,
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人覺得柔軟輕薄的布料穿著舒適，很多人說簡單的設計與他們的服裝相得益彰。它具有遮蓋體型的效果，尤其在秋冬季節被認為是實用單品。它們易於搭配的顏色和形狀很受歡迎，預計可用於各種場合。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 6090,
-    "to": 2412,
-    "amount": 3678,
-    "pct": 60.4
+    "to": 2436,
+    "amount": 3654,
+    "pct": 60.0
   }
 }

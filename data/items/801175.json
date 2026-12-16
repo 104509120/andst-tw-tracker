@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 10490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 5245
     }
   ],
   "salepage_id": "12251794",
   "url": "https://www.dot-st.tw/SalePage/Index/12251794",
   "title": "BARNYARDSTORM防潑水立領口袋夾克外套-一色-801175",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251794/0/639328392751470000?v=1",
-  "current_price": 10490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251794/0/639330394418430000?v=1",
+  "current_price": 5245,
   "original_price": 10490,
-  "min_price": 6555,
+  "min_price": 5245,
   "max_price": 10490,
   "listed_date": "2026-11-10",
   "updated_at": "2026-12-16",
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人欣賞卡其棕色的平靜色彩和防水特性。許多人認為它重量輕、穿著舒適，而且布料觸感良好，並且由於可以在從休閒到時尚的各種場合使用而受到歡迎。設計方面，不少人評價無風帽、金色拉鍊、側邊金色扣環很時尚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 10490,
-    "to": 7312,
-    "amount": 3178,
-    "pct": 30.3
+    "to": 5245,
+    "amount": 5245,
+    "pct": 50.0
   }
 }

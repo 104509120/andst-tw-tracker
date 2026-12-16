@@ -20,13 +20,17 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12195811",
   "url": "https://www.dot-st.tw/SalePage/Index/12195811",
   "title": "repipi armario復古牛仔丹寧連帽雙拉鍊短版外套-二色-1046901",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195811/0/639328392320400000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195811/0/639330394369000000?v=1",
+  "current_price": 1290,
   "original_price": 2890,
   "min_price": 1212,
   "max_price": 2890,
@@ -35,11 +39,11 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-16",
     "from": 1490,
-    "to": 1212,
-    "amount": 278,
-    "pct": 18.7
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-12-01",

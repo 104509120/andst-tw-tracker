@@ -8,21 +8,31 @@
     {
       "date": "2026-12-05",
       "price": 3890
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2990
     }
   ],
   "salepage_id": "12169938",
   "url": "https://www.dot-st.tw/SalePage/Index/12169938",
   "title": "HARE【品牌好友｜曾敬驊 江齊著用款】女蕾絲抓褶拼接尼龍後鬆緊長裙-二色-1063458",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169938/0/639328392441130000?v=1",
-  "current_price": 3890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169938/0/639330245487970000?v=1",
+  "current_price": 2990,
   "original_price": 4890,
-  "min_price": 3855,
+  "min_price": 2990,
   "max_price": 4890,
   "listed_date": "2026-09-18",
   "updated_at": "2026-12-16",
   "brand": "HARE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3890,
+    "to": 2990,
+    "amount": 900,
+    "pct": 23.1
+  },
   "jp": {
     "checked_at": "2026-12-06",
     "resolver_version": 2,

@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2723
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1945
     }
   ],
   "salepage_id": "12278200",
   "url": "https://www.dot-st.tw/SalePage/Index/12278200",
   "title": "studio CLIP【官網/統一時代限定】短版蝙蝠袖風衣外套《natural by clip》-二色-1078465",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278200/0/639319749295000000?v=1",
-  "current_price": 2723,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278200/0/639330390272370000?v=1",
+  "current_price": 1945,
   "original_price": 3890,
-  "min_price": 2723,
+  "min_price": 1945,
   "max_price": 3890,
   "listed_date": "2026-11-03",
   "updated_at": "2026-12-16",
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3890,
-    "to": 2723,
-    "amount": 1167,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 2723,
+    "to": 1945,
+    "amount": 778,
+    "pct": 28.6
   }
 }

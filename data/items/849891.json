@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 596
     }
   ],
   "salepage_id": "12268762",
   "url": "https://www.dot-st.tw/SalePage/Index/12268762",
   "title": "repipi armario童假兩件一字領針織上衣-三色-849891",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268762/0/639328392320400000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268762/0/639330394434600000?v=1",
+  "current_price": 596,
   "original_price": 1490,
-  "min_price": 612,
+  "min_price": 596,
   "max_price": 1490,
   "listed_date": "2026-10-29",
   "updated_at": "2026-12-16",
@@ -42,10 +46,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 790,
-    "to": 612,
-    "amount": 178,
-    "pct": 22.5
+    "to": 596,
+    "amount": 194,
+    "pct": 24.6
   }
 }

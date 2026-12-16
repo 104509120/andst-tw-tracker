@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 312
+    },
+    {
+      "date": "2026-12-16",
+      "price": 234
     }
   ],
   "salepage_id": "12318613",
   "url": "https://www.dot-st.tw/SalePage/Index/12318613",
   "title": "LAKOLE透明感立體聖誕搖搖馬吊飾【LIVING WITH X’MAS】-一色-1048378",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318613/0/639316296447300000?v=1",
-  "current_price": 312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318613/0/639330301946130000?v=1",
+  "current_price": 234,
   "original_price": 390,
-  "min_price": 312,
+  "min_price": 234,
   "max_price": 390,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "具有美麗透明壓克力的立體搖馬裝飾。\n您不僅可以將它裝飾在樹上，而且我們還建議保持原樣。\n*由於產品的性質，閃光可能會脫落，但這不會在使用中造成任何問題。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：主體：亞克力"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 390,
-    "to": 312,
+    "date": "2026-12-16",
+    "from": 312,
+    "to": 234,
     "amount": 78,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

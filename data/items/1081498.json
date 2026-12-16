@@ -12,6 +12,10 @@
     {
       "date": "2026-12-15",
       "price": 2312
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2023
     }
   ],
   "listed_date": "2026-11-26",
@@ -20,18 +24,18 @@
   "salepage_id": "12339039",
   "url": "https://www.dot-st.tw/SalePage/Index/12339039",
   "title": "studio CLIP純棉褲腳波浪蕾絲直筒長褲-三色-1081498",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12339039/0/639328435783530000?v=1",
-  "current_price": 2312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12339039/0/639330394499630000?v=1",
+  "current_price": 2023,
   "original_price": 2890,
   "first_seen": "2026-11-27",
   "min_price": 1912,
   "max_price": 2890,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2890,
-    "to": 1912,
-    "amount": 978,
-    "pct": 33.8
+    "date": "2026-12-16",
+    "from": 2312,
+    "to": 2023,
+    "amount": 289,
+    "pct": 12.5
   },
   "jp": {
     "checked_at": "2026-12-05",

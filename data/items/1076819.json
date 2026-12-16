@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 763
     }
   ],
   "salepage_id": "12324602",
   "url": "https://www.dot-st.tw/SalePage/Index/12324602",
   "title": "studio CLIP立體顆粒針織漁夫帽-二色-1076819",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324602/0/639307821538270000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324602/0/639330391392470000?v=1",
+  "current_price": 763,
   "original_price": 1090,
-  "min_price": 1090,
+  "min_price": 763,
   "max_price": 1090,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "具有立體感且保持形狀的漁夫帽\n[材質]\n由柔軟紗線和保暖紗線製成的標準形狀針織漁夫帽。\n【設計】\n緊湊的輪廓和短帽簷，可輕鬆搭配寬鬆的外套。\n由於經過熱處理，因此可以很好地保持其形狀，並且易於操作而不會變形。\n[造型]\n雖然很時尚，但基礎色很容易搭配你平常的服裝。\n\n材質：62% 聚酯纖維、31% 腈綸、5% 羊毛、2% 聚氨酯"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1090,
+    "to": 763,
+    "amount": 327,
+    "pct": 30.0
+  }
 }

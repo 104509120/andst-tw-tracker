@@ -4,6 +4,10 @@
     {
       "date": "2026-12-04",
       "price": 1790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "listed_date": "2026-12-03",
@@ -12,13 +16,19 @@
   "salepage_id": "12360540",
   "url": "https://www.dot-st.tw/SalePage/Index/12360540",
   "title": "Heather千鳥格紋蕾絲拼接排釦針織上衣-三色-1096515",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360540/0/639319743119730000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360540/0/639330282792470000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "first_seen": "2026-12-04",
-  "min_price": 1790,
+  "min_price": 1290,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1790,
+    "to": 1290,
+    "amount": 500,
+    "pct": 27.9
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

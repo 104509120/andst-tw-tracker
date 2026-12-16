@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 825
     }
   ],
   "salepage_id": "12287606",
   "url": "https://www.dot-st.tw/SalePage/Index/12287606",
-  "title": "LOWRYS FARM女可踩後跟蓬鬆鋪棉休閒鞋-三色-1057250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287606/0/639322620205870000?v=1",
-  "current_price": 1290,
+  "title": "LOWRYS FARM【網路限定價】女可踩後跟蓬鬆鋪棉休閒鞋-三色-1057250",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287606/0/639330393737530000?v=1",
+  "current_price": 825,
   "original_price": 1690,
-  "min_price": 1290,
+  "min_price": 825,
   "max_price": 1690,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人都欣賞這些可愛的設計，其中圓點和豹紋圖案尤其受歡迎。它們也因舒適、輕盈和溫暖而廣受歡迎。據說它也很有吸引力，因為它具有防水性，可以輕鬆搭配休閒服裝。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1290,
-    "amount": 400,
-    "pct": 23.7
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 825,
+    "amount": 465,
+    "pct": 36.0
   }
 }

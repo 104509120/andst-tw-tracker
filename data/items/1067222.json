@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 392
+    },
+    {
+      "date": "2026-12-16",
+      "price": 294
     }
   ],
   "salepage_id": "12318703",
   "url": "https://www.dot-st.tw/SalePage/Index/12318703",
   "title": "LAKOLE聖誕銀色玻璃珠聖誕樹擺飾【LIVING WITH X’MAS】-一色-1067222",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318703/0/639325999813200000?v=1",
-  "current_price": 392,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318703/0/639330301859800000?v=1",
+  "current_price": 294,
   "original_price": 490,
-  "min_price": 392,
+  "min_price": 294,
   "max_price": 490,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "手工將小珠子一顆一顆黏貼而成的大氣樹形裝飾品。\n由於底部是平坦的，您可以將其放置在您最喜歡的外國書籍的頂部或架子上，將其作為桌面物品展示。\n雖然結構緊湊，但存在感很強，是冬季室內裝潢的必備單品。\n*由於是使用天然材料手工製作，因此尺寸和質地可能存在輕微的個體差異。\n*請小心搬運，撞擊可能會造成損壞。\n*請注意，如果受潮，顏色可能會褪色。\n*請在平坦的地方使用，請勿靠近火源。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：中密度纖維板"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 490,
-    "to": 392,
+    "date": "2026-12-16",
+    "from": 392,
+    "to": 294,
     "amount": 98,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

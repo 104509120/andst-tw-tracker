@@ -16,6 +16,10 @@
     {
       "date": "2026-12-15",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1690
     }
   ],
   "listed_date": "2026-11-27",
@@ -24,18 +28,18 @@
   "salepage_id": "12343779",
   "url": "https://www.dot-st.tw/SalePage/Index/12343779",
   "title": "PAGEBOY男女PBLIM系列立體花朵刺繡刷毛大學T上衣-二色-1096051",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343779/0/639328392319730000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343779/0/639330394499630000?v=1",
+  "current_price": 1690,
   "original_price": 2690,
   "first_seen": "2026-11-28",
-  "min_price": 1812,
+  "min_price": 1690,
   "max_price": 2690,
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "from": 1990,
-    "to": 1812,
-    "amount": 178,
-    "pct": 8.9
+    "to": 1690,
+    "amount": 300,
+    "pct": 15.1
   },
   "jp": {
     "checked_at": "2026-12-01",

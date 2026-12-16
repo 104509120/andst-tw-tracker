@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 516
     }
   ],
   "salepage_id": "12147524",
   "url": "https://www.dot-st.tw/SalePage/Index/12147524",
   "title": "repipi armario童翅膀愛心刺繡寬版長袖T恤上衣-四色-1067309",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147524/0/639328392334400000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147524/0/639330394316430000?v=1",
+  "current_price": 516,
   "original_price": 1290,
   "min_price": 412,
   "max_price": 1290,
@@ -31,11 +35,11 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-16",
     "from": 590,
-    "to": 412,
-    "amount": 178,
-    "pct": 30.2
+    "to": 516,
+    "amount": 74,
+    "pct": 12.5
   },
   "jp": {
     "checked_at": "2026-12-01",

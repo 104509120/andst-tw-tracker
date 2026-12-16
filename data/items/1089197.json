@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1014
     }
   ],
   "salepage_id": "12272888",
   "url": "https://www.dot-st.tw/SalePage/Index/12272888",
   "title": "RAGEBLUE男復古圖騰鉚釘皮帶-二色-1089197",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272888/0/639305077465000000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272888/0/639330168017100000?v=1",
+  "current_price": 1014,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1014,
   "max_price": 1690,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "スタッズデザインがシンプルなコーデのアクセントに\n\n■ポイント リアルなレザー調の質感を再現したPUレザー素材を使用し、見た目の重厚感と扱いやすさを両立した一本。\nモチーフ調に打ち込んだスタッズデザインがアクセントになり、シンプルなコーディネートにも程よいアクセントを加えてくれます。\nバックルも全体の風合いに合わせて、ヴィンテージ感ある仕上げにまとめ、小物からコーデの完成度を高められます。\n穴の数も多めに施したので、様々なご体型の方に楽しんで頂けます。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1014,
+    "amount": 676,
+    "pct": 40.0
+  }
 }

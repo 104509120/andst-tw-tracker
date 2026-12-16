@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2490
     }
   ],
   "salepage_id": "12301579",
   "url": "https://www.dot-st.tw/SalePage/Index/12301579",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列輕量保暖絎縫夾克外套-三色-1047398",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301579/0/639328594030900000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301579/0/639330377738370000?v=1",
+  "current_price": 2490,
   "original_price": 3990,
-  "min_price": 2990,
+  "min_price": 2490,
   "max_price": 3990,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "■材質\n它採用 Adastria 獨特的合成纖維填充物（Air Thermal），重量輕、體積大且保暖。\n外層材質採用尼龍塔絲隆材質，質感柔軟，並經過防水處理。\n■設計\n這是一款以野戰夾克為基礎的絎縫夾克。\n這一季，絎縫的圖案稍微小一些，以免太隨便。\n胸前採用暖手帽衫或大帽衫，領子採用燈芯絨材質，給人一種溫暖的感覺。\n由於它有下巴翻蓋，因此您也可以將其變成領子。\n中長款使其不會顯得過大，打造出連貫的整體輪廓。\n\n材質： 外層材質：100% 尼龍 襯裡：100% 聚酯纖維 填充物：100% 聚酯纖維 其他布料：100% 棉\n洗滌說明：用 Beige 52 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 2990,
-    "amount": 1000,
-    "pct": 25.1
+    "date": "2026-12-16",
+    "from": 2990,
+    "to": 2490,
+    "amount": 500,
+    "pct": 16.7
   }
 }

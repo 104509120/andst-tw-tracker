@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 414
     }
   ],
   "salepage_id": "12318645",
   "url": "https://www.dot-st.tw/SalePage/Index/12318645",
   "title": "LAKOLE聖誕乾燥松果花圈吊飾18cm【LIVING WITH X’MAS】-一色-1051994",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318645/0/639307062698530000?v=1",
-  "current_price": 690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318645/0/639330301307600000?v=1",
+  "current_price": 414,
   "original_price": 690,
-  "min_price": 690,
+  "min_price": 414,
   "max_price": 690,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "由松果等天然材料製成的乾燥花環。\n它配有一條繩子，因此您可以將其掛在房間的入口或牆壁上，也可以保持原樣。\n這是一件很棒的家居用品或作為聖誕節禮物。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：主體：聚乙烯樹脂、松果、柳木、聚氯乙烯樹脂（PVC）、天然草"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 690,
+    "to": 414,
+    "amount": 276,
+    "pct": 40.0
+  }
 }

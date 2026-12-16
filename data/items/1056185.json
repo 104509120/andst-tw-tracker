@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 632
     }
   ],
   "salepage_id": "12318587",
   "url": "https://www.dot-st.tw/SalePage/Index/12318587",
   "title": "LAKOLE皺褶立體設計柔軟毛毯-二色-1056185",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318587/0/639306943703500000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318587/0/639330301249730000?v=1",
+  "current_price": 632,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 632,
   "max_price": 790,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "柔軟的毯子，採用褶皺立體設計，可融入您的房間。\n最有特色的是立體、聚攏的設計，不僅看起來時尚，而且觸感舒適。\n蓬鬆柔軟的布料含有充足的空氣，輕柔溫暖地包裹著你冰冷的身體。\n*本產品表面經過拉絲處理，因此塗層可能會因摩擦或洗滌而變得混亂。\n*請使用洗衣網。\n*請勿與其他物品一起洗滌，否則可能會褪色。\n*長時間潮濕可能會導致褪色或變色。\n*請避免使用烘乾機。\n\n材質：聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 632,
+    "amount": 158,
+    "pct": 20.0
+  }
 }

@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1325
     }
   ],
   "salepage_id": "12270221",
   "url": "https://www.dot-st.tw/SalePage/Index/12270221",
-  "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列長毛絨圓領針織上衣罩衫-五色-1094319",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270221/0/639319743227500000?v=1",
-  "current_price": 1990,
+  "title": "LOWRYS FARM【網路限定價】【LFM(U)】男女UNISEX系列長毛絨圓領針織上衣罩衫-五色-1094319",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270221/0/639330393737530000?v=1",
+  "current_price": 1325,
   "original_price": 2490,
-  "min_price": 1990,
+  "min_price": 1325,
   "max_price": 2490,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1990,
-    "amount": 500,
-    "pct": 20.1
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1325,
+    "amount": 665,
+    "pct": 33.4
   }
 }

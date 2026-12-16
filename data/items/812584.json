@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 3990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2825
     }
   ],
   "salepage_id": "12301574",
   "url": "https://www.dot-st.tw/SalePage/Index/12301574",
-  "title": "LOWRYS FARM【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列經典翻領造型長版大衣-三色-812584",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301574/0/639319743227500000?v=1",
-  "current_price": 3990,
+  "title": "LOWRYS FARM【網路限定價】【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列經典翻領造型長版大衣-三色-812584",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301574/0/639330393737530000?v=1",
+  "current_price": 2825,
   "original_price": 4990,
-  "min_price": 3990,
+  "min_price": 2825,
   "max_price": 4990,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "■材質\n以聚酯纖維為原料，具有仿毛外觀、質地柔軟的仿毛布料。\n由於雙面拉絲，這種材料具有獨特的溫暖外觀。\n■設計\n這是一款立領設計的半雙立領大衣。\n本季以切斯特外套為基礎，胸前設有暖手口袋，腰部設有帶翻蓋的口袋，打造傳統風格。\n高立領和袖口翻折的燈籠袖，給人一種適度時尚和成熟的感覺。\n關閉正面並提起衣領可以讓您的頸部保持溫暖，並且您可以不戴圍巾穿戴它。\n\n材質：[黑色 10、棕色 59] 外層材質：80% 聚酯纖維、10% 腈綸、10% 人造絲 襯裡：100% 聚酯纖維 [灰色 18] 外層材質：97% 聚酯纖維、3% 聚氨酯 襯裡：100% 聚酯纖維\n洗滌說明：用 Brown 59 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 4990,
-    "to": 3990,
-    "amount": 1000,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 3990,
+    "to": 2825,
+    "amount": 1165,
+    "pct": 29.2
   }
 }

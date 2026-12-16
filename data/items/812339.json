@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1990
     }
   ],
   "salepage_id": "12321982",
   "url": "https://www.dot-st.tw/SalePage/Index/12321982",
   "title": "LOWRYS FARM女蓬鬆保暖立領中長版大衣-三色-812339",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12321982/0/639306979970130000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12321982/0/639330378742030000?v=1",
+  "current_price": 1990,
   "original_price": 3990,
-  "min_price": 3990,
+  "min_price": 1990,
   "max_price": 3990,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "■材質■\n質地柔軟溫暖的迷人單品。\n它採用長條質地製成，因此蓬鬆、蓬鬆，但穿著輕便舒適。\n蓬鬆的材質很容易吸收空氣，穿著起來既溫暖又輕便。\n■設計■\n如果你把羈扣一直扣到脖子上，你就不需要圍巾來禦寒、讓臉變小了。\n開啟紐帶並折疊衣領，營造出不同的外觀。\n重點是穿著時所形成的寬鬆圓潤的輪廓。\n長度足以遮蓋您的臀部，遮蓋您的身體，同時仍讓您活動自如。\n■造型■\n它採用寬鬆的oversized設計，袖子周圍有足夠的空間，所以即使裡面穿厚針織物或運動衫，也可以穿得不會感覺笨重。\n由於它是一件寬鬆的外套，因此透過將底部收緊或拉直，可以打造出今年典型的銳利而有男子氣概的外觀。\n\nMaterial: Outer material: 100% polyester Lining: 100% polyester\n洗滌說明：用 Brown 55 測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3990,
+    "to": 1990,
+    "amount": 2000,
+    "pct": 50.1
+  }
 }

@@ -4,6 +4,10 @@
     {
       "date": "2026-12-13",
       "price": 1196
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1125
     }
   ],
   "listed_date": "2026-03-20",
@@ -11,14 +15,20 @@
   "brand": "RAGEBLUE",
   "salepage_id": "11635179",
   "url": "https://www.dot-st.tw/SalePage/Index/11635179",
-  "title": "RAGEBLUE女修身方頭粗跟中筒靴-一色-648075",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11635179/0/639330148182300000?v=1",
-  "current_price": 1196,
+  "title": "RAGEBLUE【網路限定價】女修身方頭粗跟中筒靴-一色-648075",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11635179/0/639330167328300000?v=1",
+  "current_price": 1125,
   "original_price": 2990,
   "first_seen": "2026-12-13",
-  "min_price": 1196,
+  "min_price": 1125,
   "max_price": 2990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1196,
+    "to": 1125,
+    "amount": 71,
+    "pct": 5.9
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

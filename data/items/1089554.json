@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1890
     }
   ],
   "salepage_id": "12290309",
   "url": "https://www.dot-st.tw/SalePage/Index/12290309",
   "title": "JEANASIS混紡滿版提花V領針織上衣-三色-1089554",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290309/0/639319743227500000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290309/0/639330377125730000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2290,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人覺得黑色和冬日圖案的針織設計很可愛，被稱讚薄而保暖。它因其較短的長度和美麗的頸部形狀而特別受歡迎。它也因其不刺痛的質地和易於平衡您的風格而受到高度讚揚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2690,
-    "to": 2290,
+    "date": "2026-12-16",
+    "from": 2290,
+    "to": 1890,
     "amount": 400,
-    "pct": 14.9
+    "pct": 17.5
   }
 }

@@ -15,27 +15,27 @@
     },
     {
       "date": "2026-12-16",
-      "price": 894
+      "price": 745
     }
   ],
   "salepage_id": "12142577",
   "url": "https://www.dot-st.tw/SalePage/Index/12142577",
   "title": "GLOBAL WORK女質感纖維感舒適窄長裙-三色-684550",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12142577/0/639329305843170000?v=1",
-  "current_price": 894,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12142577/0/639330394316430000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 755,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-09-09",
   "updated_at": "2026-12-16",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 894,
-    "to": 812,
-    "amount": 82,
-    "pct": 9.2
+    "date": "2026-12-16",
+    "from": 812,
+    "to": 745,
+    "amount": 67,
+    "pct": 8.3
   },
   "jp": {
     "checked_at": "2026-12-01",

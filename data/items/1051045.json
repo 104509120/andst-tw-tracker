@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 990
     }
   ],
   "salepage_id": "12287603",
   "url": "https://www.dot-st.tw/SalePage/Index/12287603",
   "title": "LOWRYS FARM女柔軟親膚格紋流蘇長披肩圍巾-三色-1051045",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287603/0/639323354269400000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287603/0/639330378508000000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "■設計■\n水牛格紋系列披肩，觸感柔軟，有體積感。\n只需將它戴在肩上即可彰顯個性，而當您將其繞在脖子上時，它會形成包裹臉部的體積，讓您的臉看起來更小。\n\n材質：98%聚酯纖維2%尼龍",
     "review_zh": "優點\n很多人都喜歡毛茸茸、可愛的設計和舒適的感覺。它因其保暖性和抗靜電性而廣受歡迎，預計將成為有用的單品，尤其是在冬天。人們也喜歡大尺寸，有人說它很容易搭配各種服裝。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 2694
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2245
     }
   ],
   "salepage_id": "12244514",
   "url": "https://www.dot-st.tw/SalePage/Index/12244514",
   "title": "RAGEBLUE男皮革拼接鉚釘牛仔丹寧外套-二色-1073722",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244514/0/639328389094900000?v=1",
-  "current_price": 2694,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244514/0/639330394401570000?v=1",
+  "current_price": 2245,
   "original_price": 4490,
-  "min_price": 2512,
+  "min_price": 2245,
   "max_price": 4490,
   "listed_date": "2026-10-16",
   "updated_at": "2026-12-16",
@@ -41,10 +45,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 2694,
-    "to": 2512,
-    "amount": 182,
-    "pct": 6.8
+    "to": 2245,
+    "amount": 449,
+    "pct": 16.7
   }
 }

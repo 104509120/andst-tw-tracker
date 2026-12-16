@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1825
     }
   ],
   "salepage_id": "12256520",
   "url": "https://www.dot-st.tw/SalePage/Index/12256520",
-  "title": "LOWRYS FARM女彈性收腰荷葉針織迷你洋裝-三色-1070405",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256520/0/639325980078430000?v=1",
-  "current_price": 2490,
+  "title": "LOWRYS FARM【網路限定價】女彈性收腰荷葉針織迷你洋裝-三色-1070405",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256520/0/639330393737530000?v=1",
+  "current_price": 1825,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1825,
   "max_price": 2490,
   "listed_date": "2026-10-21",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "■素材■ アクリル、ポリエステルのストレッチ混で毛足のある程よいふんわり感のある糸です。\n毛足もあり優しい感じの色が特徴です。\n■デザイン■ ウエストのゴムディティールがポイントでブラウジングができるデザインのニットワンピースです。\n肩にタック、袖口はパフスリーブでふんわりした袖のシルエット。\n裾はフリルが可愛いく１枚でも充分に決まるおすすめの１枚です。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2490,
+    "to": 1825,
+    "amount": 665,
+    "pct": 26.7
+  }
 }

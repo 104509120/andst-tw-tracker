@@ -4,6 +4,10 @@
     {
       "date": "2026-12-11",
       "price": 3703
+    },
+    {
+      "date": "2026-12-16",
+      "price": 3174
     }
   ],
   "listed_date": "2026-12-09",
@@ -12,13 +16,19 @@
   "salepage_id": "12373000",
   "url": "https://www.dot-st.tw/SalePage/Index/12373000",
   "title": "RAGEBLUE男再生纖維AIRTHERMAL輕量保暖人字紋皮革拼接夾克外套-二色-1088463",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12373000/0/639324458131000000?v=1",
-  "current_price": 3703,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12373000/0/639330167941500000?v=1",
+  "current_price": 3174,
   "original_price": 5290,
   "first_seen": "2026-12-11",
-  "min_price": 3703,
+  "min_price": 3174,
   "max_price": 5290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3703,
+    "to": 3174,
+    "amount": 529,
+    "pct": 14.3
+  },
   "jp": {
     "checked_at": "2026-12-11",
     "resolver_version": 2,

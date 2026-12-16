@@ -8,6 +8,10 @@
     {
       "date": "2026-12-15",
       "price": 2590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1990
     }
   ],
   "listed_date": "2026-12-03",
@@ -16,13 +20,19 @@
   "salepage_id": "12360668",
   "url": "https://www.dot-st.tw/SalePage/Index/12360668",
   "title": "repipi armario輕量可拆式連帽外套-三色-1076409",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360668/0/639328392334400000?v=1",
-  "current_price": 2590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360668/0/639330394499630000?v=1",
+  "current_price": 1990,
   "original_price": 3290,
   "first_seen": "2026-12-04",
-  "min_price": 2412,
+  "min_price": 1990,
   "max_price": 3290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2590,
+    "to": 1990,
+    "amount": 600,
+    "pct": 23.2
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

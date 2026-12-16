@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1156
     }
   ],
   "salepage_id": "12195812",
   "url": "https://www.dot-st.tw/SalePage/Index/12195812",
   "title": "repipi armario格紋連帽雙拉鍊短版外套-一色-1061767",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195812/0/639319752422270000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12195812/0/639330188419270000?v=1",
+  "current_price": 1156,
   "original_price": 2890,
-  "min_price": 1455,
+  "min_price": 1156,
   "max_price": 2890,
   "listed_date": "2026-10-01",
   "updated_at": "2026-12-16",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1490,
-    "amount": 200,
-    "pct": 11.8
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1156,
+    "amount": 334,
+    "pct": 22.4
   },
   "jp": {
     "checked_at": "2026-12-01",

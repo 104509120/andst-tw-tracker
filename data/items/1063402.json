@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 3174
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2645
     }
   ],
   "salepage_id": "12221923",
   "url": "https://www.dot-st.tw/SalePage/Index/12221923",
   "title": "RAGEBLUE男雙色拼接雙頭拉鍊金屬釦牛仔丹寧外套-二色-1063402",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221923/0/639325828133600000?v=1",
-  "current_price": 3174,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221923/0/639330168593000000?v=1",
+  "current_price": 2645,
   "original_price": 5290,
-  "min_price": 2955,
+  "min_price": 2645,
   "max_price": 5290,
   "listed_date": "2026-10-08",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 3190,
-    "to": 3174,
-    "amount": 16,
-    "pct": 0.5
+    "date": "2026-12-16",
+    "from": 3174,
+    "to": 2645,
+    "amount": 529,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-01",

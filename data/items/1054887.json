@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 553
     }
   ],
   "salepage_id": "12254982",
   "url": "https://www.dot-st.tw/SalePage/Index/12254982",
   "title": "GLOBAL WORK女抗靜電素色流蘇圍巾-四色-1054887",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254982/0/639316335882030000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254982/0/639330192368700000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-10-21",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "静電気を抑えて快適に巻ける万能マフラー\n\n・機能 静電気軽減 ハンドウォッシャブル\n・デザイン 秋冬コーデのワンポイントになる、空気が乾燥する季節に嬉しい「静電気軽減」機能付きマフラー。\n無地ながら豊富なカラバリで、顔周りをパッと明るく華やかに魅せてくれます。\n巻き方次第で首元にふっくらとしたボリュームを作れ、アレンジを楽しめます。\n脱ぎ着する際のパチパチ感や髪の毛の乱れを抑え、ストレスなく快適に着用できます。\n通勤・通学の綺麗めスタイルから休日のカジュアルな装いまで、シーンを選ばず万能に活躍するアイテムです。\n通勤 通学 差し色 カラー 防寒 雪 旅行 クリスマス お出かけ",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  }
 }

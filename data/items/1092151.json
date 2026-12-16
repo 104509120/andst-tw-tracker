@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 1032
+    },
+    {
+      "date": "2026-12-16",
+      "price": 903
     }
   ],
   "salepage_id": "12324641",
   "url": "https://www.dot-st.tw/SalePage/Index/12324641",
   "title": "studio CLIP蕾絲領邊棉質長袖T恤上衣-三色-1092151",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324641/0/639324089840130000?v=1",
-  "current_price": 1032,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324641/0/639330391873200000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1032,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人覺得衣領和下擺的蕾絲設計很可愛，舒適柔軟的材質很受歡迎。它款式寬鬆，經常用作內層。它也被稱讚易於混搭，可以根據季節進行協調。許多人購買不同顏色的它們，其中像牙色和黑色尤其受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 1032,
-    "amount": 258,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 1032,
+    "to": 903,
+    "amount": 129,
+    "pct": 12.5
   }
 }

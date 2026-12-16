@@ -4,6 +4,10 @@
     {
       "date": "2026-12-03",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1393
     }
   ],
   "listed_date": "2026-12-01",
@@ -12,13 +16,19 @@
   "salepage_id": "12353131",
   "url": "https://www.dot-st.tw/SalePage/Index/12353131",
   "title": "studio CLIP多功能小包斜背包-二色-1105288",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353131/0/639317191830630000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353131/0/639330390734800000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
   "first_seen": "2026-12-03",
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

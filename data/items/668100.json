@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 3192
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1995
     }
   ],
   "salepage_id": "12298870",
   "url": "https://www.dot-st.tw/SalePage/Index/12298870",
   "title": "GLOBAL WORK女輕盈2WAY翻領短版大衣外套-三色-668100",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298870/0/639322414741830000?v=1",
-  "current_price": 3192,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298870/0/639330192365000000?v=1",
+  "current_price": 1995,
   "original_price": 3990,
-  "min_price": 3192,
+  "min_price": 1995,
   "max_price": 3990,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人都欣賞它的輕盈和溫暖。很多人都說設計簡單，容易搭配各種風格，很多人覺得它特別適合通勤或者私人使用。此外，這種尺寸也很受歡迎，因為它寬敞但不顯得笨重。很多人都說手感和質感不錯，整體滿意度似乎很高。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 3192,
-    "amount": 798,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 3192,
+    "to": 1995,
+    "amount": 1197,
+    "pct": 37.5
   }
 }

@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 3490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2443
     }
   ],
   "salepage_id": "12272867",
   "url": "https://www.dot-st.tw/SalePage/Index/12272867",
   "title": "RAGEBLUE男簡約厚底增高休閒鞋-三色-1074876",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272867/0/639317199285770000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272867/0/639330168148070000?v=1",
+  "current_price": 2443,
   "original_price": 3490,
-  "min_price": 3490,
+  "min_price": 2443,
   "max_price": 3490,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "身長＋7cm!?\n驚く軽さでスタイルアップ\n\n■ポイント 7cmソールを使用し、圧倒的な身長盛れが期待できるフェイクレザーシューズが登場。\n柔らかくゴムのような弾力があるEVA素材のソールを使用しているので、軽さと歩きやすさ兼ね備えた一足です。\nまた、ソール底はタンクソールを採用することで、高いグリップ力が生まれ天候にも左右されにくいです。\n丈の長さや幅のボリュームがあるデニムやスラックスと組み合わせていただくと、裾を引きずらずにきれいに穿いていただけます。\n\n====== ■参考サイズ S：25.5~26cm M：26.5~27cm L：27.5~28cm ======",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3490,
+    "to": 2443,
+    "amount": 1047,
+    "pct": 30.0
+  }
 }

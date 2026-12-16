@@ -8,26 +8,30 @@
     {
       "date": "2026-11-26",
       "price": 1183
+    },
+    {
+      "date": "2026-12-16",
+      "price": 845
     }
   ],
   "salepage_id": "12171486",
   "url": "https://www.dot-st.tw/SalePage/Index/12171486",
   "title": "studio CLIP【魔法小天使クリィミーマミ聯名】附吊飾不鏽鋼保冷保溫瓶-一色-748578",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12171486/0/639312837035800000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12171486/0/639330390535530000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-09-24",
   "updated_at": "2026-12-16",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1690,
-    "to": 1183,
-    "amount": 507,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

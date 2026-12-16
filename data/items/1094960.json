@@ -20,15 +20,19 @@
     {
       "date": "2026-12-15",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1690
     }
   ],
   "salepage_id": "12244296",
   "url": "https://www.dot-st.tw/SalePage/Index/12244296",
   "title": "PAGEBOY男女PBLIM系列復古印花LOGO大學T上衣-二色-1094960",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244296/0/639328392319730000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244296/0/639330394401570000?v=1",
+  "current_price": 1690,
   "original_price": 2690,
-  "min_price": 1812,
+  "min_price": 1690,
   "max_price": 2690,
   "listed_date": "2026-10-16",
   "updated_at": "2026-12-16",
@@ -44,10 +48,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "from": 1990,
-    "to": 1812,
-    "amount": 178,
-    "pct": 8.9
+    "to": 1690,
+    "amount": 300,
+    "pct": 15.1
   }
 }

@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 152
+    },
+    {
+      "date": "2026-12-16",
+      "price": 114
     }
   ],
   "salepage_id": "12318706",
   "url": "https://www.dot-st.tw/SalePage/Index/12318706",
   "title": "LAKOLE聖誕手工彩繪木製雪人磁鐵【LIVING WITH X’MAS】-一色-1067234",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318706/0/639316322743170000?v=1",
-  "current_price": 152,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318706/0/639330301410030000?v=1",
+  "current_price": 114,
   "original_price": 190,
-  "min_price": 152,
+  "min_price": 114,
   "max_price": 190,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "這些溫暖的磁鐵由天然木材雕刻而成，並單獨手工繪製。\n將其貼在冰箱、鋼製傢俱等上，為聖誕節增添色彩。\n只需將它貼在家中的一個小地方，即可將您熟悉的風景立即變成絢麗的節日氣氛。\n*由於使用天然木材，紋理和顏色存在個體差異。\n*由於每件商品均為手工繪製，因此顏色和紋理可能存在輕微的個體差異。\n*如果施加強烈衝擊或過度用力，可能會導致損壞。\n*由於它使用磁鐵，因此請勿將其靠近任何受磁性影響的物體。\n*避免在靠近火源、高溫、高濕或陽光直射的地方使用或存放。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：楊木、磁鐵"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 190,
-    "to": 152,
+    "date": "2026-12-16",
+    "from": 152,
+    "to": 114,
     "amount": 38,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

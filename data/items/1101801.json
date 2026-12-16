@@ -8,6 +8,10 @@
     {
       "date": "2026-12-03",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1525
     }
   ],
   "listed_date": "2026-11-25",
@@ -15,19 +19,19 @@
   "brand": "RAGEBLUE",
   "salepage_id": "12337391",
   "url": "https://www.dot-st.tw/SalePage/Index/12337391",
-  "title": "RAGEBLUE女荷葉邊拼接絲絨修身開衩長裙-二色-1101801",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337391/0/639329275036700000?v=1",
-  "current_price": 1690,
+  "title": "RAGEBLUE【網路限定價】女荷葉邊拼接絲絨修身開衩長裙-二色-1101801",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337391/0/639330167584370000?v=1",
+  "current_price": 1525,
   "original_price": 1990,
   "first_seen": "2026-11-26",
-  "min_price": 1690,
+  "min_price": 1525,
   "max_price": 1990,
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1990,
-    "to": 1690,
-    "amount": 300,
-    "pct": 15.1
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1525,
+    "amount": 165,
+    "pct": 9.8
   },
   "jp": {
     "checked_at": "2026-12-07",

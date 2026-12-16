@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 553
     }
   ],
   "salepage_id": "12290312",
   "url": "https://www.dot-st.tw/SalePage/Index/12290312",
   "title": "JEANASIS金屬不規則造型髮夾二件組-四色-1093017",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290312/0/639301682919330000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290312/0/639330377201930000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "凸顯簡約風格♪\n髮夾可單獨固定或成套固定\n是一款無論是現代風格或甜美風格都可以輕鬆搭配的單品。\n尺寸不算太大，適合各種款式。\n\n材質：合金鐵",
     "review_zh": "優點\n很多人都非常重視這個設計的可愛性和獨特性，很多人說他們特別喜歡它。它也很受歡迎，因為它可以用作帽塞。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  }
 }

@@ -8,15 +8,19 @@
     {
       "date": "2026-12-03",
       "price": 2093
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1925
     }
   ],
   "salepage_id": "12289893",
   "url": "https://www.dot-st.tw/SalePage/Index/12289893",
-  "title": "RAGEBLUE女不對稱腰頭植絨牛仔丹寧寬版長褲-二色-1080250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289893/0/639329275024000000?v=1",
-  "current_price": 2093,
+  "title": "RAGEBLUE【網路限定價】女不對稱腰頭植絨牛仔丹寧寬版長褲-二色-1080250",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289893/0/639330167279470000?v=1",
+  "current_price": 1925,
   "original_price": 2990,
-  "min_price": 2093,
+  "min_price": 1925,
   "max_price": 2990,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人覺得它的顏色和設計很吸引人，大多數人評論說它看起來很時尚。很多人都說腰圍和長度完美契合，獨特的顏色很受歡迎。布料的手感和植絨材質的質感也受到了好評，有人覺得套裝穿起來很可愛。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2990,
-    "to": 2093,
-    "amount": 897,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 2093,
+    "to": 1925,
+    "amount": 168,
+    "pct": 8.0
   }
 }

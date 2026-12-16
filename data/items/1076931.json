@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1825
     }
   ],
   "salepage_id": "12272871",
   "url": "https://www.dot-st.tw/SalePage/Index/12272871",
-  "title": "RAGEBLUE女率性鉚釘皺褶厚底長靴-一色-1076931",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272871/0/639289814960430000?v=1",
-  "current_price": 3990,
+  "title": "RAGEBLUE【網路限定價】女率性鉚釘皺褶厚底長靴-一色-1076931",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272871/0/639330167555130000?v=1",
+  "current_price": 1825,
   "original_price": 3990,
-  "min_price": 3990,
+  "min_price": 1825,
   "max_price": 3990,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "トレンドデザイン！存在感抜群のブーツが登場。\n\n■ポイント ゆったりとした筒周りでこなれたルーズ感を演出してくれる一足。\n厚底仕様に加え、筒のドレープが立体感を演出するので、スタイルアップ効果◎ 足首部分にはさりげないリベットデザインが施されているのもポイントです。\nミニ丈のボトムスと合わせることで、脚長効果抜群なスタイリングが叶います。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3990,
+    "to": 1825,
+    "amount": 2165,
+    "pct": 54.3
+  }
 }

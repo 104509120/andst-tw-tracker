@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 903
     }
   ],
   "salepage_id": "12285093",
   "url": "https://www.dot-st.tw/SalePage/Index/12285093",
   "title": "GLOBAL WORK女Hug me蓬鬆針織圍巾-二色-1051656",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285093/0/639312026116530000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285093/0/639330192368700000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "Hug me系列，彈性十足，穿著柔軟\n・功能\n可機洗\n減少靜電\n・設計\n蓬鬆、輕盈、溫暖的針織圍巾，採用蓬鬆質感的材質製成，讓人忍不住想要擁抱它。\n圖案設計很有效，因此它成為您造型的焦點。\n推薦用作夾克和外套的肩帶。\n要點一：分層穿衣、防寒\n\n材質：49% 腈綸、44% 聚酯纖維、5% 羊毛、2% 聚氨酯"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

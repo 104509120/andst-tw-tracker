@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 390
+    },
+    {
+      "date": "2026-12-16",
+      "price": 273
     }
   ],
   "salepage_id": "12302579",
   "url": "https://www.dot-st.tw/SalePage/Index/12302579",
   "title": "studio CLIP日本製2027水彩壁掛月曆-一色-1050552",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302579/0/639319879370770000?v=1",
-  "current_price": 390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302579/0/639330391076100000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 390,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "帶有柔和插圖的舒緩日曆\n由活躍於日本最南端島嶼波照間島和大阪的插畫家「本所綾子」創作的輕鬆柔和的水彩畫掛曆。\n儘管尺寸緊湊，但它包含 Rokuyo 並且易於使用。\n它也非常適合透過在其上貼上貼紙來管理日程安排。\n■原產地：日本\n■規格\n・一月開始\n・週日開始\n日曆壁掛水彩插圖 Honjo Ayako\n\n材質：紙"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 390,
+    "to": 273,
+    "amount": 117,
+    "pct": 30.0
+  }
 }

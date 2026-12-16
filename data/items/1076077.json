@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 2392
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1794
     }
   ],
   "salepage_id": "12289891",
   "url": "https://www.dot-st.tw/SalePage/Index/12289891",
   "title": "RAGEBLUE男襯衫領假兩件POLO針織上衣-三色-1076077",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289891/0/639328389094900000?v=1",
-  "current_price": 2392,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289891/0/639330394467370000?v=1",
+  "current_price": 1794,
   "original_price": 2990,
-  "min_price": 2212,
+  "min_price": 1794,
   "max_price": 2990,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人都喜歡時尚可愛的設計，尤其是層次感部分的顏色和款式。很多人都說，露出一點點襯衫的款式很時尚，很容易搭配各種時尚風格。此材質手感好，因四季皆可穿著而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 2392,
-    "to": 2212,
-    "amount": 180,
-    "pct": 7.5
+    "to": 1794,
+    "amount": 598,
+    "pct": 25.0
   }
 }

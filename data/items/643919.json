@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 474
+    },
+    {
+      "date": "2026-12-16",
+      "price": 395
     }
   ],
   "salepage_id": "11654205",
   "url": "https://www.dot-st.tw/SalePage/Index/11654205",
   "title": "repipi armario品牌LOGO化妝用品收納包-三色-643919",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11654205/0/639319126441400000?v=1",
-  "current_price": 474,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11654205/0/639330188192700000?v=1",
+  "current_price": 395,
   "original_price": 790,
-  "min_price": 474,
+  "min_price": 395,
   "max_price": 790,
   "listed_date": "2026-03-25",
   "updated_at": "2026-12-16",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 474,
+    "to": 395,
+    "amount": 79,
+    "pct": 16.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

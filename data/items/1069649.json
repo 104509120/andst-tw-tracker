@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2094
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1745
     }
   ],
   "salepage_id": "12317463",
   "url": "https://www.dot-st.tw/SalePage/Index/12317463",
   "title": "GLOBAL WORK男SOLOTEX毛質機能工裝外套-二色-1069649",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317463/0/639318960372800000?v=1",
-  "current_price": 2094,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317463/0/639330192365000000?v=1",
+  "current_price": 1745,
   "original_price": 3490,
-  "min_price": 2094,
+  "min_price": 1745,
   "max_price": 3490,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "具有羊毛般奢華質感的成人追蹤器。\n・材質/功能\n不易變形\n易於護理\n可機洗\n2路拉伸\n平紋針織材質具有奢華的羊毛外觀，但抗皺且具有輕微拉絨紋理，親膚感良好。\n我使用的是 TEIJIN 開發的 SOLOTEX。\n・設計\n簡約卡車司機夾克，輪廓寬鬆。\n縫線配色是一個重點。\n・推薦造型\n雖然是休閒單品，但卻有成熟的範兒，很容易搭配任何服裝。\n相同材料的\nSOLOTEX 騎行服/畫家褲/1069639\n這是一個很好的設定，而且也很適合搭配 Urban 系列等休閒褲。\n\n材質：40% 棉、25% 聚酯纖維、20% 複合纖維、15% 人造絲\n洗滌說明：用石南木炭 19 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3490,
-    "to": 2094,
-    "amount": 1396,
-    "pct": 40.0
+    "date": "2026-12-16",
+    "from": 2094,
+    "to": 1745,
+    "amount": 349,
+    "pct": 16.7
   }
 }

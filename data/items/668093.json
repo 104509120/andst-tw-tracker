@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 3432
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2145
     }
   ],
   "salepage_id": "12298867",
   "url": "https://www.dot-st.tw/SalePage/Index/12298867",
   "title": "GLOBAL WORK女輕盈2WAY可立領中長版大衣外套-五色-668093",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298867/0/639318960370670000?v=1",
-  "current_price": 3432,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12298867/0/639330192368700000?v=1",
+  "current_price": 2145,
   "original_price": 4290,
-  "min_price": 3432,
+  "min_price": 2145,
   "max_price": 4290,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人都欣賞它的輕盈和溫暖。很多人都覺得這個設計很可愛，我們也收到了很多評論說它很容易搭配休閒和利落的造型。關於尺寸，很多人說選擇比平常小的尺寸可以幫助您獲得完美合身的效果。它還因其舒適性和移動方便性而受到高度讚揚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 4290,
-    "to": 3432,
-    "amount": 858,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 3432,
+    "to": 2145,
+    "amount": 1287,
+    "pct": 37.5
   }
 }

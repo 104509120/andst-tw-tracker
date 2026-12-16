@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 1393
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1194
     }
   ],
   "salepage_id": "12306385",
   "url": "https://www.dot-st.tw/SalePage/Index/12306385",
   "title": "studio CLIP彩色麻花針織衫上衣-四色-1081478",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306385/0/639328435248330000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306385/0/639330394467370000?v=1",
+  "current_price": 1194,
   "original_price": 1990,
-  "min_price": 1312,
+  "min_price": 1194,
   "max_price": 1990,
   "listed_date": "2026-11-13",
   "updated_at": "2026-12-16",
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人都說它穿著輕便、舒適，尤其是它的蓬鬆感和保暖性。說到顏色，鮮豔的紅色、可愛的粉色和平靜的藍色很受歡迎，有人說它們可以提亮膚色。很多人喜歡它，因為它設計簡單，可以用於多種風格。洗滌後的易乾性也受到稱讚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1355,
-    "to": 1312,
-    "amount": 43,
-    "pct": 3.2
+    "date": "2026-12-16",
+    "from": 1393,
+    "to": 1194,
+    "amount": 199,
+    "pct": 14.3
   }
 }

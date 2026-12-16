@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1603
     }
   ],
   "salepage_id": "12125259",
   "url": "https://www.dot-st.tw/SalePage/Index/12125259",
   "title": "JEANASIS層次穿搭麂皮感造型腰帶-二色-1072746",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125259/0/639318337606770000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125259/0/639330379167500000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
-  "min_price": 2290,
+  "min_price": 1603,
   "max_price": 2290,
   "listed_date": "2026-09-02",
   "updated_at": "2026-12-16",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2290,
+    "to": 1603,
+    "amount": 687,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

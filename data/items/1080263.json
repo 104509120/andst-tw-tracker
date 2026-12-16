@@ -8,15 +8,19 @@
     {
       "date": "2026-12-03",
       "price": 1845
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1725
     }
   ],
   "salepage_id": "12272879",
   "url": "https://www.dot-st.tw/SalePage/Index/12272879",
-  "title": "RAGEBLUE女收腰打褶西裝外套-二色-1080263",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272879/0/639329275011100000?v=1",
-  "current_price": 1845,
+  "title": "RAGEBLUE【網路限定價】【官網獨售】女收腰打褶西裝外套-二色-1080263",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272879/0/639330192002800000?v=1",
+  "current_price": 1725,
   "original_price": 3690,
-  "min_price": 1845,
+  "min_price": 1725,
   "max_price": 3690,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -33,10 +37,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2490,
-    "to": 1845,
-    "amount": 645,
-    "pct": 25.9
+    "date": "2026-12-16",
+    "from": 1845,
+    "to": 1725,
+    "amount": 120,
+    "pct": 6.5
   }
 }

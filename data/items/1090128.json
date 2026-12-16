@@ -12,15 +12,19 @@
     {
       "date": "2026-12-08",
       "price": 1463
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1254
     }
   ],
   "salepage_id": "12284483",
   "url": "https://www.dot-st.tw/SalePage/Index/12284483",
   "title": "studio CLIP長段染橫紋針織衫上衣-三色-1090128",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284483/0/639328621710900000?v=1",
-  "current_price": 1463,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284483/0/639330394032030000?v=1",
+  "current_price": 1254,
   "original_price": 2090,
-  "min_price": 1455,
+  "min_price": 1254,
   "max_price": 2090,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -39,10 +43,10 @@
     "review_ja": "良い点\n多くの方が、流行の色合いやデザインに魅力を感じているようです。特に、軽やかで温かい着心地や、肩幅に合うサイズ感が好評です。色のバリエーションやミックス糸の風合いが美しく、コーディネートの主役になるとの声も多く見受けられます。全体的に、可愛らしさや使いやすさが評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2090,
-    "to": 1455,
-    "amount": 635,
-    "pct": 30.4
+    "date": "2026-12-16",
+    "from": 1463,
+    "to": 1254,
+    "amount": 209,
+    "pct": 14.3
   }
 }

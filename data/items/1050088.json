@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 790
     }
   ],
   "salepage_id": "12060536",
   "url": "https://www.dot-st.tw/SalePage/Index/12060536",
   "title": "repipi armario甜美腰鬆緊層次蛋糕裙-三色-1050088",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060536/0/639328392334400000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12060536/0/639330394265070000?v=1",
+  "current_price": 790,
   "original_price": 1890,
   "min_price": 712,
   "max_price": 1890,
@@ -31,11 +35,11 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 990,
-    "to": 712,
-    "amount": 278,
-    "pct": 28.1
+    "to": 790,
+    "amount": 200,
+    "pct": 20.2
   },
   "jp": {
     "checked_at": "2026-12-01",

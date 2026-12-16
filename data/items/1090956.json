@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12300274",
   "url": "https://www.dot-st.tw/SalePage/Index/12300274",
   "title": "Heather毛絨翻領雙拉鍊合身麻花針織上衣-三色-1090956",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300274/0/639328479728430000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300274/0/639330394467370000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 1212,
   "max_price": 2290,
@@ -43,10 +47,10 @@
     "detail_zh": "[積分]\n1. 設計\n毛茸茸的彩色針織衫，雙拉鍊設計，讓你的腰線看起來整齊寬鬆。\n其魅力在於，您可以透過開啟和關閉拉鍊來自由調整服裝的細微差別。\n休閒的ZIP是重點♪\n2. 風格提升\n如果把底部的拉鍊露出來，腰部會顯得更細♪\n皮毛體積不會太大，穿著時不會膨脹。\n[造型]\n短褲和長靴讓你的整個身體看起來很乾淨。\n搭配豐滿迷你緊身褲，打造甜美風格又帶著潮流感！\n搭配乾淨的喇叭牛仔褲，打造休閒造型◎\n\n材質：主體：90% 聚酯纖維、3% 丙烯酸纖維、3% 羊毛、2% 尼龍、1% 聚氨酯、1% 人造絲，衣領：87% 尼龍、13% 聚酯纖維。\n洗滌資訊：使用 Off White 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1212,
-    "amount": 1078,
-    "pct": 47.1
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

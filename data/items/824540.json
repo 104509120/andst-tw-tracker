@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 4790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1916
     }
   ],
   "salepage_id": "12251812",
   "url": "https://www.dot-st.tw/SalePage/Index/12251812",
   "title": "BARNYARDSTORM光澤感絨布休閒長褲-二色-824540",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251812/0/639328392751470000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251812/0/639330394418430000?v=1",
+  "current_price": 1916,
   "original_price": 4790,
   "min_price": 1912,
   "max_price": 4790,
@@ -43,10 +47,10 @@
     "detail_zh": "適合秋季的成人寬褲，採用微透明絲絨製成。\n請隨意搭配腰部抽繩穿著。\n根據您的搭配，您可以讓它看起來休閒或華麗。\n重量輕、結構緊湊，推薦作為旅行或商務旅行的衣櫥單品。\n[造型]\n搭配一件蓬鬆的羽毛襯衫，\n我們也建議將休閒運動衫與長 T 卹疊搭，打造輕鬆風格。\n純黑色的套裝搭配絲絨材質，營造出成熟的外觀。\n[材質]\n保養說明：可手洗\n秋冬的絲絨材質，質感略顯透明，非常適合今年。\n[原產國]\n中國\n\n材質：外層材質：86% 聚酯纖維、14% 聚氨酯；襯裡：100% 聚酯纖維\n洗滌說明： 尺寸為棕色 (50)。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 4790,
-    "to": 1912,
-    "amount": 2878,
-    "pct": 60.1
+    "to": 1916,
+    "amount": 2874,
+    "pct": 60.0
   }
 }

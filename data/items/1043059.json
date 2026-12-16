@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1495
     }
   ],
   "salepage_id": "12063668",
   "url": "https://www.dot-st.tw/SalePage/Index/12063668",
   "title": "PAGEBOY透氣收腰打折寬版長褲-三色-1043059",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12063668/0/639325823158300000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12063668/0/639330365822870000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 1690,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-08-12",
   "updated_at": "2026-12-16",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1690,
-    "amount": 300,
-    "pct": 15.1
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1495,
+    "amount": 195,
+    "pct": 11.5
   },
   "jp": {
     "checked_at": "2026-11-28",

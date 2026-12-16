@@ -8,6 +8,10 @@
     {
       "date": "2026-12-04",
       "price": 2792
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1745
     }
   ],
   "listed_date": "2026-12-02",
@@ -16,18 +20,18 @@
   "salepage_id": "12357430",
   "url": "https://www.dot-st.tw/SalePage/Index/12357430",
   "title": "GLOBAL WORK男混紡粗花呢工裝外套-二色-1063457",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357430/0/639328503408570000?v=1",
-  "current_price": 2792,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357430/0/639330192365000000?v=1",
+  "current_price": 1745,
   "original_price": 3490,
   "first_seen": "2026-12-03",
-  "min_price": 2792,
+  "min_price": 1745,
   "max_price": 3490,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3490,
-    "to": 2792,
-    "amount": 698,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 2792,
+    "to": 1745,
+    "amount": 1047,
+    "pct": 37.5
   },
   "jp": {
     "checked_at": "2026-12-03",

@@ -4,6 +4,10 @@
     {
       "date": "2026-12-03",
       "price": 2392
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1925
     }
   ],
   "listed_date": "2026-12-02",
@@ -11,14 +15,20 @@
   "brand": "RAGEBLUE",
   "salepage_id": "12356842",
   "url": "https://www.dot-st.tw/SalePage/Index/12356842",
-  "title": "RAGEBLUE女復古撞色POLO針織連身長洋裝-二色-1088458",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12356842/0/639325828324570000?v=1",
-  "current_price": 2392,
+  "title": "RAGEBLUE【網路限定價】女復古撞色POLO針織連身長洋裝-二色-1088458",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12356842/0/639330167396130000?v=1",
+  "current_price": 1925,
   "original_price": 2990,
   "first_seen": "2026-12-03",
-  "min_price": 2392,
+  "min_price": 1925,
   "max_price": 2990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2392,
+    "to": 1925,
+    "amount": 467,
+    "pct": 19.5
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

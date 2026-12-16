@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 990
     }
   ],
   "salepage_id": "12321986",
   "url": "https://www.dot-st.tw/SalePage/Index/12321986",
   "title": "LOWRYS FARM女北歐風圖紋柔軟針織圍巾-二色-1091868",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12321986/0/639323354283270000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12321986/0/639330378040800000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "■設計■\n原創北歐圖案的消音器，觸感柔軟輕盈。\n\n材質：86% 聚酯纖維、6% 尼龍、6% 羊毛、2% 聚氨酯"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

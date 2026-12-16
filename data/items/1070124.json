@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 825
     }
   ],
   "salepage_id": "12221310",
   "url": "https://www.dot-st.tw/SalePage/Index/12221310",
-  "title": "LOWRYS FARM【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列彈性高領長袖上衣-三色-1070124",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221310/0/639320038429900000?v=1",
-  "current_price": 1290,
+  "title": "LOWRYS FARM【網路限定價】【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列彈性高領長袖上衣-三色-1070124",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221310/0/639330393737530000?v=1",
+  "current_price": 825,
   "original_price": 1690,
-  "min_price": 1290,
+  "min_price": 825,
   "max_price": 1690,
   "listed_date": "2026-10-07",
   "updated_at": "2026-12-16",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1290,
-    "amount": 400,
-    "pct": 23.7
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 825,
+    "amount": 465,
+    "pct": 36.0
   },
   "jp": {
     "checked_at": "2026-12-01",

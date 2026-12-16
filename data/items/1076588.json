@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 625
     }
   ],
   "salepage_id": "12287611",
   "url": "https://www.dot-st.tw/SalePage/Index/12287611",
-  "title": "LOWRYS FARM童格紋花卉圖案休閒長褲-四色-1076588",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287611/0/639325216905930000?v=1",
-  "current_price": 990,
+  "title": "LOWRYS FARM【網路限定價】童格紋花卉圖案休閒長褲-四色-1076588",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287611/0/639330393737530000?v=1",
+  "current_price": 625,
   "original_price": 1290,
-  "min_price": 990,
+  "min_price": 625,
   "max_price": 1290,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "■設計■\nLowry's Farm Kids 經典廚師褲本季回歸！\n夏天穿短褲，秋天冬天穿長款♪\n這一季，我們有各種各樣的設計，包括手繪設計、沉穩的花卉圖案以及流行的格紋條紋。\n它的輪廓寬大，空間恰到好處，可以在鞋子裡積聚一些東西，因此是一款可以寬鬆穿著的可愛單品。\n當然，你可以把它捲起來穿戴，這樣即使是長得很快的孩子也可以穿戴很長時間！\n按此處檢視兒童尺寸指南\n點選此處檢視兒童商店\n\n材質: 【10個黑色格子】86%聚酯纖維、10%棉、3%人造絲、1%尼龍【20個粉紅色字跡、50個米色花卉圖案、55個棕色條紋】100%棉\n洗滌說明：使用粉紅色筆跡 (20) 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 990,
-    "amount": 300,
-    "pct": 23.3
+    "date": "2026-12-16",
+    "from": 990,
+    "to": 625,
+    "amount": 365,
+    "pct": 36.9
   }
 }

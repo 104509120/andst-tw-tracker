@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 312
+    },
+    {
+      "date": "2026-12-16",
+      "price": 273
     }
   ],
   "salepage_id": "12318606",
   "url": "https://www.dot-st.tw/SalePage/Index/12318606",
   "title": "LAKOLE立體3D造型聖誕樹頂星裝飾【LIVING WITH X’MAS】-一色-1048343",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318606/0/639328646551100000?v=1",
-  "current_price": 312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318606/0/639330301263600000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 312,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "3D風格的小樹頂。\n優雅的金色與任何樹木設計完美融合。\n請用它來為您的聖誕裝飾品做最後的修飾。\n*請將其貼在樹尖上。\n*由於產品的性質，閃光可能會脫落，但這不會在使用中造成任何問題。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：壓克力、金屬"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 390,
-    "to": 312,
-    "amount": 78,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 312,
+    "to": 273,
+    "amount": 39,
+    "pct": 12.5
   }
 }

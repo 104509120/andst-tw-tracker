@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 594
+    },
+    {
+      "date": "2026-12-16",
+      "price": 495
     }
   ],
   "salepage_id": "11523152",
   "url": "https://www.dot-st.tw/SalePage/Index/11523152",
   "title": "GLOBAL WORK童丹寧刺繡寬版長褲(100cm-120cm)-六色-629894",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11523152/0/639328392592530000?v=1",
-  "current_price": 594,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11523152/0/639330394168100000?v=1",
+  "current_price": 495,
   "original_price": 990,
   "min_price": 412,
   "max_price": 990,
@@ -31,11 +35,11 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 594,
-    "to": 412,
-    "amount": 182,
-    "pct": 30.6
+    "to": 495,
+    "amount": 99,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-01",

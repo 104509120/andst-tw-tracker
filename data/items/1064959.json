@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 425
     }
   ],
   "salepage_id": "12221307",
   "url": "https://www.dot-st.tw/SalePage/Index/12221307",
-  "title": "LOWRYS FARM女前後兩穿點點荷葉襬長袖上衣-二色-1064959",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221307/0/639328593775700000?v=1",
-  "current_price": 590,
+  "title": "LOWRYS FARM【網路限定價】女前後兩穿點點荷葉襬長袖上衣-二色-1064959",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221307/0/639330394385430000?v=1",
+  "current_price": 425,
   "original_price": 2290,
   "min_price": 412,
   "max_price": 2290,
@@ -31,11 +35,11 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-11",
+    "date": "2026-12-16",
     "from": 590,
-    "to": 412,
-    "amount": 178,
-    "pct": 30.2
+    "to": 425,
+    "amount": 165,
+    "pct": 28.0
   },
   "jp": {
     "checked_at": "2026-12-10",

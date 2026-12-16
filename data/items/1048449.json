@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 232
+    },
+    {
+      "date": "2026-12-16",
+      "price": 174
     }
   ],
   "salepage_id": "12318626",
   "url": "https://www.dot-st.tw/SalePage/Index/12318626",
   "title": "LAKOLE相框造型聖誕吊飾【LIVING WITH X’MAS】-一色-1048449",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318626/0/639324257883030000?v=1",
-  "current_price": 232,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318626/0/639330301256870000?v=1",
+  "current_price": 174,
   "original_price": 290,
-  "min_price": 232,
+  "min_price": 174,
   "max_price": 290,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "迷你相框裝飾品，採用美麗的古典框架設計。\n不會對樹枝造成壓力，只需懸掛即可穩定展示。\n將其放置在照明燈附近，營造出一棵溫暖而溫馨的樹。\n- 將其掛在樹上或牆上進行裝飾。\n-插入您最喜歡的照片，將其作為原創裝飾品來享受。\n*由於產品的性質，閃光可能會脫落，但這不會在使用中造成任何問題。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：亞克力"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 290,
-    "to": 232,
+    "date": "2026-12-16",
+    "from": 232,
+    "to": 174,
     "amount": 58,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

@@ -12,26 +12,30 @@
     {
       "date": "2026-11-30",
       "price": 1990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1490
     }
   ],
   "salepage_id": "12181957",
   "url": "https://www.dot-st.tw/SalePage/Index/12181957",
   "title": "LOWRYS FARM【品牌好友｜曾敬驊 江齊著用款】女厚底異材質抽繩運動鞋-二色-1054596",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181957/0/639325979994400000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181957/0/639330377856430000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 1855,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-09-24",
   "updated_at": "2026-12-16",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2990,
-    "to": 1855,
-    "amount": 1135,
-    "pct": 38.0
+    "date": "2026-12-16",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
   },
   "jp": {
     "checked_at": "2026-12-01",

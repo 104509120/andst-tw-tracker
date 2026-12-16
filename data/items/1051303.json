@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 413
     }
   ],
   "salepage_id": "12302590",
   "url": "https://www.dot-st.tw/SalePage/Index/12302590",
   "title": "studio CLIP日本製2027鳥與花迷你手帳-一色-1051303",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302590/0/639300801040070000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302590/0/639330391099300000?v=1",
+  "current_price": 413,
   "original_price": 590,
-  "min_price": 590,
+  "min_price": 413,
   "max_price": 590,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "具有獨特觸感和迷人自然外觀的日記本\n一本日記本，封面獨特可愛，封面有豐滿的鳥語花香。\n由於是霧面銀箔燙金，因此具有霧面質感和成熟的印象。\n每個月的設計都會一點點變化，所以翻閱頁面很有趣。\n它纖薄緊湊，非常適合隨身攜帶。\n■原產地：日本\n■規格\n・年曆\n・每月行程\n週一開始\n十月開始\n日記筆記本鳥花每月計劃十月開始週一開始Slim 2027\n\n材質：紙、氯乙烯樹脂（PVC）",
     "review_zh": "優點\n許多人對規劃本的高品質手感和設計感到滿意，尤其是封面的皮革質感。它因其易於攜帶的尺寸而受到歡迎，許多人說它很方便，因為它可以輕鬆放入包中。此外，可愛的設計和插圖很受歡迎，有些人特別喜歡鳥圖案和斯堪的納維亞風格的設計。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 590,
+    "to": 413,
+    "amount": 177,
+    "pct": 30.0
+  }
 }

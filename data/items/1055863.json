@@ -8,6 +8,10 @@
     {
       "date": "2026-12-03",
       "price": 3493
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2425
     }
   ],
   "listed_date": "2026-11-25",
@@ -15,19 +19,19 @@
   "brand": "RAGEBLUE",
   "salepage_id": "12337380",
   "url": "https://www.dot-st.tw/SalePage/Index/12337380",
-  "title": "RAGEBLUE女WOOLLYTEC機能性羊毛附腰帶立領長版大衣外套-三色-1055863",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337380/0/639324117708800000?v=1",
-  "current_price": 3493,
+  "title": "RAGEBLUE【網路限定價】女WOOLLYTEC機能性羊毛附腰帶立領長版大衣外套-三色-1055863",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337380/0/639330167245470000?v=1",
+  "current_price": 2425,
   "original_price": 4990,
   "first_seen": "2026-11-26",
-  "min_price": 3493,
+  "min_price": 2425,
   "max_price": 4990,
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 4990,
-    "to": 3493,
-    "amount": 1497,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 3493,
+    "to": 2425,
+    "amount": 1068,
+    "pct": 30.6
   },
   "jp": {
     "checked_at": "2026-12-07",

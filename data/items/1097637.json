@@ -4,6 +4,10 @@
     {
       "date": "2026-11-28",
       "price": 2990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2093
     }
   ],
   "listed_date": "2026-11-27",
@@ -12,13 +16,19 @@
   "salepage_id": "12344182",
   "url": "https://www.dot-st.tw/SalePage/Index/12344182",
   "title": "JEANASIS柔軟仿皮革圓弧造型大容量肩背托特包-三色-1097637",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344182/0/639325169592570000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344182/0/639330377077900000?v=1",
+  "current_price": 2093,
   "original_price": 2990,
   "first_seen": "2026-11-28",
-  "min_price": 2990,
+  "min_price": 2093,
   "max_price": 2990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2990,
+    "to": 2093,
+    "amount": 897,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

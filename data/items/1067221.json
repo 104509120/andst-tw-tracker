@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 312
+    },
+    {
+      "date": "2026-12-16",
+      "price": 234
     }
   ],
   "salepage_id": "12318702",
   "url": "https://www.dot-st.tw/SalePage/Index/12318702",
   "title": "LAKOLE聖誕紅色手工串珠聖誕球吊飾M【LIVING WITH X’MAS】-一色-1067221",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318702/0/639324257891630000?v=1",
-  "current_price": 312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318702/0/639330301710100000?v=1",
+  "current_price": 234,
   "original_price": 390,
-  "min_price": 312,
+  "min_price": 234,
   "max_price": 390,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "在燈光下閃閃發光的球形裝飾。\n這是一種將小珠子一顆一顆貼在圓木上手工製作而成的大氣裝飾。\n從你把它掛在樹上的那一刻起，它就散發出一種特殊的存在感。\n*由於是使用天然材料手工製作，因此尺寸和質地可能存在輕微的個體差異。\n*請小心搬運，撞擊可能會造成損壞。\n*請注意，如果受潮，顏色可能會褪色。\n*請在平坦的地方使用，請勿靠近火源。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：中密度纖維板"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 390,
-    "to": 312,
+    "date": "2026-12-16",
+    "from": 312,
+    "to": 234,
     "amount": 78,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

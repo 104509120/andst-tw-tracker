@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1490
     }
   ],
   "salepage_id": "12307162",
   "url": "https://www.dot-st.tw/SalePage/Index/12307162",
   "title": "JEANASIS簡約百搭A字版型迷你短裙-四色-1093263",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307162/0/639328594033170000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307162/0/639330394467370000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
   "min_price": 1412,
   "max_price": 2490,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚梯形裙子的設計和舒適度，尤其是柔軟的布料和鬆緊的腰帶。長度比mini長一點，很多人都說它很容易與各種上衣搭配，是擴大搭配範圍的好用單品。豹紋也很低調，很多人覺得很容易穿。人們說它是秋冬的完美單品，可以與長靴搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 1890,
-    "to": 1412,
-    "amount": 478,
-    "pct": 25.3
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   }
 }

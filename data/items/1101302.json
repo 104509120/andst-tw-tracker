@@ -12,15 +12,19 @@
     {
       "date": "2026-12-04",
       "price": 203
+    },
+    {
+      "date": "2026-12-16",
+      "price": 145
     }
   ],
   "salepage_id": "12316173",
   "url": "https://www.dot-st.tw/SalePage/Index/12316173",
   "title": "studio CLIP聖誕派對立體卡片《CHRISTMAS 2026》-二色-1101302",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316173/0/639319749296430000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316173/0/639330391530130000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -39,10 +43,10 @@
     "detail_zh": "伴隨禮物的流行卡\n一張流行卡片，上面有一個快樂的聖誕老人和動物在車上開派對。\n三維設計讓您即使在到達後也能享受展示的樂趣。\n非常適合新增到禮物或作為聖誕祝福。\n■套裝內容：卡片、信封\n■原產地：韓國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕卡 禮物 禮物\n\n材質：紙"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 232,
-    "to": 203,
-    "amount": 29,
-    "pct": 12.5
+    "date": "2026-12-16",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

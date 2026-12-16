@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 774
+    },
+    {
+      "date": "2026-12-16",
+      "price": 645
     }
   ],
   "salepage_id": "12146572",
   "url": "https://www.dot-st.tw/SalePage/Index/12146572",
   "title": "GLOBAL WORK女可裁剪天鵝絨百褶長褲-三色-1049228",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146572/0/639328392686400000?v=1",
-  "current_price": 774,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146572/0/639330394316430000?v=1",
+  "current_price": 645,
   "original_price": 1290,
   "min_price": 612,
   "max_price": 1290,
@@ -31,11 +35,11 @@
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 774,
-    "to": 612,
-    "amount": 162,
-    "pct": 20.9
+    "to": 645,
+    "amount": 129,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-01",

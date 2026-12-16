@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 1790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1490
     }
   ],
   "salepage_id": "12260787",
   "url": "https://www.dot-st.tw/SalePage/Index/12260787",
   "title": "Heather蝴蝶結2WAY立領雙拉鍊刷毛上衣-二色-1077829",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260787/0/639328479718000000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260787/0/639330394434600000?v=1",
+  "current_price": 1490,
   "original_price": 2290,
   "min_price": 1412,
   "max_price": 2290,
@@ -41,10 +45,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1412,
-    "amount": 878,
-    "pct": 38.3
+    "date": "2026-12-16",
+    "from": 1790,
+    "to": 1490,
+    "amount": 300,
+    "pct": 16.8
   }
 }

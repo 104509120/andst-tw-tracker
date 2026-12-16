@@ -8,26 +8,30 @@
     {
       "date": "2026-12-03",
       "price": 693
+    },
+    {
+      "date": "2026-12-16",
+      "price": 594
     }
   ],
   "salepage_id": "12183632",
   "url": "https://www.dot-st.tw/SalePage/Index/12183632",
   "title": "GLOBAL WORK童Melty撞色POLO領針織長袖上衣(130cm-160cm)-三色-1051691",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12183632/0/639318960367770000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12183632/0/639330192368700000?v=1",
+  "current_price": 594,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 594,
   "max_price": 990,
   "listed_date": "2026-09-24",
   "updated_at": "2026-12-16",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 990,
-    "to": 693,
-    "amount": 297,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 693,
+    "to": 594,
+    "amount": 99,
+    "pct": 14.3
   },
   "jp": {
     "checked_at": "2026-12-01",

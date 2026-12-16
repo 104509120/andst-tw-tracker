@@ -8,26 +8,30 @@
     {
       "date": "2026-11-26",
       "price": 1043
+    },
+    {
+      "date": "2026-12-16",
+      "price": 745
     }
   ],
   "salepage_id": "12171533",
   "url": "https://www.dot-st.tw/SalePage/Index/12171533",
   "title": "studio CLIP【魔法小天使クリィミーマミ聯名】附吊飾飾品收納盒-一色-1000079",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12171533/0/639312837052430000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12171533/0/639330390551230000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-09-24",
   "updated_at": "2026-12-16",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1490,
-    "to": 1043,
-    "amount": 447,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 763
     }
   ],
   "salepage_id": "12324601",
   "url": "https://www.dot-st.tw/SalePage/Index/12324601",
   "title": "studio CLIP毛茸可拆卸式掛繩連指手套-四色-1076816",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324601/0/639307821143330000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324601/0/639330391171300000?v=1",
+  "current_price": 763,
   "original_price": 1090,
-  "min_price": 1090,
+  "min_price": 763,
   "max_price": 1090,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "功能優秀！蓬鬆的手套，採用溫暖的材質和設計\n[材質]\n溫暖的手套由蓬鬆的蟒蛇布料製成，不會過度捲曲。\n【設計】\n它有一條可拆卸的繩子，手掌上有一個狹縫，可以讓你在必要時伸出手指，使其功能強大。\n線材為絲絨狀，零件為金屬色，顏色柔和，使用方便，可搭配多種搭配。\n[造型]\n溫暖的材質和設計為您的秋冬服裝增添季節感。\n它適合搭配休閒外套和針織衫，也可以作為配件來搭配你的裝扮！\n\n材質： 外層材質：100% 聚酯纖維 襯裡：100% 聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1090,
+    "to": 763,
+    "amount": 327,
+    "pct": 30.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 553
     }
   ],
   "salepage_id": "12125245",
   "url": "https://www.dot-st.tw/SalePage/Index/12125245",
   "title": "JEANASIS復古感造型墜飾頸鍊項鍊-四色-1056980",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125245/0/639276172506330000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125245/0/639330379174030000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-09-02",
   "updated_at": "2026-12-16",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

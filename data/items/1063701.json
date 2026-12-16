@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1374
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1145
     }
   ],
   "salepage_id": "12165444",
   "url": "https://www.dot-st.tw/SalePage/Index/12165444",
   "title": "GLOBAL WORK女斜紋格紋細肩帶洋裝-三色-1063701",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165444/0/639328392686400000?v=1",
-  "current_price": 1374,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165444/0/639330394332630000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1155,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-09-17",
   "updated_at": "2026-12-16",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 1374,
-    "to": 1212,
-    "amount": 162,
-    "pct": 11.8
+    "to": 1145,
+    "amount": 229,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-15",

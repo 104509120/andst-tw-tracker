@@ -16,15 +16,19 @@
     {
       "date": "2026-12-15",
       "price": 1463
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1254
     }
   ],
   "salepage_id": "12316161",
   "url": "https://www.dot-st.tw/SalePage/Index/12316161",
   "title": "studio CLIP拼接字母大學T恤上衣-三色-1086543",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316161/0/639328435487270000?v=1",
-  "current_price": 1463,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316161/0/639330394467370000?v=1",
+  "current_price": 1254,
   "original_price": 2090,
-  "min_price": 1412,
+  "min_price": 1254,
   "max_price": 2090,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人稱讚其設計和舒適度。長度剛好，很多人都覺得好用，尤其是矮個子。柔軟的布料和可愛的標誌也很受歡迎，許多人表示想購買不同的顏色。可以享受層疊風格以及與內衣的組合也是一個魅力。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1455,
-    "to": 1412,
-    "amount": 43,
-    "pct": 3.0
+    "date": "2026-12-16",
+    "from": 1463,
+    "to": 1254,
+    "amount": 209,
+    "pct": 14.3
   }
 }

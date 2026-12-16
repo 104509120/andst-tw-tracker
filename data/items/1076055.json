@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1192
     }
   ],
   "salepage_id": "12315346",
   "url": "https://www.dot-st.tw/SalePage/Index/12315346",
   "title": "repipi armario連帽造型圍巾-二色-1076055",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315346/0/639325824388500000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315346/0/639330188829830000?v=1",
+  "current_price": 1192,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1192,
   "max_price": 1490,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "將引擎蓋和消聲器結合在一起的引擎蓋消聲器，這是一種持續的趨勢。\n披肩的部分無論是垂下來還是系在脖子上都很可愛。\n不戴兜帽也能營造出成熟的氛圍♪\n只需將它新增到您平時的服裝中即可完成分層服裝。\n\n材質：60% 聚酯纖維、30% 尼龍、10% 羊毛"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1192,
+    "amount": 298,
+    "pct": 20.0
+  }
 }

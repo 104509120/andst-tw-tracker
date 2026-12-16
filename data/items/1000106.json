@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 5090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 3563
     }
   ],
   "salepage_id": "12251762",
   "url": "https://www.dot-st.tw/SalePage/Index/12251762",
   "title": "BARNYARDSTORM前打褶傘狀層次寬版上衣-二色-1000106",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251762/0/639319975056900000?v=1",
-  "current_price": 5090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251762/0/639330171843130000?v=1",
+  "current_price": 3563,
   "original_price": 5090,
-  "min_price": 5090,
+  "min_price": 3563,
   "max_price": 5090,
   "listed_date": "2026-11-10",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "寬鬆設計，打造優雅輪廓，凸顯您的身材。\n-類似T恤的袖子設計避免了過於甜美的感覺，無論是在場合還是休閒場合都可以輕鬆混搭。\n- 我們注意下擺的平衡，即使與夾克一起穿著也不會露出來。\n- 這款襯衫不太女性化且引人注目，因此您可以單獨穿著，也可以在多個季節疊穿。\n[造型]\n搭配牛仔布打造日常造型，或搭配俐落的束褲褲打造時尚造型。\n我們也建議您搭配一件短開襟衫來展示下擺。\n[材質]\n保養說明：可機洗\n此材質摸起來柔軟濕潤。\n該材料由聚酯製成，具有自然自然的表面，因此不起皺且易於處理。\n[原產國]\n中國\n\n材質：100%聚酯纖維\n洗滌說明：以白色測量 (10)。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 5090,
+    "to": 3563,
+    "amount": 1527,
+    "pct": 30.0
+  }
 }

@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2312
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2023
     }
   ],
   "salepage_id": "12324636",
   "url": "https://www.dot-st.tw/SalePage/Index/12324636",
   "title": "studio CLIP緞面細肩帶背心套組針織衫上衣【CLIP BY STAFF】-三色-1090222",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324636/0/639319749296430000?v=1",
-  "current_price": 2312,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324636/0/639330391472670000?v=1",
+  "current_price": 2023,
   "original_price": 2890,
-  "min_price": 2312,
+  "min_price": 2023,
   "max_price": 2890,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人覺得柔軟的材質穿起來很舒服，也有很多人說吊帶背心的長度調整方便。它以其優雅的設計和成熟的外觀而廣受歡迎。有人說不癢的材質讓肩膀看起來很漂亮，也有人說很容易疊穿。許多人喜歡平衡的套裝產品和可愛的設計。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2890,
-    "to": 2312,
-    "amount": 578,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 2312,
+    "to": 2023,
+    "amount": 289,
+    "pct": 12.5
   }
 }

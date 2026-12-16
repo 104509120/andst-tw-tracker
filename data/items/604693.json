@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2290
     }
   ],
   "salepage_id": "12290580",
   "url": "https://www.dot-st.tw/SalePage/Index/12290580",
   "title": "Heather混色蓬鬆毛絨金釦短版外套-四色-604693",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290580/0/639324991992270000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290580/0/639330283057170000?v=1",
+  "current_price": 2290,
   "original_price": 3990,
-  "min_price": 2990,
+  "min_price": 2290,
   "max_price": 3990,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚這款皮草外套的保暖性和設計感。很多人都說它摸起來蓬鬆柔軟，穿起來很舒服。短款的長度增強了你的風格，領子設計和可愛的紐帶尤其受歡迎。很多人都說顏色柔和，很容易搭配休閒、俐落的造型。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 2990,
-    "amount": 1000,
-    "pct": 25.1
+    "date": "2026-12-16",
+    "from": 2990,
+    "to": 2290,
+    "amount": 700,
+    "pct": 23.4
   }
 }

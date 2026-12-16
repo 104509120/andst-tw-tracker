@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 1393
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1325
     }
   ],
   "salepage_id": "12221941",
   "url": "https://www.dot-st.tw/SalePage/Index/12221941",
-  "title": "RAGEBLUE女袖開釦合身翻領針織長袖開襟上衣-三色-1081395",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221941/0/639324991869800000?v=1",
-  "current_price": 1393,
+  "title": "RAGEBLUE【網路限定價】女袖開釦合身翻領針織長袖開襟上衣-三色-1081395",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221941/0/639330167791900000?v=1",
+  "current_price": 1325,
   "original_price": 1990,
-  "min_price": 1393,
+  "min_price": 1325,
   "max_price": 1990,
   "listed_date": "2026-10-08",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1990,
-    "to": 1393,
-    "amount": 597,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 1393,
+    "to": 1325,
+    "amount": 68,
+    "pct": 4.9
   },
   "jp": {
     "checked_at": "2026-12-01",

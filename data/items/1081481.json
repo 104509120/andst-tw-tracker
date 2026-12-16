@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 1992
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1743
     }
   ],
   "salepage_id": "12324616",
   "url": "https://www.dot-st.tw/SalePage/Index/12324616",
   "title": "studio CLIP花卉浮雕提花V領針織開襟衫-三色-1081481",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324616/0/639328435859230000?v=1",
-  "current_price": 1992,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324616/0/639330394483530000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
   "min_price": 1712,
   "max_price": 2490,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚其設計和配色方案，尤其是棕色和灰色色調。因其材質柔軟而舒適而受到好評，而且還因易於與裙子和褲子搭​​配而受到歡迎。很多人對在售的商品感到滿意，而且保暖性和柔軟性也受到高度評價。很多人覺得立體花卉圖案很可愛，也有人說它可以搭配各種不同的風格。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1712,
-    "amount": 778,
-    "pct": 31.2
+    "date": "2026-12-16",
+    "from": 1992,
+    "to": 1743,
+    "amount": 249,
+    "pct": 12.5
   }
 }

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 2690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2116
     }
   ],
   "salepage_id": "12091288",
   "url": "https://www.dot-st.tw/SalePage/Index/12091288",
   "title": "JEANASIS【PERSON’S聯名】LOGO刺繡寬版外套-二色-661546",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12091288/0/639328392222530000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12091288/0/639330394265070000?v=1",
+  "current_price": 2116,
   "original_price": 5290,
-  "min_price": 2212,
+  "min_price": 2116,
   "max_price": 5290,
   "listed_date": "2026-08-21",
   "updated_at": "2026-12-16",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-16",
     "from": 2690,
-    "to": 2212,
-    "amount": 478,
-    "pct": 17.8
+    "to": 2116,
+    "amount": 574,
+    "pct": 21.3
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1790
     }
   ],
   "salepage_id": "12306228",
   "url": "https://www.dot-st.tw/SalePage/Index/12306228",
   "title": "Heather夢幻蓬鬆層次網紗長裙-二色-1097665",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306228/0/639312003091900000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306228/0/639330282868130000?v=1",
+  "current_price": 1790,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1790,
   "max_price": 2690,
   "listed_date": "2026-11-13",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "[積分]\n1. 設計\n迷人又引人注目的裙子，搭配蓬鬆的薄紗，本身就很好看！\n輕盈的輪廓隨著每個動作而搖擺，讓你的服裝看起來非常女性化！\n2. 風格提升\n它採用大量薄紗製成，搭配緊湊的上衣可以凸顯上半身的精緻。\n雖然有體積感，但腰部的輪廓不會太過分散，所以可以放心。\n[造型]\n搭配短上衣，打造均衡風格。\n我們也建議搭配衛衣或連帽衫，打造休閒甜美的造型！\n\n材質：正面：100% 尼龍 背面：100% 聚酯纖維\n洗滌說明：象牙色 08 年測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2690,
+    "to": 1790,
+    "amount": 900,
+    "pct": 33.5
+  }
 }

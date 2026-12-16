@@ -4,6 +4,10 @@
     {
       "date": "2026-12-04",
       "price": 1790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-03",
@@ -12,13 +16,19 @@
   "salepage_id": "12360539",
   "url": "https://www.dot-st.tw/SalePage/Index/12360539",
   "title": "Heather可拆蝴蝶結2WAY絲絨細肩短洋裝-三色-1094817",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360539/0/639319743119730000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360539/0/639330282841600000?v=1",
+  "current_price": 1490,
   "original_price": 2690,
   "first_seen": "2026-12-04",
-  "min_price": 1790,
+  "min_price": 1490,
   "max_price": 2690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1790,
+    "to": 1490,
+    "amount": 300,
+    "pct": 16.8
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

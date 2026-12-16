@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1183
     }
   ],
   "salepage_id": "12290300",
   "url": "https://www.dot-st.tw/SalePage/Index/12290300",
   "title": "JEANASIS時尚多功能2WAY可拆式收納腰包-二色-1085073",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290300/0/639300916989200000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290300/0/639330377068370000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-11-06",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "穿上它就是潮流風格★\n帶有小袋的腰帶，讓你的風格更加收緊\n可以輕鬆融入多種風格的單品。\n它的好處是沒有立體效果，而且貼合身體，所以很容易貼合。\n它採用 2 向設計，讓您可以取出小袋並僅與腰帶一起使用。\n\n材質：合成革"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

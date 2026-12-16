@@ -12,15 +12,19 @@
     {
       "date": "2026-12-04",
       "price": 1463
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1254
     }
   ],
   "salepage_id": "12306381",
   "url": "https://www.dot-st.tw/SalePage/Index/12306381",
   "title": "studio CLIP附領刷毛套頭衫上衣-三色-1081459",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306381/0/639325835611970000?v=1",
-  "current_price": 1463,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306381/0/639330394032030000?v=1",
+  "current_price": 1254,
   "original_price": 2090,
-  "min_price": 1455,
+  "min_price": 1254,
   "max_price": 2090,
   "listed_date": "2026-11-13",
   "updated_at": "2026-12-16",
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚有領運動衫的設計和舒適度，許多人發現領子的尺寸特別可愛。它因易於混搭、休閒又俐落的感覺而受到歡迎，有人說它可以與各種內衣疊搭。人們也喜歡這種布料的柔軟和溫暖，據說它很有吸引力，因為它可以根據季節穿著。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2090,
-    "to": 1455,
-    "amount": 635,
-    "pct": 30.4
+    "date": "2026-12-16",
+    "from": 1463,
+    "to": 1254,
+    "amount": 209,
+    "pct": 14.3
   }
 }

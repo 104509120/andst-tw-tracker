@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1190
+    },
+    {
+      "date": "2026-12-16",
+      "price": 952
     }
   ],
   "salepage_id": "12241628",
   "url": "https://www.dot-st.tw/SalePage/Index/12241628",
   "title": "repipi armario棉花糖蓬鬆感圍巾-八色-1052826",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241628/0/639325824154900000?v=1",
-  "current_price": 1190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241628/0/639330188425800000?v=1",
+  "current_price": 952,
   "original_price": 1190,
-  "min_price": 1190,
+  "min_price": 952,
   "max_price": 1190,
   "listed_date": "2026-10-16",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "トレンド感たっぷりな綿菓子のように軽くて柔らかいマフラー。\nどんなスタイルにもポイントになる、暖かい雰囲気のアイテムです。\nレピピロゴのタグがワンポイントに。\n様々な巻き方で楽しめるのでコーデやシーンに合わせて シルエットを変えるのもオススメです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1190,
+    "to": 952,
+    "amount": 238,
+    "pct": 20.0
+  }
 }

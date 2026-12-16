@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 903
     }
   ],
   "salepage_id": "12284474",
   "url": "https://www.dot-st.tw/SalePage/Index/12284474",
   "title": "studio CLIP蓬鬆保暖格紋圍巾-四色-801680",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284474/0/639324089664400000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284474/0/639330391667600000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "review_ja": "良い点\n多くの方がフワフワで軽く、肌触りが良いと評価しています。色合いについても可愛いと感じる方が多く、特に持っていない色を選んだ方がいらっしゃいます。厚過ぎず、柔らかい生地が好評で、これからの季節に活躍するとの声もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

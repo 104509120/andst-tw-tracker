@@ -12,15 +12,19 @@
     {
       "date": "2026-12-03",
       "price": 1393
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1325
     }
   ],
   "salepage_id": "12272883",
   "url": "https://www.dot-st.tw/SalePage/Index/12272883",
-  "title": "RAGEBLUE女蕾絲拼接混羊毛鬆緊腰針織短褲-二色-1084513",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272883/0/639319175245130000?v=1",
-  "current_price": 1393,
+  "title": "RAGEBLUE【網路限定價】女蕾絲拼接混羊毛鬆緊腰針織短褲-二色-1084513",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272883/0/639330167613130000?v=1",
+  "current_price": 1325,
   "original_price": 1990,
-  "min_price": 1393,
+  "min_price": 1325,
   "max_price": 1990,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1990,
-    "to": 1393,
-    "amount": 597,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 1393,
+    "to": 1325,
+    "amount": 68,
+    "pct": 4.9
   }
 }

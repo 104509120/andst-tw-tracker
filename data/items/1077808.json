@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1990
     }
   ],
   "salepage_id": "12285545",
   "url": "https://www.dot-st.tw/SalePage/Index/12285545",
   "title": "Heather跳色側綁帶假兩件罩衫針織連身短洋裝-三色-1077808",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285545/0/639325828407870000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285545/0/639330283305870000?v=1",
+  "current_price": 1990,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1990,
   "max_price": 2690,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "穿上它，瞬間提升氣質♪\n360度可愛繫帶針織連身裙。\n【設計】\n只需一件即可打造可愛的分層風格。\n這件針織洋裝非常時尚。\n輪廓俐落、緊身的迷你洋裝。\n分層設計，看起來像短上衣。\n高高的波萊羅線條將視線向上吸引，\n對於拉長雙腿、提升氣質有驚人的效果。\n兩側撞色繫帶設計\n為了可愛的口音◎\n[造型]\n搭配長靴，你會立即創造出今年最完美的平衡感！\n我們推薦迷你長度和長靴的完美組合，打造長腿。\n這款商品一定會在約會、女孩之夜或特殊場合大受歡迎。\n\n材質：（開襟衫和連身裙通用）41% 腈綸、31% 聚酯纖維、28% 尼龍\n洗滌說明：尺寸為灰色 x 黑色 18。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2690,
+    "to": 1990,
+    "amount": 700,
+    "pct": 26.0
+  }
 }

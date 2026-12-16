@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 1352
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1183
     }
   ],
   "salepage_id": "12316168",
   "url": "https://www.dot-st.tw/SalePage/Index/12316168",
   "title": "studio CLIP斜紋繭型長褲-三色-1090209",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316168/0/639328435515370000?v=1",
-  "current_price": 1352,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316168/0/639330394467370000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
   "min_price": 1112,
   "max_price": 1690,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚這條褲子的溫暖和舒適。拉絨材質和厚實的布料非常適合冬天，而且還因輕盈而受到好評。大尺寸和寬鬆的輪廓是首選，許多人發現即使是皮膚特別敏感的人也不會感到刺激。很多人都說價效比高，顏色多樣，很容易搭配各種上衣。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1112,
-    "amount": 578,
-    "pct": 34.2
+    "date": "2026-12-16",
+    "from": 1352,
+    "to": 1183,
+    "amount": 169,
+    "pct": 12.5
   }
 }

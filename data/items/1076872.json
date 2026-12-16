@@ -20,15 +20,19 @@
     {
       "date": "2026-12-15",
       "price": 2093
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1495
     }
   ],
   "salepage_id": "12244528",
   "url": "https://www.dot-st.tw/SalePage/Index/12244528",
   "title": "RAGEBLUE男復古尼龍褲管抽繩打褶寬版長褲-二色-1076872",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244528/0/639328389094900000?v=1",
-  "current_price": 2093,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244528/0/639330394401570000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 1912,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-16",
   "updated_at": "2026-12-16",
@@ -45,10 +49,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 2093,
-    "to": 1912,
-    "amount": 181,
-    "pct": 8.6
+    "to": 1495,
+    "amount": 598,
+    "pct": 28.6
   }
 }

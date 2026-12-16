@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 483
     }
   ],
   "salepage_id": "12302576",
   "url": "https://www.dot-st.tw/SalePage/Index/12302576",
   "title": "studio CLIP日本製2027插畫壁掛月曆-一色-1050549",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302576/0/639300795129300000?v=1",
-  "current_price": 690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302576/0/639330391050830000?v=1",
+  "current_price": 483,
   "original_price": 690,
-  "min_price": 690,
+  "min_price": 483,
   "max_price": 690,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "大尺寸，方便日程管理\n非常受歡迎的產品的插圖日曆。\n大尺寸讓您可以寫大量的日程表。\n這是精心挑選的日曆，可與日本或西方的室內裝飾融為一體。\n■原產地：日本\n■規格\n・一月開始\n・週日開始\n日曆壁掛簡約2027年週日開始\n\n材質：紙",
     "review_zh": "優點\n許多人評價該日曆的易用性。特別受歡迎的是易於看到的大方塊和大的書寫空間。很多人覺得這個設計溫馨又可愛，也有人說它適合放在客廳。每年都有不少回頭客購買，有的已經使用多年。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 690,
+    "to": 483,
+    "amount": 207,
+    "pct": 30.0
+  }
 }

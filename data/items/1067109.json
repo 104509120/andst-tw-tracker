@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12268771",
   "url": "https://www.dot-st.tw/SalePage/Index/12268771",
   "title": "repipi armario童皮革寬鬆騎士外套-一色-1067109",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268771/0/639328392334400000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268771/0/639330394434600000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 1212,
   "max_price": 2290,
@@ -42,10 +46,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-16",
     "from": 1590,
-    "to": 1212,
-    "amount": 378,
-    "pct": 23.8
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 4690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2990
     }
   ],
   "salepage_id": "12169939",
   "url": "https://www.dot-st.tw/SalePage/Index/12169939",
   "title": "HARE女蕾絲荷葉邊造型褲管抽繩工裝風長褲-二色-1067153",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169939/0/639328460878430000?v=1",
-  "current_price": 4690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169939/0/639330245554800000?v=1",
+  "current_price": 2990,
   "original_price": 5890,
-  "min_price": 4690,
+  "min_price": 2990,
   "max_price": 5890,
   "listed_date": "2026-09-18",
   "updated_at": "2026-12-16",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 5890,
-    "to": 4690,
-    "amount": 1200,
-    "pct": 20.4
+    "date": "2026-12-16",
+    "from": 4690,
+    "to": 2990,
+    "amount": 1700,
+    "pct": 36.2
   },
   "jp": {
     "checked_at": "2026-12-01",

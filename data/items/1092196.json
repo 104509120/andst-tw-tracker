@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12241499",
   "url": "https://www.dot-st.tw/SalePage/Index/12241499",
   "title": "Heather花朵釦菱格紋翻蓋鍊條肩背手提包-二色-1092196",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241499/0/639328389218800000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241499/0/639330394401570000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
   "min_price": 1212,
   "max_price": 1990,
@@ -37,10 +41,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1212,
-    "amount": 778,
-    "pct": 39.1
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

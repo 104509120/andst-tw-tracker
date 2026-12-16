@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 232
+    },
+    {
+      "date": "2026-12-16",
+      "price": 174
     }
   ],
   "salepage_id": "12318627",
   "url": "https://www.dot-st.tw/SalePage/Index/12318627",
   "title": "LAKOLE小提琴聖誕老人造型擺飾【LIVING WITH X’MAS】-一色-1048450",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318627/0/639323396323670000?v=1",
-  "current_price": 232,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318627/0/639330301091730000?v=1",
+  "current_price": 174,
   "original_price": 290,
-  "min_price": 232,
+  "min_price": 174,
   "max_price": 290,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "帶有樂隊圖案的聖誕老人站。\n這是一個快樂的音樂團體聖誕老人拿著小提琴的迷你物品。\n只要裝飾一個小空間，就能傳播聖誕節的歡樂氣氛。\n*請小心操作，衝擊、震動或強力可能會造成損壞。\n*由於是手工製作，因此存在個體差異。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質： 主體： 樹脂"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 290,
-    "to": 232,
+    "date": "2026-12-16",
+    "from": 232,
+    "to": 174,
     "amount": 58,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

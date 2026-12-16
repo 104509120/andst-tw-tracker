@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1190
+    },
+    {
+      "date": "2026-12-16",
+      "price": 833
     }
   ],
   "salepage_id": "12086245",
   "url": "https://www.dot-st.tw/SalePage/Index/12086245",
   "title": "repipi armario仿舊字母金屬造型腰帶-三色-1047994",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12086245/0/639319124363930000?v=1",
-  "current_price": 1190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12086245/0/639330188091870000?v=1",
+  "current_price": 833,
   "original_price": 1190,
-  "min_price": 1190,
+  "min_price": 833,
   "max_price": 1190,
   "listed_date": "2026-08-20",
   "updated_at": "2026-12-16",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1190,
+    "to": 833,
+    "amount": 357,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

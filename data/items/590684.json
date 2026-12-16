@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 990
     }
   ],
   "salepage_id": "12300273",
   "url": "https://www.dot-st.tw/SalePage/Index/12300273",
   "title": "Heather毛絨保暖厚實流蘇大圍巾-四色-590684",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300273/0/639324118391300000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300273/0/639330283003200000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "【設計】\n體積感十足的流蘇消音器，觸感柔軟。\n它的長度足夠長，因此您可以享受如何包裹它的方式。\n強調設計的皮革補丁使它看起來更昂貴◎\n它緊緊地纏繞在您的脖子上，讓您保持溫暖並免受寒冷。\n這件單品會讓你看起來可愛又時尚！\n\n材質：主體：72% 聚酯纖維、27% 丙烯酸纖維、1% 尼龍",
     "review_zh": "優點\n很多人對圍巾的顏色和設計都很滿意，尤其是可愛的紅色和蕾絲標誌。它也因其溫暖、易於包裹和蓬鬆的質地而受到好評。也推薦作為禮物送給朋友，是為冬季服裝增添魅力的實用單品。不必擔心靜電的事實也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

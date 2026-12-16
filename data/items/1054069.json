@@ -8,15 +8,19 @@
     {
       "date": "2026-11-30",
       "price": 232
+    },
+    {
+      "date": "2026-12-16",
+      "price": 174
     }
   ],
   "salepage_id": "12318660",
   "url": "https://www.dot-st.tw/SalePage/Index/12318660",
   "title": "LAKOLE聖誕吊飾香氛袋【LIVING WITH X’MAS】-二色-1054069",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318660/0/639316296447300000?v=1",
-  "current_price": 232,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318660/0/639330301360970000?v=1",
+  "current_price": 174,
   "original_price": 290,
-  "min_price": 232,
+  "min_price": 174,
   "max_price": 290,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "裝飾香袋，可在享受香氣的同時用作聖誕裝飾的點綴。庫\n您可以將它掛在聖誕樹上作為裝飾品，也可以掛在您的房間、玄關或任何其他您喜歡的地方，享受瀰漫在其中的柔和香氣。\n是一款光是展示就能增添冬天活力的單品。\n[香味描述]\n■針葉林/針葉林：在冬季森林中可以感受到的溫暖的樹木氣味。\n■午夜麝香：溫暖的琥珀和柔和的麝香的優雅香氣。\n*使用前請取出香味袋並放回盒子中。\n*顏色可能會隨著時間的推移而改變，但這不會在使用中造成任何問題。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：成分：蛭石、香料 繩子：尼龍"
   },
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 290,
-    "to": 232,
+    "date": "2026-12-16",
+    "from": 232,
+    "to": 174,
     "amount": 58,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

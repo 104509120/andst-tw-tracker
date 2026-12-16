@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 3990
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2990
     }
   ],
   "salepage_id": "12301575",
   "url": "https://www.dot-st.tw/SalePage/Index/12301575",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列柔軟蓬鬆感狩獵夾克外套-四色-812589",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301575/0/639325980242070000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301575/0/639330377346470000?v=1",
+  "current_price": 2990,
   "original_price": 3990,
-  "min_price": 3990,
+  "min_price": 2990,
   "max_price": 3990,
   "listed_date": "2026-11-11",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "■設計\n輕盈且易於打理的外套，質地溫暖，凸起程度恰到好處。\n衣領可拆卸，因此您可以根據自己的風格進行混搭。\n■造型\n輕鬆搭配休閒、俐落的造型\n您可以享受牛仔褲和休閒褲等多種款式。\n\n材質：[棕色圖案 50] 外層材質：97% 聚酯纖維、3% 聚氨酯 襯裡：100% 聚酯纖維 其他布料：100% 棉 [其他顏色] 外層材質：80% 聚酯纖維、10% 腈綸、10% 人造絲 裡底：100% 聚酯纖維、10% 腈綸、10% 人造絲 裡：100% 纖維 其他布料\n洗滌說明：以棕色圖案50測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3990,
+    "to": 2990,
+    "amount": 1000,
+    "pct": 25.1
+  }
 }

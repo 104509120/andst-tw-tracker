@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 4290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2145
     }
   ],
   "salepage_id": "12251790",
   "url": "https://www.dot-st.tw/SalePage/Index/12251790",
   "title": "BARNYARDSTORM腰部鬆緊透膚蕾絲造型長裙-三色-799548",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251790/0/639328392751470000?v=1",
-  "current_price": 4290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251790/0/639330394418430000?v=1",
+  "current_price": 2145,
   "original_price": 4290,
   "min_price": 2112,
   "max_price": 4290,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人會參考商店員工的服裝，並對他們如何協調購買抱有很高的期望。長度可以調節，很多人都覺得蕾絲的美麗和顏色很有吸引力。卡其色和黑色尤其受歡迎，許多人評價它們很容易搭配各種下裝。另外，有人說將它融入夏季的一二穿搭中會更加時尚，而且作為蕾絲單品也因其實惠的價格而被讚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 4290,
-    "to": 2112,
-    "amount": 2178,
-    "pct": 50.8
+    "to": 2145,
+    "amount": 2145,
+    "pct": 50.0
   }
 }

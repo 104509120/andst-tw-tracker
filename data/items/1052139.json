@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 632
     }
   ],
   "salepage_id": "12318590",
   "url": "https://www.dot-st.tw/SalePage/Index/12318590",
   "title": "LAKOLE流蘇設計大尺寸毛毯-二色-1052139",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318590/0/639306941910830000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318590/0/639330301215300000?v=1",
+  "current_price": 632,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 632,
   "max_price": 790,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "這款大毛毯採用流蘇設計，為您的室內裝潢增添溫暖和精緻的氣息。\n長流蘇為簡單的設計增添了動態和立體感，只需將其隨意懸掛在椅子或沙發上，即可打造出類似於海外室內裝飾的精緻感覺的房間。\n這款產品觸感柔軟，讓您在家時保持溫暖。\n■洗手：可以\n■洗衣機、烘乾機：無\n*由於材質特性，可能會出現脫落、起毛球等現象，請小心處理。\n*請注意不要用力拉扯流蘇部分或用力過大，否則可能會導致磨損或散開。\n*由於材料的特性，我們建議單獨洗滌。 ●請勿使用漂白劑、含有螢光增白劑的洗滌劑或織物柔軟劑。\n*請勿長時間浸泡在水中。清洗後立即調整形狀並陰乾。\n*請避免使用烘乾機。由於它是由合成纖維製成，請遠離火源或加熱裝置。\n\n材質：100%聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 790,
+    "to": 632,
+    "amount": 158,
+    "pct": 20.0
+  }
 }

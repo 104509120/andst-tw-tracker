@@ -12,15 +12,19 @@
     {
       "date": "2026-12-04",
       "price": 2790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2490
     }
   ],
   "salepage_id": "12260779",
   "url": "https://www.dot-st.tw/SalePage/Index/12260779",
   "title": "Heather內增高毛絨麂皮長靴-二色-1067087",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260779/0/639319826977070000?v=1",
-  "current_price": 2790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260779/0/639330282775470000?v=1",
+  "current_price": 2490,
   "original_price": 3990,
-  "min_price": 2790,
+  "min_price": 2490,
   "max_price": 3990,
   "listed_date": "2026-10-23",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 2790,
-    "amount": 1200,
-    "pct": 30.1
+    "date": "2026-12-16",
+    "from": 2790,
+    "to": 2490,
+    "amount": 300,
+    "pct": 10.8
   }
 }

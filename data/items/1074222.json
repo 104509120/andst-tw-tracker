@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 2443
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1625
     }
   ],
   "salepage_id": "12221936",
   "url": "https://www.dot-st.tw/SalePage/Index/12221936",
-  "title": "RAGEBLUE女抓皺澎袖下襬抽繩短版MA-1飛行外套-二色-1074222",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221936/0/639328479618130000?v=1",
-  "current_price": 2443,
+  "title": "RAGEBLUE【網路限定價】女抓皺澎袖下襬抽繩短版MA-1飛行外套-二色-1074222",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221936/0/639330167432200000?v=1",
+  "current_price": 1625,
   "original_price": 3490,
-  "min_price": 2443,
+  "min_price": 1625,
   "max_price": 3490,
   "listed_date": "2026-10-08",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 3490,
-    "to": 2443,
-    "amount": 1047,
-    "pct": 30.0
+    "date": "2026-12-16",
+    "from": 2443,
+    "to": 1625,
+    "amount": 818,
+    "pct": 33.5
   },
   "jp": {
     "checked_at": "2026-12-01",

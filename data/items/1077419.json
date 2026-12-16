@@ -8,15 +8,19 @@
     {
       "date": "2026-12-03",
       "price": 891
+    },
+    {
+      "date": "2026-12-16",
+      "price": 495
     }
   ],
   "salepage_id": "12266547",
   "url": "https://www.dot-st.tw/SalePage/Index/12266547",
   "title": "GLOBAL WORK童柔軟圖案大學T恤長袖上衣(100cm-120cm)-二色-1077419",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266547/0/639318960370670000?v=1",
-  "current_price": 891,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266547/0/639330192368700000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 891,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-10-30",
   "updated_at": "2026-12-16",
@@ -34,10 +38,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 990,
-    "to": 891,
-    "amount": 99,
-    "pct": 10.0
+    "date": "2026-12-16",
+    "from": 891,
+    "to": 495,
+    "amount": 396,
+    "pct": 44.4
   }
 }

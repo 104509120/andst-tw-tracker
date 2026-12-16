@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12221315",
   "url": "https://www.dot-st.tw/SalePage/Index/12221315",
   "title": "LOWRYS FARM女蕾絲細肩帶上衣與大學T二件組-三色-1074081",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221315/0/639322620156330000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221315/0/639330378751170000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-10-07",
   "updated_at": "2026-12-16",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1690,
-    "amount": 600,
-    "pct": 26.2
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
   },
   "jp": {
     "checked_at": "2026-12-01",

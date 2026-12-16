@@ -4,6 +4,10 @@
     {
       "date": "2026-12-11",
       "price": 2290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-09",
@@ -12,13 +16,19 @@
   "salepage_id": "12375008",
   "url": "https://www.dot-st.tw/SalePage/Index/12375008",
   "title": "Heather絲絨蕾絲拼接方領傘襬上衣-三色-1094825",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12375008/0/639324297165430000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12375008/0/639330283184900000?v=1",
+  "current_price": 1490,
   "original_price": 2290,
   "first_seen": "2026-12-11",
-  "min_price": 2290,
+  "min_price": 1490,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 2290,
+    "to": 1490,
+    "amount": 800,
+    "pct": 34.9
+  },
   "jp": {
     "checked_at": "2026-12-11",
     "resolver_version": 2,

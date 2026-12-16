@@ -12,13 +12,17 @@
     {
       "date": "2026-12-15",
       "price": 9190
+    },
+    {
+      "date": "2026-12-16",
+      "price": 7352
     }
   ],
   "salepage_id": "12251810",
   "url": "https://www.dot-st.tw/SalePage/Index/12251810",
   "title": "BARNYARDSTORM下襬鬆緊連帽防潑水夾克外套-三色-824152",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251810/0/639328392751470000?v=1",
-  "current_price": 9190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251810/0/639330394418430000?v=1",
+  "current_price": 7352,
   "original_price": 9190,
   "min_price": 7312,
   "max_price": 9190,
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人說可以用很久，因為它輕便、易穿，而棕色係因為容易搭配而特別受歡迎。它因其防水錶面、良好的設計和舒適性而受到好評，許多人表示它適合旅行和日常使用。它配有風帽，可禦寒，而且不易起皺，非常方便。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 9190,
-    "to": 7312,
-    "amount": 1878,
-    "pct": 20.4
+    "to": 7352,
+    "amount": 1838,
+    "pct": 20.0
   }
 }

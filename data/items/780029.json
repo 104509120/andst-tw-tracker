@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 4790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2874
     }
   ],
   "salepage_id": "12251777",
   "url": "https://www.dot-st.tw/SalePage/Index/12251777",
   "title": "BARNYARDSTORM下襬縮口寬版襯衫上衣-三色-780029",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251777/0/639328392751470000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251777/0/639330394418430000?v=1",
+  "current_price": 2874,
   "original_price": 4790,
   "min_price": 2855,
   "max_price": 4790,
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人對舒適度和輪廓感到滿意，尤其欣賞彈性下擺，這樣不用把衣服塞進去就顯得可愛。抗皺材質和易護理也很受歡迎，有些人因為設計好而購買不同的顏色。而且，無論什麼季節都可以穿著，這一點也很有吸引力。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 4790,
-    "to": 3312,
-    "amount": 1478,
-    "pct": 30.9
+    "to": 2874,
+    "amount": 1916,
+    "pct": 40.0
   }
 }

@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 894
     }
   ],
   "salepage_id": "12244515",
   "url": "https://www.dot-st.tw/SalePage/Index/12244515",
   "title": "RAGEBLUE男質感緹花圖紋領帶-四色-1074025",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244515/0/639318044980400000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244515/0/639330168566030000?v=1",
+  "current_price": 894,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 894,
   "max_price": 1490,
   "listed_date": "2026-10-16",
   "updated_at": "2026-12-16",
@@ -28,5 +32,11 @@
     "detail_ja": "コーデを完成させる高級感のある一本\n\n■ポイント ペイズリー/コモン柄など様々な柄が施されたネクタイ。\nジャガード織りで仕上げているので、表情に奥行きがありながら高級感もあります。\nユニセックスでも使いやすいように、落ち着いた配色に仕上げております。\nプレゼントやギフトにもおすすめです。\n■スタイリング 柄やカラーによって様々なテイストと合わせて頂けます。\nブラック・ネイビーコモンはクリーンテイストでの合わせがおすすめです。\nボルドーペイズリー・レッドコモンはストリートテイストでの合わせがおすすめです。",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 894,
+    "amount": 596,
+    "pct": 40.0
+  }
 }

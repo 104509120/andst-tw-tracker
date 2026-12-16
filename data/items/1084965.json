@@ -4,6 +4,10 @@
     {
       "date": "2026-11-28",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 903
     }
   ],
   "listed_date": "2026-11-27",
@@ -12,13 +16,19 @@
   "salepage_id": "12344165",
   "url": "https://www.dot-st.tw/SalePage/Index/12344165",
   "title": "JEANASIS簡約線條設計針織毛帽-三色-1084965",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344165/0/639328594068530000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344165/0/639330377166370000?v=1",
+  "current_price": 903,
   "original_price": 1290,
   "first_seen": "2026-11-28",
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

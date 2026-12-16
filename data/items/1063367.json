@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1245
+    },
+    {
+      "date": "2026-12-16",
+      "price": 996
     }
   ],
   "salepage_id": "12163416",
   "url": "https://www.dot-st.tw/SalePage/Index/12163416",
   "title": "RAGEBLUE女撞色條紋拼接假兩件寬鬆長袖襯衫上衣-二色-1063367",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163416/0/639328389094900000?v=1",
-  "current_price": 1245,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163416/0/639330394332630000?v=1",
+  "current_price": 996,
   "original_price": 2490,
-  "min_price": 1012,
+  "min_price": 996,
   "max_price": 2490,
   "listed_date": "2026-09-17",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 1245,
-    "to": 1012,
-    "amount": 233,
-    "pct": 18.7
+    "to": 996,
+    "amount": 249,
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-01",

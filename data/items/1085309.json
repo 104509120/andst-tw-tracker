@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1043
     }
   ],
   "salepage_id": "12307161",
   "url": "https://www.dot-st.tw/SalePage/Index/12307161",
   "title": "JEANASIS復古編織設計皮革腰帶-二色-1085309",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307161/0/639301804780170000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307161/0/639330377004930000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-11-13",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "迷人的復古設計★\n網狀腰帶可輕鬆搭配您的造型\n不太簡單的設計，可以作為造型的亮點♪\n也可作為配件打造甜美風格。\n可以季節性使用也是一個很大的特點。\n\n材質：地板革"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

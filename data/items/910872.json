@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 3490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2490
     }
   ],
   "salepage_id": "12287597",
   "url": "https://www.dot-st.tw/SalePage/Index/12287597",
   "title": "LOWRYS FARM童輕盈蓬鬆可拆帽鋪棉外套-三色-910872",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287597/0/639328594013300000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287597/0/639330379100730000?v=1",
+  "current_price": 2490,
   "original_price": 3490,
-  "min_price": 3490,
+  "min_price": 2490,
   "max_price": 3490,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "即使是對寒冷敏感的孩子也會很滿意♪ 完美包裹他們的外套\n■設計■\n以時尚的方式保護自己免受寒冷！輕量大輪廓的怪物外套\n有經典的黑色、柔和的米色、成熟精緻的藍色三種顏色可供選擇。\n整體輪廓超大的長外套。\n這是一款稍微休閒一點的單品，設計與成人相同。\n它不僅能保溫，而且還具有防水功能，因此非常適合日常使用，可以在多種情況下使用。\n兜帽可以用紐帶取下。\n兜帽和下擺設計為用抽繩收緊，因此請根據您的喜好進行排列。\n按此處檢視兒童尺寸指南\n點選此處檢視兒童商店\n\n材質： 外層材質：100% 尼龍 襯裡：100% 聚酯纖維 填充物：100% 聚酯纖維\n洗滌說明：米色 (50) 測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 3490,
+    "to": 2490,
+    "amount": 1000,
+    "pct": 28.7
+  }
 }

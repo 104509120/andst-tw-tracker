@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1290
     }
   ],
   "salepage_id": "12241492",
   "url": "https://www.dot-st.tw/SalePage/Index/12241492",
   "title": "Heather復古金釦亮絲針織開襟上衣-三色-1075097",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241492/0/639328479712500000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241492/0/639330394401570000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 1212,
   "max_price": 2290,
@@ -41,10 +45,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1212,
-    "amount": 1078,
-    "pct": 47.1
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

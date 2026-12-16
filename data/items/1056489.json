@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 2093
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1925
     }
   ],
   "salepage_id": "12145377",
   "url": "https://www.dot-st.tw/SalePage/Index/12145377",
-  "title": "RAGEBLUE【官網獨售】女花朵刺繡寬版牛仔丹寧長褲-二色-1056489",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12145377/0/639324366310500000?v=1",
-  "current_price": 2093,
+  "title": "RAGEBLUE【網路限定價】【官網獨售】女花朵刺繡寬版牛仔丹寧長褲-二色-1056489",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12145377/0/639330166873870000?v=1",
+  "current_price": 1925,
   "original_price": 2990,
-  "min_price": 2055,
+  "min_price": 1925,
   "max_price": 2990,
   "listed_date": "2026-09-09",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2190,
-    "to": 2093,
-    "amount": 97,
-    "pct": 4.4
+    "date": "2026-12-16",
+    "from": 2093,
+    "to": 1925,
+    "amount": 168,
+    "pct": 8.0
   },
   "jp": {
     "checked_at": "2026-12-01",

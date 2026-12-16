@@ -8,6 +8,10 @@
     {
       "date": "2026-12-03",
       "price": 1592
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1425
     }
   ],
   "listed_date": "2026-11-25",
@@ -15,19 +19,19 @@
   "brand": "RAGEBLUE",
   "salepage_id": "12337390",
   "url": "https://www.dot-st.tw/SalePage/Index/12337390",
-  "title": "RAGEBLUE女燈芯絨拼接皮革腰頭寬版短褲-二色-1097062",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337390/0/639324117713970000?v=1",
-  "current_price": 1592,
+  "title": "RAGEBLUE【網路限定價】女燈芯絨拼接皮革腰頭寬版短褲-二色-1097062",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337390/0/639330167526400000?v=1",
+  "current_price": 1425,
   "original_price": 1990,
   "first_seen": "2026-11-26",
-  "min_price": 1592,
+  "min_price": 1425,
   "max_price": 1990,
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1990,
-    "to": 1592,
-    "amount": 398,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 1592,
+    "to": 1425,
+    "amount": 167,
+    "pct": 10.5
   },
   "jp": {
     "checked_at": "2026-12-07",

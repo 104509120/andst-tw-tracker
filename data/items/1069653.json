@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 1345
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1076
     }
   ],
   "salepage_id": "12221933",
   "url": "https://www.dot-st.tw/SalePage/Index/12221933",
-  "title": "RAGEBLUE男簡約翻領雙頭拉鍊針織罩衫上衣-三色-1069653",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221933/0/639328479615500000?v=1",
-  "current_price": 1345,
+  "title": "RAGEBLUE【官網獨售】男簡約翻領雙頭拉鍊針織罩衫上衣-三色-1069653",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221933/0/639330196285470000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
-  "min_price": 1255,
+  "min_price": 1076,
   "max_price": 2690,
   "listed_date": "2026-10-08",
   "updated_at": "2026-12-16",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1345,
+    "to": 1076,
+    "amount": 269,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

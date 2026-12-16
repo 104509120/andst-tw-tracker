@@ -12,15 +12,19 @@
     {
       "date": "2026-12-15",
       "price": 4790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1916
     }
   ],
   "salepage_id": "12251807",
   "url": "https://www.dot-st.tw/SalePage/Index/12251807",
   "title": "BARNYARDSTORM側邊條紋設計針織直筒長褲-二色-824117",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251807/0/639328392751470000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251807/0/639330394418430000?v=1",
+  "current_price": 1916,
   "original_price": 4790,
-  "min_price": 2312,
+  "min_price": 1916,
   "max_price": 4790,
   "listed_date": "2026-11-10",
   "updated_at": "2026-12-16",
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都欣賞它們穿戴方便、觸感柔軟的特點。很多人都說鬆緊腰帶很舒服，而且布料柔軟，穿著方便。尺寸剛剛好，即使是胖乎乎的身材的人也可以毫無問題地穿著，很受歡迎。此外，不挑身材線條、看起來俐落的設計和色彩的美感也受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 4790,
-    "to": 2312,
-    "amount": 2478,
-    "pct": 51.7
+    "to": 1916,
+    "amount": 2874,
+    "pct": 60.0
   }
 }

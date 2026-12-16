@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 343
     }
   ],
   "salepage_id": "12302580",
   "url": "https://www.dot-st.tw/SalePage/Index/12302580",
   "title": "studio CLIP日本製2027縫線刺繡壁掛月曆-一色-1050553",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302580/0/639313822004130000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302580/0/639330391081770000?v=1",
+  "current_price": 343,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 343,
   "max_price": 490,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "用針線表達日常生活\n用刺繡表達日常課程的溫暖掛曆。\n根據圖案的不同，縫製方法也不同，縫製中反映了藝術家的熱情。\n每個月都會翻閱不同的設計，享受樂趣♪\n您還可以寫下您的日程安排，因此請將其顯示在您最喜歡的地方並享受它。\n■原產地：日本\n■規格\n・一月開始\n・週日開始\n日曆壁掛繡\n\n材質：紙",
     "review_zh": "優點\n許多人喜歡色彩繽紛的圖片和可愛的設計，並覺得它令人心曠神怡。它因其尺寸小和可以在每個日期上書寫的空間而受到稱讚。每年都有很多人購買，觀看方便、書寫方便尤其受歡迎。另外，有些人覺得刺繡圖案很可愛。看來人們也期待產品使用後如何裝飾。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 490,
+    "to": 343,
+    "amount": 147,
+    "pct": 30.0
+  }
 }

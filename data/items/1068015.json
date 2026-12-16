@@ -12,13 +12,17 @@
     {
       "date": "2026-12-08",
       "price": 1463
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1254
     }
   ],
   "salepage_id": "12254111",
   "url": "https://www.dot-st.tw/SalePage/Index/12254111",
   "title": "studio CLIP基本款百搭襯衫上衣-四色-1068015",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254111/0/639325835577430000?v=1",
-  "current_price": 1463,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254111/0/639330394032030000?v=1",
+  "current_price": 1254,
   "original_price": 2090,
   "min_price": 1155,
   "max_price": 2090,
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2090,
-    "to": 1155,
-    "amount": 935,
-    "pct": 44.7
+    "date": "2026-12-16",
+    "from": 1463,
+    "to": 1254,
+    "amount": 209,
+    "pct": 14.3
   }
 }

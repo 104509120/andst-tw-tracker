@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1183
     }
   ],
   "salepage_id": "12324603",
   "url": "https://www.dot-st.tw/SalePage/Index/12324603",
   "title": "studio CLIP大尺寸2WAY刷毛披肩-二色-1078452",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324603/0/639307821901530000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12324603/0/639330390752130000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "增加頸部體積\n[材質]\n外層布料為柔軟的毛皮布料，裡料布料為拉絨平紋針織布料。\n【設計】\n它又大又厚重，所以可以在初冬時用作外層。\n它採用插入式和紐扣開合的2路設計，如果用紐帶固定，就會形成不對稱的輪廓。\n將其穿過背面的環即可用作披肩，是一種方便的設計。\n[造型]\n一款多功能單品，只需將其新增到簡單的外套或針織衫中即可提升您的日常協調性。\n\n材質： 外層材質：100% 聚酯纖維 羊毛：98% 聚酯纖維 2% 聚氨酯"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

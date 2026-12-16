@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 981
     }
   ],
   "salepage_id": "12318591",
   "url": "https://www.dot-st.tw/SalePage/Index/12318591",
   "title": "LAKOLE輕盈保暖鋪棉長版背心罩衫外套-一色-1052831",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318591/0/639328646546100000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318591/0/639330301938730000?v=1",
+  "current_price": 981,
   "original_price": 1090,
-  "min_price": 1090,
+  "min_price": 981,
   "max_price": 1090,
   "listed_date": "2026-11-20",
   "updated_at": "2026-12-16",
@@ -32,5 +36,11 @@
     "detail_zh": "長版背心，帶有輕薄溫暖的襯墊。\n筆直的輪廓和簡約的 V 領設計，無論性別如何都易於穿著。\n前開口的扁平線條給人一種乾淨的外觀，適合搭配各種服裝。簡約百搭的單品，既適合日常穿著，也適合一英里穿著。\n\n材質： 外層材質：100% 聚酯纖維 襯裡：100% 聚酯纖維 填充物：100% 聚酯纖維",
     "review_zh": "優點\n許多人覺得它很溫暖，尤其是它是雙面的且重量輕。由於它很長並且覆蓋了臀部和大腿，許多人發現它非常適合寒冷的天氣。它們經常被作為禮物收到，有些人說它們也適合在家裡穿著。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1090,
+    "to": 981,
+    "amount": 109,
+    "pct": 10.0
+  }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 845
     }
   ],
   "salepage_id": "10472400",
   "url": "https://www.dot-st.tw/SalePage/Index/10472400",
   "title": "GLOBAL WORK女減壓輕盈兩穿尖頭平底休閒鞋-四色-282406",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10472400/0/639250670263570000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10472400/0/639330192373070000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2025-01-20",
   "updated_at": "2026-12-16",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 845,
+    "amount": 845,
+    "pct": 50.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

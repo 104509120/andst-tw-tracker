@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 894
     }
   ],
   "salepage_id": "12316044",
   "url": "https://www.dot-st.tw/SalePage/Index/12316044",
   "title": "RAGEBLUE男日常柔軟彈性高領內搭長袖上衣-二色-1098984",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316044/0/639329275033200000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316044/0/639330168060300000?v=1",
+  "current_price": 894,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 894,
   "max_price": 1490,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "百搭剪裁和縫製，讓你的裝扮層次更加豐富。\n■細節/布料\n與人造絲混合的裁剪和縫製材料，具有光滑的質地。\n簡單的設計使其易於混搭，當您覺得自己的服裝缺少某些東西時，它非常適合作為點綴。\n由類似混紡材料製成，還具有拉伸特性，使其既舒適又優雅。\n布料柔軟輕薄，從秋季到早春都可以長期穿著。\n■剪影\n基本尺寸方便疊穿，因此您可以將它穿在上衣或外套下面，打造美麗簡潔的輪廓。\n它的頸部空間恰到好處，穿戴無壓力且舒適。\n■造型\n簡約的設計使其用途廣泛，易於融入各種服裝。\n我們建議將其分層作為襯衫、開襟衫或夾克的內層。\n給人一種優雅的印象，非常適合搭配休閒褲等乾淨的造型。\n■參考尺寸\n中：~175cm\n長：175cm~\n\n材質：主體：80% 聚酯纖維、15% 人造絲、5% 聚氨酯\n洗滌說明：淺灰色 11 號尺寸。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1490,
+    "to": 894,
+    "amount": 596,
+    "pct": 40.0
+  }
 }

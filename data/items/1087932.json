@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-16",
+      "price": 845
     }
   ],
   "salepage_id": "12303674",
   "url": "https://www.dot-st.tw/SalePage/Index/12303674",
   "title": "RAGEBLUE男女抽繩格紋輕量束口後背包-二色-1087932",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303674/0/639301038295530000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303674/0/639330167975270000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "它重量輕且相容 A4 紙，因此非常易於使用！\n■設計\n以時尚揹包為藍本，正面配有抽繩的繫帶增添了街頭感。\n免持方便的揹包現在重量輕，可以存放在A4尺寸中，使用起來更加方便。\n除了大的主口袋外，兩側還有拉鍊口袋，因此具有出色的儲存能力。\n此外，內部還有一個小口袋，可以單獨存放小物品。\n肩帶的長度也可以透過調整器來調整。\n不僅適合上班或上學通勤，也適合旅行、休閒、戶外活動以及其他需要攜帶大量行李的場合。\n雖然設計簡單，但存在感恰到好處，與多種風格融為一體。\n男女皆可使用的設計，也推薦作為禮物送人。\n容量：可存放A4尺寸\n內袋： 有（1 個小袋）\n外部口袋：有（內 2 個）\n肩長調節：可\n\n材質： 正面：聚酯纖維、聚氨酯、人造絲 背面：聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1690,
+    "to": 845,
+    "amount": 845,
+    "pct": 50.0
+  }
 }

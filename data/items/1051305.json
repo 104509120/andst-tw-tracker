@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 590
+    },
+    {
+      "date": "2026-12-16",
+      "price": 413
     }
   ],
   "salepage_id": "12302591",
   "url": "https://www.dot-st.tw/SalePage/Index/12302591",
   "title": "studio CLIP日本製2027質感生活插畫桌曆-一色-1051305",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302591/0/639300802466030000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302591/0/639330391086130000?v=1",
+  "current_price": 413,
   "original_price": 590,
-  "min_price": 590,
+  "min_price": 413,
   "max_price": 590,
   "listed_date": "2026-11-12",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "帶有溫馨插圖的臺歷\n臺歷作為房間的室內裝飾看起來很棒。\n插畫家松尾美雪每個月都會用色彩描繪懷舊而美麗的生活片段。\n請把它展示在您最喜歡的地方並享受它。\n■原產地：日本\n■規格\n・一月開始\n・週一開始\n・包含節日名稱\n・有六夜\n日曆桌面 Miyuki Matsuo 插畫從週一開始\n\n材質：紙"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 590,
+    "to": 413,
+    "amount": 177,
+    "pct": 30.0
+  }
 }

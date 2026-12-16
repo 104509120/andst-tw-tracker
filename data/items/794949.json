@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 4790
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1916
     }
   ],
   "salepage_id": "12251781",
   "url": "https://www.dot-st.tw/SalePage/Index/12251781",
   "title": "BARNYARDSTORM機能吸水速乾直筒西裝長褲-二色-794949",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251781/0/639328392751470000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251781/0/639330394418430000?v=1",
+  "current_price": 1916,
   "original_price": 4790,
   "min_price": 1912,
   "max_price": 4790,
@@ -43,10 +47,10 @@
     "detail_zh": "漂亮的腿褲，穿上它就能自然地拉長你的雙腿，提升你的風格。\n- 直筒輪廓，無褶皺。\n- 褲子可以增強您的風格，特殊圖案使您的膝蓋看起來很高。\n- 前方刻意解開，打造出美麗的筆直輪廓，腰部體積較小。\n- 沉穩精緻的色彩，給人都市精緻的印象，但又不顯得隨性。\n- 具有清涼的觸感和快乾功能。\n[造型]\nBy tucking in only the front of the shirt and leaving a long hem at the back, it covers the hips and maintains the effect of lengthening the legs.\n[材質]\n保養說明：可機洗\n穿著舒適，具有光滑、乾爽的觸感和彈性。\n它具有美麗的梳狀外觀，是一種可用於從工作到日常生活的各種用途的高功能材料。\n[原產國]\n中國\n\n材質：100%聚酯纖維\n洗滌說明：米色 (55) 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 4790,
-    "to": 1912,
-    "amount": 2878,
-    "pct": 60.1
+    "to": 1916,
+    "amount": 2874,
+    "pct": 60.0
   }
 }

@@ -16,13 +16,17 @@
     {
       "date": "2026-12-15",
       "price": 5090
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2036
     }
   ],
   "salepage_id": "12251784",
   "url": "https://www.dot-st.tw/SalePage/Index/12251784",
   "title": "BARNYARDSTORM接觸涼感剪裁立領襯衫上衣-三色-796590",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251784/0/639328392751470000?v=1",
-  "current_price": 5090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251784/0/639330394418430000?v=1",
+  "current_price": 2036,
   "original_price": 5090,
   "min_price": 2012,
   "max_price": 5090,
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人都喜歡它易於清洗且不易起皺。很多人覺得時尚的摩卡色和袖子上的折疊設計很可愛，也有人因為使用方便而購買所有顏色。它很受歡迎，因為它有足夠的空間，可以長時間穿著工作或作為內層。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-16",
     "from": 5090,
-    "to": 2012,
-    "amount": 3078,
-    "pct": 60.5
+    "to": 2036,
+    "amount": 3054,
+    "pct": 60.0
   }
 }

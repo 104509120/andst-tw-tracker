@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2152
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1345
     }
   ],
   "salepage_id": "12317444",
   "url": "https://www.dot-st.tw/SalePage/Index/12317444",
   "title": "GLOBAL WORK女2WAY雙面穿無領毛絨外套-四色-668370",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317444/0/639318960372800000?v=1",
-  "current_price": 2152,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317444/0/639330192365000000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
-  "min_price": 2152,
+  "min_price": 1345,
   "max_price": 2690,
   "listed_date": "2026-11-18",
   "updated_at": "2026-12-16",
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人都欣賞它的雙面設計，並享受其可愛的設計和易​​於混合搭配的特點。很多人說蟒蛇材質的觸感很好，而且很溫暖。它很受歡迎，因為它重量輕，易於搭配休閒和簡潔的服裝。可以用洗衣機清洗也很方便，在家也能輕鬆護理，受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2690,
-    "to": 2152,
-    "amount": 538,
-    "pct": 20.0
+    "date": "2026-12-16",
+    "from": 2152,
+    "to": 1345,
+    "amount": 807,
+    "pct": 37.5
   }
 }

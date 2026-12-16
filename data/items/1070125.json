@@ -8,15 +8,19 @@
     {
       "date": "2026-12-04",
       "price": 2490
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1990
     }
   ],
   "salepage_id": "12287610",
   "url": "https://www.dot-st.tw/SalePage/Index/12287610",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列復古水洗假兩件拼接圓領上衣-三色-1070125",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287610/0/639324319149400000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287610/0/639330377325100000?v=1",
+  "current_price": 1990,
   "original_price": 2990,
-  "min_price": 2490,
+  "min_price": 1990,
   "max_price": 2990,
   "listed_date": "2026-11-05",
   "updated_at": "2026-12-16",
@@ -35,10 +39,10 @@
     "detail_zh": "■材質\n100% 棉絨材質經過著色，營造出獨特的不均勻顏色和復古外觀。\n穿得越多，顏色就會變得越熟悉，讓您欣賞它隨時間的變化。\n這種材質的肉質恰到好處，質地柔軟，很容易融入您的日常生活中。\n■設計\n抓絨套頭衫，輪廓寬鬆休閒。\n它採用仿疊層設計，看起來就像一件同色系的長T卹從下擺開始疊層，因此只需一件即可打造出深邃的風格。\n整個單品採用顏料加工，增添了復古般的成熟感。\n\n材質：主體：100% 棉 羅紋：96% 棉 4% 聚氨酯 其他布料：100% 棉\n洗滌說明：以灰色15測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2990,
-    "to": 2490,
+    "date": "2026-12-16",
+    "from": 2490,
+    "to": 1990,
     "amount": 500,
-    "pct": 16.7
+    "pct": 20.1
   }
 }

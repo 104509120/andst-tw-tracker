@@ -4,15 +4,19 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-16",
+      "price": 903
     }
   ],
   "salepage_id": "12307160",
   "url": "https://www.dot-st.tw/SalePage/Index/12307160",
   "title": "JEANASIS雙層設計細版造型腰帶-二色-1085180",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307160/0/639301803940370000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307160/0/639330377229070000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-13",
   "updated_at": "2026-12-16",
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "完美修飾腰部痕跡★\n打造今年輪廓的細腰帶\n易於用作夾克和超大上衣腰部標記的物品。\n這是一款簡單而百搭的單品，可為您帶來時尚的外觀。\n\n材質：合成革"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-16",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }
