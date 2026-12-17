@@ -18,5 +18,17 @@
   "updated_at": "2026-12-17",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-17",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/496992/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n小さめのモチーフが可愛いネックレス。\n片方づつ使う事もでき、トレンドに左右されず長く着用できるもの嬉しいポイント。\nお持ちのネックレスと合わせて使っても可愛いです。\n.\n\n素材：ステンレス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "review_ja": "良い点\n多くの方がこのネックレスのデザインを可愛いと感じており、特にハートモチーフが好評です。軽くて着け心地が良く、シンプルな服装に合わせやすい点が評価されています。また、ステンレス製で錆びにくいことが嬉しいポイントとして挙げられています。重ね付けの必要がなく、1つでおしゃれ感を出せる点も好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

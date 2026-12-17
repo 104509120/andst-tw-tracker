@@ -18,5 +18,16 @@
   "first_seen": "2026-12-17",
   "min_price": 2990,
   "max_price": 2990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-17",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1094200/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\nきれい目なワイドパンツ。\nシンプルなデザインなので、幅広いトップスに合わせやすいです。\n■スタイリング\nニットでカジュアルに合わせて着ていただいたり、\nスウェットで合わせても決まる1本です。\n\n素材：ポリエステル64% アクリル18% レーヨン18%\n洗濯表示：ベージュ52で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

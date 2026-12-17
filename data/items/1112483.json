@@ -18,5 +18,16 @@
   "first_seen": "2026-12-17",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-17",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1112483/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\n抽象的なモチーフを大胆に配した、存在感のあるグラフィックデザインのスウェット。\nユニセックスで着用できるアイテムなので、同じ柄や、柄違いでのお揃いもかわいいです。\n■スタイリング\nデニムでカジュアルに合わせたり、スラックスできれい目に合わせても着用できるので\n幅広いコーディネートで楽しめます。\n\n素材：本体：綿100% リブ：綿96％ ポリエステル4％\n洗濯表示：ホワイト05で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

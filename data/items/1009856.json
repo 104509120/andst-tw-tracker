@@ -19,14 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-17",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1009856/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
     "detail_ja": "爽やかなストライプ柄のシュシュ。\n夏のヘアアレンジを涼しげにしてくれるアイテムです。\nサッと結ぶだけで、簡単にヘアアレンジができるのも嬉しいポイント。",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "清爽的條紋髮圈。\n這個專案會讓你的夏季髮型看起來很酷。\n另一個很棒的功能是，只需將頭髮紮起來即可輕鬆整理頭髮。",
+    "translator": "gtx"
   },
   "last_drop": null
 }

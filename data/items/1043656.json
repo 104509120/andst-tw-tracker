@@ -18,5 +18,16 @@
   "first_seen": "2026-12-17",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-17",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1043656/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "◆デザイン\nこなれ感たっぷりのニットトップス。\nAcidWashのデザインが高見えするアイテム。\nフロントの立体感のあるロゴ刺繍がアクセントに。\nハーフZIPなのでコーデのワンポイントに、\n首元、お袖、裾部分のリブデザインもポイントです。\n◆素材\nしっかりとしたニット素材。\n◆サイズ感\nゆったりジャスト\n◆スタイリング\nハーフZIPを少し開けて抜け感を出すのもオススメなデザイン。\nホックデニムパンツやカーブデニムパンツ、スウェットパンツ合わせの\nストリートな着こなしがオススメ。\nショーパンやデニムスカートにレースアップブーツやエンジニアブーツ、\nウエスタンブーツを合わせた甘辛MIXなコーデも◎\n\n素材：綿100%\n洗濯表示：グレー15で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
