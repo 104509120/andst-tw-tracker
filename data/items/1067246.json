@@ -19,14 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1067246/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "大人のニュアンス漂うモダンなカラービーズコードネックレス。\n普段使いから休日のお出かけ、旅行、フェスなどTシャツやニットのワンポイント使いにおすすめです。",
-    "detail_source": "jsonld"
+    "detail_ja": "大人のニュアンス漂うモダンなカラービーズコードネックレス。\n普段使いから休日のお出かけ、旅行、フェスなどTシャツやニットのワンポイント使いにおすすめです。\n\n素材：樹脂 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方が、ビーズのネックレスは可愛らしく、さまざまな服装に合わせやすいと感じています。長さ調節が簡単で、コーディネートに合わせて使える点が好評です。特に赤やシルバーのビーズが目立ち、重ね付けを楽しむ方も多いです。軽量で気軽に楽しめる点も評価されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": null
 }

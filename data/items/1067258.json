@@ -19,14 +19,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1067258/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "シンプルながらも胸元にアクセントを添えるステンレスボールロングネックレス。\n普段使いからオフィスカジュアル、パーティーなど休日のお出かけスタイルに。\nTシャツやスウェット、タートルニットなどシンプルなスタイリングのワンポイント使いにおすすめです。",
-    "detail_source": "jsonld"
+    "detail_ja": "シンプルながらも胸元にアクセントを添えるステンレスボールロングネックレス。\n普段使いからオフィスカジュアル、パーティーなど休日のお出かけスタイルに。\nTシャツやスウェット、タートルニットなどシンプルなスタイリングのワンポイント使いにおすすめです。\n\n素材：ステンレス",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "不鏽鋼球長項鍊，簡約卻能凸顯您的胸部。\n非常適合日常使用、辦公室休閒、聚會和其他度假風格。\n推薦用於T卹、衛衣、海龜針織衫等簡單造型。\n\n材質：不鏽鋼"
   },
   "last_drop": null
 }

@@ -20,13 +20,15 @@
   "max_price": 190,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/873966/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "洗顔後のルーティンに欠かせない、小さめサイズのクレンジングタオルがぴったり収まるハンドル付きホルダー。\n洗面台のタオルバーなどにそのまま吊るせるので、場所を取らずに設置できるのが魅力です。",
-    "detail_source": "jsonld"
+    "detail_ja": "洗顔後のルーティンに欠かせない、小さめサイズのクレンジングタオルがぴったり収まるハンドル付きホルダー。\n洗面台のタオルバーなどにそのまま吊るせるので、場所を取らずに設置できるのが魅力です。\n\n素材：合成皮革",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "帶有手柄的支架，非常適合小清潔毛巾，這對於您的日常洗滌至關重要。\n可以直接掛在洗臉盆的毛巾桿上，安裝不佔太多空間。\n\n材質：合成革"
   }
 }

@@ -19,14 +19,17 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1067319/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "上品でモダンなビーズチェーンネックレス。\n単体でも重ねづけでも映える、デイリーに頼れる万能アクセサリーです。",
-    "detail_source": "jsonld"
+    "detail_ja": "上品でモダンなビーズチェーンネックレス。\n単体でも重ねづけでも映える、デイリーに頼れる万能アクセサリーです。\n\n素材：ステンレス",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "優雅現代的串珠項鍊。\n百搭的日常配件，無論單獨穿戴還是疊戴都很好看。\n\n材質：不鏽鋼",
+    "review_ja": "良い点\n多くの方が、ステンレス素材のため錆びにくい点を高く評価しています。デザインがシンプルでお洒落であり、コーディネートのアクセントになると感じる方が多数いらっしゃいます。軽量で使いやすく、シンプルな服装に合わせると映えるとの意見も多く、特にロングタイプのネックレスはパールなどと組み合わせて使える便利さが好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": null
 }
