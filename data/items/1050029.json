@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 3192
+    },
+    {
+      "date": "2026-12-17",
+      "price": 2394
     }
   ],
   "salepage_id": "12290478",
   "url": "https://www.dot-st.tw/SalePage/Index/12290478",
   "title": "niko and【品牌好友｜曾敬驊 江齊著用款】男質感仿皮革翻領外套-三色-1050029",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290478/0/639330326812830000?v=1",
-  "current_price": 3192,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290478/0/639330966790270000?v=1",
+  "current_price": 2394,
   "original_price": 3990,
-  "min_price": 3192,
+  "min_price": 2394,
   "max_price": 3990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚其舒適性和時尚的設計。柔軟的布料和優雅的質感很受歡迎，很多人都說搭配起來很有趣。特別是，無論搭配什麼都容易，尺寸也適合疊搭，據說很有吸引力。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 3990,
-    "to": 3192,
+    "date": "2026-12-17",
+    "from": 3192,
+    "to": 2394,
     "amount": 798,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

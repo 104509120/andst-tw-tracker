@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 2691
+    },
+    {
+      "date": "2026-12-17",
+      "price": 2093
     }
   ],
   "salepage_id": "12306105",
   "url": "https://www.dot-st.tw/SalePage/Index/12306105",
   "title": "niko and女2WAY毛領可拆格紋CPO夾克外套-三色-861750",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306105/0/639330326779870000?v=1",
-  "current_price": 2691,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306105/0/639330966795400000?v=1",
+  "current_price": 2093,
   "original_price": 2990,
-  "min_price": 2691,
+  "min_price": 2093,
   "max_price": 2990,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都喜歡輕薄保暖的設計，尤其是蟒蛇領和可拆卸的設計。許多人在試穿時都對它的合身性和可愛的顏色感到滿意，並且許多人發現它很容易融入他們的冬季服裝中。看來設計的溫馨和新鮮才是購買的決定因素。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2990,
-    "to": 2691,
-    "amount": 299,
-    "pct": 10.0
+    "date": "2026-12-17",
+    "from": 2691,
+    "to": 2093,
+    "amount": 598,
+    "pct": 22.2
   }
 }

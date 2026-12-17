@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 2303
+    },
+    {
+      "date": "2026-12-17",
+      "price": 1645
     }
   ],
   "salepage_id": "12319625",
   "url": "https://www.dot-st.tw/SalePage/Index/12319625",
   "title": "niko and女防寒保暖花卉刺繡蓬鬆感外套-三色-1049171",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319625/0/639330326721430000?v=1",
-  "current_price": 2303,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319625/0/639330966815800000?v=1",
+  "current_price": 1645,
   "original_price": 3290,
-  "min_price": 2303,
+  "min_price": 1645,
   "max_price": 3290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都覺得這種設計很可愛，其中花卉刺繡尤其受歡迎。它也以輕盈、保暖而受到好評，很多人都覺得大領子、窄袖口的設計很可愛。它具有良好的輪廓，穿著舒適，人們似乎很欣賞這樣的事實：即使穿著厚衣服也不會感到侷促。口袋的大小和襯裡的有無也很受歡迎，整體滿意度很高。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 3290,
-    "to": 2303,
-    "amount": 987,
-    "pct": 30.0
+    "date": "2026-12-17",
+    "from": 2303,
+    "to": 1645,
+    "amount": 658,
+    "pct": 28.6
   }
 }

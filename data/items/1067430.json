@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 3141
+    },
+    {
+      "date": "2026-12-17",
+      "price": 2443
     }
   ],
   "salepage_id": "12306109",
   "url": "https://www.dot-st.tw/SalePage/Index/12306109",
   "title": "niko and女復古柔軟皮革外套-二色-1067430",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306109/0/639330326771570000?v=1",
-  "current_price": 3141,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306109/0/639330966801800000?v=1",
+  "current_price": 2443,
   "original_price": 3490,
-  "min_price": 3141,
+  "min_price": 2443,
   "max_price": 3490,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n柔軟輕盈的材質深受人們喜愛，許多人都表示穿戴起來極為舒適。很多人發現蝙蝠袖的設計讓他們穿厚衣服沒有任何問題，而且輪廓很可愛。就顏色而言，黑色被認為是輕柔的，棕色也被認為是可愛的。總體而言，設計和混合搭配的便利性受到了高度讚揚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 3490,
-    "to": 3141,
-    "amount": 349,
-    "pct": 10.0
+    "date": "2026-12-17",
+    "from": 3141,
+    "to": 2443,
+    "amount": 698,
+    "pct": 22.2
   }
 }

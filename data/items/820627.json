@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 2152
+    },
+    {
+      "date": "2026-12-17",
+      "price": 1345
     }
   ],
   "salepage_id": "12290476",
   "url": "https://www.dot-st.tw/SalePage/Index/12290476",
   "title": "niko and【品牌好友｜曾敬驊 江齊著用款】男雪尼爾光澤感2WAY雙面兩穿針織長袖上衣-四色-820627",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290476/0/639330326814830000?v=1",
-  "current_price": 2152,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290476/0/639330966786330000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
-  "min_price": 2152,
+  "min_price": 1345,
   "max_price": 2690,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人欣賞雙面設計以及產品的舒適度和手感。特別是，很多人喜歡這種布料的溫暖和耐嚼的感覺，我們收到了很多關於它在冬天有用的評論。此外，顏色很可愛，設計也很吸引人，因為你永遠不會厭倦它。看來作為禮物也很受讚賞。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2690,
-    "to": 2152,
-    "amount": 538,
-    "pct": 20.0
+    "date": "2026-12-17",
+    "from": 2152,
+    "to": 1345,
+    "amount": 807,
+    "pct": 37.5
   }
 }
