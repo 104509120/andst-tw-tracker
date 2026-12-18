@@ -4,21 +4,31 @@
     {
       "date": "2026-12-08",
       "price": 2226
+    },
+    {
+      "date": "2026-12-18",
+      "price": 2067
     }
   ],
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "brand": "◎index",
   "salepage_id": "12102483",
   "url": "https://www.dot-st.tw/SalePage/Index/12102483",
-  "title": "◎index女grove雙摺寬版卡其長褲-二色-76865026 NT$2,226",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102483/0/639322570870270000?v=1",
-  "current_price": 2226,
+  "title": "◎index女grove雙摺寬版卡其長褲-二色-76865026 NT$2,067",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102483/0/639332033255930000?v=1",
+  "current_price": 2067,
   "original_price": 3180,
   "first_seen": "2026-12-08",
-  "min_price": 2226,
+  "min_price": 2067,
   "max_price": 3180,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-18",
+    "from": 2226,
+    "to": 2067,
+    "amount": 159,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-16",
     "resolver_version": 2,

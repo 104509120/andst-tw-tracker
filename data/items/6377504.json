@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 2996
+    },
+    {
+      "date": "2026-12-18",
+      "price": 2782
     }
   ],
   "salepage_id": "12102508",
   "url": "https://www.dot-st.tw/SalePage/Index/12102508",
-  "title": "◎index女OPAQUE.CLIP千鳥格紋喇叭裙-兩色-63775044 NT$2,996",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102508/0/639319739540800000?v=1",
-  "current_price": 2996,
+  "title": "◎index女OPAQUE.CLIP千鳥格紋喇叭裙-兩色-63775044 NT$2,782",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102508/0/639332033371200000?v=1",
+  "current_price": 2782,
   "original_price": 4280,
   "min_price": 2568,
   "max_price": 4280,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-18",
+    "from": 2996,
+    "to": 2782,
+    "amount": 214,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-15",
     "status": "not_found",

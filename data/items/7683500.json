@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 2436
+    },
+    {
+      "date": "2026-12-18",
+      "price": 2262
     }
   ],
   "salepage_id": "12102466",
   "url": "https://www.dot-st.tw/SalePage/Index/12102466",
-  "title": "◎index女grove輕盈好穿拉鍊連帽外套-兩色-76835004 NT$2,436",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102466/0/639319740506300000?v=1",
-  "current_price": 2436,
+  "title": "◎index女grove輕盈好穿拉鍊連帽外套-兩色-76835004 NT$2,262",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102466/0/639332033271230000?v=1",
+  "current_price": 2262,
   "original_price": 3480,
   "min_price": 2088,
   "max_price": 3480,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-18",
+    "from": 2436,
+    "to": 2262,
+    "amount": 174,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-15",
     "status": "not_found",

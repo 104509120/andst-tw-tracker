@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 2016
+    },
+    {
+      "date": "2026-12-18",
+      "price": 1872
     }
   ],
   "salepage_id": "12102532",
   "url": "https://www.dot-st.tw/SalePage/Index/12102532",
-  "title": "◎index女OPAQUE.CLIP後開衩簡約窄裙-兩色-63775023 NT$2,016",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102532/0/639319739499200000?v=1",
-  "current_price": 2016,
+  "title": "◎index女OPAQUE.CLIP後開衩簡約窄裙-兩色-63775023 NT$1,872",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102532/0/639332033371870000?v=1",
+  "current_price": 1872,
   "original_price": 2880,
   "min_price": 1728,
   "max_price": 2880,
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "brand": "◎index",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-18",
+    "from": 2016,
+    "to": 1872,
+    "amount": 144,
+    "pct": 7.1
+  },
   "jp": {
     "checked_at": "2026-12-15",
     "status": "not_found",
