@@ -19,14 +19,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1090223/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 大人かわいい べっ甲柄ハートバンズ。\n2色のカラーバリエーションで、その日の気分に合わせて楽しめます。\n普段使いからお出かけまで、様々なシーンで活躍するアイテムです！",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n大人かわいい べっ甲柄ハートバンズ。\n2色のカラーバリエーションで、その日の気分に合わせて楽しめます。\n普段使いからお出かけまで、様々なシーンで活躍するアイテムです！\n\n素材：樹脂 鉄",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }

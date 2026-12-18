@@ -19,14 +19,16 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/669158/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "お部屋のアクセントになる配色のコードパイピングクッション 存在感のあるプリントデザインに加え、縁を彩るコードパイピングがアクセントになったオリジナルクッション。\nふんわりとした中綿入りで、ソファやベッドの背当てとしてはもちろん、くつろぎ時間のお供にもぴったり。\n裏面は無地になっているので、その日の気分やインテリアに合わせて使い分けても◎\n\nオリジナル インテリア 中綿入りクッション 背当て ソファ リビング 模様替え",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "繩紋滾邊坐墊的配色方案將為您的房間增添光彩。除了大膽的印花設計外，這款原始坐墊的邊緣還飾有繩紋滾邊。\n它充滿柔軟的襯墊，非常適合用作沙發或床的靠背，或作為您放鬆時光的伴侶。\n背面是素色，可以依照當天的心情或室內裝潢來使用。\n\n原創室內軟墊靠背沙發客廳改造",
+    "translator": "gtx"
   },
   "last_drop": null
 }

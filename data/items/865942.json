@@ -19,14 +19,16 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-30",
-    "status": "pending_render",
+    "checked_at": "2026-12-18",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/865942/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "お相撲さんが支える、可愛らしい箸置き お相撲さんがミニサイズになり、箸置きになって登場。\nパートナーと色違いで使ったり、2色合わせて贈り物にもオススメ◎ 何とも言えない表情とユニークなデザインが、日常の食事をちょっと楽しくしてくれます。\n\nオリジナル 箸置き 相撲 カトラリーレスト 食器 テーブルウェア 和",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "由相撲力士支撐的可愛筷架 相撲力士已縮小至迷你尺寸，現在可用作筷架。\n我們建議與您的伴侶一起使用不同的顏色，或將兩種顏色搭配在一起作為禮物。難以形容的表達和獨特的設計將使日常用餐變得更加有趣。\n\n原廠筷架相撲餐具架餐具餐具日式",
+    "translator": "gtx"
   },
   "last_drop": null
 }
