@@ -19,14 +19,15 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/heather/disp/item/1069332/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\nふわっふわの柔らかいシャギーニットを使用した カジュアルにもフェミニンにも合わせやすい シンプルデザインのボンネット。\nヒモを垂らしてかぶるスタイルが可愛くておすすめです◎",
-    "detail_source": "jsonld"
+    "detail_ja": "【デザイン】\nふわっふわの柔らかいシャギーニットを使用した\nカジュアルにもフェミニンにも合わせやすい\nシンプルデザインのボンネット。\nヒモを垂らしてかぶるスタイルが可愛くておすすめです◎\n\n素材：本体:ナイロン100%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": null
 }
