@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 2590,
   "max_price": 2590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054600/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\nLOWRYS FARMと「星のカービィ」のスペシャルコラボレーション★\nゲームの世界から飛び出してきたようなカービィのドット絵デザインシリーズ。\n袖口と、裾にあしらったフリルがかわいいセットアップです。\n胸元のドット絵のカービィがプリントされており、パンツにもカービィのワンポイントが施されています。\n織りネームもカービィのドット絵になっており細かいところまでこだわりが詰まったルームウェアです。\n\n素材：(トップス) 本体：綿100% リブ：綿95% ポリウレタン5% (ボトム) 綿100%\n洗濯表示：ベビーピンク(22) で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 1690,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1032261/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "存在感抜群のキュートな冬小物\n手元を見るたび思わず笑顔になる、モンスターデザインのグローブ。\n遊び心あふれる愛らしいルックスと、ウール素材ならではの保温性を兼ね備えた防寒アイテムです。\n内側には柔らかなフリース素材を使用した二重構造のため、編み目の隙間から冷たい風が入り込むのを防いでくれます。\nアウターやトップスの袖口から覗くだけで、スタイリングのキャッチーなアクセントになること間違いなし！\nご自身用としてはもちろん、冬のギフトにもおすすめです。\n手袋 グローブ ミトン ウール 防寒\n\n素材：表地：毛100％ 裏地：ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

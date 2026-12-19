@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 1790,
   "max_price": 1790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054597/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\nLOWRYS FARMと「星のカービィ」のスペシャルコラボレーション★\nゲームの世界から飛び出してきたようなカービィのドット絵デザインシリーズ。\n胸元に施されたドット絵の刺繍がポイントのスウェットです。\n丈は短めですが、身幅はゆったりにしているので、ラフに着ていただけます。\n\n素材：本体：綿100% リブ：綿95% ポリウレタン5%\n洗濯表示：オフホワイト(05) で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

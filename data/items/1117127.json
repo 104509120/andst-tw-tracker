@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 2690,
   "max_price": 2690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1117127/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "風合いが良く、ストレッチ性のある素材が特徴なロングワンピース\n【デザイン】\nハーフZIPのスタンドネックにしているので防寒性もあり暖かく着用できるワンピースです。\nポリエステルの糸を縮ませている糸なので、もちもちとしておりとても手触りがいい生地。\n生地に密度があるので、中にタイツなどを合わせていただければ1枚着として着用することができます！\n【スタイリング】\n・綺麗なラインのロングワンピースなのでウールライクなロングコート合わせや、カジュアルに中綿アウターとの合わせもおすすめです。\n\n素材：ポリエステル91％ 毛6％ ポリウレタン3％\n洗濯表示：チャコール17で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

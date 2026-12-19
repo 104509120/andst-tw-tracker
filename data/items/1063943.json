@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1063943/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン\nLOWRYS FARMと「星のカービィ」のスペシャルコラボレーション★\nゲームの世界から飛び出してきたようなカービィのドット絵デザインシリーズ。\nカービィのぬいぐるみを載せたり、刺繍を施したルームシューズです。\n中綿もたっぷり入れているので、ふわもちな履き心地になってます。\n\n素材：本体:ポリエステル97% :ポリウレタン3% 底材:合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

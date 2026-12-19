@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1054787/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "LOWRYS FARMと「星のカービィ」のスペシャルコラボレーション★\nゲームの世界から飛び出してきたようなカービィのドット絵デザインシリーズ。\n前はシンプル、後ろはインパクト大！\nふわふわとした着るだけで気分が上がる主役級カーディガン。\nフロントはすっきりとしたVネックデザインで、お手持ちのトップスとも合わせやすく、着回し力は抜群です。\n柔らかな素材で着心地も良く、デイリーの羽織りとして大活躍間違いなしの1着。\nボタンも星型になっており、細かいところまでこだわりの詰まったアイテムになっています。\n\n素材：本体：ナイロン64% ポリエステル36% リブ：ナイロン 85% ポリエステル 15%\n洗濯表示：ベビーピンク(22)で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

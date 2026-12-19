@@ -18,5 +18,16 @@
   "first_seen": "2026-12-19",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-19",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1112560/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "肌触りが良いふっくらとしたニット素材のチュニック\n【デザイン】\n大きめのアーガイル柄で存在感もあり1枚で着こなせるニットチュニックです。\n身幅もゆったりしているので、産前から産後まで着用できるのも嬉しいポイント♪\nVネックデザインで顔周りがすっきりし、ラメ糸を使用しているのでホリデーにもぴったりなアイテムです！\n【スタイリング】\n・チュニック丈なのでフレアパンツと合わせるスタイリングがおすすめです！\n\n素材：ポリエステル92％ ポリウレタン2％ ナイロン2％ アクリル2％ 毛2％\n洗濯表示：ナチュラル08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
