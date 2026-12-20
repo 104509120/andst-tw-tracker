@@ -23,14 +23,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1045979/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "トラッドで存在感のあるチェック柄と千鳥格子柄の両方を楽しめる2WAYマフラー。\n首元にサッと巻くだけでスタイリングに華やかさと立体感をプラスしてくれます。\n巻き方次第で表情が変わり、カジュアルからきれいめまで幅広い装いのアクセントとして重宝します。",
-    "detail_source": "jsonld"
+    "detail_ja": "トラッドで存在感のあるチェック柄と千鳥格子柄の両方を楽しめる2WAYマフラー。\n首元にサッと巻くだけでスタイリングに華やかさと立体感をプラスしてくれます。\n巻き方次第で表情が変わり、カジュアルからきれいめまで幅広い装いのアクセントとして重宝します。\n\n素材：アクリル100%",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "2路消音器，讓您同時享受傳統格子圖案和千鳥格紋。\n只需將它繞在脖子上，即可為您的造型增添魅力和維度。\n外觀會根據您的包裝方式而變化，因此可以作為各種服裝（從休閒到精緻）的點綴。\n\n素材：akuriru100%"
   },
   "last_drop": {
     "date": "2026-12-04",

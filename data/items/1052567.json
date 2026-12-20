@@ -23,14 +23,15 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1052567/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "表情豊かなリブ編みの縦ラインが、首元をスッキリと美しく見せてくれるニットマフラー。\nふんわりと柔らかく包み込むような温かさで、デイリーの防寒とおしゃれを両立します。\nシンプルな無地デザインのため、どんなアウターやトップスとも相性が良く、幅広いスタイリングに活躍します。",
-    "detail_source": "jsonld"
+    "detail_ja": "表情豊かなリブ編みの縦ラインが、首元をスッキリと美しく見せてくれるニットマフラー。\nふんわりと柔らかく包み込むような温かさで、デイリーの防寒とおしゃれを両立します。\nシンプルな無地デザインのため、どんなアウターやトップスとも相性が良く、幅広いスタイリングに活躍します。\n\n素材：ポリエステル54% アクリル38% 毛7% ポリウレタン1%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",

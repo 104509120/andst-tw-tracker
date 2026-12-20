@@ -23,14 +23,16 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1051782/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "2027年版、干支のヒツジをモチーフにしたダイアリー 2027年の干支のヒツジが表紙と裏面で全身がつながるデザインのダイアリー。\n塩ビ素材のカバーなので、汚れもサッと拭き取れます。\n中面は、月間の見開きページのみでスケジュールを管理する、マンスリータイプ。\nウィークリーページが無いため、薄くて軽く、持ち運びにも便利◎ コンパクトに持ち歩けるポケットサイズなのも嬉しいポイントです。\n■2026年10月始まり ■月曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 手帳 ノート スケジュール帳 カレンダー 干支 未 ひつじ",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "2027年版，以生肖羊為主題的日記本 封面和背面以2027年生肖羊為主體設計的日記本。\nSince the cover is made of PVC material, dirt can be wiped off easily.\nThe inside is a monthly type that allows you to manage your schedule with only monthly spread pages.\nSince there is no weekly page, it is thin and light, making it easy to carry. Another great feature is that it is compact and pocket-sized so you can carry it around.\n■2026 年 10 月開始 ■週一開始\n【2027日記&日曆】檢視系列商品！\n＞＞點選此處檢視 ST 應用程式 ＞＞點選此處檢視瀏覽器\n\nDiary 2027 Notebook Schedule Book Calendar Zodiac Sign Sheep",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-15",

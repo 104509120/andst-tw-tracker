@@ -23,14 +23,16 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1055465/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "2027年版、見るのが楽しみになるキュートな卓上カレンダー 人気イラストレーター「Noritake」のイラストを楽しめるカレンダー。\nまばたきをテーマにした、さりげない遊び心が感じられるデザインです。\nシンプルなモノクロカラーは、どんなインテリアにもスッと溶け込みます。\n■2027年1月始まり (2028年1月まで収録) ■日曜始まり\n【2027ダイアリー＆カレンダー】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nダイアリー 2027年 カレンダー 卓上 インテリア のりたけ Ｎoritake イラストレーター ダイカット デスク",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "2027 edition, a cute desk calendar that you'll look forward to seeing A calendar where you can enjoy illustrations by popular illustrator \"Noritake\".\n設計以眨眼為主題，有一種休閒的俏皮感。\n簡單的單色可無縫融入任何室內裝潢。\n■2027年1月開始（記錄至2028年1月） ■週日開始\n【2027日記&日曆】檢視系列商品！\n＞＞點選此處檢視 ST 應用程式 ＞＞點選此處檢視瀏覽器\n\n日記 2027 年曆書桌室內 Noritake 插畫模切書桌",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-15",

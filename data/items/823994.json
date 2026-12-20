@@ -23,14 +23,16 @@
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/823994/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "もこもことした立体的なブークレー糸で編み上げた、ブークレーカラーマフラー。\n首元に巻くだけでふんわりとしたボリュームが生まれ、顔周りを華やかに見せてくれます。\nシンプルなコートやジャケットにさっと合わせるだけで、スタイリングの主役として映えるアイテムです。",
-    "detail_source": "jsonld"
+    "detail_ja": "もこもことした立体的なブークレー糸で編み上げた、ブークレーカラーマフラー。\n首元に巻くだけでふんわりとしたボリュームが生まれ、顔周りを華やかに見せてくれます。\nシンプルなコートやジャケットにさっと合わせるだけで、スタイリングの主役として映えるアイテムです。\n\n素材：ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "由蓬鬆的立體圈紗編織而成的圈圈色彩色圍巾。\n只需將它繞在脖子上即可打造蓬鬆的體積，讓您的臉看起來華麗。\n只需搭配一件簡單的外套或夾克，它就會成為您造型的焦點。\n\n材質：100%聚酯纖維"
   },
   "last_drop": {
     "date": "2026-12-04",

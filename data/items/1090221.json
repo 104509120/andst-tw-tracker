@@ -23,14 +23,15 @@
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-20",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1090221/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 華奢な黒コードと存在感のあるメタルチェーンを組み合わせた、異素材MIXの2連ネックレス。\nニュアンス感のある歪みモチーフのトップが、胸元にモードでこなれたアクセントをプラスします。",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n華奢な黒コードと存在感のあるメタルチェーンを組み合わせた、異素材MIXの2連ネックレス。\nニュアンス感のある歪みモチーフのトップが、胸元にモードでこなれたアクセントをプラスします。\n\n素材：合金 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-04",
