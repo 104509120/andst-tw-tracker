@@ -19,14 +19,16 @@
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1047156/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "気軽に持てる、ツイード調ミニバッグ ツイード調チェック柄が目を惹くミニハンドバッグ。\nあたたかみのある素材感とチェック柄を組み合わせた、これからのシーズンにぴったりなデザインです。\nフロントにはオリジナルタグをあしらい、さりげないアクセントをプラス。\nちょっとしたお出かけにはもちろん、コンビニなどでのお買い物用バッグやサブバッグとしてもおすすめです。\n【ニコロゴ】シリーズのアイテムをチェック！\n＞＞and ST アプリの方はこちら ＞＞ブラウザの方はこちら\n\nオリジナル コンビニバッグ エコバッグ ツイード チェック柄 ニコロゴ",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "可輕鬆攜帶的斜紋軟呢迷你包。帶有引人注目的斜紋軟呢格子圖案的迷你手提包。\n這種設計結合了溫暖的紋理和格子圖案，非常適合即將到來的季節。\n正面放置原創標籤，增添微妙的口音。\n不僅適合短程外出，還可以作為購物袋或便利商店的副包。\n[Nicologo] 來看看系列商品吧！\n＞＞點選此處檢視 ST 應用程式 ＞＞點選此處檢視瀏覽器\n\n原創便利商店袋生態袋粗花呢格子Nico標誌",
+    "translator": "gtx"
   },
   "last_drop": null
 }

@@ -23,14 +23,16 @@
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/repipiarmario/disp/item/1074899/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ベロア仕様でとってもカワイイシュシュ。\nシルバーのハートドットがデザインされていて、コーデのワンポイントに。\nお姉さんなコーデやGIRLYコーデ、あまあまコーデに。",
-    "detail_source": "jsonld"
+    "detail_ja": "ベロア仕様でとってもカワイイシュシュ。\nシルバーのハートドットがデザインされていて、コーデのワンポイントに。\nお姉さんなコーデやGIRLYコーデ、あまあまコーデに。\n\n素材：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "絲絨規格的非常可愛的髮圈。\n銀色心形圓點設計使其成為您服裝的焦點。\n非常適合姐姐裝、少女裝和甜美裝。\n\n材質：聚酯纖維"
   },
   "last_drop": {
     "date": "2026-12-10",
