@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1183
+    },
+    {
+      "date": "2026-12-21",
+      "price": 845
     }
   ],
   "salepage_id": "12280656",
   "url": "https://www.dot-st.tw/SalePage/Index/12280656",
   "title": "studio CLIP紅緞帶鈴鐺花圈L《CHRISTMAS 2026》-一色-896043",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280656/0/639319749296430000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280656/0/639334560057800000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "華麗的花環，經典的顏色，你永遠不會厭倦\n以聖誕紅為主色調的花環，每年都是經典。\n我們在堅果的紅色上新增了一條金色絲帶，增添了一絲優雅。\n我們使用天然材料並利用天然紋理。\n推薦給想要享受正宗聖誕節氣氛的人。\n喜歡將其展示在入口處或作為室內裝飾。\n■原產地：中國\n*本產品使用天然材料，因此飾面可能存在個體差異。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有花圈和牆壁裝飾物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕花圈標準紅絲帶鈴\n\n材質：松果、天然草、聚苯乙烯泡沫塑膠"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1352,
-    "to": 1183,
-    "amount": 169,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

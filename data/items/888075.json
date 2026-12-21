@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 903
+    },
+    {
+      "date": "2026-12-21",
+      "price": 645
     }
   ],
   "salepage_id": "12280715",
   "url": "https://www.dot-st.tw/SalePage/Index/12280715",
   "title": "studio CLIP永生花簡約聖誕樹《CHRISTMAS 2026》-一色-888075",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280715/0/639324349933870000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280715/0/639334559955570000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "簡單是最好的樹，可以放置在各種地方\n由永生花和乾燥花製成的簡單樹。\n紅色的漿果、金色的頂部和絲帶使它成為一個簡單但成熟的裝飾。\n推薦給那些正在尋找不佔用房間空間的樹的人。\n■原產地：中國\n*本產品使用天然材料，因此顏色和尺寸等飾面可能存在個體差異。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有樹專案>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕聖誕樹迷你簡約\n\n材質：天然木/乾燥花"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1032,
-    "to": 903,
-    "amount": 129,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

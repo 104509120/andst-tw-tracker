@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12316113",
   "url": "https://www.dot-st.tw/SalePage/Index/12316113",
   "title": "studio CLIP聖誕塑膠吊飾11件組《CHRISTMAS 2026》-二色-888129",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316113/0/639328621723400000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316113/0/639334624213000000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "新增裝飾品讓你的樹更加豐富多彩\n一種由塑膠材質製成的小型、輕質裝飾品。\n它帶有球裝飾品以外的圖案，因此非常適合想要為聖誕樹增添一點特色的人。\n它非常適合填補樹中的空白，並將更新您現有的樹，使其更加華麗。\n由於它是由塑膠製成的，因此您不必擔心它會破裂，並且您可以與孩子一起享受裝飾它的樂趣。\n與 CLIP 工作室的樹木和物體結合起來享受它。\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有裝飾品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕節 聖誕節飾品套裝 迷你圖案 Santa Cane\n\n材質：聚苯乙烯"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }

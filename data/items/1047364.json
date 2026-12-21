@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 483
+    },
+    {
+      "date": "2026-12-21",
+      "price": 345
     }
   ],
   "salepage_id": "12280671",
   "url": "https://www.dot-st.tw/SalePage/Index/12280671",
   "title": "studio CLIP串珠星星樹頂裝飾《CHRISTMAS 2026》-一色-1047364",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280671/0/639325067013370000?v=1",
-  "current_price": 483,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280671/0/639334559749970000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 483,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "讓你的樹更加美麗\n流行的星形樹頂是經典的聖誕樹裝飾。\n它採用珠子和鋼製成的閃閃發光的設計。\n當陽光照射到它時，它會閃閃發光，而到了晚上，燈光會反射出來，營造出完全不同的氛圍。\n與 CLIP 工作室的樹木和物體結合起來享受它。\n■原產地：印度\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有樹專案>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕樹頂珠\n\n材質：鐵玻璃"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 552,
-    "to": 483,
-    "amount": 69,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 483,
+    "to": 345,
+    "amount": 138,
+    "pct": 28.6
   }
 }

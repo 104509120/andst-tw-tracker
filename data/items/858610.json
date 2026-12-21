@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 483
+    },
+    {
+      "date": "2026-12-21",
+      "price": 345
     }
   ],
   "salepage_id": "12316111",
   "url": "https://www.dot-st.tw/SalePage/Index/12316111",
   "title": "studio CLIP針織可愛動物擺飾《CHRISTMAS 2026》-二色-858610",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316111/0/639319749296430000?v=1",
-  "current_price": 483,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316111/0/639334560513470000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 483,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都喜歡毛茸茸的可愛設計，尤其是可以享受個體差異。尺寸大，值得裝飾，各種表情的裝飾品很吸引人。也有意見建議在店裡選擇，強調實際觀看和選擇的樂趣。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 552,
-    "to": 483,
-    "amount": 69,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 483,
+    "to": 345,
+    "amount": 138,
+    "pct": 28.6
   }
 }

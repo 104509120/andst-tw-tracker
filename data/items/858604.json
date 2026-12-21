@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 903
+    },
+    {
+      "date": "2026-12-21",
+      "price": 645
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "salepage_id": "12338966",
   "url": "https://www.dot-st.tw/SalePage/Index/12338966",
   "title": "studio CLIP復古聖誕木製人偶《CHRISTMAS 2026》-二色-858604",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338966/0/639319749295000000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338966/0/639334559837270000?v=1",
+  "current_price": 645,
   "original_price": 1290,
   "first_seen": "2026-11-27",
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1032,
-    "to": 903,
-    "amount": 129,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-07",

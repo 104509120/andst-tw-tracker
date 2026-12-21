@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12280664",
   "url": "https://www.dot-st.tw/SalePage/Index/12280664",
   "title": "studio CLIP羊毛氈雪怪擺飾《CHRISTMAS 2026》-二色-1000084",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280664/0/639324350265230000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280664/0/639334560166600000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "有點不尋常的聖誕主題雪人\n雪人是一種生活在喜馬拉雅山的身份不明的生物，現在以聖誕風格推出！\n我做了一個裝飾品，讓她用全身來享受雪和冬天。\n毛茸茸的感覺真是太可愛了♪\n與 CLIP 工作室的樹木和物體結合起來享受它。\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有裝飾品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有物件>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕節 Yeti UMA 物品裝飾品羊毛氈\n\n材質：70% 滌綸，30% 羊毛"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }

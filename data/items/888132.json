@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 273
+    },
+    {
+      "date": "2026-12-21",
+      "price": 195
     }
   ],
   "salepage_id": "12316116",
   "url": "https://www.dot-st.tw/SalePage/Index/12316116",
   "title": "studio CLIP聖誕塑膠吊飾9件組40mm《CHRISTMAS 2026》-二色-888132",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316116/0/639328621725070000?v=1",
-  "current_price": 273,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316116/0/639334560185270000?v=1",
+  "current_price": 195,
   "original_price": 390,
-  "min_price": 273,
+  "min_price": 195,
   "max_price": 390,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "對於那些想要新增裝飾品的人◎讓你的樹更加華麗\n一種由塑膠材質製成的小型、輕質裝飾品。\n大約40毫米的尺寸正好可以填補樹上的空隙。\n有兩種顏色可供選擇：紅色 x 綠色和金色，如果您購買此產品，您將能夠以統一的外觀裝飾您的聖誕樹。\n推薦給那些正在尋找裝飾品來新增到聖誕樹上的人。\n由於它是由塑膠製成的，因此您不必擔心它會破裂，並且您可以與孩子一起享受裝飾它的樂趣。\n與 CLIP 工作室的樹木和物體結合起來享受它。\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有裝飾品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕聖誕飾品套裝迷你\n\n材質：聚苯乙烯"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 312,
-    "to": 273,
-    "amount": 39,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 273,
+    "to": 195,
+    "amount": 78,
+    "pct": 28.6
   }
 }

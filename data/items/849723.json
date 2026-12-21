@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 1183
+    },
+    {
+      "date": "2026-12-21",
+      "price": 845
     }
   ],
   "salepage_id": "12270858",
   "url": "https://www.dot-st.tw/SalePage/Index/12270858",
   "title": "studio CLIP白貓頭鷹聖誕圈L《CHRISTMAS 2026》-一色-849723",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270858/0/639324350012730000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270858/0/639334560050570000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "流行的聖誕花圈與貓頭鷹\n自然色 L 尺寸花環，白色底座。\n中心是每年都很受歡迎的毛茸茸的貓頭鷹。\n今年，它全部採用別緻的顏色，讓外觀更加成熟。\n充滿冬季元素的單品，能提升季節感。\n喜歡將其展示在入口處或作為室內裝飾。\n■原產地：中國\n*由於每件商品都是使用天然材料手工製作的，因此尺寸、位置等可能存在個體差異。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有花圈和牆壁裝飾物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕花環貓頭鷹貓頭鷹 L 尺寸別緻成熟\n\n材質：松果、天然木材、天然植物、塑膠、聚酯、泡沫聚乙烯"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1352,
-    "to": 1183,
-    "amount": 169,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 483
+    },
+    {
+      "date": "2026-12-21",
+      "price": 345
     }
   ],
   "salepage_id": "12288562",
   "url": "https://www.dot-st.tw/SalePage/Index/12288562",
   "title": "studio CLIP聖誕樹頂裝飾《CHRISTMAS 2026》-二色-1000094",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288562/0/639328621714300000?v=1",
-  "current_price": 483,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288562/0/639334560421800000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 483,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都欣賞這種可愛的設計，尤其是它在燈光下閃閃發光的樣子。它能夠以恰到好處的平衡裝飾一棵150公分的樹，並且易於與銀色搭配並增添一絲魅力，因此很受歡迎。很多人表示孩子對產品很滿意，很多人覺得尺寸不錯。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 552,
-    "to": 483,
-    "amount": 69,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 483,
+    "to": 345,
+    "amount": 138,
+    "pct": 28.6
   }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 553
+    },
+    {
+      "date": "2026-12-21",
+      "price": 395
     }
   ],
   "salepage_id": "12280647",
   "url": "https://www.dot-st.tw/SalePage/Index/12280647",
   "title": "studio CLIP木質馴鹿擺飾《CHRISTMAS 2026》-二色-828295",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280647/0/639324349835870000?v=1",
-  "current_price": 553,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280647/0/639334559898530000?v=1",
+  "current_price": 395,
   "original_price": 790,
-  "min_price": 553,
+  "min_price": 395,
   "max_price": 790,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人覺得蓬鬆可愛的設計令人安心。因其與聖誕節裝飾相得益彰的色彩和氛圍而受到好評，其中白羊的柔軟質感尤其受歡迎。有人說，透過實際觀察木材並進行選擇，可以欣賞到木紋和木面的獨特性，買家非常滿意。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 632,
-    "to": 553,
-    "amount": 79,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 553,
+    "to": 395,
+    "amount": 158,
+    "pct": 28.6
   }
 }

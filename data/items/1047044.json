@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 203
+    },
+    {
+      "date": "2026-12-21",
+      "price": 145
     }
   ],
   "salepage_id": "12288568",
   "url": "https://www.dot-st.tw/SalePage/Index/12288568",
   "title": "studio CLIP玻璃聖誕造型筷架《CHRISTMAS 2026》-四色-1047044",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288568/0/639330148795970000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288568/0/639334559993430000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都欣賞他們可以享受個體差異這一事實。據說，從胖胖的熊到細長的熊，選擇起來很有趣。此外，可愛的設計以及可以與其他筷架一起展示的事實也很受歡迎。特別吸引人的是杉樹設計，讓人想起聖誕節的氣氛，以及每張臉都有不同的眼睛和鼻子。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 232,
-    "to": 203,
-    "amount": 29,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

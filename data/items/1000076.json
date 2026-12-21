@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 623
+    },
+    {
+      "date": "2026-12-21",
+      "price": 445
     }
   ],
   "salepage_id": "12280661",
   "url": "https://www.dot-st.tw/SalePage/Index/12280661",
   "title": "studio CLIP木雕坐姿聖誕老人與雪人《CHRISTMAS 2026》-二色-1000076",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280661/0/639325067009670000?v=1",
-  "current_price": 623,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280661/0/639334559922630000?v=1",
+  "current_price": 445,
   "original_price": 890,
-  "min_price": 623,
+  "min_price": 445,
   "max_price": 890,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "一個坐起來的物體，可以感受到柔和木材的溫暖。\n聖誕老人和雪人的木雕由天然木材製成。\n手臂和腿可以活動，坐下來時非常可愛。\n即使你把聖誕老人和雪人放在一起◎\n還建議將其與部署在一起的樹木和物件對齊。\n■原產地：中國\n*本產品為手工製作，因此成品可能存在個體差異。\n*請注意顏色轉移。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有物件>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕木雕聖誕老人雪人物件\n\n材質：天然木材"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 712,
-    "to": 623,
-    "amount": 89,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 623,
+    "to": 445,
+    "amount": 178,
+    "pct": 28.6
   }
 }

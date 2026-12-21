@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12288570",
   "url": "https://www.dot-st.tw/SalePage/Index/12288570",
   "title": "studio CLIP手工刺繡造型吊飾《CHRISTMAS 2026》-五色-1047360",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288570/0/639319749295000000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288570/0/639334624063730000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人對裝飾品的可愛和設計感到滿意，尤其是閃閃發光的珠子，使樹看起來很華麗。許多人都認為黃色裝飾品是一種有效的強調色，可以改善樹的外觀。它也很受歡迎，因為它可以以實惠的價格購買，許多人發現它是享受聖誕節氣氛的簡單方法。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 2583
+    },
+    {
+      "date": "2026-12-21",
+      "price": 1845
     }
   ],
   "salepage_id": "12270867",
   "url": "https://www.dot-st.tw/SalePage/Index/12270867",
   "title": "studio CLIP聖誕樹90cm《CHRISTMAS 2026》-一色-1000093",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270867/0/639324350307570000?v=1",
-  "current_price": 2583,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270867/0/639334560386970000?v=1",
+  "current_price": 1845,
   "original_price": 3690,
-  "min_price": 2583,
+  "min_price": 1845,
   "max_price": 3690,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "即使在緊湊的房間裡也能輕鬆展示的 90 公分樹。\n帶有鬆果的聖誕樹，看起來就像真的一樣，是 CLIP 工作室獨有的。\n高 90 公分、寬 50 公分的簡潔輪廓，小巧的尺寸，可隨處展示。\n雖然它的尺寸在現有尺寸中較小，但存在感很強。\n它易於組裝，並配有一個盒子，方便存放。\n配套的腿套和裝飾品讓它更加華麗。\n■原產地：中國\n*尺寸、形狀、分支尖端數量等可能會略有不同。請理解這是產品的特性。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有樹專案>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕聖誕樹 90cm 樅樹造型 緊湊型\n\n材質：PVC樹脂松果塑膠"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2952,
-    "to": 2583,
-    "amount": 369,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 2583,
+    "to": 1845,
+    "amount": 738,
+    "pct": 28.6
   }
 }

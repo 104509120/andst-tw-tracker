@@ -12,18 +12,22 @@
     {
       "date": "2026-12-08",
       "price": 133
+    },
+    {
+      "date": "2026-12-21",
+      "price": 95
     }
   ],
   "salepage_id": "12288569",
   "url": "https://www.dot-st.tw/SalePage/Index/12288569",
   "title": "studio CLIP玻璃聖誕造型裝飾籤《CHRISTMAS 2026》-四色-1047045",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288569/0/639328621715900000?v=1",
-  "current_price": 133,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288569/0/639334560002500000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 133,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人喜歡這種可愛的設計，帶給他們聖誕節的感覺。具有復古氣息，深受孩子們的喜愛。作為酒精飲料和水果的零食很方便，很多人每天都會使用它。它的魅力之一是它是由玻璃製成的，可以讓光線透過。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-08",
-    "from": 152,
-    "to": 133,
-    "amount": 19,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 133,
+    "to": 95,
+    "amount": 38,
+    "pct": 28.6
   }
 }

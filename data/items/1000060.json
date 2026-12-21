@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 483
+    },
+    {
+      "date": "2026-12-21",
+      "price": 345
     }
   ],
   "salepage_id": "12280657",
   "url": "https://www.dot-st.tw/SalePage/Index/12280657",
   "title": "studio CLIP迷你樹脂吊飾6入組《CHRISTMAS 2026》-二色-1000060",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280657/0/639325067007330000?v=1",
-  "current_price": 483,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280657/0/639334560483070000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 483,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "一個可愛的微型裝飾品\n6 件套迷你裝飾品。\n每種顏色都有不同的聖誕可愛圖案，您可以找到自己喜歡的設計。\n它不僅可以展示在樹上，而且放在盤子上或作為配件樹看起來很可愛。\n還建議將其與一起部署的樹和物件一起顯示。\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有裝飾品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕聖誕飾品套裝迷你迷你\n\n材質：無描述"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 552,
-    "to": 483,
-    "amount": 69,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 483,
+    "to": 345,
+    "amount": 138,
+    "pct": 28.6
   }
 }

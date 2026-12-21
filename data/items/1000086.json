@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 483
+    },
+    {
+      "date": "2026-12-21",
+      "price": 345
     }
   ],
   "salepage_id": "12288560",
   "url": "https://www.dot-st.tw/SalePage/Index/12288560",
   "title": "studio CLIP羊毛氈懸掛吊飾《CHRISTMAS 2026》-三色-1000086",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288560/0/639324350257500000?v=1",
-  "current_price": 483,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288560/0/639334560156530000?v=1",
+  "current_price": 345,
   "original_price": 690,
-  "min_price": 483,
+  "min_price": 345,
   "max_price": 690,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多評論都稱讚這款裝飾品的可愛和存在。尤其是，很多人覺得和孩子一起挑選物品，每年一點一點購買更多物品是一件很有趣的事。磁鐵的強度和展示的便利性也廣受好評，許多人對它們展示時的外觀感到滿意。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 552,
-    "to": 483,
-    "amount": 69,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 483,
+    "to": 345,
+    "amount": 138,
+    "pct": 28.6
   }
 }

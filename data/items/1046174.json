@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12288566",
   "url": "https://www.dot-st.tw/SalePage/Index/12288566",
   "title": "studio CLIP羊毛氈天使吊飾《CHRISTMAS 2026》-二色-1046174",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288566/0/639325067031830000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288566/0/639334560149030000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚毛氈材料的可愛設計，許多人說它特別適合聖誕樹。此外，許多人發現裝飾品的視覺效果非常可愛。另一個受歡迎的功能是您可以在商店中選擇您喜歡的設計。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }

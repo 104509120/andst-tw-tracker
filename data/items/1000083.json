@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12280662",
   "url": "https://www.dot-st.tw/SalePage/Index/12280662",
   "title": "studio CLIP羊毛氈動物吊飾《CHRISTMAS 2026》-六色-1000083",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280662/0/639325067011630000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280662/0/639334624005800000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都被它們獨特的設計和可愛所著迷，尤其喜歡在聖誕節期間裝飾它們。老鼠和聖誕老人系列每年都值得期待，有些人喜歡每個系列之間的差異。許多人說，裝飾它們會讓他們感覺良好，與家人和孩子一起選擇它們會很有趣。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 763
+    },
+    {
+      "date": "2026-12-21",
+      "price": 545
     }
   ],
   "salepage_id": "12280672",
   "url": "https://www.dot-st.tw/SalePage/Index/12280672",
   "title": "studio CLIP變裝俄羅斯娃娃《CHRISTMAS 2026》-一色-1047365",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280672/0/639325067015230000?v=1",
-  "current_price": 763,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280672/0/639334624012500000?v=1",
+  "current_price": 545,
   "original_price": 1090,
-  "min_price": 763,
+  "min_price": 545,
   "max_price": 1090,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "雪人變身聖誕老人！\n流行的俄羅斯娃娃的聖誕節版本現已上市！\n今年，雪人有一個獨特的設計，看起來就像穿著聖誕老人的服裝。\n每次開啟它，你都會看到可愛的小動物們在為過冬做準備，只要將它們並排放置就會讓人感到溫暖。\n由於它是俄羅斯套娃，因此季節結束時可以緊湊地存放。\n請把它展示在您最喜歡的地方並享受它。\n■原產地：中國\n*請勿將其開啟、側向開啟或劈開。\n*硬或鬆有個體差異。\n*由於使用天然木材，因此顏色和圖案存在個體差異。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有物件>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕娃娃 Santa Yeti 天然木材\n\n材質：天然木材"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 872,
-    "to": 763,
-    "amount": 109,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 763,
+    "to": 545,
+    "amount": 218,
+    "pct": 28.6
   }
 }

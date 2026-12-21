@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 553
+    },
+    {
+      "date": "2026-12-21",
+      "price": 395
     }
   ],
   "salepage_id": "12288567",
   "url": "https://www.dot-st.tw/SalePage/Index/12288567",
   "title": "studio CLIP繽紛色彩LED燈串《CHRISTMAS 2026》-一色-1047041",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288567/0/639324350132530000?v=1",
-  "current_price": 553,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288567/0/639334624061830000?v=1",
+  "current_price": 395,
   "original_price": 790,
-  "min_price": 553,
+  "min_price": 395,
   "max_price": 790,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "LED花圈讓您的裝飾更加華麗\n色彩繽紛的 LED 花環。\n您可以使用開關在 8 種不同的閃爍模式之間切換。\n總長 4m，讓您的樹木立刻煥然一新。\n與 CLIP 工作室的樹木和物體結合起來享受它。\n■規格：3顆AA電池（另售）\n■長度：4.0m\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有燈光專案>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕節 聖誕燈 LED 照明樹\n\n材質：聚氯乙烯樹脂（PVC）銅"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 632,
-    "to": 553,
-    "amount": 79,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 553,
+    "to": 395,
+    "amount": 158,
+    "pct": 28.6
   }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1183
+    },
+    {
+      "date": "2026-12-21",
+      "price": 845
     }
   ],
   "salepage_id": "12280675",
   "url": "https://www.dot-st.tw/SalePage/Index/12280675",
   "title": "studio CLIP聖誕樹公仔裝飾球8入組【COJI-COJI聯名】-一色-1079654",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280675/0/639325067017300000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280675/0/639334560397070000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,10 +36,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1352,
-    "to": 1183,
-    "amount": 169,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

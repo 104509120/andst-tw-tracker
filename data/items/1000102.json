@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12280665",
   "url": "https://www.dot-st.tw/SalePage/Index/12280665",
   "title": "studio CLIP玻璃造型吊飾B《CHRISTMAS 2026》-二色-1000102",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280665/0/639324350002930000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280665/0/639334624007370000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "非常適合更新你的樹的裝飾品\n讓人想起聖誕節的玻璃裝飾品。\n只需將它展示在您的樹上就會營造出更有趣的氛圍和三維效果。\n與球裝飾品很相配，所以也推薦給想購買額外裝飾品的人。\n與 CLIP 工作室的樹木和物體結合起來享受它。\n■原產地：中國\n*由於它是玻璃製成的，請小心搬運。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有裝飾品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕玻璃套裝裝飾品\n\n材質：玻璃"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 763
+    },
+    {
+      "date": "2026-12-21",
+      "price": 545
     }
   ],
   "salepage_id": "12280655",
   "url": "https://www.dot-st.tw/SalePage/Index/12280655",
   "title": "studio CLIP紅金亮粉花圈M《CHRISTMAS 2026》-一色-896042",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280655/0/639319749296430000?v=1",
-  "current_price": 763,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280655/0/639334560076770000?v=1",
+  "current_price": 545,
   "original_price": 1090,
-  "min_price": 763,
+  "min_price": 545,
   "max_price": 1090,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "簡單就是最好的經典花環\n以聖誕紅為主色調的花環，每年都是經典。\n樹的紅色鑲嵌著金色亮片，創造出簡單而美麗的設計。\n我們使用天然材料並利用天然紋理。\n推薦給想要享受正宗聖誕節氣氛的人。\n喜歡將其展示在入口處或作為室內裝飾。\n■原產地：中國\n*本產品使用天然材料，因此飾面可能存在個體差異。\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有花圈和牆壁裝飾物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕花圈經典紅色跛腳鐘\n\n材質：天然木材、天然草、聚苯乙烯泡沫塑膠"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 872,
-    "to": 763,
-    "amount": 109,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 763,
+    "to": 545,
+    "amount": 218,
+    "pct": 28.6
   }
 }

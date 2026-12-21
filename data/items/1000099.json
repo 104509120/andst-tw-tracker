@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 203
+    },
+    {
+      "date": "2026-12-21",
+      "price": 145
     }
   ],
   "salepage_id": "12288564",
   "url": "https://www.dot-st.tw/SalePage/Index/12288564",
   "title": "studio CLIP迷你玻璃吊飾《CHRISTMAS 2026》-四色-1000099",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288564/0/639325067030130000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12288564/0/639334624056300000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n裝飾品的美麗和色彩受到高度讚揚，許多人說紅色和綠色的裝飾品掛在樹上特別好看。閃閃發光的設計很可愛，很多人都喜歡展示它。至於尺寸，雖然有些人覺得比自己想的大，但整體來說還是比較滿意的。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 232,
-    "to": 203,
-    "amount": 29,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

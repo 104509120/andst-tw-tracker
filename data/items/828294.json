@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 343
+    },
+    {
+      "date": "2026-12-21",
+      "price": 245
     }
   ],
   "salepage_id": "12280646",
   "url": "https://www.dot-st.tw/SalePage/Index/12280646",
   "title": "studio CLIP木質馴鹿晃腳吊飾《CHRISTMAS 2026》-二色-828294",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280646/0/639324349843030000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12280646/0/639334559907000000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人覺得蓬鬆的材質和可愛的設計令人心曠神怡。它因其可以作為室內裝飾而受到稱讚，因為它可以坐在上面展示。尤其是，很多人都說她們可愛的臉蛋和身材很有魅力，存在感很強。此外，不同尺寸和顏色的選擇也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 392,
-    "to": 343,
-    "amount": 49,
-    "pct": 12.5
+    "date": "2026-12-21",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   }
 }
