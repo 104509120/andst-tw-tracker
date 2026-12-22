@@ -20,13 +20,14 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080341/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン＆スタイリング■ ローリーキッズ定番のミニトート 取り外し可能なショルダー紐付き。\nお子様のお出かけBAGとしても 大人のちょっとお出かけ用のBAGでも使いやすいサイズです。\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン＆スタイリング■\nローリーキッズ定番のミニトート\n取り外し可能なショルダー紐付き。\nお子様のお出かけBAGとしても\n大人のちょっとお出かけ用のBAGでも使いやすいサイズです。\nKIDSサイズガイドはこちら\nKIDS展開店舗はこちら\n\n素材：本体：綿",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

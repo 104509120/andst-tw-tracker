@@ -20,13 +20,14 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1076765/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ワッフル編みの表情豊かな編み地がこなれた雰囲気を演出するニットワッチ。\n頭に程よくフィットするすっきりとしたシルエットで、性別を問わずデイリーに取り入れやすいデザインです。\nシンプルな着こなしのアクセントとしてはもちろん、秋冬の防寒アイテムとしても重宝します。",
-    "detail_source": "jsonld"
+    "detail_ja": "ワッフル編みの表情豊かな編み地がこなれた雰囲気を演出するニットワッチ。\n頭に程よくフィットするすっきりとしたシルエットで、性別を問わずデイリーに取り入れやすいデザインです。\nシンプルな着こなしのアクセントとしてはもちろん、秋冬の防寒アイテムとしても重宝します。\n\n素材：綿61％ アクリル39％",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

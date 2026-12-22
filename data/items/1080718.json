@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080718/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 甘くなりすぎないスリムなリボンデザインで、大人のデイリースタイルにも馴染むヘアクリップ。\nハーフアップやサイドのアクセントにぴったりです。",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n甘くなりすぎないスリムなリボンデザインで、大人のデイリースタイルにも馴染むヘアクリップ。\nハーフアップやサイドのアクセントにぴったりです。\n\n素材：ポリエステル 鉄",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方がリボンクリップの可愛さや使いやすさを絶賛しています。特に、デザインが可愛いことや、クリップで止めやすい点が評価されています。また、ベロア素材が秋冬にぴったりで、高見えするとの意見も多く、存在感があるリボンの大きさも好評です。3歳のお子様にも使いやすく、仕事やプライベートでも活躍するとの声もあります。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

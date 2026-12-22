@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1075126/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 繊細なレースに、ほのかに起毛感をプラスした大人フェミニンなシュシュ。\nポリエステル特有の程よい光沢感と柔らかさが、ヘアスタイルを華やかに引き立てます。",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n繊細なレースに、ほのかに起毛感をプラスした大人フェミニンなシュシュ。\nポリエステル特有の程よい光沢感と柔らかさが、ヘアスタイルを華やかに引き立てます。\n\n素材：ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方が大きめのシュシュの華やかさや可愛さを評価しています。起毛レース素材が高見えし、見た目の良さが際立っています。軽くて滑り落ちにくいという点も好評で、使い勝手が良いと感じる方が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

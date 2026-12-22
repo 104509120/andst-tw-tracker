@@ -30,13 +30,14 @@
     "pct": 20.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1076766/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "クラシカルな細格子チェック柄とバイカラーのツバが個性を惹きたてるキャップ。\nフロントに配したミニマルな英字ロゴ刺繍が、さりげないストリート感と洗練された印象をプラスします。\nカジュアルなアメカジスタイルから、上品なトラッドコーデのハズシアイテムまで幅広くマッチします。",
-    "detail_source": "jsonld"
+    "detail_ja": "クラシカルな細格子チェック柄とバイカラーのツバが個性を惹きたてるキャップ。\nフロントに配したミニマルな英字ロゴ刺繍が、さりげないストリート感と洗練された印象をプラスします。\nカジュアルなアメカジスタイルから、上品なトラッドコーデのハズシアイテムまで幅広くマッチします。\n\n素材：本体：綿100％ つば部分：ポリエステル96％ ポリウレタン4％",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

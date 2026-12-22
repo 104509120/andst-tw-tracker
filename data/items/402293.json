@@ -18,5 +18,17 @@
   "first_seen": "2026-12-22",
   "min_price": 430,
   "max_price": 430,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-22",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/402293/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "雰囲気のあるブラス（真鍮）素材のインテリアプレート。\n附属のネジを使って取り付けてください。\n●付属品：ネジ2本\n\n素材：真鍮",
+    "translator": "gtx",
+    "detail_source": "jsonld",
+    "review_ja": "良い点\n商品のデザインが非常に可愛く、オシャレであることが多くのレビューで評価されています。木目調の扉に違和感なく取り付けられる点や、強力両面テープによる簡単な取り付けが便利とされています。高級感がありつつもヌケ感を演出する書体が特に好評で、満足度が高いです。トイレ用と揃えて購入することで、より一層魅力が増すことが指摘されています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }
