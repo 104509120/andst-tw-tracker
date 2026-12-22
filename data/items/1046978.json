@@ -12,18 +12,22 @@
     {
       "date": "2026-12-12",
       "price": 1183
+    },
+    {
+      "date": "2026-12-22",
+      "price": 845
     }
   ],
   "salepage_id": "12316125",
   "url": "https://www.dot-st.tw/SalePage/Index/12316125",
   "title": "studio CLIP聖誕樹吊飾LED燈掛畫《插畫家松尾ミユキ》《CHRISTMAS 2026》-一色-1046978",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316125/0/639325076094870000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316125/0/639334635164630000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-22",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "只需掛在牆上即可輕鬆營造聖誕氣氛\n掛毯套裝，附有 Miyuki Matsuo 的原創插圖。\n我新增了一個 LED 燈並新增了一個按鈕來降低裝飾品。\n柔和發光的 LED 燈和您最喜愛的裝飾品將照亮您的房間。\n掛毯可以在節省空間的空間中使用，並且不需要組裝，非常適合獨居或入口和臥室等有限空間的人。\n我們還建議將其與工作室 CLIP 裝飾品一起展示。\n■電瓶：2顆AA電池（另售）\n■原產地：中國\n<點這裡看所有聖誕物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有物件>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n<點選此處檢視所有花圈和牆壁裝飾物品>\n如果您使用瀏覽器，請點選此處>>>\n單擊此處檢視應用程式>>>\n聖誕聖誕掛毯裝飾品套裝 LED Miyuki Matsuo 插圖\n\n材質：主體：100聚酯LED天然木材"
   },
   "last_drop": {
-    "date": "2026-12-12",
-    "from": 1352,
-    "to": 1183,
-    "amount": 169,
-    "pct": 12.5
+    "date": "2026-12-22",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

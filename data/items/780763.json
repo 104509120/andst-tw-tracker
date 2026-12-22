@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1393
     }
   ],
   "salepage_id": "12269618",
   "url": "https://www.dot-st.tw/SalePage/Index/12269618",
   "title": "niko and女格紋不易皺寬褲長褲-三色-780763",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269618/0/639325978122330000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269618/0/639335320013830000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_zh": "從日常使用到辦公室休閒！\n易於使用的格紋褲\n■材質特性\n棉滌材質，質感自然，觸感柔軟。\n另一個優點是易於護理，即使洗滌後也不會變形或起皺。\n■設計\n透過使織物起毛，營造出立體感並表現出溫暖的格子圖案。\n正面有褶皺，外觀整潔，背面有鬆緊帶，方便穿著。\n您可以享受色彩各異、富有表現力的秋季格紋！\n■推薦造型\n不妨搭配運動衫或連帽衫休閒，或搭配襯衫或針織衫，美美噠！\n搭配黑色或棕色等沉穩顏色的上衣，打造成人傳統造型。\n闊腿褲休閒褲格紋褲格子秋季傳統辦公休閒\n\n材質：71%聚酯29%棉\n洗滌說明：使用 Monotone Mini Check (10) 測量。",
     "review_zh": "優點\n許多人欣賞它的設計和顏色的可愛，許多人覺得在現實生活中看到產品時特別有好感。流線型的輪廓和溫暖的材質使其非常適合冬季，並且因易於搭配各種上衣而廣受歡迎。可調節的腰部設計和布料的柔軟質感也備受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-22",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

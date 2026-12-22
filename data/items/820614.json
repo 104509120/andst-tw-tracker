@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1743
     }
   ],
   "salepage_id": "12209727",
   "url": "https://www.dot-st.tw/SalePage/Index/12209727",
   "title": "niko and男雪尼爾光澤感V領罩衫針織罩衫長袖上衣-四色-820614",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209727/0/639331900169600000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209727/0/639335319937770000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-22",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

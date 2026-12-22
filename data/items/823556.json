@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 4390
+    },
+    {
+      "date": "2026-12-22",
+      "price": 2195
     }
   ],
   "salepage_id": "12251800",
   "url": "https://www.dot-st.tw/SalePage/Index/12251800",
   "title": "BARNYARDSTORM金屬釦燈芯絨寬版襯衫上衣-三色-823556",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251800/0/639330394418430000?v=1",
-  "current_price": 4390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251800/0/639335527133900000?v=1",
+  "current_price": 2195,
   "original_price": 4390,
-  "min_price": 4012,
+  "min_price": 2195,
   "max_price": 4390,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都欣賞oversized寬鬆的款式，輕奢的設計很吸引人。很多人都覺得金色羈扣的設計和顏色很可愛，而且隨著季節的變化很容易疊搭，也很受歡迎。布料的輕薄柔軟使其親膚感極佳，優美的輪廓受到許多人的喜愛。尤其是穿戴的便利性和設計感備受好評，有些人正在考慮重複購買。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-22",
     "from": 4390,
-    "to": 4012,
-    "amount": 378,
-    "pct": 8.6
+    "to": 2195,
+    "amount": 2195,
+    "pct": 50.0
   }
 }

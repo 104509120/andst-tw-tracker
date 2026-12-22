@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-22",
+      "price": 632
     }
   ],
   "salepage_id": "12220177",
   "url": "https://www.dot-st.tw/SalePage/Index/12220177",
   "title": "niko and男簡約休閒針織帽-六色-1052004",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220177/0/639331886639470000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220177/0/639335319945970000?v=1",
+  "current_price": 632,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 632,
   "max_price": 790,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-22",
+    "from": 790,
+    "to": 632,
+    "amount": 158,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 1032
+    },
+    {
+      "date": "2026-12-22",
+      "price": 774
     }
   ],
   "salepage_id": "12244402",
   "url": "https://www.dot-st.tw/SalePage/Index/12244402",
   "title": "niko and女經典格紋靜電減輕流蘇圍巾-六色-1055200",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244402/0/639331871260970000?v=1",
-  "current_price": 1032,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244402/0/639335319983930000?v=1",
+  "current_price": 774,
   "original_price": 1290,
-  "min_price": 1032,
+  "min_price": 774,
   "max_price": 1290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n它以其可愛的色彩和溫暖的材質受到許多人的喜愛。特別是常被用作禮品，送禮佳品。很多人說它的皮膚觸感好，不刺激皮膚，而且其易於使用的尺寸和設計受到高度讚揚。它也很受歡迎，因為它可清洗且不易起毛球。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 1290,
-    "to": 1032,
+    "date": "2026-12-22",
+    "from": 1032,
+    "to": 774,
     "amount": 258,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

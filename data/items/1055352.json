@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1990
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1245
     }
   ],
   "salepage_id": "12209729",
   "url": "https://www.dot-st.tw/SalePage/Index/12209729",
   "title": "niko and男牛仔布領Polo衫針織長袖上衣-三色-1055352",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209729/0/639330394369000000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12209729/0/639335437743400000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1912,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-10-05",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-22",
     "from": 1990,
-    "to": 1912,
-    "amount": 78,
-    "pct": 3.9
+    "to": 1245,
+    "amount": 745,
+    "pct": 37.4
   },
   "jp": {
     "checked_at": "2026-12-01",

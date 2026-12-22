@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 3432
+    },
+    {
+      "date": "2026-12-22",
+      "price": 2574
     }
   ],
   "salepage_id": "12306095",
   "url": "https://www.dot-st.tw/SalePage/Index/12306095",
   "title": "niko and男WOOLLYTEC機能性羊毛燈芯絨領外套-四色-689398",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306095/0/639334609130830000?v=1",
-  "current_price": 3432,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306095/0/639335437952770000?v=1",
+  "current_price": 2574,
   "original_price": 4290,
-  "min_price": 3432,
+  "min_price": 2574,
   "max_price": 4290,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n多くの方がデザインや色合いを気に入っており、特にブラウルチめチクにブラウルチめククの因其保暖、舒適、易於疊搭而受到好評。很多人說它可以在任何場合使用，因此很容易搭配各種服裝。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 4290,
-    "to": 3432,
+    "date": "2026-12-22",
+    "from": 3432,
+    "to": 2574,
     "amount": 858,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

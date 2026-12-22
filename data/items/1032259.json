@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 903
+    },
+    {
+      "date": "2026-12-22",
+      "price": 645
     }
   ],
   "salepage_id": "12244398",
   "url": "https://www.dot-st.tw/SalePage/Index/12244398",
   "title": "niko and女機能防臭溫暖羊毛經典貝雷帽-三色-1032259",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244398/0/639334608943630000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244398/0/639335319982200000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人對貝雷帽的設計和顏色感到滿意，尤其是它的簡潔和易用性。可愛的顏色是協調的焦點，秋季色和維生素色尤其受歡迎。有人說，如果小心處理，它不會變形，可以儲存很久。至於尺寸，它因其較深的皮疹和適合頭部形狀的事實而受到歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-22",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

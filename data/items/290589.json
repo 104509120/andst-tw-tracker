@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 1603
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1145
     }
   ],
   "salepage_id": "12319618",
   "url": "https://www.dot-st.tw/SalePage/Index/12319618",
   "title": "niko and女柔軟刷毛半拉鍊長袖連帽T恤上衣-三色-290589",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319618/0/639334609369330000?v=1",
-  "current_price": 1603,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12319618/0/639335437975770000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1603,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都覺得它輕盈又保暖，而且因其舒適度而備受好評。很多人都說超大的設計很可愛，很容易搭配各種風格。下擺處的拉繩可調長度的設計也很受歡迎，許多人表示可以將它與內衣疊搭。尤其是，很多人對顏色和設計感到滿意，並表示很高興購買。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2290,
-    "to": 1603,
-    "amount": 687,
-    "pct": 30.0
+    "date": "2026-12-22",
+    "from": 1603,
+    "to": 1145,
+    "amount": 458,
+    "pct": 28.6
   }
 }

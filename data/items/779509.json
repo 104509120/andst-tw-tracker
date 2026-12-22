@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 310
+    },
+    {
+      "date": "2026-12-22",
+      "price": 217
     }
   ],
   "salepage_id": "12281415",
   "url": "https://www.dot-st.tw/SalePage/Index/12281415",
   "title": "niko and聖誕裝飾Xmas星星玻璃珠花圈裝飾吊飾-一色-779509",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281415/0/639326146556600000?v=1",
-  "current_price": 310,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281415/0/639334611496800000?v=1",
+  "current_price": 217,
   "original_price": 310,
-  "min_price": 310,
+  "min_price": 217,
   "max_price": 310,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,5 +32,11 @@
     "detail_ja": "クリスマスを彩るリースオーナメント ガラスビーズで作られた星形のオーナメント！\nツリーのオーナメントとして装飾するのはもちろん、リースとして壁面やドアに飾るのも◎ 他のオーナメントと合わせて、自分だけの装飾をお楽しみください。\n★クリスマス関連アイテムはこちら！\n【and ST アプリ版はこちら】\n＞＞ALL ITEMS ＞＞クリスマスツリー ＞＞ツリー装飾/リース ＞＞ボールオーナメント ＞＞モチーフオーナメント ＞＞オブジェ/スノードーム ＞＞【ブラウザ版はこちら】\n\nクリスマス インテリア ディスプレイ デコレーション 装飾 星 ビーズ 飾り",
     "detail_source": "jsonld"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-22",
+    "from": 310,
+    "to": 217,
+    "amount": 93,
+    "pct": 30.0
+  }
 }

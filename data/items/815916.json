@@ -20,26 +20,30 @@
     {
       "date": "2026-12-15",
       "price": 1192
+    },
+    {
+      "date": "2026-12-22",
+      "price": 990
     }
   ],
   "salepage_id": "12112581",
   "url": "https://www.dot-st.tw/SalePage/Index/12112581",
   "title": "niko and【品牌好友｜曾敬驊 江齊著用款】男華夫格落肩長袖上衣-四色-815916",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12112581/0/639331996348730000?v=1",
-  "current_price": 1192,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12112581/0/639335319887530000?v=1",
+  "current_price": 990,
   "original_price": 1490,
-  "min_price": 1112,
+  "min_price": 990,
   "max_price": 1490,
   "listed_date": "2026-08-28",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 1212,
-    "to": 1112,
-    "amount": 100,
-    "pct": 8.3
+    "date": "2026-12-22",
+    "from": 1192,
+    "to": 990,
+    "amount": 202,
+    "pct": 16.9
   },
   "jp": {
     "checked_at": "2026-12-01",

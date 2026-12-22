@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 1992
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1494
     }
   ],
   "salepage_id": "12306098",
   "url": "https://www.dot-st.tw/SalePage/Index/12306098",
   "title": "niko and女燈芯絨刷色休閒寬褲長褲-四色-861254",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306098/0/639334609135700000?v=1",
-  "current_price": 1992,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306098/0/639335320188670000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 1992,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人喜歡燈芯絨褲柔軟的質地和可愛的顏色，特別是它的舒適度和活動自如。腰部鬆緊可調節，穿著舒適。其設計易於搭配，可與各種上衣搭配，因此作為實用單品受到許多人的支援。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2490,
-    "to": 1992,
+    "date": "2026-12-22",
+    "from": 1992,
+    "to": 1494,
     "amount": 498,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 1883
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1345
     }
   ],
   "salepage_id": "12264234",
   "url": "https://www.dot-st.tw/SalePage/Index/12264234",
   "title": "niko and男復古刷色燈芯絨寬褲長褲-三色-779518",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264234/0/639334608957370000?v=1",
-  "current_price": 1883,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264234/0/639335319992970000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
-  "min_price": 1883,
+  "min_price": 1345,
   "max_price": 2690,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人對顏色和設計感到滿意，尤其是秋冬的顏色。燈芯絨材料的堅固感覺很受歡迎，有些人發現重量給他們安全感。很多人說這條褲子很吸引人，因為它既可以成套穿，也可以單獨穿，而且顏色選擇也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2690,
-    "to": 1883,
-    "amount": 807,
-    "pct": 30.0
+    "date": "2026-12-22",
+    "from": 1883,
+    "to": 1345,
+    "amount": 538,
+    "pct": 28.6
   }
 }

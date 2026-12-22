@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 1393
+    },
+    {
+      "date": "2026-12-22",
+      "price": 995
     }
   ],
   "salepage_id": "12241754",
   "url": "https://www.dot-st.tw/SalePage/Index/12241754",
   "title": "niko and女舒適不易皺燈芯絨錐形長褲-四色-840195",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241754/0/639334608936370000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241754/0/639335319972230000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1393,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n多くの方がこのパンツの履き心地の良さを絶賛しており、ウエストゴムで楽に履ける点が特に好評です。柔らかい生地で動きやすく、シルエットもスッキリ見えるとの声が多く、様々なスタイルに合わせやすいと感じる方が多数いらっしゃいます。丈感についても、低身長の方に合うサイズ展開があり、着心地やデザインに満足している方が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 1990,
-    "to": 1393,
-    "amount": 597,
-    "pct": 30.0
+    "date": "2026-12-22",
+    "from": 1393,
+    "to": 995,
+    "amount": 398,
+    "pct": 28.6
   }
 }

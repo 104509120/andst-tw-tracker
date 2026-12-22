@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 903
+    },
+    {
+      "date": "2026-12-22",
+      "price": 645
     }
   ],
   "salepage_id": "12264232",
   "url": "https://www.dot-st.tw/SalePage/Index/12264232",
   "title": "niko and男雙色線條針織圍巾-四色-1057319",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264232/0/639331869444000000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264232/0/639335319988930000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "為您的日常外套增添趣味\n帶有粗線條圖案的冬季風格\n▼要點\n- 融入時尚線條圖案，可作為厚重深色的秋冬造型的焦點。\n・由100%丙烯酸製成，可減輕頸部壓力，這是消音器獨有的。觸感光滑，非常適合日常使用。\n・粗獷的編織方式賦予其立體感，只需將其包裹起來即可營造出成熟的輪廓和立體效果。\n▼清洗方法\n・請勿在家清洗、請勿使用漂白劑、請勿滾筒烘乾、請勿熨燙、可輕度乾洗（石油基溶劑）、請勿濕洗。\nniko and... 男裝 在這裡檢視最新商品\n按一下此處檢視應用程式版本\n點選此處檢視瀏覽器版本\n消音器防寒\n\n素材：akuriru100%"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-22",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

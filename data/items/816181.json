@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1592
     }
   ],
   "salepage_id": "12241750",
   "url": "https://www.dot-st.tw/SalePage/Index/12241750",
   "title": "niko and【品牌好友｜曾敬驊 江齊著用款】男親膚仿麂皮拉鍊開衩長袖上衣-四色-816181",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241750/0/639331874491830000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241750/0/639335319965770000?v=1",
+  "current_price": 1592,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1592,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "review_ja": "良い点\n多くの方が生地のしっかり感や肌触りの良さを評価しており、特に柔らかい素材が着心地を良くしているとの意見が多数寄せられています。裾サイドのジップデザインが重ね着風に見える点が可愛らしいと感じる方も多く、男性だけでなく女性にも適しているとの声があります。色合いや高級感のあるスエード素材が好評で、着用シーンを選ばず合わせやすいという意見も見受けられます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-22",
+    "from": 1990,
+    "to": 1592,
+    "amount": 398,
+    "pct": 20.0
+  }
 }

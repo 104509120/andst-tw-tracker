@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1990
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1393
     }
   ],
   "salepage_id": "12300139",
   "url": "https://www.dot-st.tw/SalePage/Index/12300139",
   "title": "niko and男2WAY多口袋工裝風手提肩背包-二色-1057279",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300139/0/639300791887870000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300139/0/639335320181870000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "具有功能美感的成人軍用頭盔包\n▼尺寸/規格\n・開口：雙拉鍊\n・內部口袋 x 1\n・外部口袋 x 3\n▼要點\n- PC 和 A4 檔案的可靠儲存容量：大容量，可用於從通勤到工作或學校到假期外出的所有情況。它有一個很好的角撐板，所以即使你有很多行李，你也可以感到安全。\n・各種 3D 口袋：正面有 3D 口袋，可用作設計亮點。它非常容易用於整理您想要快速取出的小物品，例如智慧型手機、耳機、通行證等。\n- 方便的 2 向設計，可根據場合使用：它可以用作手提包，也可以用作帶有可調節長度肩帶的單肩包。您可以根據當天的風格和行李的重量來改變握持方式。\n▽ON、OFF兩用的尼龍安全帽袋請點這裡▽\n產品名稱： 口袋頭盔肩包\n產品編號：632942\n＞＞在應用程式版本中檢視此專案\n＞＞在瀏覽器版本中檢視此項\nniko and... 男裝 在這裡檢視最新商品\n>> 點選此處檢視應用程式版本\n>>瀏覽器版本請點這裡\n頭盔包肩收納大容量軍用\n\n材質：主體：聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-22",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  }
 }

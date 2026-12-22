@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 4053
+    },
+    {
+      "date": "2026-12-22",
+      "price": 3474
     }
   ],
   "salepage_id": "12251806",
   "url": "https://www.dot-st.tw/SalePage/Index/12251806",
   "title": "BARNYARDSTORM腰部鬆緊直筒長褲-三色-823996",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251806/0/639330394418430000?v=1",
-  "current_price": 4053,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251806/0/639335528012770000?v=1",
+  "current_price": 3474,
   "original_price": 5790,
-  "min_price": 4012,
+  "min_price": 3474,
   "max_price": 5790,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人都欣賞鬆緊腰帶和穿著方便，優美的造型讓她們看起來更修長。長度長，布料有吸引力，一年四季都可以穿著。許多人覺得簡潔的線條和流線型的感覺使它看起來很棒，而且他們特別欣賞它可以根據上衣搭配正裝和休閒風格。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 5790,
-    "to": 4053,
-    "amount": 1737,
-    "pct": 30.0
+    "date": "2026-12-22",
+    "from": 4053,
+    "to": 3474,
+    "amount": 579,
+    "pct": 14.3
   }
 }

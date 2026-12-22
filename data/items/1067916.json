@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 1832
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1603
     }
   ],
   "salepage_id": "12241748",
   "url": "https://www.dot-st.tw/SalePage/Index/12241748",
   "title": "niko and男插畫刺繡長袖T恤上衣-四色-1067916",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241748/0/639330326956200000?v=1",
-  "current_price": 1832,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241748/0/639335319962230000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
-  "min_price": 1832,
+  "min_price": 1603,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n刺繍が可愛いと感じる方が多く、デザインや色合いに一目惚れしたという声が多数寄せられています。着心地が良く、サイズ感もゆったりしているため、男女問わず着やすいとの意見が多いです。また、刺繍の質感やデザインが他と比べて優れていると評価されており、コーディネートの幅が広がる点も好評です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2290,
-    "to": 1832,
-    "amount": 458,
-    "pct": 20.0
+    "date": "2026-12-22",
+    "from": 1832,
+    "to": 1603,
+    "amount": 229,
+    "pct": 12.5
   }
 }

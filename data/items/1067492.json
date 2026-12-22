@@ -8,18 +8,22 @@
     {
       "date": "2026-12-07",
       "price": 2152
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1614
     }
   ],
   "salepage_id": "12306097",
   "url": "https://www.dot-st.tw/SalePage/Index/12306097",
   "title": "niko and男雪尼爾紗織紋長袖襯衫上衣-三色-1067492",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306097/0/639334609133830000?v=1",
-  "current_price": 2152,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12306097/0/639335437954700000?v=1",
+  "current_price": 1614,
   "original_price": 2690,
-  "min_price": 2152,
+  "min_price": 1614,
   "max_price": 2690,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人喜歡它的材質和顏色，尤其是炭色和層次感設計。有人認為，即使是通常選擇 L 碼的人也可以舒適地穿著 M 碼，據說它非常適合那些喜歡寬鬆輪廓的人。布料的質感和堅牢度也受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-07",
-    "from": 2690,
-    "to": 2152,
+    "date": "2026-12-22",
+    "from": 2152,
+    "to": 1614,
     "amount": 538,
-    "pct": 20.0
+    "pct": 25.0
   }
 }
