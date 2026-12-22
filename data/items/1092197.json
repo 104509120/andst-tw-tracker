@@ -35,14 +35,15 @@
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-22",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/heather/disp/item/1092197/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "【デザイン】\n斜め掛けも◎肩掛けも◎ スタイリングに合わせてショルダーの長さをチェンジ出来ちゃう 2WAY仕様のショルダーバッグ。\nペットボトルが納まるサイズ感も嬉しい♪ 存在感のあるフォルムはコーデのアクセントにも◎",
-    "detail_source": "jsonld"
+    "detail_ja": "【デザイン】\n斜め掛けも◎肩掛けも◎\nスタイリングに合わせてショルダーの長さをチェンジ出来ちゃう\n2WAY仕様のショルダーバッグ。\nペットボトルが納まるサイズ感も嬉しい♪\n存在感のあるフォルムはコーデのアクセントにも◎\n\n素材：表地:合成皮革 裏地:ポリエステル100%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   },
   "last_drop": {
     "date": "2026-12-16",
