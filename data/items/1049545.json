@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 693
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12289971",
   "url": "https://www.dot-st.tw/SalePage/Index/12289971",
   "title": "LAKOLE女經典千鳥格LOGO棒球帽-三色-1049545",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289971/0/639319749264700000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289971/0/639336449312600000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "標誌帽，正面採用經典格子佈料和立體字母刺繡。\n亮點是正面中央的立體刺繡標誌。\n只要穿上它，您就可以為您的服裝增添學院風或現代復古氣息。\n該產品用途廣泛，從簡單的造型裝飾到休閒的日常使用。\n\n材質： [關 (11)] 98% 聚酯纖維、2% 聚氨酯 [炭色 (18)] 100% 聚酯纖維 [棕色 (50)] 78% 聚酯纖維、18% 人造絲、4% 聚氨酯"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 693,
-    "amount": 297,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
   }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 990
     }
   ],
   "salepage_id": "12240637",
   "url": "https://www.dot-st.tw/SalePage/Index/12240637",
   "title": "LEPSIM小立領針織保暖彈性合身上衣-四色-1052223",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240637/0/639334628051600000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240637/0/639336280665000000?v=1",
+  "current_price": 990,
   "original_price": 1690,
   "min_price": 912,
   "max_price": 1690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "review_zh": "優點\n很多人都覺得高領設計恰到好處，布料柔軟舒適。它因其保暖性、彈性和作為內層的易用性而受到高度讚揚。它還因其方便可機洗且不變形而廣受歡迎。簡單可愛的設計受到許多人的歡迎，許多人表示想購買不同顏色的。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1690,
-    "to": 912,
-    "amount": 778,
-    "pct": 46.0
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

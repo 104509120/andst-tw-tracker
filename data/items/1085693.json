@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 690
     }
   ],
   "salepage_id": "12281714",
   "url": "https://www.dot-st.tw/SalePage/Index/12281714",
   "title": "repipi armario童絨布布章刺繡大學T-四色-1085693",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281714/0/639330394450870000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281714/0/639336298810100000?v=1",
+  "current_price": 690,
   "original_price": 1290,
-  "min_price": 712,
+  "min_price": 690,
   "max_price": 1290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "重磅百褶裙推薦搭配請點這裡！\n點選此處在應用程式上檢視\n如果您使用瀏覽器檢視，請點選此處\n◆設計\n絲絨貼片刺繡設計的上衣，為您帶來秋冬氣息。\n大徽章設計 x 正面飾釘\n只需穿上它即可為您的服裝增添亮點！\n袖子和下擺採用羅紋設計，穿著時不會顯得邋遢。\n象牙色、灰色和粉紅色是素色\n黑色，帶有豹紋標誌。\n◆材質\n固體吸汗材料。\n◆造型\n我們建議搭配厚重的百褶裙，打造女學生造型。\n對於雙腳，請穿著寬鬆的襪子、蕾絲襪、腿套和緊身衣。\n樂福鞋、繫帶靴、寬鬆運動鞋是◎\n搭配牛仔褲，打造休閒造型\n搭配半身裙，打造可愛休閒的少女感。\n☆附名牌\n這樣它就可以作為二手貨長期穿戴或作為禮物贈送。\n採用鏤空線條設計。\n\n材質：主體：66% 聚酯纖維，34% 棉，羅紋：64% 聚酯纖維，34% 棉，2% 聚氨酯\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 890,
-    "to": 712,
-    "amount": 178,
-    "pct": 20.0
+    "to": 690,
+    "amount": 200,
+    "pct": 22.5
   }
 }

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 745
+    },
+    {
+      "date": "2026-12-23",
+      "price": 596
     }
   ],
   "salepage_id": "12147497",
   "url": "https://www.dot-st.tw/SalePage/Index/12147497",
   "title": "repipi armario街頭鉚釘英文棒球帽-三色-1048334",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147497/0/639334466274630000?v=1",
-  "current_price": 745,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147497/0/639336314066070000?v=1",
+  "current_price": 596,
   "original_price": 1490,
   "min_price": 555,
   "max_price": 1490,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 745,
-    "to": 612,
-    "amount": 133,
-    "pct": 17.9
+    "to": 596,
+    "amount": 149,
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-01",

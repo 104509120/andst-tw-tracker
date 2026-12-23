@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 2093
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1495
     }
   ],
   "salepage_id": "12289892",
   "url": "https://www.dot-st.tw/SalePage/Index/12289892",
   "title": "RAGEBLUE男柔軟蓬鬆混羊毛POLO針織上衣-三色-1079794",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289892/0/639334597774770000?v=1",
-  "current_price": 2093,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289892/0/639336199611330000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 1912,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人說寬鬆的袖子和短的長度看起來很時尚。它因易於搭配牛仔布、休閒褲、工裝褲等各種下裝而廣受歡迎。很多人覺得材質和尺寸都不錯，特別適合搭配冬季服飾。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 2093,
-    "to": 1912,
-    "amount": 181,
-    "pct": 8.6
+    "to": 1495,
+    "amount": 598,
+    "pct": 28.6
   }
 }

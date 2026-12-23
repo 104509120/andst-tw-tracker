@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 792
     }
   ],
   "listed_date": "2026-12-01",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12353790",
   "url": "https://www.dot-st.tw/SalePage/Index/12353790",
   "title": "LEPSIM雙面設計披肩流蘇圍巾-三色-1057121",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353790/0/639323336416770000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353790/0/639336292316570000?v=1",
+  "current_price": 792,
   "original_price": 990,
   "first_seen": "2026-12-03",
-  "min_price": 990,
+  "min_price": 792,
   "max_price": 990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 990,
+    "to": 792,
+    "amount": 198,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

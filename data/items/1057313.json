@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 712
+    },
+    {
+      "date": "2026-12-23",
+      "price": 623
     }
   ],
   "salepage_id": "12256646",
   "url": "https://www.dot-st.tw/SalePage/Index/12256646",
   "title": "LAKOLE女雙面戴針織毛線帽-四色-1057313",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256646/0/639319749261630000?v=1",
-  "current_price": 712,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256646/0/639336449429670000?v=1",
+  "current_price": 623,
   "original_price": 890,
-  "min_price": 712,
+  "min_price": 623,
   "max_price": 890,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "雙面針織手錶可讓您在正面和背面享受不同的顏色，為您提供出色的多功能性。\n從折疊部分露出的配色方案成為您造型的微妙點綴，讓您可以改變外觀以適應您的心情和協調。\n它穿戴起來柔軟舒適，輕輕包裹您的頭部，用途廣泛，從秋季和冬季的日常外出到防寒。\n\n材質：正面：51% 丙烯酸纖維、23% 聚酯纖維、19% 尼龍、5% 羊毛、2% 聚氨酯。背面：92% 聚酯纖維、7% 羊毛、1% 聚氨酯。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 890,
-    "to": 712,
-    "amount": 178,
-    "pct": 20.0
+    "date": "2026-12-23",
+    "from": 712,
+    "to": 623,
+    "amount": 89,
+    "pct": 12.5
   }
 }

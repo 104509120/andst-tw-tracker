@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1494
     }
   ],
   "salepage_id": "12262295",
   "url": "https://www.dot-st.tw/SalePage/Index/12262295",
   "title": "RAGEBLUE女可調式鉚釘肩帶毛絨肩背包-二色-1089097",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262295/0/639324117675730000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262295/0/639336199380330000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 2490,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "一款多功能單肩包，配有舒適蓬鬆的皮毛。\n■積分\n這款皮草包的特點是蓬鬆、絨毛柔軟、質地光滑。\n有兩種顏色可供選擇：簡單的素色和大膽的斑比圖案，\n作為造型點綴一定很有用◎\n它的儲存容量很高，因此也建議日常使用。\n鑲釘腰帶的長度是可調節的，因此\n這款單品可以按照您喜歡的風格穿戴，例如肩背或斜背。\n\n材質： 外層材質（用於包款）： 聚酯纖維 襯裡（用於包袋）： 聚酯纖維 附屬零件： 合成皮革"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 2490,
+    "to": 1494,
+    "amount": 996,
+    "pct": 40.0
+  }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1043
     }
   ],
   "salepage_id": "12322096",
   "url": "https://www.dot-st.tw/SalePage/Index/12322096",
   "title": "LEPSIM金屬鍊條2WAY抓皺束口迷你肩背包-三色-1091064",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322096/0/639323336412030000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322096/0/639336281187470000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1043,
   "max_price": 1490,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "review_zh": "優點\n許多人欣賞絲絨材料的可愛和銀色的光澤，並且許多人正在考慮將其特別用於婚禮和其他場合。口袋採用彈性橡膠材料製成，這種材料很受歡迎，因為它可以防止智慧型手機掉落。有人說，裡面的材質很柔軟，使用起來很方便，而且尺寸也很方便，可以裝下手機或迷你錢包。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1490,
+    "to": 1043,
+    "amount": 447,
+    "pct": 30.0
+  }
 }

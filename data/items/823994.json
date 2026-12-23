@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 594
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12256568",
   "url": "https://www.dot-st.tw/SalePage/Index/12256568",
   "title": "LAKOLE女圈圈紗彩色圍巾-五色-823994",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256568/0/639334591325570000?v=1",
-  "current_price": 594,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256568/0/639336448904000000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 594,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "由蓬鬆的立體圈紗編織而成的圈圈色彩色圍巾。\n只需將它繞在脖子上即可打造蓬鬆的體積，讓您的臉看起來華麗。\n只需搭配一件簡單的外套或夾克，它就會成為您造型的焦點。\n\n材質：100%聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 594,
-    "amount": 396,
-    "pct": 40.0
+    "date": "2026-12-23",
+    "from": 594,
+    "to": 495,
+    "amount": 99,
+    "pct": 16.7
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1590
     }
   ],
   "salepage_id": "12291899",
   "url": "https://www.dot-st.tw/SalePage/Index/12291899",
   "title": "LEPSIM異材質拼接不規則下襬針織上衣-三色-1097183",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12291899/0/639324050371500000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12291899/0/639336280748000000?v=1",
+  "current_price": 1590,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1590,
   "max_price": 2690,
   "listed_date": "2026-11-09",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,10 +38,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2690,
-    "to": 1890,
-    "amount": 800,
-    "pct": 29.7
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1590,
+    "amount": 300,
+    "pct": 15.9
   }
 }

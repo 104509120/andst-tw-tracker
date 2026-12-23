@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12281716",
   "url": "https://www.dot-st.tw/SalePage/Index/12281716",
   "title": "repipi armario荷葉邊層次褲裙-三色-1087937",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281716/0/639324207023470000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281716/0/639336298928000000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1590,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "套裝穿起來很可愛！點選此處檢視由相同材料製成的上衣\n點選此處在應用程式上檢視\n如果您使用瀏覽器檢視，請點選此處\n◆設計\n看起來像是裙子套在短褲上\n層次感十足的設計，充滿時尚感\n閃閃發光，無論從哪裡看都很可愛！分層卡潘。\n前腰部有一塊帶有REPIPI標誌的銀色板。\n休閒一指。\n腰部有彈性，因此非常合身。\n◆材質\n彈性材料，穿著極為舒適。\n◆尺寸感\n只是緊湊\n◆造型\n我們建議搭配相同材質的上衣來展示您的造型。\n迷你長度使其可與及膝襪、及膝襪或寬鬆襪搭配穿著。\n繫帶靴、工程師靴、樂福鞋、厚底\n搭配運動鞋很可愛。\n\n材質：主體：78% 聚酯纖維、15% 人造絲、7% 聚氨酯；其他布料: 100% 聚酯纖維\n洗滌說明：使用 Off White 05 測量。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2290,
-    "to": 1590,
-    "amount": 700,
-    "pct": 30.6
+    "date": "2026-12-23",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12340995",
   "url": "https://www.dot-st.tw/SalePage/Index/12340995",
   "title": "LEPSIM輕盈蓬鬆柔軟寬領長版針織上衣-四色-1079917",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340995/0/639330394499630000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340995/0/639336281173400000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
   "first_seen": "2026-11-27",
-  "min_price": 1312,
+  "min_price": 1290,
   "max_price": 1990,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1312,
-    "amount": 678,
-    "pct": 34.1
+    "date": "2026-12-23",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-11-28",

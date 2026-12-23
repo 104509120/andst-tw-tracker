@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 903
+    },
+    {
+      "date": "2026-12-23",
+      "price": 645
     }
   ],
   "salepage_id": "12300098",
   "url": "https://www.dot-st.tw/SalePage/Index/12300098",
   "title": "LAKOLE女蓬鬆柔軟毛絨束口肩背包-四色-1068238",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300098/0/639319749261630000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300098/0/639336449360570000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "這款抽繩單肩包採用蓬鬆的毛皮材質製成，可為您的秋冬造型增添亮點。\n儘管外觀緊湊，但您可以巧妙地攜帶智慧型手機、迷你錢包和口紅等必需品。\n附有精緻肩帶，可輕鬆肩背或斜挎，非常適合日常外出，就像配件一樣。\n\n材質： 外層材質： 聚酯纖維 內襯： 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

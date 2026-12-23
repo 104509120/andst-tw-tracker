@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12165859",
   "url": "https://www.dot-st.tw/SalePage/Index/12165859",
   "title": "LEPSIM【長度可選系列】荷葉邊設計弧形寬褲-三色-824136",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165859/0/639330394332630000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165859/0/639336292114530000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1412,
-    "amount": 878,
-    "pct": 38.3
+    "date": "2026-12-23",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   },
   "jp": {
     "checked_at": "2026-11-27",

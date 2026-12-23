@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1043
+    },
+    {
+      "date": "2026-12-23",
+      "price": 745
     }
   ],
   "salepage_id": "12274054",
   "url": "https://www.dot-st.tw/SalePage/Index/12274054",
   "title": "LAKOLE女日常時髦波士頓皮革手提肩背包-二色-1081930",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12274054/0/639325999756600000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12274054/0/639336449091400000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "圓形波士頓包，可為您的裝扮增添時尚感。\n它採用 2 路設計，可用作手提包或單肩包，非常適合日常造型。\n[材質]\n- 長皮夾、大包、智慧型手機等可以順利取出，不會被夾住。\n・即使放入大量行李，也不會對肩膀或手臂造成任何壓力，這一點很有吸引力。\n【設計】\n・可輕鬆存放迷你錢包、智慧型手機、小包等外出必需品。\n-雙拉鍊設計可讓開口一直到末端，方便放入和取出物品。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1043,
-    "amount": 447,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
   }
 }

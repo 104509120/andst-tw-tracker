@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1196
     }
   ],
   "salepage_id": "12128490",
   "url": "https://www.dot-st.tw/SalePage/Index/12128490",
   "title": "RAGEBLUE【品牌好友｜曾敬驊 江齊著用款】男金屬裝飾厚底休閒鞋-二色-1043903",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128490/0/639334597704030000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128490/0/639336199259300000?v=1",
+  "current_price": 1196,
   "original_price": 2990,
-  "min_price": 2990,
+  "min_price": 1196,
   "max_price": 2990,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 2990,
+    "to": 1196,
+    "amount": 1794,
+    "pct": 60.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

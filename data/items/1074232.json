@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 516
     }
   ],
   "salepage_id": "12164290",
   "url": "https://www.dot-st.tw/SalePage/Index/12164290",
   "title": "repipi armario甜美刺繡Logo水鑽長袖T恤上衣-四色-1074232",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164290/0/639330394332630000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164290/0/639336314066070000?v=1",
+  "current_price": 516,
   "original_price": 1290,
   "min_price": 412,
   "max_price": 1290,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-23",
     "from": 590,
-    "to": 412,
-    "amount": 178,
-    "pct": 30.2
+    "to": 516,
+    "amount": 74,
+    "pct": 12.5
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 623
+    },
+    {
+      "date": "2026-12-23",
+      "price": 445
     }
   ],
   "salepage_id": "12300263",
   "url": "https://www.dot-st.tw/SalePage/Index/12300263",
   "title": "LAKOLE女溫柔手臂保暖針織袖套-三色-1070126",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300263/0/639319749264700000?v=1",
-  "current_price": 623,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300263/0/639336449132030000?v=1",
+  "current_price": 445,
   "original_price": 890,
-  "min_price": 623,
+  "min_price": 445,
   "max_price": 890,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "一款簡單的羅紋針織保暖手臂，採用基本的羅紋針織設計，讓您的雙手保持溫暖。\n它是無指型，可讓您自由使用指尖，因此您可以順利地操作和處理智慧型手機。\n只要從袖口露出來，即可輕鬆享受層次感，為秋冬造型增添亮點。\n\n材質：76% 聚酯纖維、15% 尼龍、6% 羊毛、3% 聚氨酯"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 890,
-    "to": 623,
-    "amount": 267,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 623,
+    "to": 445,
+    "amount": 178,
+    "pct": 28.6
   }
 }

@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1043
+    },
+    {
+      "date": "2026-12-23",
+      "price": 745
     }
   ],
   "salepage_id": "10157163",
   "url": "https://www.dot-st.tw/SalePage/Index/10157163",
   "title": "LAKOLE女側鬆緊防水低筒短靴-二色-190299",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10157163/0/639319749284870000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10157163/0/639336449979070000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2024-10-14",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1043,
-    "amount": 447,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

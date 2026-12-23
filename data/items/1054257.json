@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 474
     }
   ],
   "salepage_id": "12215939",
   "url": "https://www.dot-st.tw/SalePage/Index/12215939",
   "title": "GLOBAL WORK女柔滑流蘇圍巾-五色-1054257",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12215939/0/639312025902770000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12215939/0/639336330074230000?v=1",
+  "current_price": 474,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 474,
   "max_price": 790,
   "listed_date": "2026-10-06",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 790,
+    "to": 474,
+    "amount": 316,
+    "pct": 40.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

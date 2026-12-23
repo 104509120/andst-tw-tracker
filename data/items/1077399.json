@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1183
+    },
+    {
+      "date": "2026-12-23",
+      "price": 845
     }
   ],
   "salepage_id": "12300102",
   "url": "https://www.dot-st.tw/SalePage/Index/12300102",
   "title": "LAKOLE女微縮抽繩束口皮革肩背包-三色-1077399",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300102/0/639319749264700000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300102/0/639336449016570000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "緊緊擠壓抽繩造型的單肩包，增強了時尚感。\n褶皺營造出柔和的立體感，營造出女性化且成熟的氛圍。\n長肩帶可輕鬆挎在肩上，方便日常外出和旅行包等多種用途。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1183,
-    "amount": 507,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

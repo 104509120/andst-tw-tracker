@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 903
+    },
+    {
+      "date": "2026-12-23",
+      "price": 645
     }
   ],
   "salepage_id": "12300076",
   "url": "https://www.dot-st.tw/SalePage/Index/12300076",
   "title": "LAKOLE女絨毛針織鐘型帽-二色-1049037",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300076/0/639334591480300000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300076/0/639336449307770000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "這款毛茸茸的針織漁夫帽將柔軟溫暖的外觀與精緻的造型融為一體。\n鐘形（類似鬱金香帽）的設計，從圓形的冠部（頭頂）輕輕地延伸到下擺。\n透過深戴，在眼睛周圍形成陰影，打造自然的小臉效果，時尚氣息十足。\n蓬鬆的毛茸茸的立體感給您的造型帶來柔和的印象，瞬間為簡單的服裝增添了秋冬典型的季節性外觀。\n\n材質：58% 尼龍 42% 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

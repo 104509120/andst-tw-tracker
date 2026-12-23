@@ -8,26 +8,30 @@
     {
       "date": "2026-12-03",
       "price": 1192
+    },
+    {
+      "date": "2026-12-23",
+      "price": 745
     }
   ],
   "salepage_id": "12179381",
   "url": "https://www.dot-st.tw/SalePage/Index/12179381",
   "title": "GLOBAL WORK童防風拼接立領毛絨外套(130cm-160cm)-三色-1051693",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179381/0/639334600746800000?v=1",
-  "current_price": 1192,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179381/0/639336330074230000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1192,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1490,
-    "to": 1192,
-    "amount": 298,
-    "pct": 20.0
+    "date": "2026-12-23",
+    "from": 1192,
+    "to": 745,
+    "amount": 447,
+    "pct": 37.5
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -12,26 +12,30 @@
     {
       "date": "2026-12-03",
       "price": 1794
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1495
     }
   ],
   "salepage_id": "12221940",
   "url": "https://www.dot-st.tw/SalePage/Index/12221940",
   "title": "RAGEBLUE【官網獨售】男金屬鉤釦V領針織長袖罩衫上衣-二色-1080500",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221940/0/639334597734500000?v=1",
-  "current_price": 1794,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221940/0/639336199329130000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 1794,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2990,
-    "to": 1794,
-    "amount": 1196,
-    "pct": 40.0
+    "date": "2026-12-23",
+    "from": 1794,
+    "to": 1495,
+    "amount": 299,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12241620",
   "url": "https://www.dot-st.tw/SalePage/Index/12241620",
   "title": "repipi armario麻花編織毛毛連帽拉鍊外套-三色-1043655",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241620/0/639330394401570000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241620/0/639336299076000000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "◆設計\n針織拉鍊連帽衫，時尚感十足。\n兜帽採用蓬鬆的生態皮草設計，\n只要戴上它，你的臉就會看起來很漂亮。\n皮毛可經紐扣拆卸，方便清洗。\n它的長度緊湊，適合搭配任何物品。\n◆材質\n該材質耐嚼且觸感柔軟。\n◆尺寸感\n只是緊湊\n◆造型\n褶邊短褲、牛仔百褶裙、短褲等\n搭配迷你褲，打造甜美少女感。\n搭配寬鬆鉤扣牛仔褲、斜紋牛仔褲或運動褲。\n我們推薦它，因為它成為休閒的少女裝。\n當您使用髮圈或髮夾將頭髮盤起時\n臉部周圍看起來整潔飽滿，是一套可愛的服裝。\n\n材質：主體：90% 聚酯纖維、3% 聚氨酯、3% 羊毛、2% 腈綸、2% 尼龍 絨毛：100% 聚酯纖維 底布：100% 聚酯纖維 風帽襯裡：100% 聚酯纖維\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1412,
-    "amount": 878,
-    "pct": 38.3
+    "date": "2026-12-23",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

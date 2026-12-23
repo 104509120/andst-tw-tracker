@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1490
     }
   ],
   "salepage_id": "12268768",
   "url": "https://www.dot-st.tw/SalePage/Index/12268768",
   "title": "repipi armario高彈力修身喇叭丹寧褲-二色-1063408",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268768/0/639330394434600000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268768/0/639336299059030000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
-  "min_price": 1612,
+  "min_price": 1490,
   "max_price": 2490,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "採用 Repipial Mario 精心挑選的日本布料製成。\n怪物伸展現已上市！ ！\n「雖然它具有極高的拉伸性，但它具有出色的恢復效能，可以防止其變形！」\n這款喇叭牛仔布採用日本市場佔有率第一的老牌牛仔布製造商貝原株式會社生產的高效能彈性牛仔布（MONSTER STRETCH）製成。\n牛仔布料具有壓倒性的拉伸和恢復能力，穿著舒適的同時，可以長時間保持優美的廓形，不會出現膝蓋處脫落等變形情況！\n我們特別注重口袋和膝蓋的位置，一直延伸到下擺的喇叭輪廓非常適合打造小屁股和拉長雙腿！ ！\n◆材質\n彈性牛仔布材質。\n◆尺寸感\n只是\n◆造型\n建議搭配短版或小巧上衣。\n您也可以搭配襯衫或輕便外套、吊帶背心或背心。\n這套衣服看起來成熟又可愛。\n也可以幫姐姐搭配腳上的穆勒鞋。\n\n材質： [黑色 09] 67% 棉、23% 聚酯纖維、10% 聚氨酯 [藍色 80] 95% 棉、5% 聚氨酯\n洗滌說明：以 Blue 80 測量。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2490,
-    "to": 1612,
-    "amount": 878,
-    "pct": 35.3
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   }
 }

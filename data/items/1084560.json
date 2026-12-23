@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 903
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12340984",
   "url": "https://www.dot-st.tw/SalePage/Index/12340984",
   "title": "LEPSIM兩用2WAY輕量閃耀亮絲托特包-三色-1084560",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340984/0/639319869226270000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340984/0/639336280555070000?v=1",
+  "current_price": 903,
   "original_price": 1290,
   "first_seen": "2026-11-27",
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1084560/",

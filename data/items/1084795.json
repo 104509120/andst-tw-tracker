@@ -4,21 +4,31 @@
     {
       "date": "2026-12-04",
       "price": 2490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1743
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12360669",
   "url": "https://www.dot-st.tw/SalePage/Index/12360669",
   "title": "repipi armario品牌LOGO吊飾厚底樂福鞋-二色-1084795",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360669/0/639319124144270000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360669/0/639336298249230000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
   "first_seen": "2026-12-04",
-  "min_price": 2490,
+  "min_price": 1743,
   "max_price": 2490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 2490,
+    "to": 1743,
+    "amount": 747,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

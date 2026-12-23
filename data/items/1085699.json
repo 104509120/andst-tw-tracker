@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 903
     }
   ],
   "salepage_id": "12322090",
   "url": "https://www.dot-st.tw/SalePage/Index/12322090",
   "title": "LEPSIM流蘇造型亮片點綴手提包-二色-1085699",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322090/0/639325863720270000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322090/0/639336280736470000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -29,5 +33,11 @@
     "translator": "gtx",
     "detail_source": "rendered"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 903,
+    "amount": 387,
+    "pct": 30.0
+  }
 }

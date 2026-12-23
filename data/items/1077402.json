@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1183
+    },
+    {
+      "date": "2026-12-23",
+      "price": 845
     }
   ],
   "salepage_id": "12300103",
   "url": "https://www.dot-st.tw/SalePage/Index/12300103",
   "title": "LAKOLE男微垂墜柔軟皮革肩背托特包-二色-1077402",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300103/0/639319749268230000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300103/0/639336449515400000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "一款成熟感十足的托特包，質地柔軟，外側設有立體口袋。\n它的容量很大，可以容納 A4 尺寸和電腦，長肩帶讓您可以毫無壓力地將其套在厚外套上。\n前面的外袋可以快速存放經常使用的小物品，例如智慧型手機和通行證盒，使其具有多種用途，從日常使用到通勤上班或上學。\n\n材質：主體：聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1183,
-    "amount": 507,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

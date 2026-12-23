@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 774
+    },
+    {
+      "date": "2026-12-23",
+      "price": 645
     }
   ],
   "salepage_id": "12237807",
   "url": "https://www.dot-st.tw/SalePage/Index/12237807",
   "title": "LAKOLE女慵懶輕盈V領針織上衣-六色-880937",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237807/0/639330394401570000?v=1",
-  "current_price": 774,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237807/0/639336449057630000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 712,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 903,
-    "to": 712,
-    "amount": 191,
-    "pct": 21.2
+    "date": "2026-12-23",
+    "from": 774,
+    "to": 645,
+    "amount": 129,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-23",

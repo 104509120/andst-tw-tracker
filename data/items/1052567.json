@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 693
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12256576",
   "url": "https://www.dot-st.tw/SalePage/Index/12256576",
   "title": "LAKOLE女蓬鬆溫柔包覆針織圍巾-三色-1052567",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256576/0/639319749261630000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256576/0/639336449371630000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "富有表現力的羅紋垂直線條針織圍巾，讓您的頸部看起來整齊美麗。\n蓬鬆柔軟的溫暖包裹著您，既保暖又時尚，適合日常使用。\n簡單的素色設計適合搭配任何外套或上衣，適合各種造型。\n\n材質：54% 聚酯纖維、38% 腈綸、7% 羊毛、1% 聚氨酯"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 693,
-    "amount": 297,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
   }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1352
     }
   ],
   "salepage_id": "12272864",
   "url": "https://www.dot-st.tw/SalePage/Index/12272864",
   "title": "RAGEBLUE女小花刺繡羅紋針織圍巾-二色-1060495",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272864/0/639334597754500000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272864/0/639336199390330000?v=1",
+  "current_price": 1352,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1352,
   "max_price": 1690,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "可愛的針織圍巾，帶有精緻的花朵刺繡\n■積分\n每年都流行的針織圍巾，今年又更新了。\n基本款彩色針織圍巾，飾有彩色花朵刺繡。\n刺繡的尺寸剛剛好，不會太影響你的造型，還能提亮你的臉型。\n此外，還新增了帶有品牌標誌的皮革貼片，增添了奢華感。\n針織布料厚實，手感堅挺，但也很輕。\n本產品的設計著重於外觀和舒適度。\n\n材質：主體：43% 丙烯酸：31% 聚酯纖維、26% 尼龍；刺繡部份：100%聚酯纖維；皮革部分：合成皮革"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1690,
+    "to": 1352,
+    "amount": 338,
+    "pct": 20.0
+  }
 }

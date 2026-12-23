@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12197476",
   "url": "https://www.dot-st.tw/SalePage/Index/12197476",
   "title": "LEPSIM異材質拼接毛絨背心外套-三色-134316",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197476/0/639330394369000000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197476/0/639336292131230000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2690,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1790,
-    "to": 1412,
-    "amount": 378,
-    "pct": 21.1
+    "date": "2026-12-23",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   },
   "jp": {
     "checked_at": "2026-11-27",

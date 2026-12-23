@@ -8,26 +8,30 @@
     {
       "date": "2026-12-10",
       "price": 2990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 2290
     }
   ],
   "listed_date": "2026-12-01",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12353796",
   "url": "https://www.dot-st.tw/SalePage/Index/12353796",
   "title": "LEPSIM異材質貼合2WAY立領中長版大衣-二色-1096545",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353796/0/639325864119600000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353796/0/639336280776900000?v=1",
+  "current_price": 2290,
   "original_price": 4290,
   "first_seen": "2026-12-03",
-  "min_price": 2990,
+  "min_price": 2290,
   "max_price": 4290,
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 4290,
-    "to": 2990,
-    "amount": 1300,
-    "pct": 30.3
+    "date": "2026-12-23",
+    "from": 2990,
+    "to": 2290,
+    "amount": 700,
+    "pct": 23.4
   },
   "jp": {
     "checked_at": "2026-12-04",

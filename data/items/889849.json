@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 390
+    },
+    {
+      "date": "2026-12-23",
+      "price": 234
     }
   ],
   "salepage_id": "11976065",
   "url": "https://www.dot-st.tw/SalePage/Index/11976065",
   "title": "GLOBAL WORK男大尺寸鑰匙圈吊飾-四款-889849",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11976065/0/639316546686400000?v=1",
-  "current_price": 390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11976065/0/639336330074230000?v=1",
+  "current_price": 234,
   "original_price": 390,
-  "min_price": 390,
+  "min_price": 234,
   "max_price": 390,
   "listed_date": "2026-07-15",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 390,
+    "to": 234,
+    "amount": 156,
+    "pct": 40.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

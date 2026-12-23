@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 756
     }
   ],
   "salepage_id": "12270018",
   "url": "https://www.dot-st.tw/SalePage/Index/12270018",
   "title": "LEPSIM【滿足感針織系列】可機洗不易起毛球附綁帶2WAY前後兩穿羅紋V領針織上衣-五色-826787",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270018/0/639330394434600000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270018/0/639336292159430000?v=1",
+  "current_price": 756,
   "original_price": 1890,
-  "min_price": 912,
+  "min_price": 756,
   "max_price": 1890,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "review_zh": "優點\n很多人都稱讚它穿得舒服，覺得簡單的設計很容易搭配各種風格。尤其是V領和腰部標記的設計很受歡迎，許多人表示它們可以搭配更多樣化的服裝。它以材質輕薄柔軟、穿著舒適而受到讚譽，適用於春、秋、冬等多種季節。每年都有很多人購買它們，有些人考慮購買不同顏色的它們。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1390,
-    "to": 912,
-    "amount": 478,
-    "pct": 34.4
+    "date": "2026-12-23",
+    "from": 990,
+    "to": 756,
+    "amount": 234,
+    "pct": 23.6
   }
 }

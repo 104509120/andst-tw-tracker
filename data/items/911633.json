@@ -8,21 +8,31 @@
     {
       "date": "2026-12-15",
       "price": 2790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1890
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12360656",
   "url": "https://www.dot-st.tw/SalePage/Index/12360656",
   "title": "repipi armario雙面穿毛絨連帽 MA-1 飛行外套-三色-911633",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360656/0/639334633511400000?v=1",
-  "current_price": 2790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360656/0/639336299048200000?v=1",
+  "current_price": 1890,
   "original_price": 3490,
   "first_seen": "2026-12-04",
-  "min_price": 2612,
+  "min_price": 1890,
   "max_price": 3490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 2790,
+    "to": 1890,
+    "amount": 900,
+    "pct": 32.3
+  },
   "jp": {
     "checked_at": "2026-12-05",
     "resolver_version": 2,

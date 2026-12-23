@@ -24,26 +24,30 @@
     {
       "date": "2026-12-15",
       "price": 490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 396
     }
   ],
   "salepage_id": "12197479",
   "url": "https://www.dot-st.tw/SalePage/Index/12197479",
   "title": "LEPSIM童蕾絲格紋拼接長袖上衣-三色-828789",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197479/0/639330394369000000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197479/0/639336281043230000?v=1",
+  "current_price": 396,
   "original_price": 990,
-  "min_price": 412,
+  "min_price": 396,
   "max_price": 990,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-23",
     "from": 490,
-    "to": 412,
-    "amount": 78,
-    "pct": 15.9
+    "to": 396,
+    "amount": 94,
+    "pct": 19.2
   },
   "jp": {
     "checked_at": "2026-11-27",

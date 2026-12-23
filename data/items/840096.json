@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 676
     }
   ],
   "salepage_id": "12124941",
   "url": "https://www.dot-st.tw/SalePage/Index/12124941",
   "title": "LEPSIM前襟鉤扣設計蕾絲長袖上衣-三色-840096",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124941/0/639319175101270000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124941/0/639336280597100000?v=1",
+  "current_price": 676,
   "original_price": 1690,
-  "min_price": 755,
+  "min_price": 676,
   "max_price": 1690,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 790,
+    "to": 676,
+    "amount": 114,
+    "pct": 14.4
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/840096/",

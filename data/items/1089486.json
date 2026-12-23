@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 516
     }
   ],
   "salepage_id": "12281723",
   "url": "https://www.dot-st.tw/SalePage/Index/12281723",
   "title": "repipi armario童金屬標誌羅紋針織上衣-四色-1089486",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281723/0/639330394450870000?v=1",
-  "current_price": 690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281723/0/639336314066070000?v=1",
+  "current_price": 516,
   "original_price": 1290,
-  "min_price": 612,
+  "min_price": 516,
   "max_price": 1290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "◆設計\n很多10C的味道！ 10C 兒童無法抗拒的針織品。\n雖然設計簡單，但胸前卻有重疊的10的10C Repipi標誌。\n採用大銀板設計。\n羅紋針織布料彈性良好，貼身舒適。\n胸部的洞是看不見胸部的。\n精心設計的設計讓您即使單獨穿戴也可以放心！\n◆材質\n羅紋材質，彈性佳。\n◆造型\n與任何下裝都完美搭配的單品！\n搭配長褲，有種姊姊的氣質，\n您也可以將它與迷你下裝搭配，打造出女孩般的外觀。\n有豹紋、達爾馬提亞圖案、格子圖案等圖案單品。\n搭配起來非常可愛♪\n☆附名牌\n這樣它就可以作為二手貨長期穿戴或作為禮物贈送。\n採用鏤空線條設計。\n\n材質：40% 人造絲、35% 尼龍、25% 聚酯纖維\n洗滌說明：使用 Off White 05 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 890,
-    "to": 612,
-    "amount": 278,
-    "pct": 31.2
+    "date": "2026-12-23",
+    "from": 690,
+    "to": 516,
+    "amount": 174,
+    "pct": 25.2
   }
 }

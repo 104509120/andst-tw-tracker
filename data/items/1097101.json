@@ -4,21 +4,31 @@
     {
       "date": "2026-12-13",
       "price": 2290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1603
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12381468",
   "url": "https://www.dot-st.tw/SalePage/Index/12381468",
   "title": "repipi armario菱格紋鍊條迷你2WAY後背包-三色-1097101",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381468/0/639325873491130000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381468/0/639336298944430000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
   "first_seen": "2026-12-13",
-  "min_price": 2290,
+  "min_price": 1603,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 2290,
+    "to": 1603,
+    "amount": 687,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

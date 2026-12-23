@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 693
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12237816",
   "url": "https://www.dot-st.tw/SalePage/Index/12237816",
   "title": "LAKOLE女壓紋絲絨LOGO棒球帽-三色-1045069",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237816/0/639319749264700000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237816/0/639336448940530000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 693,
-    "amount": 297,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-23",

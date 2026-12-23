@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 2290
     }
   ],
   "salepage_id": "12322098",
   "url": "https://www.dot-st.tw/SalePage/Index/12322098",
   "title": "LEPSIM異材質拼接鋪棉抽繩軍裝風外套-四色-1096059",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322098/0/639330394483530000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322098/0/639336280769870000?v=1",
+  "current_price": 2290,
   "original_price": 4490,
-  "min_price": 2812,
+  "min_price": 2290,
   "max_price": 4490,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "detail_source": "rendered"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 4490,
-    "to": 2812,
-    "amount": 1678,
-    "pct": 37.4
+    "date": "2026-12-23",
+    "from": 2990,
+    "to": 2290,
+    "amount": 700,
+    "pct": 23.4
   }
 }

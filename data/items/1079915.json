@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1590
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12340994",
   "url": "https://www.dot-st.tw/SalePage/Index/12340994",
   "title": "LEPSIM雙頭拉鍊立領混色短版拉鍊針織外套-四色-1079915",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340994/0/639330394499630000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340994/0/639336281238700000?v=1",
+  "current_price": 1590,
   "original_price": 2690,
   "first_seen": "2026-11-27",
-  "min_price": 1712,
+  "min_price": 1590,
   "max_price": 2690,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2690,
-    "to": 1712,
-    "amount": 978,
-    "pct": 36.4
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1590,
+    "amount": 300,
+    "pct": 15.9
   },
   "jp": {
     "checked_at": "2026-11-28",

@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 916
     }
   ],
   "salepage_id": "12147500",
   "url": "https://www.dot-st.tw/SalePage/Index/12147500",
   "title": "repipi armario格紋牛仔丹寧百褶短裙-一色-1056221",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147500/0/639330394316430000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147500/0/639336298423730000?v=1",
+  "current_price": 916,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 916,
   "max_price": 2290,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1590,
-    "to": 1212,
-    "amount": 378,
-    "pct": 23.8
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 916,
+    "amount": 374,
+    "pct": 29.0
   },
   "jp": {
     "checked_at": "2026-12-01",

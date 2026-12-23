@@ -12,18 +12,22 @@
     {
       "date": "2026-12-03",
       "price": 2093
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1495
     }
   ],
   "salepage_id": "12262286",
   "url": "https://www.dot-st.tw/SalePage/Index/12262286",
   "title": "RAGEBLUE男日常百搭羅紋針織雙頭拉鍊連帽外套-二色-1076459",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262286/0/639328479637370000?v=1",
-  "current_price": 2093,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262286/0/639336199603300000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 2093,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "有吸引力的易於使用的設計和輕鬆的輪廓\n■積分\nZIP 連帽衫採用針織材質製成，搭配粗羅紋。\n簡約的設計使其可以輕鬆融入您的衣櫃，並可搭配各種服裝。\n由於它採用雙拉鍊設計，我們建議開啟頂部和底部以打造輕鬆的外觀。\n落肩輪廓空間恰到好處，即使疊穿也不會顯得僵硬，穿著舒適。\n■材質\n由於它含有丙烯酸，因此可以保持熱量，非常適合即將到來的季節。\n它厚實但重量輕，因此穿戴無壓力且舒適。\n■參考尺寸\n中：~175cm\n長：175cm~\n\n材質：43% 腈綸、30% 聚酯纖維、27% 尼龍\n洗滌說明：以 Gray 11 測量。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2990,
-    "to": 2093,
-    "amount": 897,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 2093,
+    "to": 1495,
+    "amount": 598,
+    "pct": 28.6
   }
 }

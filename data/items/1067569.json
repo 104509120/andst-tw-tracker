@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1323
     }
   ],
   "salepage_id": "12240650",
   "url": "https://www.dot-st.tw/SalePage/Index/12240650",
   "title": "LEPSIM抽繩輕量厚底莫卡休閒鞋-四色-1067569",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240650/0/639313850173700000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240650/0/639336280690170000?v=1",
+  "current_price": 1323,
   "original_price": 1890,
-  "min_price": 1890,
+  "min_price": 1323,
   "max_price": 1890,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人都欣賞它的輕盈和易於穿戴。設計可愛，厚實的鞋底顯得時尚，很受歡迎。它們也很方便，因為它們的開口較寬，易於穿戴，並且可以透過鬆緊帶進行調整。也有人認為可以穿厚襪子來調整尺寸，多花點功夫就能穿得更舒服。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1323,
+    "amount": 567,
+    "pct": 30.0
+  }
 }

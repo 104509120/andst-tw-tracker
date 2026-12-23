@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 690
     }
   ],
   "salepage_id": "12281717",
   "url": "https://www.dot-st.tw/SalePage/Index/12281717",
   "title": "repipi armario【吸濕發熱】羅紋荷葉邊半高領上衣-五色-1088460",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281717/0/639334633503430000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281717/0/639336298116700000?v=1",
+  "current_price": 690,
   "original_price": 1190,
-  "min_price": 812,
+  "min_price": 690,
   "max_price": 1190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "◆設計\n非常方便攜帶的上衣，可以搭配多種不同的服裝。\n正面的成人 TwinR 刺繡標誌是焦點。\n這是每年都很受歡迎的單品，袖子、下擺、領子都經過了柔和的處理，看起來很昂貴。\n今年推出了蕾絲領口的新設計。\n這款單品一定會成為您秋冬少女裝的絕佳補充。\n◆材質\n彈性電信材料。\n由吸濕排汗和發熱材料製成，吸收水分並產生熱量。\n即使在寒冷的季節也能保持溫暖◎\n◆尺寸感\n寬鬆又緊湊\n◆造型\n可單獨穿著，也可作為針織衫或運動衫的內層穿著。\n這件單品可以在多個季節穿著。\n\n材質：[米白色 05、黑色 09、邊框 19] 60% 聚酯纖維、34% 棉、6% 聚氨酯 [米白色 x 蕾絲 06、黑色 x 蕾絲 10] 主體：60% 聚酯纖維、34% 棉、6% 聚氨酯 10] 主體：60% 聚酯纖維、34% 棉、6% 聚氨酯 尼蕾絲\n洗滌說明：使用 Off White 05 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1190,
-    "to": 812,
-    "amount": 378,
-    "pct": 31.8
+    "date": "2026-12-23",
+    "from": 890,
+    "to": 690,
+    "amount": 200,
+    "pct": 22.5
   }
 }

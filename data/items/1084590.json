@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 553
     }
   ],
   "salepage_id": "12285076",
   "url": "https://www.dot-st.tw/SalePage/Index/12285076",
   "title": "GLOBAL WORK男【UNIVERSAL OVERALL系列】LOGO刺繡燈芯絨棒球帽-二色-1084590",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285076/0/639325099807600000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285076/0/639336330074230000?v=1",
+  "current_price": 553,
   "original_price": 790,
-  "min_price": 790,
+  "min_price": 553,
   "max_price": 790,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "通用整體服\n・材質/功能\n材質：100% 棉\n・設計\n這款帽子由薄燈芯絨布料製成，很容易融入您的秋冬造型。\n正面繡有品牌標誌，配色微妙，與主體融為一體，增添了微妙的品牌感。\n單品有像牙色、米色和海軍藍三種顏色可供選擇，可輕鬆搭配從休閒到簡潔的各種服裝。\n・推薦造型\n不僅可以搭配衛衣或長T恤等休閒風格搭配牛仔布或斜紋棉布褲，也建議搭配針織衫、襯衫等俐落單品。\n細羅紋燈芯絨材質增添了季節性氣息，成為簡約服飾的亮點。\n它很容易融入夾克和外套造型中，適用於秋冬的各種日常服裝。\n\n材質：主體：100% 棉"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 790,
+    "to": 553,
+    "amount": 237,
+    "pct": 30.0
+  }
 }

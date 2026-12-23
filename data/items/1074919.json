@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1014
+    },
+    {
+      "date": "2026-12-23",
+      "price": 845
     }
   ],
   "salepage_id": "12268793",
   "url": "https://www.dot-st.tw/SalePage/Index/12268793",
   "title": "repipi armario復古2WAY肩背包-三色-1074919",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268793/0/639325824335030000?v=1",
-  "current_price": 1014,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268793/0/639336298334370000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1014,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "時尚感十足的兩用包。\n肩部可調整長度，\n您可以根據服裝或場合搭配您最喜歡的輪廓◎\n前面的口袋有孔眼，\ntwinR標誌刺繡設計可愛。\n\n材質：主體：合成皮革 內襯：聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1014,
-    "amount": 676,
-    "pct": 40.0
+    "date": "2026-12-23",
+    "from": 1014,
+    "to": 845,
+    "amount": 169,
+    "pct": 16.7
   }
 }

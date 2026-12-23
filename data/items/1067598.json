@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12270011",
   "url": "https://www.dot-st.tw/SalePage/Index/12270011",
   "title": "LEPSIM安哥拉混紡翻領開釦波浪下擺針織上衣-三色-1067598",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270011/0/639330394434600000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270011/0/639336280651430000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1312,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "review_zh": "優點\n很多人評價它的舒適度和保暖性，其可愛的設計很受歡迎。由於它有領子，可以隨意穿著，也可以整齊穿著，所以很多人覺得它很百搭。也有人認為荷葉邊輪廓遮蓋身形，拉長腿部長度。人們也喜歡它在皮膚上感覺良好並且不會引起任何刺痛感。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 1590,
-    "to": 1312,
-    "amount": 278,
-    "pct": 17.5
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

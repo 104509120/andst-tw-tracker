@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12336858",
   "url": "https://www.dot-st.tw/SalePage/Index/12336858",
   "title": "repipi armario拿破崙風格粗花呢排扣短褲-三色-1098555",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336858/0/639330394483530000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336858/0/639336298398700000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "first_seen": "2026-11-27",
   "min_price": 1212,
   "max_price": 2290,
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2290,
-    "to": 1212,
-    "amount": 1078,
-    "pct": 47.1
+    "date": "2026-12-23",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-12-07",

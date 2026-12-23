@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 990
     }
   ],
   "salepage_id": "12281709",
   "url": "https://www.dot-st.tw/SalePage/Index/12281709",
   "title": "repipi armario童毛絨連帽外套-三色-1051028",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281709/0/639330394450870000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281709/0/639336298777230000?v=1",
+  "current_price": 990,
   "original_price": 1890,
-  "min_price": 1112,
+  "min_price": 990,
   "max_price": 1890,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "◆設計\n毛茸茸又可愛！毛皮連帽衫。\n袖子上的 10C 標誌刺繡是亮點。\n寬鬆的兜帽從背面呈現出可愛的輪廓。\n下擺設有拉繩，您可以透過拉緊拉繩來改變輪廓。\n背後有拉繩固定，不用擔心拉繩的問題◎\n◆材質\n蓬鬆、蓬鬆的人造毛皮材質。\n袖子有襯裡，方便穿脫。\n◆造型\n將迷你裙與寬鬆的襪子、蕾絲襪或褲襪搭配。\n推薦給Amame的GIRLY協調，\n搭配長褲，打造出時尚姊姊的造型。\n簡約的設計可與任何單品完美搭配。\n我們建議將其與包包和髮飾等配件搭配，這樣會讓您看起來更時尚。\n☆附名牌\n這樣它就可以作為二手貨長期穿戴或作為禮物贈送。\n採用鏤空線條設計。\n\n材質： 外層材質：100% 聚酯纖維 襯裡：100% 聚酯纖維\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1890,
-    "to": 1112,
-    "amount": 778,
-    "pct": 41.2
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

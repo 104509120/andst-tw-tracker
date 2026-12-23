@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12256173",
   "url": "https://www.dot-st.tw/SalePage/Index/12256173",
   "title": "LEPSIM羅紋彈性金蔥連袖上衣-四色-1068692",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256173/0/639319868858970000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256173/0/639336281091070000?v=1",
+  "current_price": 1290,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -31,5 +35,11 @@
     "translator": "gtx",
     "review_zh": "優點\n許多人喜歡柔和的色彩和微妙的閃光設計，並覺得穿戴舒適。袖子寬鬆，方便活動，因適合在各種場合穿著而廣受歡迎。這種布料手感柔軟，有人說洗後不易拉伸，是可以長期使用的貴重物品。儘管長度較短，但許多人發現它很適合搭配裙子和褲子，擴大了造型選擇的範圍。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
+  }
 }

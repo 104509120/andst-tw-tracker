@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 693
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12300081",
   "url": "https://www.dot-st.tw/SalePage/Index/12300081",
   "title": "LAKOLE男菱格紋衍縫棒球帽-三色-1055585",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300081/0/639334591482770000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300081/0/639336449899430000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "這款開關帽採用菱形圖案絎縫帽冠和素色帽簷的令人印象深刻的組合。\n只要穿上它，它就會為您的服裝增添尺寸和時尚氣息。\n該商品用途廣泛，從休閒造型到活躍外出。\n[材質]\n・主體和帽簷均採用 100% 聚酯材料製成，重量輕且易於操作。\n- 透過組合不同表面紋理的布料，即使顏色相同，您也可以享受不同材質的富有表現力的設計。\n【設計】\n- 柔軟的絎縫材質為您的臉部營造出柔和的外觀。\n・有兩種顏色可供選擇：黑色打造時尚外觀，棕色打造沉穩溫暖感覺。\n- 標準帽子輪廓非常合身，無論性別或風格如何，都可以輕鬆融入。\n\n材質：主體：100% 聚酯纖維；帽簷：100% 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 693,
-    "amount": 297,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
   }
 }

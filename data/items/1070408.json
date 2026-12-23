@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1743
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1245
     }
   ],
   "salepage_id": "12268787",
   "url": "https://www.dot-st.tw/SalePage/Index/12268787",
   "title": "repipi armario輕量厚底老爹鞋-三色-1070408",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268787/0/639319752422270000?v=1",
-  "current_price": 1743,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268787/0/639336298997800000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1743,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "厚底設計的單品自然會增強您的風格。\n鞋底部分較厚，輪廓粗獷。\n雖然這些運動鞋給人一種臃腫的感覺，但它們卻非常輕。\n非常適合日常使用，例如散步、通勤上學、跳舞等。\n媲美成人的設計，自然會顯得更高！\n無論風格如何，顏色都很容易與任何服裝搭配。\n3雙任1,200日圓（含稅）！點此看推薦搭配的襪子\n點選此處在應用程式上檢視\n如果您使用瀏覽器檢視，請點選此處\n\n材質：鞋面材質：合成革聚酯鞋底材質：合成鞋底"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1743,
-    "amount": 747,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 1743,
+    "to": 1245,
+    "amount": 498,
+    "pct": 28.6
   }
 }

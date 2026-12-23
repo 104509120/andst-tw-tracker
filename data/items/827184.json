@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1955
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1794
     }
   ],
   "salepage_id": "12104786",
   "url": "https://www.dot-st.tw/SalePage/Index/12104786",
-  "title": "niko and【網路限定55價】男JEANS丹寧牛仔復古植絨加工寬褲長褲-二色-827184",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12104786/0/639313119321700000?v=1",
-  "current_price": 1955,
+  "title": "niko and男JEANS丹寧牛仔復古植絨加工寬褲長褲-二色-827184",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12104786/0/639335452181500000?v=1",
+  "current_price": 1794,
   "original_price": 2990,
-  "min_price": 1955,
+  "min_price": 1794,
   "max_price": 2990,
   "listed_date": "2026-08-26",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-23",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1955,
+    "to": 1794,
+    "amount": 161,
+    "pct": 8.2
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "status": "not_found"

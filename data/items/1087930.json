@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12281715",
   "url": "https://www.dot-st.tw/SalePage/Index/12281715",
   "title": "repipi armario微短版半拉鍊連帽上衣-三色-1087930",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281715/0/639330394450870000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281715/0/639336298387570000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "套裝穿起來很可愛！點選此處檢視相同材質的下裝\n點選此處在應用程式上檢視\n如果您使用瀏覽器檢視，請點選此處\n◆設計\n閃閃發光，無論從哪裡看都很可愛！連帽衫。\n正面半拉鍊設計可依照您的喜好進行調整。\n您可以隨心所欲地穿戴它。\n袖子上的極光線條使其成為您服裝的焦點。\n只要稍微短一點的長度穿，自然就能提升你的風格。\n◆材質\n彈性材料，穿著極為舒適。\n◆尺寸感\n只是寬鬆版型\n◆造型\n我們建議與相同材質的下裝搭配，打造套裝造型。\n您也可以使用 Teleco Petit High Mellow 作為內層。\n帽子、項鍊、髮圈、髮夾等\n在你的服裝中新增配件和小物品會為你的服裝帶來成熟的外觀。\n穿得像偶像的私服♪\n\n材質：主體：81% 聚酯纖維、13% 人造絲、6% 聚氨酯。羅紋：65% 聚酯纖維，30% 人造絲，5% 聚氨酯。\n洗滌說明：使用 Off White 05 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1412,
-    "amount": 878,
-    "pct": 38.3
+    "date": "2026-12-23",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

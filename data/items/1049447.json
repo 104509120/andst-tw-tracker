@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 995
+    },
+    {
+      "date": "2026-12-23",
+      "price": 796
     }
   ],
   "salepage_id": "12256151",
   "url": "https://www.dot-st.tw/SalePage/Index/12256151",
   "title": "LEPSIM皮革多WAY附吊飾及收納包托特包-三色-1049447",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256151/0/639334628059400000?v=1",
-  "current_price": 995,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256151/0/639336280788430000?v=1",
+  "current_price": 796,
   "original_price": 1990,
-  "min_price": 812,
+  "min_price": 796,
   "max_price": 1990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "review_zh": "優點\n許多人稱讚這款包的輕盈性和易用性。它之所以受歡迎，是因為它的尺寸恰到好處，並且具有高儲存容量。附帶的小袋子很方便，人們喜歡它也可以用作肩包。很多人都說設計可愛，無論是休閒還是正裝風格都很容易搭配，而且精緻的色彩尤其受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1393,
-    "to": 812,
-    "amount": 581,
-    "pct": 41.7
+    "date": "2026-12-23",
+    "from": 995,
+    "to": 796,
+    "amount": 199,
+    "pct": 20.0
   }
 }

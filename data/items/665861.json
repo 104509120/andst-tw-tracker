@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1032
+    },
+    {
+      "date": "2026-12-23",
+      "price": 645
     }
   ],
   "salepage_id": "12041297",
   "url": "https://www.dot-st.tw/SalePage/Index/12041297",
   "title": "repipi armario網眼圖樣設計束口後背包-四色-665861",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041297/0/639319752422670000?v=1",
-  "current_price": 1032,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041297/0/639336298885300000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 1032,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-08-05",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 1032,
-    "amount": 258,
-    "pct": 20.0
+    "date": "2026-12-23",
+    "from": 1032,
+    "to": 645,
+    "amount": 387,
+    "pct": 37.5
   },
   "jp": {
     "checked_at": "2026-12-01",

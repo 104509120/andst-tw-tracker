@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 1352
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1014
     }
   ],
   "salepage_id": "12254990",
   "url": "https://www.dot-st.tw/SalePage/Index/12254990",
   "title": "GLOBAL WORK男Light Cushion圓領LOGO紋理感長袖上衣-五色-1066735",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254990/0/639334601001870000?v=1",
-  "current_price": 1352,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254990/0/639336330074230000?v=1",
+  "current_price": 1014,
   "original_price": 1690,
-  "min_price": 1352,
+  "min_price": 1014,
   "max_price": 1690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人欣賞其簡單且易於搭配的設計，尤其是洗後快乾的特點。其布料柔軟、輕盈、穿著舒適，也深受人們的喜愛。很多人覺得它很適合日常穿著，顏色也很漂亮，而且厚實的布料尤其受歡迎，因為即使在冬天也可以使用。關於尺寸，很多人說貼身寬鬆，適合疊穿。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1690,
-    "to": 1352,
+    "date": "2026-12-23",
+    "from": 1352,
+    "to": 1014,
     "amount": 338,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

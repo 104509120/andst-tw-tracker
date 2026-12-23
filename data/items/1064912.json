@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 916
     }
   ],
   "salepage_id": "12128442",
   "url": "https://www.dot-st.tw/SalePage/Index/12128442",
   "title": "repipi armario水洗感寬版休閒襯衫上衣-三色-1064912",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128442/0/639330394298770000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128442/0/639336314066070000?v=1",
+  "current_price": 916,
   "original_price": 2290,
   "min_price": 855,
   "max_price": 2290,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 990,
-    "to": 912,
-    "amount": 78,
-    "pct": 7.9
+    "to": 916,
+    "amount": 74,
+    "pct": 7.5
   },
   "jp": {
     "checked_at": "2026-12-01",

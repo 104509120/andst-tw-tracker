@@ -8,26 +8,30 @@
     {
       "date": "2026-12-10",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1590
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12340983",
   "url": "https://www.dot-st.tw/SalePage/Index/12340983",
   "title": "LEPSIM暖感毛呢修身打褶寬褲-三色-1068176",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340983/0/639334628082870000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340983/0/639336292293100000?v=1",
+  "current_price": 1590,
   "original_price": 2690,
   "first_seen": "2026-11-27",
-  "min_price": 1890,
+  "min_price": 1590,
   "max_price": 2690,
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2690,
-    "to": 1890,
-    "amount": 800,
-    "pct": 29.7
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1590,
+    "amount": 300,
+    "pct": 15.9
   },
   "jp": {
     "checked_at": "2026-11-28",

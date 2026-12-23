@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12241631",
   "url": "https://www.dot-st.tw/SalePage/Index/12241631",
   "title": "repipi armario復古刷色寬鬆棉質休閒長褲-三色-1074250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241631/0/639334633496300000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241631/0/639336298344530000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人欣賞寬鬆的輪廓和舒適的貼合感。可調節下擺繩的功能很受歡迎，許多人發現很容易調整自己的風格。迷彩圖案和鑲釘標誌時尚，特別受兒童歡迎。有人說有拉長腿的效果，看起來給人耳目一新的感覺。有人說，他們能夠在工作人員的建議下調整長度，因此整體滿意度很高。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1412,
-    "amount": 878,
-    "pct": 38.3
+    "date": "2026-12-23",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-11",
       "price": 3493
+    },
+    {
+      "date": "2026-12-23",
+      "price": 2495
     }
   ],
   "listed_date": "2026-12-09",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "salepage_id": "12373007",
   "url": "https://www.dot-st.tw/SalePage/Index/12373007",
   "title": "RAGEBLUE男2WAY毛領可拆雙頭拉鍊鋪棉飛行夾克外套-三色-1107393",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12373007/0/639334598179800000?v=1",
-  "current_price": 3493,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12373007/0/639336199434100000?v=1",
+  "current_price": 2495,
   "original_price": 4990,
   "first_seen": "2026-12-11",
-  "min_price": 3493,
+  "min_price": 2495,
   "max_price": 4990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 3493,
+    "to": 2495,
+    "amount": 998,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-11",
     "resolver_version": 2,

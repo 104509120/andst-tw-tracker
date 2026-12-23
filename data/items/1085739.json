@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1183
     }
   ],
   "salepage_id": "12315347",
   "url": "https://www.dot-st.tw/SalePage/Index/12315347",
   "title": "repipi armario毛絨蝴蝶結造型翻蓋肩背包-二色-1085739",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315347/0/639325824390470000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315347/0/639336298449500000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "來自 Repipi 流行的絲帶翻蓋肩\n推出可增強您季節性情緒的蟒蛇材質。\n正面、側面和內部均設有口袋，\n您可以安全地存放小物品而不會雜亂。\n它也適合 500 毫升的塑膠瓶。\n尺寸非常適合外出或郊遊。\n配有 D 形環，因此您可以根據自己的喜好使用吊飾或鑰匙圈對其進行客製化。\n\n材質：主體：合成皮革，其他布料：聚酯纖維，襯裡：聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  }
 }

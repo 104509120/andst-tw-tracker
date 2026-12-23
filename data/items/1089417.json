@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 916
     }
   ],
   "salepage_id": "12255801",
   "url": "https://www.dot-st.tw/SalePage/Index/12255801",
   "title": "repipi armario氣球廓形工裝短褲-三色-1089417",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255801/0/639330394418430000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255801/0/639336298468300000?v=1",
+  "current_price": 916,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 916,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都稱讚它的設計和可愛，尤其是蹲著也不會露出屁股的安全感。至於保暖性，許多人發現它們比普通牛仔短褲更保暖，因為它們有襯裡。關於尺寸，有觀點認為，如果選擇合適的尺寸，可以穿很長時間，而且很多人覺得很容易搭配運動型或少女感的上衣。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1212,
-    "amount": 1078,
-    "pct": 47.1
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 916,
+    "amount": 374,
+    "pct": 29.0
   }
 }

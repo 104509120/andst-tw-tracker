@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 756
     }
   ],
   "salepage_id": "12255805",
   "url": "https://www.dot-st.tw/SalePage/Index/12255805",
   "title": "repipi armario復古刺繡水洗短版大學T-三色-1089547",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255805/0/639335330744900000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12255805/0/639336314066070000?v=1",
+  "current_price": 756,
   "original_price": 1890,
   "min_price": 712,
   "max_price": 1890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "◆設計\n胸前有刺繡圖案的上衣。\n袖子和下擺採用羅紋設計，輪廓寬鬆。\n較短的長度很難顯得邋遢。\n採用 Repipi 非常流行的 Acidwash 處理，只需穿戴即可穿著。\n打造成熟感十足的穿搭◎\n◆材質\n堅固的運動衫材質，適合日常使用。\n◆尺寸感\n只是寬鬆版型\n◆造型\n長度剛好，無論是搭配長褲還是迷你褲都很適合！\n搭配鉤扣牛仔褲或弧形牛仔褲，打造休閒造型。\n褶邊裙、褶邊短褲、工人短褲等\n我們建議將其與迷你下裝搭配，打造甜辣組合。\n適用於腳部、繫帶靴、工程師靴、西部靴、\n搭配寬鬆的運動鞋，打造時尚造型◎\n\n材質：主體：100% 棉 羅紋：97% 棉 3% 聚氨酯\n洗滌說明：以粉紅色25號測量。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 990,
-    "to": 712,
-    "amount": 278,
-    "pct": 28.1
+    "date": "2026-12-23",
+    "from": 790,
+    "to": 756,
+    "amount": 34,
+    "pct": 4.3
   }
 }

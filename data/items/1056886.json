@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1590
     }
   ],
   "salepage_id": "12197483",
   "url": "https://www.dot-st.tw/SalePage/Index/12197483",
   "title": "LEPSIM麂皮率性休閒插肩剪裁下擺抽繩外套-三色-1056886",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197483/0/639330394369000000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197483/0/639336281263070000?v=1",
+  "current_price": 1590,
   "original_price": 3490,
-  "min_price": 1712,
+  "min_price": 1590,
   "max_price": 3490,
   "listed_date": "2026-10-01",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1712,
-    "amount": 778,
-    "pct": 31.2
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1590,
+    "amount": 300,
+    "pct": 15.9
   },
   "jp": {
     "checked_at": "2026-11-27",

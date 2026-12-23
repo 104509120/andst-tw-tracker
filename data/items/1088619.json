@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 623
+    },
+    {
+      "date": "2026-12-23",
+      "price": 445
     }
   ],
   "salepage_id": "12300107",
   "url": "https://www.dot-st.tw/SalePage/Index/12300107",
   "title": "LAKOLE女蓬鬆長絨毛連指手套-三色-1088619",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300107/0/639325099835430000?v=1",
-  "current_price": 623,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300107/0/639336449388670000?v=1",
+  "current_price": 445,
   "original_price": 890,
-  "min_price": 623,
+  "min_price": 445,
   "max_price": 890,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "這些手套具有出色的外觀，由柔軟的毛茸茸的材料製成，具有長絨毛和引人注目的多邊框圖案。\n只需將它新增到您傾向於深色的秋冬造型中，它就會立即為您帶來華麗而引人注目的口音。\n這款寒冷天氣單品採用圓形廓形，緊緊包裹您的雙手，不僅時尚，而且保暖。\n\n材質：100%尼龍"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 890,
-    "to": 623,
-    "amount": 267,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 623,
+    "to": 445,
+    "amount": 178,
+    "pct": 28.6
   }
 }

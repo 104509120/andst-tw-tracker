@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 792
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12256572",
   "url": "https://www.dot-st.tw/SalePage/Index/12256572",
   "title": "LAKOLE男雙面配色圍巾-三色-1045972",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256572/0/639319749284870000?v=1",
-  "current_price": 792,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256572/0/639336449963530000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 792,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "富有表現力的兩向可逆消音器，讓您享受正面和背面不同的顏色。\n只需將它繞在脖子上，您就可以看到正面和背面的配色方案，為您原本簡單的造型增添精緻的氣息。\n可以根據包裝方式改變氣氛，因此可以根據當天的心情和協調性以多種方式使用。\n\n素材：akuriru100%"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 792,
-    "amount": 198,
-    "pct": 20.0
+    "date": "2026-12-23",
+    "from": 792,
+    "to": 495,
+    "amount": 297,
+    "pct": 37.5
   }
 }

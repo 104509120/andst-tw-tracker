@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-23",
+      "price": 774
     }
   ],
   "salepage_id": "12254981",
   "url": "https://www.dot-st.tw/SalePage/Index/12254981",
   "title": "GLOBAL WORK男雙面柔軟羊毛流蘇圍巾-四色-1054266",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254981/0/639316335880470000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254981/0/639336330074230000?v=1",
+  "current_price": 774,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 774,
   "max_price": 1290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "優雅的雙面設計，讓您享受正面和背面不同的表情\n・材質/功能\n100% 羊毛\n・設計\n一種只需包裹即可改變外觀的雙面消聲器。\n您可以根據自己的心情和風格選擇自己喜歡的顏色和圖案。\n當您捲起它時，無論哪一面都可見，顏色和圖案的美麗對比都會脫穎而出。\n即使氣溫不足以穿外衣，也可以透過搭配夾克輕鬆調節溫度。\n這是一件高品質的商品，是個很棒的禮物。\n・推薦造型\n我們提供多種款式，從商務場合的西裝和外套到假期的簡潔休閒服裝。\n您可以根據當天的心情和協調性來享受使用它們的樂趣。\n\n材質：100% 羊毛"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1290,
+    "to": 774,
+    "amount": 516,
+    "pct": 40.0
+  }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 1832
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1374
     }
   ],
   "salepage_id": "12254985",
   "url": "https://www.dot-st.tw/SalePage/Index/12254985",
   "title": "GLOBAL WORK男Light Cushion連帽T恤長袖上衣-三色-1066728",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254985/0/639318960364800000?v=1",
-  "current_price": 1832,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254985/0/639336330074230000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
-  "min_price": 1832,
+  "min_price": 1374,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "具有海綿質感的迷人單品\n・材質/功能\n吸水快乾\n易於護理\n雖然是聚酯纖維材質，但有海綿般的觸感。\n輕墊系列新材質。\n・設計\n整體設計簡約。\n透過製作口袋縫口袋，\n它給人一種都市的感覺。\n・推薦造型\n搭配乾淨的休閒褲。\n推薦都市風格。\n\n材質：主體：93% 聚酯纖維，7% 聚氨酯；羅紋: 97% 聚酯纖維, 3% 聚氨酯\n洗滌說明：淺灰色 12 號尺寸。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2290,
-    "to": 1832,
+    "date": "2026-12-23",
+    "from": 1832,
+    "to": 1374,
     "amount": 458,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

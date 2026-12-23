@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1183
+    },
+    {
+      "date": "2026-12-23",
+      "price": 845
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "salepage_id": "12344532",
   "url": "https://www.dot-st.tw/SalePage/Index/12344532",
   "title": "LAKOLE男文藝色塊拼接蓬鬆針織上衣-三色-1100250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344532/0/639330394499630000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344532/0/639336449531200000?v=1",
+  "current_price": 845,
   "original_price": 1690,
   "first_seen": "2026-11-28",
-  "min_price": 1012,
+  "min_price": 845,
   "max_price": 1690,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1012,
-    "amount": 678,
-    "pct": 40.1
+    "date": "2026-12-23",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

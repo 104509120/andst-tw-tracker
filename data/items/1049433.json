@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 945
+    },
+    {
+      "date": "2026-12-23",
+      "price": 756
     }
   ],
   "salepage_id": "12256150",
   "url": "https://www.dot-st.tw/SalePage/Index/12256150",
   "title": "LEPSIM圓弧打褶迷你波士頓包-三色-1049433",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256150/0/639334628057070000?v=1",
-  "current_price": 945,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256150/0/639336280617830000?v=1",
+  "current_price": 756,
   "original_price": 1890,
-  "min_price": 812,
+  "min_price": 756,
   "max_price": 1890,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "review_zh": "優點\n許多人稱讚其可愛的設計、重量輕且易於使用。特別是圓形的形狀很有吸引力，外袋的便利性和高儲存容量很受歡迎。它的尺寸非常適合放置長錢包和塑膠瓶，許多人說它非常適合旅行。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1323,
-    "to": 812,
-    "amount": 511,
-    "pct": 38.6
+    "date": "2026-12-23",
+    "from": 945,
+    "to": 756,
+    "amount": 189,
+    "pct": 20.0
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1043
+    },
+    {
+      "date": "2026-12-23",
+      "price": 745
     }
   ],
   "salepage_id": "12300078",
   "url": "https://www.dot-st.tw/SalePage/Index/12300078",
   "title": "LAKOLE女成熟知性金屬釦單肩背包-三色-1049999",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300078/0/639334591481600000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300078/0/639336449065500000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "這款單肩包的正面有一個金色搭扣，增添了成熟女性典型的優雅和優雅。\n它可用於多種用途，從日常郊遊到旅行，都能提升您的裝扮。\n其尺寸方便，可輕鬆攜帶長錢包和智慧型手機等小物品。\n[材質]\n主體和肩帶採用合成皮革（PVC皮革）製成，防水、防汙且易於清潔。\n真皮溫潤優雅的質感營造出奢華的氛圍。\n襯裡由輕質耐用的聚酯製成，讓您可以順利放入和取出您的物品。\n【設計】\n剛柔並濟的造型給人溫柔的印象，營造出女性化的氛圍。\n有兩種顏色可供選擇：灰色，一種優雅而精緻的色調；深棕色，給人深沉而平靜的印象。\n您可以調整肩部的長度，巧妙地肩背或斜挎，因此您可以享受根據自己的風格進行佈置的樂趣。\n\n材質：主體：PVC 皮革 襯裡（包包）：聚酯纖維 肩帶：PVC 皮革"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1043,
-    "amount": 447,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
   }
 }

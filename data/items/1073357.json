@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 2152
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1345
     }
   ],
   "salepage_id": "12262278",
   "url": "https://www.dot-st.tw/SalePage/Index/12262278",
   "title": "RAGEBLUE男復古染色破壞感針織長袖上衣-三色-1073357",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262278/0/639330394434600000?v=1",
-  "current_price": 2152,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262278/0/639336199593130000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
-  "min_price": 1912,
+  "min_price": 1345,
   "max_price": 2690,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n設計、顏色、材質都廣受好評，其中超大、舒適的版型尤其受歡迎。沉穩的紅色很容易搭配，適度的舊造型也讓許多人覺得時尚又可愛。人們說它的質感很好，皮膚感覺很好，而且它也很有吸引力，因為它可以與各種褲子搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 2152,
-    "to": 1912,
-    "amount": 240,
-    "pct": 11.2
+    "to": 1345,
+    "amount": 807,
+    "pct": 37.5
   }
 }

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1614
     }
   ],
   "salepage_id": "12244531",
   "url": "https://www.dot-st.tw/SalePage/Index/12244531",
   "title": "RAGEBLUE女率性皮革拼接麂皮鉚釘肩背包-二色-1080076",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244531/0/639289577033930000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244531/0/639336199409970000?v=1",
+  "current_price": 1614,
   "original_price": 2690,
-  "min_price": 2690,
+  "min_price": 1614,
   "max_price": 2690,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "麂皮材質的多功能單肩包\n■積分\n這款單肩包飾有西式翻蓋。\nV 型翻蓋給人一種復古的感覺。\n採用人造皮革和絨面革製成，\n一件優雅的物品肯定看起來很昂貴。\n這款包適合多種風格，從漂亮到休閒。\n\n材質： 外層材質： 聚酯纖維 配色： 合成皮革 內襯： 聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 2690,
+    "to": 1614,
+    "amount": 1076,
+    "pct": 40.0
+  }
 }

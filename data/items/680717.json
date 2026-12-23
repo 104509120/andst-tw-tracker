@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 774
+    },
+    {
+      "date": "2026-12-23",
+      "price": 516
     }
   ],
   "salepage_id": "12083334",
   "url": "https://www.dot-st.tw/SalePage/Index/12083334",
   "title": "GLOBAL WORK男百搭牛津布領扣襯衫上衣-三色-680717",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12083334/0/639330394265070000?v=1",
-  "current_price": 774,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12083334/0/639336330074230000?v=1",
+  "current_price": 516,
   "original_price": 1290,
-  "min_price": 612,
+  "min_price": 516,
   "max_price": 1290,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 774,
-    "to": 612,
-    "amount": 162,
-    "pct": 20.9
+    "to": 516,
+    "amount": 258,
+    "pct": 33.3
   },
   "jp": {
     "checked_at": "2026-12-01",

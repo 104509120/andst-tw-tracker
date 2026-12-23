@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 1690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12256177",
   "url": "https://www.dot-st.tw/SalePage/Index/12256177",
   "title": "LEPSIM針織V領寬版蕾絲滾邊中長版長袖上衣-三色-1068900",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256177/0/639330394418430000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256177/0/639336281207470000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
-  "min_price": 1512,
+  "min_price": 1290,
   "max_price": 2690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -48,10 +52,10 @@
     "review_zh": "優點\n許多人稱讚它的可愛和舒適的設計，尤其是包體、不透明材質和V領設計。寬鬆的輪廓和柔軟的質感也受到讚賞，許多人說它們適合日常使用。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-23",
     "from": 1690,
-    "to": 1512,
-    "amount": 178,
-    "pct": 10.5
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
   }
 }

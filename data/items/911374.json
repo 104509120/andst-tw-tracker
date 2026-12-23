@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 756
     }
   ],
   "salepage_id": "12176149",
   "url": "https://www.dot-st.tw/SalePage/Index/12176149",
   "title": "repipi armario彈性羅紋針織合身短褲-二色-911374",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176149/0/639330394351670000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176149/0/639336298313830000?v=1",
+  "current_price": 756,
   "original_price": 1890,
   "min_price": 712,
   "max_price": 1890,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-23",
     "from": 790,
-    "to": 712,
-    "amount": 78,
-    "pct": 9.9
+    "to": 756,
+    "amount": 34,
+    "pct": 4.3
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 894
+    },
+    {
+      "date": "2026-12-23",
+      "price": 745
     }
   ],
   "salepage_id": "12256593",
   "url": "https://www.dot-st.tw/SalePage/Index/12256593",
   "title": "LAKOLE【品牌好友｜曾敬驊 江齊著用款】女俐落絲絨修身喇叭長褲-三色-1075343",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256593/0/639330394418430000?v=1",
-  "current_price": 894,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256593/0/639336448779400000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 812,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人都欣賞絲絨材料的觸感和運動自如性。很多人都覺得它很奢華，顏色和設計都很時尚，與各種上衣都很搭。長度和形狀都很好，喇叭形的設計特別受歡迎，因為它可以讓你的腿看起來更長。鬆緊腰部使它們易於穿著，許多人說它們洗後不會產生任何問題。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1043,
-    "to": 812,
-    "amount": 231,
-    "pct": 22.1
+    "date": "2026-12-23",
+    "from": 894,
+    "to": 745,
+    "amount": 149,
+    "pct": 16.7
   }
 }

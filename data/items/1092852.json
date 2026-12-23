@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 1690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1183
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "salepage_id": "12340986",
   "url": "https://www.dot-st.tw/SalePage/Index/12340986",
   "title": "LEPSIM微光皮革珍珠水鑽圓弧手提包-二色-1092852",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340986/0/639325863740170000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340986/0/639336280682570000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
   "first_seen": "2026-11-27",
-  "min_price": 1690,
+  "min_price": 1183,
   "max_price": 1690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1690,
+    "to": 1183,
+    "amount": 507,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-11-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1092852/",

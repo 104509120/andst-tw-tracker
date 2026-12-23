@@ -24,26 +24,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12165858",
   "url": "https://www.dot-st.tw/SalePage/Index/12165858",
   "title": "LEPSIM【品牌好友｜曾敬驊 江齊著用款】復古燈芯絨長袖襯衫上衣-五色-639512",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165858/0/639330394332630000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12165858/0/639336280473430000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
   "min_price": 1212,
   "max_price": 2690,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1790,
-    "to": 1212,
-    "amount": 578,
-    "pct": 32.3
+    "date": "2026-12-23",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-11-27",

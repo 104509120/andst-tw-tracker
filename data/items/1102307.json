@@ -4,21 +4,31 @@
     {
       "date": "2026-12-13",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1323
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12381479",
   "url": "https://www.dot-st.tw/SalePage/Index/12381479",
   "title": "repipi armario粗花呢迷你肩背包-二色-1102307",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381479/0/639325866957170000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381479/0/639336298866030000?v=1",
+  "current_price": 1323,
   "original_price": 1890,
   "first_seen": "2026-12-13",
-  "min_price": 1890,
+  "min_price": 1323,
   "max_price": 1890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1323,
+    "amount": 567,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

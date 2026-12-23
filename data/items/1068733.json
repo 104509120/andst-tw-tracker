@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-23",
+      "price": 676
     }
   ],
   "salepage_id": "12147509",
   "url": "https://www.dot-st.tw/SalePage/Index/12147509",
   "title": "repipi armario童寬版腰帶百褶牛仔丹寧裙褲-二色-1068733",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147509/0/639330394316430000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12147509/0/639336298586270000?v=1",
+  "current_price": 676,
   "original_price": 1690,
-  "min_price": 912,
+  "min_price": 676,
   "max_price": 1690,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1190,
-    "to": 912,
-    "amount": 278,
-    "pct": 23.4
+    "date": "2026-12-23",
+    "from": 990,
+    "to": 676,
+    "amount": 314,
+    "pct": 31.7
   },
   "jp": {
     "checked_at": "2026-12-01",

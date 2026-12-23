@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 693
+    },
+    {
+      "date": "2026-12-23",
+      "price": 495
     }
   ],
   "salepage_id": "12300092",
   "url": "https://www.dot-st.tw/SalePage/Index/12300092",
   "title": "LAKOLE女奢華蓬鬆份量感耳罩-三色-1064226",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300092/0/639319749264700000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300092/0/639336448978770000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "奢華的體積，輕柔地包裹著您。\n它溫柔而溫暖地包裹著您的耳朵，保護它們免受冷風的侵襲。\n不僅適合日常外出，也適合冬季主題樂園、燈飾、戶外活動、旅行等寒冷天氣的活動，是推薦的寒冷天氣商品。\n\n材質：100%聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 693,
-    "amount": 297,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 693,
+    "to": 495,
+    "amount": 198,
+    "pct": 28.6
   }
 }

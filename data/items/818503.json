@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "listed_date": "2026-12-16",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12393275",
   "url": "https://www.dot-st.tw/SalePage/Index/12393275",
   "title": "repipi armario亮片LOGO刺繡針織上衣-三色-818503",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12393275/0/639330367765130000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12393275/0/639336298144930000?v=1",
+  "current_price": 1290,
   "original_price": 1890,
   "first_seen": "2026-12-17",
-  "min_price": 1890,
+  "min_price": 1290,
   "max_price": 1890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1290,
+    "amount": 600,
+    "pct": 31.7
+  },
   "jp": {
     "checked_at": "2026-12-17",
     "resolver_version": 2,

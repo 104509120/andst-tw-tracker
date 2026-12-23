@@ -12,18 +12,22 @@
     {
       "date": "2026-12-03",
       "price": 2690
+    },
+    {
+      "date": "2026-12-23",
+      "price": 2093
     }
   ],
   "salepage_id": "12244525",
   "url": "https://www.dot-st.tw/SalePage/Index/12244525",
   "title": "RAGEBLUE男2WAY雙面兩穿迷彩華夫格雙頭拉鍊連帽外套-二色-1076000",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244525/0/639319175229200000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244525/0/639336199444270000?v=1",
+  "current_price": 2093,
   "original_price": 2990,
-  "min_price": 2690,
+  "min_price": 2093,
   "max_price": 2990,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "一款百搭連帽衫，讓您在一件衣服中享受兩種不同的表情。\n■積分\n雙面連帽衫，採用迷彩華夫格布料和褪色平紋布料製成。\n您可以選擇適合您當天風格和心情的圖案和布料，這樣您只需一件就可以享受兩次。\n正面兩側設有袋鼠口袋，成為設計時尚的收納袋。\n由於它採用雙拉鍊設計，我們建議開啟頂部和底部拉鍊以打造輕鬆的外觀。\n■材質\n迷彩圖案採用華夫格材質，增加耐用性並具有出色的彈性。\n素色布料經過褪色處理，給人一種復古的感覺，給人一種成熟的感覺。\n■參考尺寸\n中：~175cm\n長：175cm~\n\n材質： 正面：100% 棉 背面：100% 聚酯纖維 羅紋：95% 棉：5% 聚氨酯\n洗滌說明：用 Brown 58 測量。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2990,
-    "to": 2690,
-    "amount": 300,
-    "pct": 10.0
+    "date": "2026-12-23",
+    "from": 2690,
+    "to": 2093,
+    "amount": 597,
+    "pct": 22.2
   }
 }

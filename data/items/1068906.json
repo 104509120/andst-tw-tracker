@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1290
     }
   ],
   "salepage_id": "12256178",
   "url": "https://www.dot-st.tw/SalePage/Index/12256178",
   "title": "LEPSIM異材質拼接色塊針織中長版長袖上衣-四色-1068906",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256178/0/639330394418430000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256178/0/639336280762200000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2490,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "review_zh": "優點\n設計和顏色都獲得了很高的評價，許多人表示特別喜歡它的輪廓和圖案。穿著舒適，超大的結構遮蓋你的體​​型，很受歡迎。很多人說它本身很時尚，很容易與其他服裝搭配，而且很適合搭配修身的褲子或裙子。商店裡也有人們一見鍾情並衝動購買的故事，顯示顧客對產品非常滿意。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1412,
-    "amount": 278,
-    "pct": 16.4
+    "date": "2026-12-23",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

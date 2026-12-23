@@ -4,21 +4,31 @@
     {
       "date": "2026-12-13",
       "price": 1890
+    },
+    {
+      "date": "2026-12-23",
+      "price": 1323
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "salepage_id": "12381469",
   "url": "https://www.dot-st.tw/SalePage/Index/12381469",
   "title": "repipi armario菱格紋寶石造型肩背包-三色-1097102",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381469/0/639325872918970000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381469/0/639336298935300000?v=1",
+  "current_price": 1323,
   "original_price": 1890,
   "first_seen": "2026-12-13",
-  "min_price": 1890,
+  "min_price": 1323,
   "max_price": 1890,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-23",
+    "from": 1890,
+    "to": 1323,
+    "amount": 567,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 903
+    },
+    {
+      "date": "2026-12-23",
+      "price": 645
     }
   ],
   "salepage_id": "12124908",
   "url": "https://www.dot-st.tw/SalePage/Index/12124908",
   "title": "LAKOLE男簡約直立方形肩背包-二色-808339",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124908/0/639319749282870000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124908/0/639336449835370000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-23",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-23",
+      "price": 676
     }
   ],
   "salepage_id": "12128432",
   "url": "https://www.dot-st.tw/SalePage/Index/12128432",
   "title": "repipi armario純棉twinR側邊抽繩皺褶短版T恤上衣-三色-1055913",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128432/0/639330394298770000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128432/0/639336314066070000?v=1",
+  "current_price": 676,
   "original_price": 1690,
   "min_price": 655,
   "max_price": 1690,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-23",
     "from": 790,
-    "to": 712,
-    "amount": 78,
-    "pct": 9.9
+    "to": 676,
+    "amount": 114,
+    "pct": 14.4
   },
   "jp": {
     "checked_at": "2026-12-01",
