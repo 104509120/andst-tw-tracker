@@ -30,13 +30,14 @@
     "pct": 50.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1063890/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "しっぽのようなボリューム感が特徴のファーチャーム。\nいつものトートバッグやミニバッグにプラスするだけで、もこもことした季節感を演出できます。",
-    "detail_source": "jsonld"
+    "detail_ja": "しっぽのようなボリューム感が特徴のファーチャーム。\nいつものトートバッグやミニバッグにプラスするだけで、もこもことした季節感を演出できます。\n\n素材：合金 真鍮 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

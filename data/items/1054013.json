@@ -30,13 +30,14 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1054013/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "ニットを着たクマチーフとタッセルが愛らしいチャーム。\nいつものバッグやポーチにさっと取り付けるだけで、キャッチーで遊び心のあるアクセントをプラスします。\n存在感のあるキュートなデザインで、ギフトや大切な方とお揃いにするアイテムとしてもおすすめです。",
-    "detail_source": "jsonld"
+    "detail_ja": "ニットを着たクマチーフとタッセルが愛らしいチャーム。\nいつものバッグやポーチにさっと取り付けるだけで、キャッチーで遊び心のあるアクセントをプラスします。\n存在感のあるキュートなデザインで、ギフトや大切な方とお揃いにするアイテムとしてもおすすめです。\n\n素材：合金 真鍮 合成皮革 ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

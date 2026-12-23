@@ -30,13 +30,15 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1061801/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "すっきりとしたフォルムが美しいフェイクレザースクエアマルチショルダーバッグ。\nきれいめスタイルからカジュアルな休日コーデまで、シーンを選ばず万能に合わせられるアイテムに仕立てました。",
-    "detail_source": "jsonld"
+    "detail_ja": "すっきりとしたフォルムが美しいフェイクレザースクエアマルチショルダーバッグ。\nきれいめスタイルからカジュアルな休日コーデまで、シーンを選ばず万能に合わせられるアイテムに仕立てました。\n\n素材：表地：合成皮革 裏地：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "仿皮方形多肩包，造型美觀簡約。\n我們打造了一款百搭單品，可搭配任何場合，從簡潔風格到休閒度假搭配。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
   }
 }

@@ -30,13 +30,14 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1051111/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "大人カジュアルに映えるコーデュロイロゴCAP。\nスポーティーなカジュアルスタイルにはもちろんスカートやワンピースなど、きれいめコーデとしても活躍します。",
-    "detail_source": "jsonld"
+    "detail_ja": "大人カジュアルに映えるコーデュロイロゴCAP。\nスポーティーなカジュアルスタイルにはもちろんスカートやワンピースなど、きれいめコーデとしても活躍します。\n\n素材：本体:綿100%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

@@ -30,13 +30,14 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1054000/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "大人可愛いファーフルーツチャーム。\nコーディネートに季節感をプラスしてくれます。",
-    "detail_source": "jsonld"
+    "detail_ja": "大人可愛いファーフルーツチャーム。\nコーディネートに季節感をプラスしてくれます。\n\n素材：合金 真鍮 ポリエステル アクリル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1061805/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "アクセサリー感覚で身に纏う、トレンド感たっぷりのフェイクレザーポーチネックレス。\nワンピースやシンプルなTシャツにさらりと合わせるだけで、洗練された大人カジュアルが完成する高見えミニマルポーチです。",
-    "detail_source": "jsonld"
+    "detail_ja": "アクセサリー感覚で身に纏う、トレンド感たっぷりのフェイクレザーポーチネックレス。\nワンピースやシンプルなTシャツにさらりと合わせるだけで、洗練された大人カジュアルが完成する高見えミニマルポーチです。\n\n素材：表地：合成皮革 裏地：ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "detail_zh": "這款時尚人造皮革袋狀項鍊可作為配件穿戴。\n這款簡約小包只需搭配洋裝或簡單 T 卹即可營造出精緻且成人休閒的外觀。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
   }
 }

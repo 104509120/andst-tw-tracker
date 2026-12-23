@@ -30,13 +30,14 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-23",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1045069/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "光沢感が上品に魅せる。大人レディなクラッシュベロアキャップ 定番のデニムスタイルをクラスアップさせたいときや、甘めなスカートコーデの外しアイテムとして、シーズンムードをグッと高めてくれます。",
-    "detail_source": "jsonld"
+    "detail_ja": "光沢感が上品に魅せる。大人レディなクラッシュベロアキャップ\n定番のデニムスタイルをクラスアップさせたいときや、甘めなスカートコーデの外しアイテムとして、シーズンムードをグッと高めてくれます。\n\n素材：ポリエステル96% ポリウレタン4%",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }
