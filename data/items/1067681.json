@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 1791,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1067681/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ふわふわで優しい肌触りの上品プルオーバー\n・素材/機能\nマシンウォッシャブル\n3色の糸をより合わせてミックス見えにしています。\n色の見え方を一番よく表現できる\nシンプルな天竺編みを使用。\nふわふわで優しい肌触りが特徴です。\n・デザイン\nシンプルなクルーネックのプルオーバー。\nニットらしい見え方を表現するために\nファッションマークの位置を目立たせています。\n・おすすめスタイリング\n無地ボトム合わせがおすすめ。\nミックス見えの1色を色合わせすると\nまとまりのある印象になります。\n\n素材：ポリエステル46% アクリル37% ナイロン7% 羊毛7% ポリウレタン3%\n洗濯表示：ライトグレーミックス12で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

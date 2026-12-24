@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 2290,
   "max_price": 2990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/jeanasis/disp/item/1127373/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "1枚でスタイリングの主役に★\nJEANASISらしいプリントニット\n■Design\nこれだけでスタイリングが決まるデザインが魅力のニットトップス。\nゆとりのある身幅でボディラインを拾わず、年代問わず楽しめるシルエットに仕上げました。\nビンテージライクな風合いのプリントで、幅広いアイテムと合わせて楽しめるところが◎\n■Material\nチクチクしにくく、毛足の短いニット生地を使用。\n程よく伸縮性もあるので、着心地がよいところも嬉しいポイントです。\n■Styling\nスティックパンツやバミューダパンツのようなスッキリとしたシルエットのボトムと合わせたスタイルがオススメです。\n落ち感のある生地なので、ワイドボトムと合わせたカジュアルスタイルも◎\n\n素材：ポリエステル100%\n洗濯表示：ホワイト系その他(08)で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/896061/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "コースターにも、鍋敷きにも。置いておくだけで可愛いマルチフェルトマット\nコロンとしたマグカップのフォルムに、遊び心ある英字をニードルパンチングであしらった手作りフェルトマットです。\n厚みのあるしっかりとした作りなので、毎日のカフェタイムのコースターとしてはもちろん、\n熱いポットや小鍋を置く鍋敷き、お部屋のワンポイントになるインテリアマットとしてもマルチに活躍します。\nハンドメイドならではの素朴で温かみのある風合いがテーブルを優しく彩り、日常使いにもちょっとした贈り物にもぴったりのアイテムです。\n■原産国：ネパール\nフェルト コースター マグカップ ナチュラル\n\n素材：羊毛",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

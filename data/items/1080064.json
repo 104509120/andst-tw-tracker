@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 310,
   "max_price": 310,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1080064/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "透け感×ロゴがかわいいペンケース\n透け感のある素材に、ロゴをプリントしたファスナーポーチ。\n軽くて水にも強いので、ペンケースとしてはもちろん、小物を入れて持ち歩いても◎\nスマートなフォルムで、学校やオフィスなどデイリーに活躍するアイテムです。\nオリジナル ステーショナリー ロゴデザイン 筆箱 文房具 ポーチ ボールペン ファスナー 仕事 学校 職場 新生活 新学期 クリア\n\n素材：塩化ビニル樹脂（PVC） 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

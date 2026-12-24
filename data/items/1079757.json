@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1079757/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シンプルで使いやすいおしゃれなカラー\nロゴが入ったシンプルな陶器のお皿。\n単体での使用はもちろん、一緒に展開している\nWOODスタンド\nに乗せてお使いすることも出来ます◎\n落ち着いたブルーとアイボリーの2色展開で、どちらもどんなお部屋にも馴染むおしゃれなカラーです。\n■電子レンジ、食洗機：可\n■オーブン：不可\n■原産国：中国\n-Animal Donation-\nネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\n※本製品は一点ずつ仕上がりに個体差がございます。\nCAT BY 猫 ネコ お皿 電子レンジ 食洗機 対応 フードボウル\n\n素材：せっ器",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 1090,
   "max_price": 1090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1088987/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "デニムライクなおしゃれ見えエプロン\nデニム風のツイル生地を使用したシンプルなエプロン。\n皺になりにくく軽量なのでストレスなく毎日着用したい一枚に仕上げました。\n肩紐が細く華奢なシルエットに仕上げているので、少し女性らしさも加わりカジュアルすぎないデザインもポイントに。\n前縛りと後ろ縛りが可能な2way仕様でお好みに合わせて着用いただけます。\nおうちでも家事や作業中でもおしゃれを諦めたくない方におすすめなエプロンです。\n■原産国：日本\n※初めのうちは多少の色落ちは避けられませんので、淡・白色の物と一緒の洗濯は避けてください。\nエプロン デニム風 リボン カジュアル ツイル生地\n\n素材：綿65％ ポリエステル35％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

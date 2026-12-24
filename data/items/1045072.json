@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1045072/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【抗菌・防臭】嬉しい機能付きで年中快適に\n不織布とポリエステル糸を使ったバスマット。\nニュアンスの配色はどんなお部屋の雰囲気とも相性が良く、インテリアの邪魔をしません。\nまた、抗菌・防臭の機能付きなので、毎日使ってもニオイなどが気になりにくいのも嬉しポイント。\nふかふかとした踏み心地で、お風呂を上がった後にも気持ちの良く過ごせるアイテムです。\n■原産国：中国\n[HOUSEHOLD GOODS(ハウスホールドグッズ)]\n「暮らしを心地良くする毎日の家事をもっと楽しみたい…。」HOUSEHOLD GOODSシリーズはそんな想いから生まれました。\nアクセントカラーを使ったカジュアルなシリーズを展開します。\n※毎日気持ちよくお使いいただくためにも、定期的に洗濯などのお手入れをおすすめします。\n※製品の特性上、毛落ちがしますので他の物と分けてお洗い下さい。\n※洗濯ネットを使用してください。\nマット バスマット 抗菌防臭 ふかふか HOUSEHOLD GOODS\n\n素材：パイル:ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 1190,
   "max_price": 1190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/1103154/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "マルチwayで楽しめる、華やかパールミックスチェーンネックレス\npoint\n□存在感のあるパールミックスチェーンと、華奢でシンプルな2連チェーンがセットになったマルチwayネックレス\n□それぞれ単体でシンプルに使うのはもちろん、重ね付けすればパッと目を惹く華やかなスタイリングになり、普段使いからパーティなどの特別な日の装いまで幅広く活躍できる\n□アジャスター仕様で長さ調節ができるため、首元の開いたトップスからハイネックまで、合わせるアイテムを選ばずスタイリング可能\nstyling\n控えめながらも立体感が出るため、お仕事シーンや「少しだけ首元にアクセントがほしい」日のデイリー使いに最適です。\n\n素材：合金 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1068122/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "お気に入りのグッズで楽しいランチタイムを\n作家「KOTETSU」さんのイラストをプリントしたランチバッグ。\nファスナーでしっかり開閉できるランチバッグは、毎日の通勤やお出かけにぴったり。\n前面には外ポケットを備え、小物を分けて入れられるのも嬉しいポイントです。\n可愛いイラストに癒されながらランチタイムをお過ごしください。\n■原産国：中国\nランチバッグ KOTETSU イラスト 猫 ブレーメン\n\n素材：ポリエステル アルミラミネートシート コットン",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 250,
   "max_price": 250,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/823351/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ニコロゴが映える、フォールディングルーラー\n便利な折りたたみ式定規のキーホルダー。\n広げると長さを測れる実用的なアイテムで、使わないときは折りたたんですっきり持ち歩けます。\nキーリング付きなので、バッグやポーチ、鍵などに取り付けてキーチャームとして使えるのもポイント。\nイエローとブルーの鮮やかなカラーリングで、バッグのアクセントにもなるユニークなアイテムです。\nキーリング メジャー キーチャーム ニコロゴ ストラップ 定規\n\n素材：合金 ABS樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

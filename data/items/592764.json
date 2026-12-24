@@ -18,5 +18,18 @@
   "first_seen": "2026-12-24",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/592764/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "トップにスターモチーフをあしらったネックレス。\n上品にもカジュアルにも合わせやすいアイテムです。\n\n素材：合金 鉄 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "頂部飾有星星圖案的項鍊。\n這款單品很容易搭配優雅和休閒風格。\n\n材質：合金鐵玻璃",
+    "review_ja": "良い点\n多くの方が、可愛いデザインや星型の形状を気に入っており、安価で購入しやすい点を評価しています。店舗での豊富なアクセサリーの選択肢や、付け心地の良さを楽しんでいる方もいらっしゃいます。特に、娘や妻へのプレゼントとして喜ばれている様子が伺えます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-24",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-24",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1089242/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "紙の中に洋菓子屋さんがOPEN\n繊細な線で描かれた美しく甘いお菓子たち\nお手紙や手帳デコにぴったりなフレークシール。\n人気作家「いのうえ彩」さんが描く、繊細な線から生まれる美しいお菓子たちがデザインされれています。\n裏はスリット入りで剥がしやすくなっているのも嬉しいポイント。\nたくさん集めてコレクションしたくなる可愛いシールです♪\n■枚数：5柄各4枚 計20枚\n■原産国：日本\nシール フレークシール いのうえ彩 イラスト デコレーション\n\n素材：紙",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
