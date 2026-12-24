@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1716
     }
   ],
   "salepage_id": "12113763",
   "url": "https://www.dot-st.tw/SalePage/Index/12113763",
   "title": "JEANASIS短版丹寧牛仔外套-二色-1043164",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12113763/0/639330394283100000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12113763/0/639337312587200000?v=1",
+  "current_price": 1716,
   "original_price": 4290,
-  "min_price": 1812,
+  "min_price": 1716,
   "max_price": 4290,
   "listed_date": "2026-08-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2490,
-    "to": 1812,
-    "amount": 678,
-    "pct": 27.2
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1716,
+    "amount": 174,
+    "pct": 9.2
   },
   "jp": {
     "checked_at": "2026-12-01",

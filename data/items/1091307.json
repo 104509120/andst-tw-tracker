@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1290
     }
   ],
   "salepage_id": "12264872",
   "url": "https://www.dot-st.tw/SalePage/Index/12264872",
   "title": "JEANASIS撞色假兩件V領針織上衣-三色-1091307",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264872/0/639336469824700000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264872/0/639337312163370000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人欣賞設計的獨特性和時尚性。尤其是不對稱的裙子和深V領口，很多人都覺得很有吸引力，並喜歡將其與內衣搭配。此外，它由100%純棉製成，以其柔軟的觸感和溫暖的舒適度而廣受歡迎。長度和顏色也備受好評，並且易於與多種風格搭配而受到歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1890,
-    "to": 1412,
-    "amount": 478,
-    "pct": 25.3
+    "date": "2026-12-24",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

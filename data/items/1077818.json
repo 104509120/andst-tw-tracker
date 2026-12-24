@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 990
     }
   ],
   "salepage_id": "12241494",
   "url": "https://www.dot-st.tw/SalePage/Index/12241494",
   "title": "Heather荷葉下襬寶石針織短版上衣-三色-1077818",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241494/0/639334597841200000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241494/0/639336999341730000?v=1",
+  "current_price": 990,
   "original_price": 2290,
   "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 1290,
-    "to": 912,
-    "amount": 378,
-    "pct": 29.3
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

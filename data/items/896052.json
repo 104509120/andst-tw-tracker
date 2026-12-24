@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 203
+    },
+    {
+      "date": "2026-12-24",
+      "price": 145
     }
   ],
   "salepage_id": "12316117",
   "url": "https://www.dot-st.tw/SalePage/Index/12316117",
   "title": "studio CLIP可愛毛氈聖誕杯墊《CHRISTMAS 2026》-二色-896052",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316117/0/639324349506430000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316117/0/639336185734530000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-24",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人欣賞毛氈製品的溫暖和可愛。馴鹿設計特別受歡迎，而且它還可以用作聖誕節裝飾，這一點很吸引人。此外，許多人喜歡這種設計和感覺，有些人正在考慮將其用於室內裝飾。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 232,
-    "to": 203,
-    "amount": 29,
-    "pct": 12.5
+    "date": "2026-12-24",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

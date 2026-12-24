@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 2790
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2290
     }
   ],
   "salepage_id": "12285566",
   "url": "https://www.dot-st.tw/SalePage/Index/12285566",
   "title": "Heather可拆毛領A字修身中長版大衣外套-三色-1075148",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285566/0/639336178659570000?v=1",
-  "current_price": 2790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285566/0/639336999305670000?v=1",
+  "current_price": 2290,
   "original_price": 4290,
-  "min_price": 2412,
+  "min_price": 2290,
   "max_price": 4290,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "[積分]\n1. 設計\n・毛皮可脫卸\n・可將脖子立起來改為高領\n可以混搭改變氣氛♪\n脖子上的毛皮很引人注目，讓你的臉周圍看起來很華麗。\n柔和的A字輪廓營造出女性化的印象。\n2. 風格提升\n腰帶的腰部位置較高，有很好的提升風格的效果！\n雖然是袖子較多的輪廓，但肩部乾淨俐落，穿著時不會感到笨重。\nA 字形自然覆蓋腰部和臀部。\n[造型]\n短褲和長靴讓你的整個身體看起來很乾淨。\n搭配乾淨的喇叭牛仔褲，打造休閒造型◎\n\n材質：（主體）外部材質：93% 聚酯纖維、7% 人造絲襯裡：100% 聚酯纖維（可拆卸毛皮）外部材質：100% 聚酯纖維襯裡：100% 聚酯纖維\n洗滌說明：象牙色 08 年測量。"
   },
   "last_drop": {
-    "date": "2026-12-11",
-    "from": 3290,
-    "to": 2412,
-    "amount": 878,
-    "pct": 26.7
+    "date": "2026-12-24",
+    "from": 2790,
+    "to": 2290,
+    "amount": 500,
+    "pct": 17.9
   }
 }

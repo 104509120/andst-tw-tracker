@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 990
     }
   ],
   "salepage_id": "12273206",
   "url": "https://www.dot-st.tw/SalePage/Index/12273206",
   "title": "Heather蕾絲拼接絲絨開襟上衣與細肩背心二件組-三色-1063887",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273206/0/639330394450870000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273206/0/639336999373300000?v=1",
+  "current_price": 990,
   "original_price": 2290,
   "min_price": 912,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "[積分]\n1. 設計\n絲絨蕾絲上衣引人注目♪\n套裝中的吊帶背心正面還飾有緞帶，看起來不太簡單！\n這款單品不僅具有出色的百搭性，還能打造出精緻的層次風格。\n2. 風格提升\n它使您的肩部看起來更漂亮，讓您的頸部和臉部區域看起來更整潔。\n袖子不會太緊，讓你的上臂看起來很精緻♪\n[造型]\n搭配豐滿迷你緊身褲，打造甜美風格又帶著潮流感！\n也推薦搭配牛仔褲，打造成熟休閒又不會太甜的造型◎\n\n材質：94% 聚酯纖維、6% 聚氨酯\n洗滌說明：粉紅色 測量值 20。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 912,
-    "amount": 578,
-    "pct": 38.8
+    "date": "2026-12-24",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

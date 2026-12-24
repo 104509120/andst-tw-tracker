@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1690
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1290
     }
   ],
   "salepage_id": "12241388",
   "url": "https://www.dot-st.tw/SalePage/Index/12241388",
   "title": "JEANASIS可拆毛絨領短版針織上衣罩衫-四色-1089544",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241388/0/639336469633230000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241388/0/639337312009800000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
-  "min_price": 1612,
+  "min_price": 1290,
   "max_price": 2690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都覺得毛皮的設計很可愛，尤其是領子周圍的毛皮是可拆卸的，很方便。很多人都說它觸感柔軟、穿戴舒適，而且因為可以用於多種搭配而廣受歡迎。設計和顏色也很吸引人，其中紅色和豹紋特別受歡迎。很多人都說它很容易混搭，適合休閒辦公穿或私人使用，整體評價很高。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2090,
-    "to": 1612,
-    "amount": 478,
-    "pct": 22.9
+    "date": "2026-12-24",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
   }
 }

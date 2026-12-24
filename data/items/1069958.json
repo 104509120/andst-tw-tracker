@@ -8,26 +8,30 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1316
     }
   ],
   "salepage_id": "12188711",
   "url": "https://www.dot-st.tw/SalePage/Index/12188711",
   "title": "JEANASIS垂墜感中長版百褶裙-二色-1069958",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188711/0/639330394369000000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12188711/0/639337312015530000?v=1",
+  "current_price": 1316,
   "original_price": 3290,
-  "min_price": 1890,
+  "min_price": 1316,
   "max_price": 3290,
   "listed_date": "2026-09-29",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 2490,
-    "to": 1890,
-    "amount": 600,
-    "pct": 24.1
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1316,
+    "amount": 574,
+    "pct": 30.4
   },
   "jp": {
     "checked_at": "2026-12-15",

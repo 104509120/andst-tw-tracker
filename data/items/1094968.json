@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1290
     }
   ],
   "salepage_id": "12224832",
   "url": "https://www.dot-st.tw/SalePage/Index/12224832",
   "title": "JEANASIS復古肩線寬版長袖上衣-三色-1094968",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224832/0/639334661704770000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224832/0/639337312115200000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1890,
-    "to": 1412,
-    "amount": 478,
-    "pct": 25.3
+    "date": "2026-12-24",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-12-23",

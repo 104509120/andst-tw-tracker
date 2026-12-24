@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1990
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12290579",
   "url": "https://www.dot-st.tw/SalePage/Index/12290579",
   "title": "Heather俐落翻領寬鬆中長版西裝外套-三色-144344",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290579/0/639336178662630000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290579/0/639336999264200000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 1912,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n許多人欣賞超大號和可愛的設計，許多人說堅固的布料即使在冬天也可以安全穿著。它之所以受歡迎，是因為它可以作為一套混搭，可以搭配從休閒到簡潔的多種風格。尤其以其舒適、溫暖、易於協調而備受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2290,
-    "to": 1990,
-    "amount": 300,
-    "pct": 13.1
+    "date": "2026-12-24",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
   }
 }

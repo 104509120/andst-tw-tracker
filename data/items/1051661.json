@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2690
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2290
     }
   ],
   "salepage_id": "12264850",
   "url": "https://www.dot-st.tw/SalePage/Index/12264850",
-  "title": "JEANASIS撞色刷毛抽繩長版外套-四色-1051661",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264850/0/639336469808870000?v=1",
-  "current_price": 2690,
+  "title": "JEANASIS撞色刷毛抽繩長版外套-六色-1051661",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264850/0/639337330582370000?v=1",
+  "current_price": 2290,
   "original_price": 3990,
   "min_price": 2212,
   "max_price": 3990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人喜歡收緊腰部的設計、輕盈和溫暖。尤其是它因其增強風格的效果和易於混搭的特點而受到歡迎，並因易於與各種搭配相搭配而受到歡迎。可愛的設計和多樣的顏色也被認為是吸引人的特點。很多人說穿起​​來很舒服，特別適合帶孩子去公園玩。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 2690,
-    "to": 2212,
-    "amount": 478,
-    "pct": 17.8
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
   }
 }

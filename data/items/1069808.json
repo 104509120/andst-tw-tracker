@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 2690
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1796
     }
   ],
   "salepage_id": "12224826",
   "url": "https://www.dot-st.tw/SalePage/Index/12224826",
   "title": "JEANASIS可拆式細腰帶西裝外套-二色-1069808",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224826/0/639336469617400000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224826/0/639337312003170000?v=1",
+  "current_price": 1796,
   "original_price": 4490,
-  "min_price": 2612,
+  "min_price": 1796,
   "max_price": 4490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2990,
-    "to": 2612,
-    "amount": 378,
-    "pct": 12.6
+    "date": "2026-12-24",
+    "from": 2690,
+    "to": 1796,
+    "amount": 894,
+    "pct": 33.2
   },
   "jp": {
     "checked_at": "2026-12-23",

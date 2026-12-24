@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 3490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2990
     }
   ],
   "salepage_id": "12325696",
   "url": "https://www.dot-st.tw/SalePage/Index/12325696",
   "title": "JEANASIS復古柔軟蓬鬆翻領中長版外套-三色-1082194",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325696/0/639330394483530000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325696/0/639337312097000000?v=1",
+  "current_price": 2990,
   "original_price": 5990,
-  "min_price": 3412,
+  "min_price": 2990,
   "max_price": 5990,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都欣賞它的輕盈和溫暖。尤其以其柔軟蓬鬆的口感而深受人們的喜愛。很多人都說設計可愛，適合日常使用，其中偏灰的卡其色和豹紋尤其受歡迎。很多人試穿後都表示非常滿意，而且顏色多樣，造型選擇範圍也更廣。此外，許多人發現寬鬆的輪廓很容易與厚針織物搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 3412,
-    "amount": 578,
-    "pct": 14.5
+    "date": "2026-12-24",
+    "from": 3490,
+    "to": 2990,
+    "amount": 500,
+    "pct": 14.3
   }
 }

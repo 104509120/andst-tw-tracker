@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12290310",
   "url": "https://www.dot-st.tw/SalePage/Index/12290310",
   "title": "JEANASIS假兩件POLO領拼色襯衫領針織上衣-三色-1089575",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290310/0/639336469882070000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290310/0/639337311984500000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
-  "min_price": 1812,
+  "min_price": 1490,
   "max_price": 2490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人第一眼就愛上了可愛的設計和顏色，並稱讚穿起來有多舒服。很多人都評價這種布料柔軟有彈性，穿起來很方便。領子和袖口的設計很時尚，因為可以作為休閒辦公服裝而受到歡迎。許多評論都稱讚其質地柔軟且易於混合搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1812,
-    "amount": 678,
-    "pct": 27.2
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   }
 }

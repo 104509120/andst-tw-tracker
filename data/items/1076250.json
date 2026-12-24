@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 3490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2990
     }
   ],
   "salepage_id": "12307157",
   "url": "https://www.dot-st.tw/SalePage/Index/12307157",
   "title": "JEANASIS雙拉鍊立領氣球版型外套-三色-1076250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307157/0/639336469907300000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307157/0/639337312506570000?v=1",
+  "current_price": 2990,
   "original_price": 4490,
-  "min_price": 3212,
+  "min_price": 2990,
   "max_price": 4490,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都欣賞它戴起來的輕盈舒適，並且覺得氣球的輪廓襯托出它的可愛。雖然設計簡單，但下擺的氣球是亮點，很多人都說很容易搭配各種服裝。此外，柔軟的質地和寬敞的輪廓使其易於移動和易於穿戴而廣受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 3490,
-    "to": 3212,
-    "amount": 278,
-    "pct": 8.0
+    "to": 2990,
+    "amount": 500,
+    "pct": 14.3
   }
 }

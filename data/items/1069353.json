@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 790
     }
   ],
   "salepage_id": "12273208",
   "url": "https://www.dot-st.tw/SalePage/Index/12273208",
   "title": "Heather可愛荷葉邊麻花編織針織毛帽-二色-1069353",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273208/0/639324991988130000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273208/0/639336999294470000?v=1",
+  "current_price": 790,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 790,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "【設計】\n只需將它新增到您平常的冬季服裝中即可\n將您的外觀更新為最新\n女性化的巴拉克拉法帽。\n絞花針織的溫暖感，帶有紋理表面和奢華的針織褶邊\n這個專案會讓你的臉看起來更漂亮更小。\n\n材質：主體：62% 壓克力：24% 聚酯纖維、10% 羊毛、4% 聚氨酯"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-24",
+    "from": 1290,
+    "to": 790,
+    "amount": 500,
+    "pct": 38.8
+  }
 }

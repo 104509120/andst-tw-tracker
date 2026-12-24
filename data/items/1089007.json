@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2690
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2290
     }
   ],
   "salepage_id": "12290303",
   "url": "https://www.dot-st.tw/SalePage/Index/12290303",
   "title": "JEANASIS附腰帶細直條紋打褶寬版長褲-四色-1089007",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290303/0/639336469876570000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290303/0/639337312468800000?v=1",
+  "current_price": 2290,
   "original_price": 3490,
   "min_price": 2212,
   "max_price": 3490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都欣賞它的拉長效果和舒適度，尤其是漂亮的輪廓和可愛的設計。至於顏色，許多人特別喜歡不尋常的綠色，據說綠色很有吸引力，因為它易於搭配且百搭。許多顧客在店裡試穿衣服後選擇了自己的尺寸，整體感覺非常滿意。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 2690,
-    "to": 2212,
-    "amount": 478,
-    "pct": 17.8
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
   }
 }

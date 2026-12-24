@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 553
+    },
+    {
+      "date": "2026-12-24",
+      "price": 395
     }
   ],
   "salepage_id": "12270860",
   "url": "https://www.dot-st.tw/SalePage/Index/12270860",
   "title": "studio CLIP迷你桌上聖誕樹擺飾S《CHRISTMAS 2026》-二色-849743",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270860/0/639328676859500000?v=1",
-  "current_price": 553,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270860/0/639336185767370000?v=1",
+  "current_price": 395,
   "original_price": 790,
-  "min_price": 553,
+  "min_price": 395,
   "max_price": 790,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-24",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "detail_source": "jsonld"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 632,
-    "to": 553,
-    "amount": 79,
-    "pct": 12.5
+    "date": "2026-12-24",
+    "from": 553,
+    "to": 395,
+    "amount": 158,
+    "pct": 28.6
   }
 }

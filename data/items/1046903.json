@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1790
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12285562",
   "url": "https://www.dot-st.tw/SalePage/Index/12285562",
   "title": "Heather【品牌好友｜曾敬驊 江齊著用款】厚底增高貼合中筒靴-三色-1046903",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285562/0/639330394450870000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285562/0/639336999249270000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
-  "min_price": 1712,
+  "min_price": 1490,
   "max_price": 2490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人稱讚其可愛的設計和舒適度。特別是，它的鞋底較厚，但重量輕，即使長時間行走也不會感到疲倦，因此很受歡迎。至於尺寸，許多人表示，可調節的鞋帶讓鞋子更容易貼合腳部，尤其是給女兒買鞋的人表示非常滿意。許多人覺得它改善了他們的風格，他們說它特別適合搭配迷你裙和短褲。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1712,
-    "amount": 278,
-    "pct": 14.0
+    "date": "2026-12-24",
+    "from": 1790,
+    "to": 1490,
+    "amount": 300,
+    "pct": 16.8
   }
 }

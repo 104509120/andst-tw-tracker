@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-24",
+      "price": 790
     }
   ],
   "salepage_id": "12241496",
   "url": "https://www.dot-st.tw/SalePage/Index/12241496",
   "title": "Heather立體荷葉一字領傘襬針織上衣-四色-1077839",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241496/0/639335310762870000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241496/0/639336999330470000?v=1",
+  "current_price": 790,
   "original_price": 2290,
   "min_price": 712,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人覺得蓬鬆的下擺和袖子以及露肩設計很可愛，並且很欣賞它可以輕鬆搭配牛仔布和短褲等各種服裝。這種設計非常適合秋季，許多人發現它能有效提升自己的風格，並因其舒適和華麗而受到好評。荷葉邊設計特別受歡迎，有些人發現它可以有效地讓她們看起來更苗條。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 712,
-    "amount": 578,
-    "pct": 44.8
+    "date": "2026-12-24",
+    "from": 990,
+    "to": 790,
+    "amount": 200,
+    "pct": 20.2
   }
 }

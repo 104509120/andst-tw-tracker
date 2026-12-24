@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12264859",
   "url": "https://www.dot-st.tw/SalePage/Index/12264859",
   "title": "JEANASIS不規則拼接短版針織上衣-三色-1081636",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264859/0/639334661869230000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264859/0/639337311929070000?v=1",
+  "current_price": 1490,
   "original_price": 2690,
   "min_price": 1412,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都說這個設計可愛又容易混搭，很多人特別覺得它輪廓乾淨，提升了自己的風格。它有多種顏色，其中米色和黑色特別受歡迎。關於布料的手感，很多人說適合春秋季節，因為它輕薄，也有人喜歡分層穿著。穿著舒適、無壓力的材質深受人們喜愛。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 1890,
-    "to": 1412,
-    "amount": 478,
-    "pct": 25.3
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   }
 }

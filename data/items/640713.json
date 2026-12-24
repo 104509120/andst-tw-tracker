@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1290
     }
   ],
   "salepage_id": "12290346",
   "url": "https://www.dot-st.tw/SalePage/Index/12290346",
   "title": "JEANASIS不對稱拼接假兩件針織上衣-四色-640713",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290346/0/639336469891430000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290346/0/639337311921330000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都被紅色的點綴和設計所吸引，其中分層風格尤其受歡迎。因其舒適、柔軟的質感而廣受好評，也因其時尚的外觀而廣受歡迎。許多人發現短款很適合搭配下裝，並且他們支援這樣的事實：它可以與更廣泛的服裝搭配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1412,
-    "amount": 278,
-    "pct": 16.4
+    "date": "2026-12-24",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

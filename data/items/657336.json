@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1396
     }
   ],
   "salepage_id": "11646972",
   "url": "https://www.dot-st.tw/SalePage/Index/11646972",
   "title": "JEANASIS軍風打褶寬版錐形長褲-五色-657336",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11646972/0/639336470427900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11646972/0/639337312639130000?v=1",
+  "current_price": 1396,
   "original_price": 3490,
   "min_price": 1212,
   "max_price": 3490,
   "listed_date": "2026-03-23",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1890,
-    "to": 1212,
-    "amount": 678,
-    "pct": 35.9
+    "date": "2026-12-24",
+    "from": 1490,
+    "to": 1396,
+    "amount": 94,
+    "pct": 6.3
   },
   "jp": {
     "checked_at": "2026-12-01",

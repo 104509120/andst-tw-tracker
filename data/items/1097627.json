@@ -4,21 +4,31 @@
     {
       "date": "2026-12-13",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "salepage_id": "12383658",
   "url": "https://www.dot-st.tw/SalePage/Index/12383658",
   "title": "JEANASIS復古光澤植絨丹寧迷你裙-三色-1097627",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12383658/0/639336470177300000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12383658/0/639337312076830000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
   "first_seen": "2026-12-13",
-  "min_price": 1890,
+  "min_price": 1490,
   "max_price": 2490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

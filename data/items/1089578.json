@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12264867",
   "url": "https://www.dot-st.tw/SalePage/Index/12264867",
   "title": "JEANASIS扁帶紗寬版抽繩長袖針織上衣-三色-1089578",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264867/0/639336469817500000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264867/0/639337312125900000?v=1",
+  "current_price": 1490,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1490,
   "max_price": 2690,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚其可愛的設計和舒適度。超大輪廓很受歡迎，很多人覺得穿起來很舒服。柔軟的材質和不透明的飾面也很受歡迎，設計也很有吸引力，有望遮蓋您的體型並增強您的風格。它也因其側面的抽繩設計和多種穿戴方式而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2290,
-    "to": 1890,
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1490,
     "amount": 400,
-    "pct": 17.5
+    "pct": 21.2
   }
 }

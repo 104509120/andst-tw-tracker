@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1290
     }
   ],
   "salepage_id": "12290311",
   "url": "https://www.dot-st.tw/SalePage/Index/12290311",
   "title": "JEANASIS立體肩線造型排釦開襟上衣-三色-1089584",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290311/0/639336469884400000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290311/0/639337312232830000?v=1",
+  "current_price": 1290,
   "original_price": 2690,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2690,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都被它鮮豔的紅色和簡約的設計所吸引，很多人覺得穿著它可以改善心情。它以其舒適柔軟的布料和寬鬆的輪廓而廣受歡迎，也因易於與各種下裝搭配而受到好評。另外，有些人覺得按扣設計和肩膀形狀很可愛。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1412,
-    "amount": 578,
-    "pct": 29.0
+    "date": "2026-12-24",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

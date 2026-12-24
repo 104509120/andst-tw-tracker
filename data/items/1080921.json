@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1196
     }
   ],
   "salepage_id": "12185010",
   "url": "https://www.dot-st.tw/SalePage/Index/12185010",
   "title": "JEANASIS垂墜感軍裝口袋寬版長袖襯衫-四色-1080921",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12185010/0/639330394369000000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12185010/0/639337312027970000?v=1",
+  "current_price": 1196,
   "original_price": 2990,
-  "min_price": 1212,
+  "min_price": 1196,
   "max_price": 2990,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 1490,
-    "to": 1212,
-    "amount": 278,
-    "pct": 18.7
+    "to": 1196,
+    "amount": 294,
+    "pct": 19.7
   },
   "jp": {
     "checked_at": "2026-12-01",

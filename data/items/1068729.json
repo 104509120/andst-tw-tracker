@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 3290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2690
     }
   ],
   "salepage_id": "12307156",
   "url": "https://www.dot-st.tw/SalePage/Index/12307156",
   "title": "JEANASIS復古混色寬鬆西裝外套-三色-1068729",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307156/0/639336469905070000?v=1",
-  "current_price": 3290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12307156/0/639337312109000000?v=1",
+  "current_price": 2690,
   "original_price": 5290,
-  "min_price": 3212,
+  "min_price": 2690,
   "max_price": 5290,
   "listed_date": "2026-11-13",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人認為這件夾克的顏色和設計很可愛，其中柔和的棕色和格子圖案特別受歡迎。很多人說，材質柔軟輕盈，穿著舒適，無論是休閒或精緻的風格都很適合。此外，即使穿著厚針織品，手臂也有足夠的空間，不會變得太緊，基本的設計很適合長期穿著。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3690,
-    "to": 3212,
-    "amount": 478,
-    "pct": 13.0
+    "date": "2026-12-24",
+    "from": 3290,
+    "to": 2690,
+    "amount": 600,
+    "pct": 18.2
   }
 }

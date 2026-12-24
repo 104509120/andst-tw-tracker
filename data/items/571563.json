@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 2690
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1990
     }
   ],
   "salepage_id": "12197106",
   "url": "https://www.dot-st.tw/SalePage/Index/12197106",
   "title": "Heather內增高厚底彈力長靴-五色-571563",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197106/0/639334597828800000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12197106/0/639336999273800000?v=1",
+  "current_price": 1990,
   "original_price": 3290,
-  "min_price": 2412,
+  "min_price": 1990,
   "max_price": 3290,
   "listed_date": "2025-08-27",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3290,
-    "to": 2412,
-    "amount": 878,
-    "pct": 26.7
+    "date": "2026-12-24",
+    "from": 2690,
+    "to": 1990,
+    "amount": 700,
+    "pct": 26.0
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 990
+    },
+    {
+      "date": "2026-12-24",
+      "price": 790
     }
   ],
   "salepage_id": "12141530",
   "url": "https://www.dot-st.tw/SalePage/Index/12141530",
   "title": "Heather雙面兩穿薄紗層次荷葉襯衫上衣-三色-1079793",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12141530/0/639319826811400000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12141530/0/639336999407230000?v=1",
+  "current_price": 790,
   "original_price": 1990,
-  "min_price": 990,
+  "min_price": 790,
   "max_price": 1990,
   "listed_date": "2026-09-08",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-24",
+    "from": 990,
+    "to": 790,
+    "amount": 200,
+    "pct": 20.2
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

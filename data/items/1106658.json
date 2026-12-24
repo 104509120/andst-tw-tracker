@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1890
     }
   ],
   "salepage_id": "12325700",
   "url": "https://www.dot-st.tw/SalePage/Index/12325700",
   "title": "JEANASIS幾何圖紋北歐風圓領寬鬆針織上衣-三色-1106658",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325700/0/639324319342670000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325700/0/639337312057330000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2290,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人第一眼就愛上了它的設計和圖案，並稱讚它的可愛和舒適。尤其是其寬鬆的尺寸和保暖性很受歡迎，而且可以清洗，很多人都覺得很方便。很多人試穿後都對產品感到滿意，雖然很多人在選擇顏色時遇到困難，但在實際試穿時往往會找到適合自己的顏色。總的來說，這款產品因為可愛又實用，受到了許多人的喜愛。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2690,
-    "to": 2290,
+    "date": "2026-12-24",
+    "from": 2290,
+    "to": 1890,
     "amount": 400,
-    "pct": 14.9
+    "pct": 17.5
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-08",
       "price": 1254
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1045
     }
   ],
   "salepage_id": "12278199",
   "url": "https://www.dot-st.tw/SalePage/Index/12278199",
   "title": "studio CLIP雙面穿提花下擺荷葉邊上衣-二色-1076710",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278199/0/639330394032030000?v=1",
-  "current_price": 1254,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278199/0/639337057649930000?v=1",
+  "current_price": 1045,
   "original_price": 2090,
-  "min_price": 1155,
+  "min_price": 1045,
   "max_price": 2090,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "translator": "gtx",
     "detail_zh": "充滿女性魅力的單品，充滿輕鬆美麗的感覺\n略帶甜美的成人襯衫\n[材質]\n採用柳木布料製成，並帶有提花圖案。\n它的另一個特點是能夠輕鬆地從皮膚上釋放。\n【設計】\n雙正面設計的襯衫，成熟又可愛。\n長度剛好過腰，廓形四四方方，下襬的荷葉邊和寬鬆的袖子增添了一抹甜美感。\n由於它有絲帶和紐扣封口，因此也可以用作夾克。\n上衣 襯衫 提花\n[造型]\n建議搭配漂亮的褲子打造女人味，或者搭配休閒褲打造甜辣造型。\n您還可以取下絲帶並將其穿在背心或薄針織上。\n\n材質：77% 人造絲，23% 尼龍\n洗滌說明：用 Ivory 52 測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-24",
+    "from": 1254,
+    "to": 1045,
+    "amount": 209,
+    "pct": 16.7
+  }
 }

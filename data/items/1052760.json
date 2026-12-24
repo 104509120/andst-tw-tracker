@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1393
+    },
+    {
+      "date": "2026-12-24",
+      "price": 995
     }
   ],
   "salepage_id": "12184253",
   "url": "https://www.dot-st.tw/SalePage/Index/12184253",
   "title": "studio CLIP下擺蕾絲條紋長袖上衣-三色-1052760",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184253/0/639335427617470000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12184253/0/639337057537030000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1055,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "from": 1393,
-    "to": 1212,
-    "amount": 181,
-    "pct": 13.0
+    "to": 995,
+    "amount": 398,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

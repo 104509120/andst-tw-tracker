@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2690
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2290
     }
   ],
   "salepage_id": "12241385",
   "url": "https://www.dot-st.tw/SalePage/Index/12241385",
   "title": "JEANASIS運動風拼接連帽外套-二色-1069811",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241385/0/639330394401570000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241385/0/639337312458970000?v=1",
+  "current_price": 2290,
   "original_price": 4290,
-  "min_price": 2612,
+  "min_price": 2290,
   "max_price": 4290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人喜歡寬鬆的版型和可愛的設計。雖然重量輕，但布料堅固，即使搭配厚內衣也不會感到僵硬，因此很受歡迎。另外，有人說它是防水的，所以即使下雨天也可以放心穿著。此外，有些人發現簡單而時尚的長度和形狀與他們的風格相得益彰。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2990,
-    "to": 2612,
-    "amount": 378,
-    "pct": 12.6
+    "date": "2026-12-24",
+    "from": 2690,
+    "to": 2290,
+    "amount": 400,
+    "pct": 14.9
   }
 }

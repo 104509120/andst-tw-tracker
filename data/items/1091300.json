@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12264869",
   "url": "https://www.dot-st.tw/SalePage/Index/12264869",
   "title": "JEANASIS異材質亮絲拼接喇叭長裙-三色-1091300",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264869/0/639336469820200000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264869/0/639337312211300000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 1612,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚閃閃發光的衩裙的可愛和魅力。透明度和設計都很時尚，很多人說它非常適合節日和其他場合。它因其長度長、易於搭配的顏色而廣受歡迎，據說重量輕、穿著舒適。它很容易與簡單的上衣搭配，有些人喜歡這種獨特的氛圍。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1612,
-    "amount": 678,
-    "pct": 29.6
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   }
 }

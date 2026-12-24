@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 790
+    },
+    {
+      "date": "2026-12-24",
+      "price": 590
     }
   ],
   "salepage_id": "12193932",
   "url": "https://www.dot-st.tw/SalePage/Index/12193932",
   "title": "Heather胸前鏤空綁帶合身針織上衣-三色-1066565",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12193932/0/639324991958870000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12193932/0/639336999336070000?v=1",
+  "current_price": 590,
   "original_price": 1990,
-  "min_price": 790,
+  "min_price": 590,
   "max_price": 1990,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 790,
+    "date": "2026-12-24",
+    "from": 790,
+    "to": 590,
     "amount": 200,
-    "pct": 20.2
+    "pct": 25.3
   },
   "jp": {
     "checked_at": "2026-12-01",

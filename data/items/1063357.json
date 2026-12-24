@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1596
     }
   ],
   "salepage_id": "12156766",
   "url": "https://www.dot-st.tw/SalePage/Index/12156766",
   "title": "JEANASIS寬鬆格紋2WAY綁帶連身褲-二色-1063357",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12156766/0/639330394332630000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12156766/0/639337312561170000?v=1",
+  "current_price": 1596,
   "original_price": 3990,
-  "min_price": 1812,
+  "min_price": 1596,
   "max_price": 3990,
   "listed_date": "2026-09-15",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1812,
-    "amount": 478,
-    "pct": 20.9
+    "date": "2026-12-24",
+    "from": 1890,
+    "to": 1596,
+    "amount": 294,
+    "pct": 15.6
   },
   "jp": {
     "checked_at": "2026-12-01",

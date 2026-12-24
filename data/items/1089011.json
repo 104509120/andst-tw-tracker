@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2290
     }
   ],
   "salepage_id": "12290304",
   "url": "https://www.dot-st.tw/SalePage/Index/12290304",
   "title": "JEANASIS後腰帶可調式燈芯絨窄裙-三色-1089011",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290304/0/639336469878770000?v=1",
-  "current_price": 2890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290304/0/639337312064000000?v=1",
+  "current_price": 2290,
   "original_price": 3490,
-  "min_price": 2612,
+  "min_price": 2290,
   "max_price": 3490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人喜歡復古的設計和顏色，也欣賞鞋子的舒適性和輕盈性。許多人說，長度和輪廓讓它們看起來很棒，而且他們喜歡它的多功能性，可以讓它們既休閒又俐落。尤其是無開衩、材質保暖性也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3490,
-    "to": 2612,
-    "amount": 878,
-    "pct": 25.2
+    "date": "2026-12-24",
+    "from": 2890,
+    "to": 2290,
+    "amount": 600,
+    "pct": 20.8
   }
 }

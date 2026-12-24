@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1490
     }
   ],
   "salepage_id": "12264870",
   "url": "https://www.dot-st.tw/SalePage/Index/12264870",
   "title": "JEANASIS休閒感抽繩刷毛長袖上衣-三色-1091304",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264870/0/639334661878530000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264870/0/639337311971570000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
   "min_price": 1412,
   "max_price": 2490,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人都喜歡它輕薄、保暖且易於疊搭的特點。很多人都說它輕便、穿著舒適，從秋冬可以長時間穿著，設計和顏色特別受歡迎。據說它的魅力還在於可以用拉繩調整款式，擴大搭配範圍。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 1890,
-    "to": 1412,
-    "amount": 478,
-    "pct": 25.3
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
   }
 }

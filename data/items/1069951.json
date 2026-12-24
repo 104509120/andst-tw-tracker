@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1890
     }
   ],
   "salepage_id": "12290298",
   "url": "https://www.dot-st.tw/SalePage/Index/12290298",
   "title": "JEANASIS俐落彈性修身直筒緊身長褲-二色-1069951",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290298/0/639319743227500000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290298/0/639337311978170000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2290,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚這雙鞋的高彈性和舒適性，許多人表示他們對鞋子的長度特別滿意，這非常適合矮個子。它具有優美的輪廓，因其能夠使雙腿看起來更纖細而廣受歡迎。腰圍尺寸存在個體差異，但許多人發現它們通常很容易活動，並且可以搭配從休閒到俐落的多種風格。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2690,
-    "to": 2290,
+    "date": "2026-12-24",
+    "from": 2290,
+    "to": 1890,
     "amount": 400,
-    "pct": 14.9
+    "pct": 17.5
   }
 }

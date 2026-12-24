@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 1290
+    },
+    {
+      "date": "2026-12-24",
+      "price": 990
     }
   ],
   "salepage_id": "12318190",
   "url": "https://www.dot-st.tw/SalePage/Index/12318190",
   "title": "Heather荷葉邊蕾絲拼接拿破崙風針織上衣-三色-1089081",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318190/0/639336178670700000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318190/0/639336999365830000?v=1",
+  "current_price": 990,
   "original_price": 2290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 2290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "【設計】\n光是穿起來就很好看♪\n淑女風格的針織品，飾有拿破崙細節。\n頸部飾有精緻蕾絲，下擺和袖口飾有褶邊。\n這是一款充滿成人甜味的主食。\n它的長度較短，可以整齊地穿戴，並具有前鉤設計。\n不只可以當上衣穿，單穿起來也非常好看。\n[造型]\n採用寬大迷你底褲和季節性材質。\n我們建議將靴子與淑女下裝搭配！\n只需將它新增到您平常的服裝中即可打造現代外觀\n本季推薦單品♪\n\n材質：主體：70% 聚酯纖維、22% 尼龍、8% 羊毛。蕾絲部分：90%尼龍，10%聚氨酯。\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2290,
-    "to": 1290,
-    "amount": 1000,
-    "pct": 43.7
+    "date": "2026-12-24",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

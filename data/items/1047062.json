@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1890
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1396
     }
   ],
   "salepage_id": "12091296",
   "url": "https://www.dot-st.tw/SalePage/Index/12091296",
   "title": "JEANASIS絲絨鬆緊腰寬版直筒長褲-三色-1047062",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12091296/0/639335454529500000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12091296/0/639337312594800000?v=1",
+  "current_price": 1396,
   "original_price": 3490,
-  "min_price": 1412,
+  "min_price": 1396,
   "max_price": 3490,
   "listed_date": "2026-08-21",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-24",
     "from": 1890,
-    "to": 1412,
-    "amount": 478,
-    "pct": 25.3
+    "to": 1396,
+    "amount": 494,
+    "pct": 26.1
   },
   "jp": {
     "checked_at": "2026-12-01",
