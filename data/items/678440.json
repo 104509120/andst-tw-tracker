@@ -30,13 +30,14 @@
     "pct": 30.0
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-24",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/678440/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "シンプルなシリコーン製のマルチストラップ。\nやわらかく、毎日使いたくなる付け心地です。\nチャック付きのポーチが付属しており、小物入れとしてもお使いいただけます。\n\n【使用方法】\n1.パーツのみをスマートフォンケースの充電口の穴に差し込みます 2.ケースにスマートフォンをセットします 3.ストラップをつけて完成",
-    "detail_source": "jsonld"
+    "detail_ja": "シンプルなシリコーン製のマルチストラップ。\nやわらかく、毎日使いたくなる付け心地です。\nチャック付きのポーチが付属しており、小物入れとしてもお使いいただけます。\n【使用方法】\n1.パーツのみをスマートフォンケースの充電口の穴に差し込みます\n2.ケースにスマートフォンをセットします\n3.ストラップをつけて完成\n\n素材：シリコーンゴム 亜鉛合金 ポリ塩化ビニル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }
