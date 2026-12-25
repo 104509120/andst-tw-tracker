@@ -23,7 +23,7 @@
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-26",
     "url": "https://www.dot-st.com/lepsim/disp/item/1074853/",
     "rendered": true,
     "parser_version": 3,
@@ -31,7 +31,8 @@
     "detail_ja": "MADE in JAPANのセラミックピアス\n・日本の職人ならではの丁寧な仕上がり。\n・セラミックポストを使用して肌にも優しいミニピアス。\n・プレゼントにもおすすめです！\n\n素材：表記なし",
     "detail_zh": "日本製造陶瓷耳環\n・日本工匠獨有的細緻加工。\n- 採用陶瓷柱的迷你耳環，對皮膚溫和。\n・推薦作為禮物！\n\n材質：無描述",
     "translator": "gtx",
-    "detail_source": "rendered"
+    "detail_source": "rendered",
+    "resolver_version": 2
   },
   "last_drop": {
     "date": "2026-12-16",

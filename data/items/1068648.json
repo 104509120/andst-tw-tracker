@@ -43,7 +43,7 @@
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-26",
     "url": "https://www.dot-st.com/lepsim/disp/item/1068648/",
     "rendered": true,
     "parser_version": 3,
@@ -51,7 +51,8 @@
     "detail_ja": "柔らかいコーデュロイ素材を使用したイージーパンツ\n軽くて着心地・動きやすいコーデュロイパンツです。\nサイズ調整ができるボタン付きなのでお子様の身長に合わせて調整が可能◎\n大人っぽいワイドシルエットなので、スウェットと合わせるスタイリングがおすすめです！\n\n素材：綿100%\n洗濯表示：ナチュラル08で計測しています。",
     "detail_source": "rendered",
     "detail_zh": "柔軟燈芯絨材質的休閒褲\n這些燈芯絨褲子重量輕、穿著舒適且易於移動。\n配有一個按鈕，可讓您調整尺寸，以便您可以調整它以適合您孩子的身高。\n輪廓成熟，寬大，建議搭配運動衫！\n\n材質：100% 棉\n洗滌說明：使用 Natural 08 測量。",
-    "translator": "gtx"
+    "translator": "gtx",
+    "resolver_version": 2
   },
   "last_drop": {
     "date": "2026-12-23",
