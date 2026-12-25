@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 700,
   "max_price": 700,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1048305/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "飾るように収納できる、アンティーク風ブックボックス\nアンティークな洋書を思わせる、世界地図モチーフのブックボックス。\n重厚感のあるカラーリングと繊細な地図デザインが、置くだけでお部屋のアクセントに。\nアクセサリーやメガネ、文房具など、散らかりやすい小物をすっきり収納できます。\n本棚やデスク、シェルフに飾りながら収納できる、実用性とインテリア性を兼ね備えたアイテムです。\nオリジナル インテリア アンティーク風 小物入れ イミテーションブック フェイクブック 小物入れ アクセサリーボックス オブジェ\n\n素材：MDF（中密度繊維板） ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

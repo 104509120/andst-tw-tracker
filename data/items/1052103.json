@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 903,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1052103/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "すっぽりと頭から耳まで包み込むフード風のデザインが今年らしい、トレンドライクなニットキャップ。\n耳当て部分から伸びる紐を結んだりそのまま垂らしたりと、スタイリングに合わせて着こなしのアレンジを楽しめます。\n被るだけで暖かさをしっかりキープしながら、秋冬のコーディネートに季節感とこなれ感をプラスしてくれる注目の防寒アイテムです。\n\n素材：ポリエステル76％ ナイロン12％ 羊毛9％ ポリウレタン3％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

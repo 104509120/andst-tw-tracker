@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 693,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1080654/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ふんわりとした温かみのあるシャギー素材とフロントの刺繍ロゴがアクセントになった、秋冬仕様のロゴキャップ。\nカジュアルになりがちなキャップスタイルに温もりとやわらかな印象をプラスし、秋冬のコーディネートを旬な表情に仕上げてくれます。\n深すぎず浅すぎない絶妙なフォルムで頭にすっきりとフィットし、デイリーのお出かけからアクティブなシーンまで幅広く重宝します。\n\n素材：ポリエステル50% アクリル30% ナイロン10% 羊毛10%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

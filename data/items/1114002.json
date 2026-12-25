@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1114002/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n異なるテイストの2本のラインを重ね合わせた、レイヤード風2連デザインネックレスです。\n1本で首元に奥行きと立体感が生まれ、シンプルなコーディネートのアクセントになります。\nアジャスター付きで長さ調整が可能です。\n\n素材：合金 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

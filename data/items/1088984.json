@@ -18,5 +18,17 @@
   "first_seen": "2026-12-25",
   "min_price": 1183,
   "max_price": 1690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1088984/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "たっぷりとしたドレープ感がこなれたフォルムを作り出すワンショルダーバッグ。\n体のラインに優しく寄り添う半月状のシルエットで、持つだけで旬なニュアンスプラスしてくれます。\nマチ幅があり収納力に優れているため、日常のお出かけから通勤・お出かけまで幅広く活躍します。\n\n素材：表地:合成皮革 裏地:ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "這款單肩包具有寬大的垂墜感，營造出成熟的造型。\n半月形的輪廓輕柔地貼合身體的線條，只要握住它，就會增添季節的微妙氣息。\n它具有寬大的角板和出色的儲存能力，因此可以用於從日常郊遊到通勤和外出的多種用途。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
+  }
 }

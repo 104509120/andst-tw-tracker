@@ -24,7 +24,13 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-11-27",
-    "status": "not_found"
+    "checked_at": "2026-12-25",
+    "status": "pending_render",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1048952/",
+    "rendered": false,
+    "parser_version": 3,
+    "detail_ja": "「乾きやすい・シワになりにくい・肌触りがいい」 ■素材■ ポリエステルと綿の混紡素材だから、 「乾きやすい・シワになりにくい・肌触りがいい」のイイトコ取り！\nさらにストレッチが効いているので、元気に走り回っても動きを邪魔しません。\n■デザイン■ ウエストゴムで穿きやすく、動きやすさも抜群なワイドパンツ。\nまるでスカートのようなフリルデザインは、元気いっぱいなお子様にぴったり。\nデイリーのおしゃれにも、お出かけにも大活躍する便利なアイテムです。\n\nKIDSサイズガイドはこちら KIDS展開店舗はこちら",
+    "detail_source": "jsonld"
   }
 }

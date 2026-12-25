@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1088688/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "なめらかな光沢をもつベロア素材にドット柄をあしらった、愛らしい巾着ミニポーチチャーム。\nカラビナが付いており、お持ちのバッグやベルトループに取り付けてアクセントとして楽しめます。\nリップやイヤホン、鍵などの小さな小物を可愛く収納でき、機能性とデザイン性を兼ね備えた優秀アイテムです。\n\n素材：表地：ポリエステル 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

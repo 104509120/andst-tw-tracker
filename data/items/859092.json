@@ -18,5 +18,15 @@
   "first_seen": "2026-12-25",
   "min_price": 2190,
   "max_price": 2190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/hare/disp/item/859092/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "HAREがオリジナルで金型から作製したローズモチーフリング2ピースセット。\n\nPOINT 存在感のあるバラモチーフと繊細なイバラモチーフがセットになったリング。\n可動式でサイズがご自身で調整可能な仕様なので、お好きな指に着用して頂けます。（最大で19号程度） 男女問わず付けられるデザインでプレゼントにもオススメのアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

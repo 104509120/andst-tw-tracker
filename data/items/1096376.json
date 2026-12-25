@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1096376/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "・「シナモロール」の大きなリボンでお耳を結んだ姿がポイントの\nみみむすびデザイン×ブルーオーロラエコバッグ\n・「シナモロール」のお耳にラインストーンがあしらわれたデザイン×ホワイトオーロラエコバッグ\n2種類のエコバッグチャーム。\nお顔にエコバッグが収納できるアイテムで、使わないときは\nBAGチャームとしてかわいく持ち運んでいただけます！\n星形のカラビナもさり気ないワンポイントに。\n◆サンリオキャラクターズコラボについて\n\"サンリオキャラクターズと一緒にPlay fashion!”\n第9弾コラボは『GLOBAL WORK』『LOWRYS FARM』『PAGEBOY』『repipi armario』『Andemiu』『Elura』『ALAND』『tiny tiny』『10C REPIPI』の9ブランドとand STオリジナル商品のコラボレーションアイテムが登場！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：本体:ポリエステル100% モチーフ:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

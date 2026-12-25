@@ -18,5 +18,15 @@
   "first_seen": "2026-12-25",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/133174/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アクセ感覚で楽しめる簡単デコレーション リボンモチーフがポイントのショルダーストラップ。\nスマホにはもちろん、ミニバッグやポーチ、パスケースなどに付け替えて、いつもの持ち物も雰囲気を変えて楽しめます！\nボリューム感のあるフリルが目を引き、シンプルコーデのアクセントにもおすすめです♪ ▼新作＆おすすめアイテムを紹介しています！▼ >>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand スタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う セルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが 毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\n■衣装協力：Heather >>公式WEBサイト\n\ntiny tiny ティニーティニー モバイルアクセサリー モバイルショルダー ストラップ リボン フリル ヒョウ柄 レオパード チェック柄",
+    "detail_source": "jsonld"
+  }
 }

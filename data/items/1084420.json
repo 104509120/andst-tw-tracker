@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 693,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1084420/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ベロアのような温かみのある毛羽感を楽しめるフロッキープリントを施したトートバッグ。\nすっきりとしたスクエアフォルムと長めの持ち手で、肩掛けしやすくデイリー使いに重宝します。\nA4サイズや書類がしっかり入る収納力を備え、通勤・通学サブバッグや日常のお出かけに最適です。\n\n素材：【ドットグレー(12)，千鳥チャコール(18)】 表地：再生繊維(セルロース) レーヨン 裏地：ポリエステル 【グリーンチェック(70)】 表地:綿 裏地:ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

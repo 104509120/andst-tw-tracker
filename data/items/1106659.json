@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 2290,
   "max_price": 2290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1106659/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "◆デザイン\nフロントロゴがインパクト大な甘めニット。\nロゴ部分はシャギー素材になっていてラメシャギーも\n混ざっているのできらきらふわふわ感がカワイイ。\n「シナモロール」の飛んでいるような姿がポイントのチャームがRの\n下についていてさり気ないワンポイントに！\nもちもちのニット素材で着心地抜群◎\nバックネック部分にはレピピロゴシルバープレート付き。\n◆素材\n肌触りがよくもちもちなニット素材。\n◆スタイリング\nゆるっとルーズなサイズ感なのでミニボトムを裾からチラ見せする\nあざとGIRLYな着こなしがオススメ！\n足元はレースアップブーツやエンジニアブーツがカワイイ。\n「シナモロール」がデザインされたルーズソックスやニーハイソックス、\nマフラー、イヤーマフなどと合わせるコーデもかわいくてオススメです♪\n◆サンリオキャラクターズコラボについて\n\"サンリオキャラクターズと一緒にPlay fashion!”\n第9弾コラボは『GLOBAL WORK』『LOWRYS FARM』『PAGEBOY』『repipi armario』『Andemiu』『Elura』『ALAND』『tiny tiny』『10C REPIPI』の9ブランドとand STオリジナル商品のコラボレーションアイテムが登場！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：ポリエステル80%・アクリル13%・ナイロン4%・ポリウレタン3%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

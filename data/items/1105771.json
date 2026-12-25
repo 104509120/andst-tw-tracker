@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1105771/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n立体感のあるお花モチーフが目を惹く、華やかな巾着バッグ。\n持っているだけでコーディネートのアクセントになる映えアイテムです。\n\n素材：表地：ポリエステル 裏地：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

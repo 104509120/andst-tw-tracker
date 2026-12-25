@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1064935/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "世界の名作をゆるいタッチでデザインした、人気のシリーズ。\n名作アートのプリントが映えるインテリア性の高いパブミラーです。\nMDF枠にリアルな木目調を施したデザインは、お部屋に置くだけでヴィンテージでおしゃれな雰囲気を演出。\n壁掛けとスタンドの便利な2WAY仕様なので、気軽に模様替えを楽しめます。ギフトにもおすすめ。\n※本製品は一点ずつ仕上がりに個体差があります。製品の特性としてご理解ください。\n▼その他、同シリーズのラインナップはこちら\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：MDF、ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

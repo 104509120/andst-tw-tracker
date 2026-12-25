@@ -18,5 +18,17 @@
   "first_seen": "2026-12-25",
   "min_price": 693,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1051112/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "思わず触れたくなるようなモコモコのファー素材が、シーズンムードをグッと高めてくれるバケットハット。\nすっぽりと深めに被れるシルエットで小顔効果も期待でき、プラスするだけで旬なスタイリングが完成します。\nシンプルなコーディネートのアクセントとしてはもちろん、秋冬の防寒対策やお出かけシーンにもぴったりのアイテムです。\n\n素材：ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "這款漁夫帽採用蓬鬆的毛皮材質製成，讓人忍不住想要觸控它，絕對會提升您的季節心情。\n輪廓完美貼合，讓臉看起來更小，只要穿上它，就能完成時尚造型。\n它不僅是簡單服裝的點綴，也是秋冬防寒和外出的完美選擇。\n\n材質：100%聚酯纖維"
+  }
 }

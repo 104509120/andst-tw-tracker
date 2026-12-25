@@ -18,5 +18,17 @@
   "first_seen": "2026-12-25",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1096501/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シーズンムード高まる2種類のマスコットチャーム。\n・「シナモロール」がマフラーを巻いたデザイン。\nお耳についたビジューと、ホワイトのリボンがとってもCUTE！\n・「シナモロール」がポンチョを着たデザイン。\nお耳がすっぽり覆われていて暖かそう♪胸元のリボンがワンポイントに。\nブルーのストラップ部分にはレピピのロゴ入りで 星形のカラビナは付け外しがしやすく見た目もかわいいのでさり気ないワンポイントに。\nBAGに付けて、お出かけに連れて行ってね。\n\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 第9弾コラボは『GLOBAL WORK』『LOWRYS FARM』『PAGEBOY』『repipi armario』『Andemiu』『Elura』『ALAND』『tiny tiny』『10C REPIPI』の9ブランドとand STオリジナル商品のコラボレーションアイテムが登場！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
+    "detail_zh": "兩種吉祥物吊飾可增強季節氣氛。\n・消音器上包裹著「Cinnamoroll」的設計。\n耳朵上的寶石和白色絲帶太可愛了！\n・「Cinnamoroll」穿著雨披的設計。\n耳朵完全被遮住了，看起來很溫暖♪胸前的緞帶是焦點。\n藍色錶帶上印有Repipi標誌，星形登山扣易於安裝和拆卸，看起來很可愛，成為休閒焦點。\n將其掛在包包上，外出時隨身攜帶。\n\n◆關於三麗鷗角色合作「與三麗鷗角色一起玩時尚！」的第九次合作收錄了「GLOBAL WORK」、「LOWRYS FARM」、「PAGEBOY」、「repipi armario」、「Andemiu」、「Elura」、「ALAND」、「tiny tiny」、「10C REPI」、「10C RE9」、「tiny tiny」、「10C REPI」、「10C RE9」、「tiny tiny」、「10C REPI」等商品的原始品牌合作！\n(c)2026 三麗鷗株式會社核准文號L664055",
+    "translator": "gtx",
+    "detail_source": "jsonld"
+  }
 }

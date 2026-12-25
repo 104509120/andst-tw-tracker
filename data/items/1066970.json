@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1066970/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "チャーム感覚で持ち歩けるカラビナ付きポーチ\nCAT BY CLIPのロゴとネコをあしらったカラビナ付きポーチ。\nカラビナ付きなので、バッグのハンドルやショルダーストラップにさっと付けられるのが嬉しいポイント。\n鍵やリップ、イヤホンなどの小物を収納できるマルチなアイテムです。\n是非、一緒に展開している\nロゴトートバッグ\nに付けてアクセントにしてください♪\n■原産国：中国\n※洗濯はお避け下さい。\n※濃色は色落ちすることがございます。\n-Animal Donation-\nネコを愛する気持ちがつなぐ、やさしいサイクル。\nCAT BY CLIPのアイテムは、1点お買い上げごとに10円、動物のしあわせのために活動する公益社団法人アニマル・ドネーションに寄付されます。\nスタディオクリップの犬猫基金＞＞＞\nCAT BY 猫 ネコ ポーチ カラビナ\n\n素材：表地：ポリエステル100% 裏地：ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

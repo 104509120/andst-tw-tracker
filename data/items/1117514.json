@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 1990,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1117514/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "暖かみのある柔らかいカットコールの素材のスカート\n【デザイン】\n伸縮性もあり、産前から産後まで着やすいスカートです。\nナローシルエットなので細見えし、スタイルアップが叶います！\n【スタイリング】\n・スウェットやチュニックと合わせるのがおすすめです◎\n\n素材：綿65％ ポリエステル34％ ポリウレタン1％\n洗濯表示：ナチュラル08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

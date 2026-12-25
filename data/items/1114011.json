@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1114011/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n質感の異なる2本のリングを組み合わせた、セットリングです。\n重ね付けはもちろん、別の指に分けて着用するなど、手元のスタイリングを自在に楽しめます。\nパール調ビーズと、艶やかなシルバーカラーのメタル素材を組み合わせが華やかさと洗礼された印象を両立します！\n\n素材：合金 樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

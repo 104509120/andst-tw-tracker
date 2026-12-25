@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 1190,
   "max_price": 1190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1096507/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "レオパード柄×「クロミ」のハードケース。\nインパクト大な大きいぬいぐるみ仕様の「クロミ」がデザインされたアイテム。\n長さ調節が可能なショルダー付きがポイントです◎\n柔らかい生地を使用しているので入れたものが傷つきにくい！\n内側には小物を収納できるポケットと12個のホルダー付きです。\nコーデのアクセントにもなるケースでかわいく持ち運んでいただけます♪\n◆サンリオキャラクターズコラボについて\n\"サンリオキャラクターズと一緒にPlay fashion!”\n第9弾コラボは『GLOBAL WORK』『LOWRYS FARM』『PAGEBOY』『repipi armario』『Andemiu』『Elura』『ALAND』『tiny tiny』『10C REPIPI』の9ブランドとand STオリジナル商品のコラボレーションアイテムが登場！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：ポリエステル EVA樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

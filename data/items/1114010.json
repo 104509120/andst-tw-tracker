@@ -18,5 +18,16 @@
   "first_seen": "2026-12-25",
   "min_price": 590,
   "max_price": 590,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-25",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lowrysfarm/disp/item/1114010/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "■デザイン■\n横長のオーバル型のストーンを中央に埋め込んだ、ぷっくりと厚みのあるボリュームリングです。\nリングアームから石座にかけて滑らかに一体化したデザインで、手元に存在感とカラーごとに異なる質感を楽しめます。\n\n素材：合金 模造石",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
