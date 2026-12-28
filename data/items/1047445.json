@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 868
+    },
+    {
+      "date": "2026-12-28",
+      "price": 620
     }
   ],
   "salepage_id": "12287571",
   "url": "https://www.dot-st.tw/SalePage/Index/12287571",
   "title": "niko and聖誕裝飾Xmas冰晶雪人LED擺飾-一色-1047445",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287571/0/639328380323400000?v=1",
-  "current_price": 868,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287571/0/639340488415830000?v=1",
+  "current_price": 620,
   "original_price": 1240,
-  "min_price": 868,
+  "min_price": 620,
   "max_price": 1240,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "LED 物件可輕鬆提升季節氣氛\n可愛的經典雪人，非常適合聖誕節。\n此尺寸非常適合在狹小的空間中展示，例如辦公桌周圍或入口通道。\n由於它是電池供電的，因此您可以使用它而不必擔心插座的位置。\n■使用電瓶：3顆AAA電池（另售）\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾\n\n材質：丙烯酸樹脂"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 1240,
-    "to": 868,
-    "amount": 372,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 868,
+    "to": 620,
+    "amount": 248,
+    "pct": 28.6
   }
 }

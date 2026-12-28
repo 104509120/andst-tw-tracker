@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 531
+    },
+    {
+      "date": "2026-12-28",
+      "price": 490
     }
   ],
   "salepage_id": "11777010",
   "url": "https://www.dot-st.tw/SalePage/Index/11777010",
-  "title": "LAKOLE男涼感重磅天竺棉T恤上衣-四色-654104",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11777010/0/639337105954530000?v=1",
-  "current_price": 531,
+  "title": "LAKOLE【網路限定價】男涼感重磅天竺棉T恤上衣-四色-654104",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11777010/0/639340482235000000?v=1",
+  "current_price": 490,
   "original_price": 590,
   "min_price": 412,
   "max_price": 590,
   "listed_date": "2026-05-07",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-28",
     "from": 531,
-    "to": 412,
-    "amount": 119,
-    "pct": 22.4
+    "to": 490,
+    "amount": 41,
+    "pct": 7.7
   },
   "jp": {
     "checked_at": "2026-12-01",

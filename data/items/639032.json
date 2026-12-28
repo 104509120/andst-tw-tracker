@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 996
+    },
+    {
+      "date": "2026-12-28",
+      "price": 827
     }
   ],
   "salepage_id": "12128431",
   "url": "https://www.dot-st.tw/SalePage/Index/12128431",
-  "title": "repipi armario後腰蝴蝶結設計丹寧直筒長褲-二色-639032",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128431/0/639336314066070000?v=1",
-  "current_price": 996,
+  "title": "repipi armario【網路限定價】後腰蝴蝶結設計丹寧直筒長褲-二色-639032",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12128431/0/639340535496270000?v=1",
+  "current_price": 827,
   "original_price": 2490,
-  "min_price": 912,
+  "min_price": 827,
   "max_price": 2490,
   "listed_date": "2026-09-03",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 912,
-    "amount": 378,
-    "pct": 29.3
+    "date": "2026-12-28",
+    "from": 996,
+    "to": 827,
+    "amount": 169,
+    "pct": 17.0
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 819
+    },
+    {
+      "date": "2026-12-28",
+      "price": 585
     }
   ],
   "salepage_id": "12256419",
   "url": "https://www.dot-st.tw/SalePage/Index/12256419",
   "title": "niko and動物主題2027年曆桌曆-一款-683920",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256419/0/639328379835200000?v=1",
-  "current_price": 819,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256419/0/639340488415830000?v=1",
+  "current_price": 585,
   "original_price": 1170,
-  "min_price": 819,
+  "min_price": 585,
   "max_price": 1170,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 1170,
-    "to": 819,
-    "amount": 351,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 819,
+    "to": 585,
+    "amount": 234,
+    "pct": 28.6
   }
 }

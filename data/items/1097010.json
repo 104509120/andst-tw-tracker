@@ -8,16 +8,20 @@
     {
       "date": "2026-12-16",
       "price": 1625
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1743
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "RAGEBLUE",
   "salepage_id": "12356851",
   "url": "https://www.dot-st.tw/SalePage/Index/12356851",
-  "title": "RAGEBLUE【網路限定價】女簡約落肩混羊毛短版針織上衣-三色-1097010",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12356851/0/639337244129670000?v=1",
-  "current_price": 1625,
+  "title": "RAGEBLUE女簡約落肩混羊毛短版針織上衣-三色-1097010",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12356851/0/639340485115170000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
   "first_seen": "2026-12-03",
   "min_price": 1625,

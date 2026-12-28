@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 540
+    },
+    {
+      "date": "2026-12-28",
+      "price": 378
     }
   ],
   "salepage_id": "11800817",
   "url": "https://www.dot-st.tw/SalePage/Index/11800817",
   "title": "niko and音樂播放器主題iPhone13/14/15手機殼-三色-641639",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11800817/0/639144543733370000?v=1",
-  "current_price": 540,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11800817/0/639340488415830000?v=1",
+  "current_price": 378,
   "original_price": 540,
-  "min_price": 540,
+  "min_price": 378,
   "max_price": 540,
   "listed_date": "2026-05-15",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 540,
+    "to": 378,
+    "amount": 162,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-22",
     "resolver_version": 2,

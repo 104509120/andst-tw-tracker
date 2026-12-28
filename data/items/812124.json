@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1050
+    },
+    {
+      "date": "2026-12-28",
+      "price": 735
     }
   ],
   "salepage_id": "12256456",
   "url": "https://www.dot-st.tw/SalePage/Index/12256456",
   "title": "niko and防寒保暖柔軟紋路抱枕靠墊-二色-812124",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256456/0/639312977125070000?v=1",
-  "current_price": 1050,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256456/0/639340488415830000?v=1",
+  "current_price": 735,
   "original_price": 1050,
-  "min_price": 1050,
+  "min_price": 735,
   "max_price": 1050,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "享受採用柔軟材質打造的秋冬內裝\n蓬鬆的坐墊，讓人忍不住想碰它。\n不同堆積和紋理的材料組合創造出富有表現力的邊框設計。\n蓬鬆的外觀和三維材料使其成為您客廳或臥室的亮點。\n背面採用簡單素色的設計，關鍵在於正反兩面都能享受不同的氛圍。\n尺寸為 45 x 45 公分，易於使用，建議不僅可以將其放置在沙發或床上，還可以用作靠墊。\n有黑色和米色兩種顏色可供選擇，您可以根據房間的品味進行選擇。\n點選此處檢視溫暖配件清單！\n>>點選此處檢視 ST 應用程式\n>>瀏覽器請點這裡\n原創室內沙發毛皮客廳蟒蛇靠背\n\n材質：主體：100% 聚酯纖維 填充物：100% 聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1050,
+    "to": 735,
+    "amount": 315,
+    "pct": 30.0
+  }
 }

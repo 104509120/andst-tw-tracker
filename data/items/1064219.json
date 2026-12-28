@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 676
+    },
+    {
+      "date": "2026-12-28",
+      "price": 590
     }
   ],
   "salepage_id": "12181285",
   "url": "https://www.dot-st.tw/SalePage/Index/12181285",
-  "title": "LAKOLE男率性寬鬆CPO牛仔丹寧外套-二色-1064219",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181285/0/639337105954530000?v=1",
-  "current_price": 676,
+  "title": "LAKOLE【網路限定價】男率性寬鬆CPO牛仔丹寧外套-二色-1064219",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181285/0/639340669112300000?v=1",
+  "current_price": 590,
   "original_price": 1690,
-  "min_price": 612,
+  "min_price": 590,
   "max_price": 1690,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1014,
-    "to": 612,
-    "amount": 402,
-    "pct": 39.6
+    "date": "2026-12-28",
+    "from": 676,
+    "to": 590,
+    "amount": 86,
+    "pct": 12.7
   },
   "jp": {
     "checked_at": "2026-12-01",

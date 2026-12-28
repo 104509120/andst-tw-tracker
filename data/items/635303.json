@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 680
+    },
+    {
+      "date": "2026-12-28",
+      "price": 476
     }
   ],
   "salepage_id": "11695062",
   "url": "https://www.dot-st.tw/SalePage/Index/11695062",
   "title": "niko and原創BILLY熊不鏽鋼保溫瓶480ml-二色-635303",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11695062/0/639300883546370000?v=1",
-  "current_price": 680,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11695062/0/639340488415830000?v=1",
+  "current_price": 476,
   "original_price": 680,
-  "min_price": 680,
+  "min_price": 476,
   "max_price": 680,
   "listed_date": "2026-04-09",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 680,
+    "to": 476,
+    "amount": 204,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

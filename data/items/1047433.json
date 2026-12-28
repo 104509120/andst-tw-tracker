@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-28",
+      "price": 133
     }
   ],
   "salepage_id": "12272742",
   "url": "https://www.dot-st.tw/SalePage/Index/12272742",
   "title": "niko and居酒屋菜單主題記事便條紙-二款-1047433",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272742/0/639335437782330000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272742/0/639340488414470000?v=1",
+  "current_price": 133,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 133,
   "max_price": 190,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "感覺就像居酒屋！俏皮的記事本 原創記事本，以酒吧中發現的物品為主題。\n豎式是類似鈔票的獨特設計，橫式是收據。\n只需寫一個小備忘錄或訊息，您通常的備忘錄就會感覺像一個酒吧。\n如果與居酒屋同系列的商品搭配使用，會更添氣氛◎是一款有趣的文具，適合日常使用，也適合作為小禮物。\n\n原創居酒屋文具便條獨特的收據昭和復古",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 190,
+    "to": 133,
+    "amount": 57,
+    "pct": 30.0
+  }
 }

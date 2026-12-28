@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 189
+    },
+    {
+      "date": "2026-12-28",
+      "price": 135
     }
   ],
   "salepage_id": "12283269",
   "url": "https://www.dot-st.tw/SalePage/Index/12283269",
   "title": "niko and聖誕裝飾Xmas星星雪人雪花玻璃吊飾S-二色-903629",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283269/0/639328380136770000?v=1",
-  "current_price": 189,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283269/0/639340488415830000?v=1",
+  "current_price": 135,
   "original_price": 270,
-  "min_price": 189,
+  "min_price": 135,
   "max_price": 270,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "聖誕節玻璃圖案裝飾品\n戴著帽子的雪人的可愛裝飾品，可以增強季節的氣氛。\n非常適合尋找獨特商品的人◎\n與其他裝飾品組合，享受您自己的裝飾。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾玻璃裝飾品裝飾雪人\n\n材質：玻璃"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 270,
-    "to": 189,
-    "amount": 81,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 189,
+    "to": 135,
+    "amount": 54,
+    "pct": 28.6
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 462
+    },
+    {
+      "date": "2026-12-28",
+      "price": 330
     }
   ],
   "salepage_id": "12282333",
   "url": "https://www.dot-st.tw/SalePage/Index/12282333",
   "title": "niko and聖誕裝飾Xmas迷你裝飾吊飾六入組-二色-1049185",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282333/0/639335437933730000?v=1",
-  "current_price": 462,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282333/0/639340488415830000?v=1",
+  "current_price": 330,
   "original_price": 660,
-  "min_price": 462,
+  "min_price": 330,
   "max_price": 660,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "與 niko 和...裝飾品一起享受屬於您自己的聖誕節！\n包含 6 個小裝飾品的套裝！\n我們有一系列獨特的圖案，例如聖誕老人和雪人，可以增強您的聖誕氣氛。\n請與 niko and ... 樹和室內裝飾一起享受。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾品聖誕老人雪人迷你尺寸套裝\n\n材質： 樹脂"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 660,
-    "to": 462,
-    "amount": 198,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 462,
+    "to": 330,
+    "amount": 132,
+    "pct": 28.6
   }
 }

@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 596
+    },
+    {
+      "date": "2026-12-28",
+      "price": 527
     }
   ],
   "salepage_id": "12268762",
   "url": "https://www.dot-st.tw/SalePage/Index/12268762",
-  "title": "repipi armario童假兩件一字領針織上衣-三色-849891",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268762/0/639336314066070000?v=1",
-  "current_price": 596,
+  "title": "repipi armario【網路限定價】童假兩件一字領針織上衣-三色-849891",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268762/0/639340488778970000?v=1",
+  "current_price": 527,
   "original_price": 1490,
-  "min_price": 596,
+  "min_price": 527,
   "max_price": 1490,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "detail_zh": "◆設計\n層次感十足的針織衫，讓你看起來成熟穩重。\n它採用露肩設計，是一款只需一件即可完成的疊搭單品。\n您可以放心穿戴，不用擔心它會脫落。\n10 前面部分重疊\n印有10C Repipi標誌的心形紐帶是亮點，可愛♪\n袖子的寬鬆度恰到好處，寬鬆又可愛。\n它是用肋骨固定的，所以看起來不會馬虎。\n◆材質\n舒適薄而柔軟的針織材質。\n◆造型\n搭配厚重的百褶裙，很有學生妹的造型，\n迷你下裝和寬鬆襪子的甜美少女裝。\n我們建議將其與牛仔褲和靴子或厚底單品搭配，打造出姐妹裝。\n髮圈、髮夾、髮帶等髮飾也能顯得可愛◎\n☆附名牌\n這樣它就可以作為二手貨長期穿戴或作為禮物贈送。\n採用鏤空線條設計。\n\n材質：主體：70% 人造絲，30% 聚酯纖維 羅紋：60% 人造絲，25% 聚酯纖維，15% 尼龍\n洗滌說明：灰色 15 號尺寸。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 790,
-    "to": 596,
-    "amount": 194,
-    "pct": 24.6
+    "date": "2026-12-28",
+    "from": 596,
+    "to": 527,
+    "amount": 69,
+    "pct": 11.6
   }
 }

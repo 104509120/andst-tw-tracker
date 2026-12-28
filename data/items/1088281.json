@@ -4,21 +4,31 @@
     {
       "date": "2026-12-24",
       "price": 1014
+    },
+    {
+      "date": "2026-12-28",
+      "price": 790
     }
   ],
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "salepage_id": "12256598",
   "url": "https://www.dot-st.tw/SalePage/Index/12256598",
-  "title": "LAKOLE女落肩寬鬆雙拉鍊夾克外套-三色-1088281",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256598/0/639336181618370000?v=1",
-  "current_price": 1014,
+  "title": "LAKOLE【跨年限定價】女落肩寬鬆雙拉鍊夾克外套-三色-1088281",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256598/0/639340482235000000?v=1",
+  "current_price": 790,
   "original_price": 1690,
   "first_seen": "2026-12-24",
-  "min_price": 1014,
+  "min_price": 790,
   "max_price": 1690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1014,
+    "to": 790,
+    "amount": 224,
+    "pct": 22.1
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

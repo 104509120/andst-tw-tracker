@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 996
+    },
+    {
+      "date": "2026-12-28",
+      "price": 927
     }
   ],
   "salepage_id": "12041324",
   "url": "https://www.dot-st.tw/SalePage/Index/12041324",
-  "title": "repipi armario童丹寧胸前拉鍊背心可拆式吊帶短褲-二色-1052790",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041324/0/639336314066070000?v=1",
-  "current_price": 996,
+  "title": "repipi armario【網路限定價】童丹寧胸前拉鍊背心可拆式吊帶短褲-二色-1052790",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12041324/0/639340488778970000?v=1",
+  "current_price": 927,
   "original_price": 2490,
-  "min_price": 955,
+  "min_price": 927,
   "max_price": 2490,
   "listed_date": "2026-08-05",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 996,
+    "to": 927,
+    "amount": 69,
+    "pct": 6.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

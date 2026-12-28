@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 597
+    },
+    {
+      "date": "2026-12-28",
+      "price": 490
     }
   ],
   "salepage_id": "12256597",
   "url": "https://www.dot-st.tw/SalePage/Index/12256597",
-  "title": "LAKOLE男洗鍊簡約開襟抗皺罩衫外套-三色-1086576",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256597/0/639337105954530000?v=1",
-  "current_price": 597,
+  "title": "LAKOLE【網路限定價】男洗鍊簡約開襟抗皺罩衫外套-三色-1086576",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256597/0/639340482235000000?v=1",
+  "current_price": 490,
   "original_price": 1990,
-  "min_price": 512,
+  "min_price": 490,
   "max_price": 1990,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人欣賞簡單且易於搭配的設計。材質輕盈柔軟，深受人們喜愛，是換季時的實用單品。金屬按鈕營造出優雅的氛圍，也得到了許多評論的支援。特別是，許多人發現它很容易用作寬鬆的罩衫。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 995,
-    "to": 512,
-    "amount": 483,
-    "pct": 48.5
+    "date": "2026-12-28",
+    "from": 597,
+    "to": 490,
+    "amount": 107,
+    "pct": 17.9
   }
 }

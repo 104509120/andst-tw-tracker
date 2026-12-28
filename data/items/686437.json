@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 180
+    },
+    {
+      "date": "2026-12-28",
+      "price": 126
     }
   ],
   "salepage_id": "12272762",
   "url": "https://www.dot-st.tw/SalePage/Index/12272762",
   "title": "niko and華麗玻璃串珠杯墊-二色-686437",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272762/0/639325088008870000?v=1",
-  "current_price": 180,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272762/0/639340488414470000?v=1",
+  "current_price": 126,
   "original_price": 180,
-  "min_price": 180,
+  "min_price": 126,
   "max_price": 180,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "閃閃發光的珠子照亮了你的桌子。\n存在感很強的杯墊，色彩繽紛、酷炫的珠子。\n玻璃珠特有的優雅光澤將為您的餐桌或書桌增添光彩，只需放置它，設計就會成為亮點。\n它不僅可以用作玻璃杯和馬克杯的杯墊，還可以用作配件和鑰匙等小物品的託盤。即使不使用時，您也可以將其作為室內裝飾的一部分。\n\n原創禮物禮物珠杯墊手工餐具玻璃墊配件託盤",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 180,
+    "to": 126,
+    "amount": 54,
+    "pct": 30.0
+  }
 }

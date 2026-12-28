@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 434
+    },
+    {
+      "date": "2026-12-28",
+      "price": 310
     }
   ],
   "salepage_id": "12282332",
   "url": "https://www.dot-st.tw/SalePage/Index/12282332",
   "title": "niko and聖誕裝飾Xmas冰晶造型LED吊飾擺飾-二色-1047444",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282332/0/639328380116200000?v=1",
-  "current_price": 434,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282332/0/639340488415830000?v=1",
+  "current_price": 310,
   "original_price": 620,
-  "min_price": 434,
+  "min_price": 310,
   "max_price": 620,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "帶 LED 燈的裝飾品，照亮聖誕節和派對\n可愛的雪人裝飾品，內建彩色 LED。\n推薦給那些對標準裝飾品不滿意的人◎\n它使用 3 顆紐扣電池，並且沒有電線，因此可以將其與其他裝飾品混合，並按照您的喜好進行裝飾！\n■使用電池：LR44型扣板電池×3\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾裝飾閃亮\n\n材質：丙烯酸樹脂"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 620,
-    "to": 434,
-    "amount": 186,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 434,
+    "to": 310,
+    "amount": 124,
+    "pct": 28.6
   }
 }

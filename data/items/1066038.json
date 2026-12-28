@@ -4,19 +4,23 @@
     {
       "date": "2026-11-25",
       "price": 700
+    },
+    {
+      "date": "2026-12-28",
+      "price": 490
     }
   ],
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "salepage_id": "12256465",
   "url": "https://www.dot-st.tw/SalePage/Index/12256465",
   "title": "niko and防寒保暖毛絨坐墊-二色-1066038",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256465/0/639312977126630000?v=1",
-  "current_price": 700,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256465/0/639340488415830000?v=1",
+  "current_price": 490,
   "original_price": 700,
   "first_seen": "2026-11-25",
-  "min_price": 700,
+  "min_price": 490,
   "max_price": 700,
   "jp": {
     "checked_at": "2026-12-27",
@@ -30,5 +34,11 @@
     "detail_zh": "用蓬鬆的人造毛皮為您的房間增添溫暖的氣息。\n原廠椅墊，配有蓬鬆的刷毛和令人印象深刻的隨機配色方案。\n填充物採用聚氨酯泡沫，可作為餐椅、辦公椅等座面的補充。\n另一個不錯的功能是防滑。\n它有黑色和棕色兩種顏色可供選擇，可與從自然到現代的各種室內裝飾融為一體。\n我們還建議將其與相同設計的毛皮布料搭配，以獲得凝聚力的外觀。\n*圖案的呈現方式存在個體差異。\n點選此處檢視溫暖配件清單！\n＞＞點選此處檢視 ST 應用程式 ＞＞點選此處檢視瀏覽器\n\n原廠人造內裝座墊椅墊人造毛皮生活餐廳翻新座墊防滑",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 700,
+    "to": 490,
+    "amount": 210,
+    "pct": 30.0
+  }
 }

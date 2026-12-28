@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 825
+    },
+    {
+      "date": "2026-12-28",
+      "price": 990
     }
   ],
   "salepage_id": "12237939",
   "url": "https://www.dot-st.tw/SalePage/Index/12237939",
-  "title": "LOWRYS FARM【網路限定價】女撞色羅紋長版針上衣罩衫-四色-680217",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237939/0/639337289186800000?v=1",
-  "current_price": 825,
+  "title": "LOWRYS FARM女撞色羅紋長版針上衣罩衫-四色-680217",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237939/0/639340488128530000?v=1",
+  "current_price": 990,
   "original_price": 1990,
   "min_price": 825,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 406
+    },
+    {
+      "date": "2026-12-28",
+      "price": 290
     }
   ],
   "salepage_id": "12281437",
   "url": "https://www.dot-st.tw/SalePage/Index/12281437",
   "title": "niko and聖誕裝飾Xmas閃閃金邊吊飾-三款-894590",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281437/0/639328380068530000?v=1",
-  "current_price": 406,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281437/0/639340488415830000?v=1",
+  "current_price": 290,
   "original_price": 580,
-  "min_price": 406,
+  "min_price": 290,
   "max_price": 580,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 580,
-    "to": 406,
-    "amount": 174,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 406,
+    "to": 290,
+    "amount": 116,
+    "pct": 28.6
   }
 }

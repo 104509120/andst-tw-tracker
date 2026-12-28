@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1014
+    },
+    {
+      "date": "2026-12-28",
+      "price": 790
     }
   ],
   "salepage_id": "12256570",
   "url": "https://www.dot-st.tw/SalePage/Index/12256570",
-  "title": "LAKOLE女可愛配色蓬鬆柔軟開襟罩衫外套-四色-893633",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256570/0/639334591327630000?v=1",
-  "current_price": 1014,
+  "title": "LAKOLE【跨年限定價】女可愛配色蓬鬆柔軟開襟罩衫外套-四色-893633",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256570/0/639340669149100000?v=1",
+  "current_price": 790,
   "original_price": 1690,
-  "min_price": 912,
+  "min_price": 790,
   "max_price": 1690,
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人第一眼就愛上它的設計和顏色，尤其欣賞它的可愛和舒適。它因其超大和寬鬆的款式而廣受歡迎，而且還因其保暖性而吸引人。有人說，色彩搭配很有趣，預計會成為冬季搭配的單品。它也因其不易起毛球和柔軟的材質而廣受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1183,
-    "to": 912,
-    "amount": 271,
-    "pct": 22.9
+    "date": "2026-12-28",
+    "from": 1014,
+    "to": 790,
+    "amount": 224,
+    "pct": 22.1
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 112
+    },
+    {
+      "date": "2026-12-28",
+      "price": 80
     }
   ],
   "salepage_id": "12281436",
   "url": "https://www.dot-st.tw/SalePage/Index/12281436",
   "title": "niko and聖誕裝飾Xmas閃閃亮片雪花吊飾-二色-865828",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281436/0/639328380066700000?v=1",
-  "current_price": 112,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281436/0/639340488415830000?v=1",
+  "current_price": 80,
   "original_price": 160,
-  "min_price": 112,
+  "min_price": 80,
   "max_price": 160,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 160,
-    "to": 112,
-    "amount": 48,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 112,
+    "to": 80,
+    "amount": 32,
+    "pct": 28.6
   }
 }

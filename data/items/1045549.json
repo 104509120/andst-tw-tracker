@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 250
+    },
+    {
+      "date": "2026-12-28",
+      "price": 175
     }
   ],
   "salepage_id": "12272769",
   "url": "https://www.dot-st.tw/SalePage/Index/12272769",
   "title": "niko and復古紐約藝術風格玻璃鑰匙圈-一款-1045549",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272769/0/639289813392770000?v=1",
-  "current_price": 250,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272769/0/639340488414470000?v=1",
+  "current_price": 175,
   "original_price": 250,
-  "min_price": 250,
+  "min_price": 175,
   "max_price": 250,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_zh": "捕捉紐約復古藝術氣息的玻璃鑰匙鏈\n帶有紐約圖案的原創玻璃鑰匙圈。\n豐滿立體的玻璃部件襯托出復古的圖形。\n另一點是，您可以享受正面和背面不同的設計。\n掛在鑰匙、包包、小包上，增添一點特色◎\n原廠鑰匙圈鑰匙吊飾帶紐約\n\n材質：玻璃鐵鋅合金",
     "review_zh": "優點\n很多人說玻璃設計可愛，有復古感，時尚。許多人都被它圓潤的形狀和恰到好處的尺寸所吸引，尤其受到喜歡紐約的人的歡迎。許多人將其掛在包或揹包上使用，其良好的設計脫穎而出。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 250,
+    "to": 175,
+    "amount": 75,
+    "pct": 30.0
+  }
 }

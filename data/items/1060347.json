@@ -12,19 +12,23 @@
     {
       "date": "2026-12-15",
       "price": 1141
+    },
+    {
+      "date": "2026-12-28",
+      "price": 815
     }
   ],
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "salepage_id": "12287578",
   "url": "https://www.dot-st.tw/SalePage/Index/12287578",
   "title": "niko and聖誕裝飾Xmas聖誕樹LED壁掛毯-一色-1060347",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287578/0/639328380334770000?v=1",
-  "current_price": 1141,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287578/0/639340488415830000?v=1",
+  "current_price": 815,
   "original_price": 1630,
   "first_seen": "2026-11-25",
-  "min_price": 1141,
+  "min_price": 815,
   "max_price": 1630,
   "jp": {
     "checked_at": "2026-12-23",
@@ -39,10 +43,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 1304,
-    "to": 1141,
-    "amount": 163,
-    "pct": 12.5
+    "date": "2026-12-28",
+    "from": 1141,
+    "to": 815,
+    "amount": 326,
+    "pct": 28.6
   }
 }

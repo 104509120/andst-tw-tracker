@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-28",
+      "price": 95
     }
   ],
   "salepage_id": "12281408",
   "url": "https://www.dot-st.tw/SalePage/Index/12281408",
   "title": "niko and聖誕裝飾Xmas插畫圖案圓球裝飾吊飾7cm-三色-675759",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281408/0/639311265725730000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281408/0/639340488415830000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "帶有可愛插圖的可愛裝飾品，為聖誕節增添光彩 每種顏色都有不同插圖的可愛裝飾品！\n由於它是由輕質紙材料製成，因此即使在有兒童和寵物的家庭中也可以安全使用。\n與其他裝飾品組合，享受您自己的裝飾。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品 ＞＞聖誕樹 ＞＞樹裝飾/花環 ＞＞球裝飾品 ＞＞ 主題裝飾品 ＞＞物件/雪球 ＞＞[點選此處檢視瀏覽器版本]\n\n聖誕節室內展示裝飾裝飾",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 190,
+    "to": 95,
+    "amount": 95,
+    "pct": 50.0
+  }
 }

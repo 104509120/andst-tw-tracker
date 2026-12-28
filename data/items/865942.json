@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 270
+    },
+    {
+      "date": "2026-12-28",
+      "price": 189
     }
   ],
   "salepage_id": "12272766",
   "url": "https://www.dot-st.tw/SalePage/Index/12272766",
   "title": "niko and迷你相撲選手彩繪筷架-二色-865942",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272766/0/639289813218400000?v=1",
-  "current_price": 270,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272766/0/639340488414470000?v=1",
+  "current_price": 189,
   "original_price": 270,
-  "min_price": 270,
+  "min_price": 189,
   "max_price": 270,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "由相撲力士支撐的可愛筷架 相撲力士已縮小至迷你尺寸，現在可用作筷架。\n我們建議與您的伴侶一起使用不同的顏色，或將兩種顏色搭配在一起作為禮物。難以形容的表達和獨特的設計將使日常用餐變得更加有趣。\n\n原廠筷架相撲餐具架餐具餐具日式",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 270,
+    "to": 189,
+    "amount": 81,
+    "pct": 30.0
+  }
 }

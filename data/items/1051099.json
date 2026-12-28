@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1480
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1036
     }
   ],
   "salepage_id": "12272743",
   "url": "https://www.dot-st.tw/SalePage/Index/12272743",
   "title": "niko and老虎主題防寒保暖毛毯-二色-1051099",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272743/0/639324240863330000?v=1",
-  "current_price": 1480,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272743/0/639340488415830000?v=1",
+  "current_price": 1036,
   "original_price": 1480,
-  "min_price": 1480,
+  "min_price": 1036,
   "max_price": 1480,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "流行的設計現在可以作為毯子使用！\n適合寒冷天氣的時尚又保暖的單品 ◎ 採用流行的虎墊設計的毯子。\n它獨特而可愛，足以讓你想撫摸它！\n即使不使用時，也可以放在沙發或床上，為室內裝潢增色不少。 ◎我們也建議將其與同設計的熱水瓶蓋組合使用！\n點選此處檢視溫暖配件清單！\n＞＞點選此處檢視 ST 應用程式 ＞＞點選此處檢視瀏覽器\n\n毯子防寒丟客廳沙發老虎動物戶外床禮物保暖物品丟多布禮物",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1480,
+    "to": 1036,
+    "amount": 444,
+    "pct": 30.0
+  }
 }

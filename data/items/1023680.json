@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 203
+    },
+    {
+      "date": "2026-12-28",
+      "price": 145
     }
   ],
   "salepage_id": "12256422",
   "url": "https://www.dot-st.tw/SalePage/Index/12256422",
   "title": "niko and簡約便攜迷你2027月記事手帳-二色-1023680",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256422/0/639337188195570000?v=1",
-  "current_price": 203,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256422/0/639340488415830000?v=1",
+  "current_price": 145,
   "original_price": 290,
-  "min_price": 203,
+  "min_price": 145,
   "max_price": 290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 290,
-    "to": 203,
-    "amount": 87,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 203,
+    "to": 145,
+    "amount": 58,
+    "pct": 28.6
   }
 }

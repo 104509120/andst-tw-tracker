@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1010
+    },
+    {
+      "date": "2026-12-28",
+      "price": 707
     }
   ],
   "salepage_id": "12256460",
   "url": "https://www.dot-st.tw/SalePage/Index/12256460",
   "title": "niko and防寒保暖毛絨絨室內拖鞋-二色-1049927",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256460/0/639283525899400000?v=1",
-  "current_price": 1010,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256460/0/639340488415830000?v=1",
+  "current_price": 707,
   "original_price": 1010,
-  "min_price": 1010,
+  "min_price": 707,
   "max_price": 1010,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "蓬鬆的圍巾讓您的雙腳保持溫暖舒適。\nRoom 鞋具有季節性情緒，採用溫暖材料製成。\n腳趾區域採用類似麂皮的布料，衣領內側採用蓬鬆的蟒蛇材質，營造出溫暖的設計。\n專為包裹雙腳而設計，非常適合在家放鬆。\n另一個很棒的特點是它可以清洗，因此您可以在家中清洗。\n男女皆宜且易於使用的設計使其非常適合與您的家人或伴侶搭配不同顏色，或作為禮物！\n點選此處檢視溫暖配件清單！\n>>點選此處檢視 ST 應用程式\n>>瀏覽器請點這裡\n原創室內拖鞋室內鞋新生活可水洗抗菌除臭除臭室內鞋可水洗除臭鞋毛絨\n\n材質： 主體： 合成皮革 中間： 100% 聚酯纖維 鞋底材質： 合成皮革"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1010,
+    "to": 707,
+    "amount": 303,
+    "pct": 30.0
+  }
 }

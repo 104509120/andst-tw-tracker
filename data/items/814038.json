@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1245
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1090
     }
   ],
   "salepage_id": "12289967",
   "url": "https://www.dot-st.tw/SalePage/Index/12289967",
-  "title": "LAKOLE男經典復古獵裝夾克外套-四色-814038",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289967/0/639337161543830000?v=1",
-  "current_price": 1245,
+  "title": "LAKOLE【網路限定價】男經典復古獵裝夾克外套-四色-814038",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12289967/0/639340482231800000?v=1",
+  "current_price": 1090,
   "original_price": 2490,
-  "min_price": 1212,
+  "min_price": 1090,
   "max_price": 2490,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人稱讚其物超所值和設計之美，尤其是溫暖和輕盈。據說它很有吸引力，因為它很舒適並且可以輕鬆穿著。很多人都說領子的設計和顏色很好看，很適合搭配各種風格。特別受歡迎的是，您可以將衣領翻起並改變穿著方式。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1494,
-    "to": 1212,
-    "amount": 282,
-    "pct": 18.9
+    "date": "2026-12-28",
+    "from": 1245,
+    "to": 1090,
+    "amount": 155,
+    "pct": 12.4
   }
 }

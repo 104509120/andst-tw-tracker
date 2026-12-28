@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 745
+    },
+    {
+      "date": "2026-12-28",
+      "price": 590
     }
   ],
   "salepage_id": "12223387",
   "url": "https://www.dot-st.tw/SalePage/Index/12223387",
-  "title": "LAKOLE男復古亨利領假兩件設計上衣-三色-1051134",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12223387/0/639337105954530000?v=1",
-  "current_price": 745,
+  "title": "LAKOLE【網路限定價】男復古亨利領假兩件設計上衣-三色-1051134",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12223387/0/639340482235000000?v=1",
+  "current_price": 590,
   "original_price": 1490,
-  "min_price": 712,
+  "min_price": 590,
   "max_price": 1490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 894,
-    "to": 712,
-    "amount": 182,
-    "pct": 20.4
+    "date": "2026-12-28",
+    "from": 745,
+    "to": 590,
+    "amount": 155,
+    "pct": 20.8
   },
   "jp": {
     "checked_at": "2026-12-24",

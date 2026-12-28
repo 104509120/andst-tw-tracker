@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 250
+    },
+    {
+      "date": "2026-12-28",
+      "price": 175
     }
   ],
   "salepage_id": "12272761",
   "url": "https://www.dot-st.tw/SalePage/Index/12272761",
   "title": "niko and復刻復古圖案鑰匙圈-三款-680076",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272761/0/639311265703800000?v=1",
-  "current_price": 250,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272761/0/639340488414470000?v=1",
+  "current_price": 175,
   "original_price": 250,
-  "min_price": 250,
+  "min_price": 175,
   "max_price": 250,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_zh": "復古設計，讓你享受每個細節\n以微型尺寸再現復古圖案的鑰匙圈。\n包括電話、相機和打字機在內的設計都非常注重細節。\n只需將它掛在您的包或鑰匙上即可增添俏皮氣息。\n此商品不僅適合送給自己，也適合作為小禮物。\n原創 Nicologo 鑰匙圈鑰匙吊飾迷你肩帶昭和復古\n\n材質： 樹脂 不鏽鋼",
     "review_zh": "優點\n許多人覺得復古相機的設計很可愛，並且欣賞它的時尚感。特別是其堅固且可以作為手辦欣賞而深受人們的喜愛。許多人也把它掛在包包或鑰匙包上，作為一種獨特的裝飾。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 250,
+    "to": 175,
+    "amount": 75,
+    "pct": 30.0
+  }
 }

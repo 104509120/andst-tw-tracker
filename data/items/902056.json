@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 1225
+    },
+    {
+      "date": "2026-12-28",
+      "price": 875
     }
   ],
   "salepage_id": "12283266",
   "url": "https://www.dot-st.tw/SalePage/Index/12283266",
   "title": "niko and聖誕裝飾Xmas天然草木星星花圈吊飾-一色-902056",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283266/0/639328380131070000?v=1",
-  "current_price": 1225,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283266/0/639340488415830000?v=1",
+  "current_price": 875,
   "original_price": 1750,
-  "min_price": 1225,
+  "min_price": 875,
   "max_price": 1750,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "非常適合那些尋找獨特花環的人！\n使用天然材料的正宗租賃\n以彩色球為焦點的星形花環。\n這是一種時尚的設計，充分利用了天然材料的獨特品味，並具有手工製作的感覺。\n即使你沒有地方放一棵樹，例如玄關、客廳，你也可以輕鬆裝飾它，一定會活躍節日氣氛。\n裝在特別設計的盒子裡♪\n不使用時，可緊湊存放，儲存至下個季節。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾聖誕花圈花圈入口客廳\n\n材質：松果、天然植物、塑膠、聚乙烯泡沫"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 1750,
-    "to": 1225,
-    "amount": 525,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 1225,
+    "to": 875,
+    "amount": 350,
+    "pct": 28.6
   }
 }

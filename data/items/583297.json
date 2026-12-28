@@ -24,26 +24,30 @@
     {
       "date": "2026-12-23",
       "price": 476
+    },
+    {
+      "date": "2026-12-28",
+      "price": 427
     }
   ],
   "salepage_id": "11357210",
   "url": "https://www.dot-st.tw/SalePage/Index/11357210",
-  "title": "repipi armario童附有D型環百褶剪裁短裙-六色-583297",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11357210/0/639336314066070000?v=1",
-  "current_price": 476,
+  "title": "repipi armario【網路限定價】童附有D型環百褶剪裁短裙-六色-583297",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11357210/0/639340535467000000?v=1",
+  "current_price": 427,
   "original_price": 1190,
-  "min_price": 476,
+  "min_price": 427,
   "max_price": 1190,
   "listed_date": "2025-11-27",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-23",
-    "from": 790,
-    "to": 476,
-    "amount": 314,
-    "pct": 39.7
+    "date": "2026-12-28",
+    "from": 476,
+    "to": 427,
+    "amount": 49,
+    "pct": 10.3
   },
   "jp": {
     "checked_at": "2026-12-01",

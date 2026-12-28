@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 2443
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1690
     }
   ],
   "listed_date": "2026-12-16",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "salepage_id": "12393714",
   "url": "https://www.dot-st.tw/SalePage/Index/12393714",
-  "title": "LAKOLE女燈芯絨鋪棉夾克外套-三色-1043964",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12393714/0/639337161583800000?v=1",
-  "current_price": 2443,
+  "title": "LAKOLE【跨年限定價】女燈芯絨鋪棉夾克外套-三色-1043964",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12393714/0/639340482235000000?v=1",
+  "current_price": 1690,
   "original_price": 3490,
   "first_seen": "2026-12-17",
-  "min_price": 2443,
+  "min_price": 1690,
   "max_price": 3490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 2443,
+    "to": 1690,
+    "amount": 753,
+    "pct": 30.8
+  },
   "jp": {
     "checked_at": "2026-12-17",
     "resolver_version": 2,

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 259
+    },
+    {
+      "date": "2026-12-28",
+      "price": 185
     }
   ],
   "salepage_id": "12256443",
   "url": "https://www.dot-st.tw/SalePage/Index/12256443",
   "title": "niko and設計師Noritake插圖2027年桌曆月曆卡片-二款-1055465",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256443/0/639328379874500000?v=1",
-  "current_price": 259,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256443/0/639340488415830000?v=1",
+  "current_price": 185,
   "original_price": 370,
-  "min_price": 259,
+  "min_price": 185,
   "max_price": 370,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 370,
-    "to": 259,
-    "amount": 111,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 259,
+    "to": 185,
+    "amount": 74,
+    "pct": 28.6
   }
 }

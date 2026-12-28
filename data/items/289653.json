@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-28",
+      "price": 690
     }
   ],
   "salepage_id": "10499599",
   "url": "https://www.dot-st.tw/SalePage/Index/10499599",
-  "title": "LAKOLE【官網獨售】【新色到】女微透膚精緻紗質T恤上衣-十四色-289653",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10499599/0/639337105954530000?v=1",
-  "current_price": 790,
+  "title": "LAKOLE【網路限定價】【官網獨售】【新色到】女微透膚精緻紗質T恤上衣-十四色-289653",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10499599/0/639340482235000000?v=1",
+  "current_price": 690,
   "original_price": 790,
   "min_price": 612,
   "max_price": 790,
   "listed_date": "2025-02-07",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-28",
     "from": 790,
-    "to": 612,
-    "amount": 178,
-    "pct": 22.5
+    "to": 690,
+    "amount": 100,
+    "pct": 12.7
   },
   "jp": {
     "checked_at": "2026-12-01",

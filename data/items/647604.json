@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-28",
+      "price": 427
     }
   ],
   "salepage_id": "11556349",
   "url": "https://www.dot-st.tw/SalePage/Index/11556349",
-  "title": "repipi armario童雙拉鍊孔眼設計連帽外套-三色-647604",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11556349/0/639336314066070000?v=1",
-  "current_price": 590,
+  "title": "repipi armario【網路限定價】童雙拉鍊孔眼設計連帽外套-三色-647604",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11556349/0/639340488778970000?v=1",
+  "current_price": 427,
   "original_price": 1490,
-  "min_price": 455,
+  "min_price": 427,
   "max_price": 1490,
   "listed_date": "2026-02-10",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-28",
     "from": 590,
-    "to": 512,
-    "amount": 78,
-    "pct": 13.2
+    "to": 427,
+    "amount": 163,
+    "pct": 27.6
   },
   "jp": {
     "checked_at": "2026-12-01",

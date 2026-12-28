@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 230
+    },
+    {
+      "date": "2026-12-28",
+      "price": 161
     }
   ],
   "salepage_id": "12272770",
   "url": "https://www.dot-st.tw/SalePage/Index/12272770",
   "title": "niko and復古紐約藝術風格三連玻璃鑰匙圈-一款-1045550",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272770/0/639289664796900000?v=1",
-  "current_price": 230,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272770/0/639340488414470000?v=1",
+  "current_price": 161,
   "original_price": 230,
-  "min_price": 230,
+  "min_price": 161,
   "max_price": 230,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "描繪紐約市的流行 3 鏈吊飾。紐約主題的 3 鑰匙圈。\n三個玻璃飾品融入了象徵城市的圖案，例如「NYC」圖形、紐約市景觀和黃色計程車。\n豐滿的立體魅力和銀色金屬部件的酷炫單品。\n由於它是鑰匙圈型，因此您可以將其掛在鑰匙上，也可以將其掛在包包或小包上的鑰匙飾上。也建議將其與各種鑰匙鏈組合使用。\n\n原創鑰匙圈鑰匙吊飾吊帶 Nico 標誌紐約禮品禮物小禮物",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 230,
+    "to": 161,
+    "amount": 69,
+    "pct": 30.0
+  }
 }

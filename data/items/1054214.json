@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 217
+    },
+    {
+      "date": "2026-12-28",
+      "price": 155
     }
   ],
   "salepage_id": "12256435",
   "url": "https://www.dot-st.tw/SalePage/Index/12256435",
   "title": "niko and老爺爺插圖2027年月記事手帳-一色-1054214",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256435/0/639328379861170000?v=1",
-  "current_price": 217,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256435/0/639340488415830000?v=1",
+  "current_price": 155,
   "original_price": 310,
-  "min_price": 217,
+  "min_price": 155,
   "max_price": 310,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,10 +32,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 310,
-    "to": 217,
-    "amount": 93,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 217,
+    "to": 155,
+    "amount": 62,
+    "pct": 28.6
   }
 }

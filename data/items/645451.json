@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 290
+    },
+    {
+      "date": "2026-12-28",
+      "price": 227
     }
   ],
   "salepage_id": "11548647",
   "url": "https://www.dot-st.tw/SalePage/Index/11548647",
-  "title": "repipi armario童學院風字母休閒長袖上衣-六色-645451",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11548647/0/639336314066070000?v=1",
-  "current_price": 290,
+  "title": "repipi armario【網路限定價】童學院風字母休閒長袖上衣-六色-645451",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11548647/0/639340488778970000?v=1",
+  "current_price": 227,
   "original_price": 790,
   "min_price": 212,
   "max_price": 790,
   "listed_date": "2026-02-06",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-28",
     "from": 290,
-    "to": 212,
-    "amount": 78,
-    "pct": 26.9
+    "to": 227,
+    "amount": 63,
+    "pct": 21.7
   },
   "jp": {
     "checked_at": "2026-12-01",

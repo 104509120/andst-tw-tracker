@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 217
+    },
+    {
+      "date": "2026-12-28",
+      "price": 155
     }
   ],
   "salepage_id": "12283267",
   "url": "https://www.dot-st.tw/SalePage/Index/12283267",
   "title": "niko and聖誕裝飾Xmas閃亮方格裝飾球吊飾-五色-902333",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283267/0/639328380132470000?v=1",
-  "current_price": 217,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12283267/0/639340488415830000?v=1",
+  "current_price": 155,
   "original_price": 310,
-  "min_price": 217,
+  "min_price": 155,
   "max_price": 310,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "LED 裝飾品點亮您的聖誕節！\n一種鏡球狀的裝飾品，內建 LED，從內部閃閃發光。\n如果你把它展示在你想讓它脫穎而出的地方，它會讓你的樹在晚上看起來更加耀眼！\n該材料不易破碎，因此對於有兒童和寵物的家庭來說是安全的。\n享受用 niko and... 的樹木和室內裝飾來裝飾您喜歡的感覺。\n■LR44型扣管電池×3\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾鏡子球裝飾閃亮\n\n材質：PET（聚對苯二甲酸乙二醇酯）發泡聚乙烯"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 310,
-    "to": 217,
-    "amount": 93,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 217,
+    "to": 155,
+    "amount": 62,
+    "pct": 28.6
   }
 }

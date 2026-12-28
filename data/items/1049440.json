@@ -8,18 +8,22 @@
     {
       "date": "2026-12-25",
       "price": 378
+    },
+    {
+      "date": "2026-12-28",
+      "price": 270
     }
   ],
   "salepage_id": "12256425",
   "url": "https://www.dot-st.tw/SalePage/Index/12256425",
   "title": "niko and星空主題迷你2027年桌曆-一款-1049440",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256425/0/639337208839030000?v=1",
-  "current_price": 378,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256425/0/639340488415830000?v=1",
+  "current_price": 270,
   "original_price": 540,
-  "min_price": 378,
+  "min_price": 270,
   "max_price": 540,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,10 +32,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-25",
-    "from": 540,
-    "to": 378,
-    "amount": 162,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 378,
+    "to": 270,
+    "amount": 108,
+    "pct": 28.6
   }
 }

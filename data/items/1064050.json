@@ -4,21 +4,31 @@
     {
       "date": "2026-11-27",
       "price": 2530
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1771
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "salepage_id": "12340677",
   "url": "https://www.dot-st.tw/SalePage/Index/12340677",
   "title": "niko and【鬼馬小精靈聯名】防寒保暖毛毯外套-一色-1064050",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340677/0/639313078583600000?v=1",
-  "current_price": 2530,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12340677/0/639340488415830000?v=1",
+  "current_price": 1771,
   "original_price": 2530,
   "first_seen": "2026-11-27",
-  "min_price": 2530,
+  "min_price": 1771,
   "max_price": 2530,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 2530,
+    "to": 1771,
+    "amount": 759,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "ok",

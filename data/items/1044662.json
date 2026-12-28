@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 406
+    },
+    {
+      "date": "2026-12-28",
+      "price": 290
     }
   ],
   "salepage_id": "12282330",
   "url": "https://www.dot-st.tw/SalePage/Index/12282330",
   "title": "niko and聖誕裝飾Xmas聖誕雪人LED裝飾擺飾-一色-1044662",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282330/0/639328380112700000?v=1",
-  "current_price": 406,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282330/0/639340488415830000?v=1",
+  "current_price": 290,
   "original_price": 580,
-  "min_price": 406,
+  "min_price": 290,
   "max_price": 580,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "輕鬆活躍季節氣氛的聖誕物品\n帶有 LED 燈的雪人物體將活躍聖誕節氣氛。\n這個可愛的雪人戴著針織帽子和圍巾，當你開啟開關時，物品的主體就會輕輕地亮起來。\n燈光的顏色會發生變化，您可以享受與未點亮時不同的外觀。\n即使在無法放置聖誕樹的地方，您也可以輕鬆享受聖誕氣氛，因此我們推薦您自己使用或作為禮物！\n■使用電池：3顆LR44\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾物裝飾品發光雪人\n\n材質：EVA樹脂聚酯"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 580,
-    "to": 406,
-    "amount": 174,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 406,
+    "to": 290,
+    "amount": 116,
+    "pct": 28.6
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 133
+    },
+    {
+      "date": "2026-12-28",
+      "price": 95
     }
   ],
   "salepage_id": "12281414",
   "url": "https://www.dot-st.tw/SalePage/Index/12281414",
   "title": "niko and聖誕裝飾Xmas復古金屬造型裝飾吊飾-四色-779497",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281414/0/639328379896870000?v=1",
-  "current_price": 133,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281414/0/639340488415830000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 133,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "translator": "gtx"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 190,
-    "to": 133,
-    "amount": 57,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 133,
+    "to": 95,
+    "amount": 38,
+    "pct": 28.6
   }
 }

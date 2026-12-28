@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 625
+    },
+    {
+      "date": "2026-12-28",
+      "price": 690
     }
   ],
   "salepage_id": "12163422",
   "url": "https://www.dot-st.tw/SalePage/Index/12163422",
-  "title": "RAGEBLUE【網路限定價】女街頭感鉚釘針織毛帽-二色-1068425",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163422/0/639330167783430000?v=1",
-  "current_price": 625,
+  "title": "RAGEBLUE女街頭感鉚釘針織毛帽-二色-1068425",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163422/0/639340485115170000?v=1",
+  "current_price": 690,
   "original_price": 1290,
   "min_price": 555,
   "max_price": 1290,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {

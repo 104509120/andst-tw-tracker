@@ -20,26 +20,30 @@
     {
       "date": "2026-12-23",
       "price": 916
+    },
+    {
+      "date": "2026-12-28",
+      "price": 827
     }
   ],
   "salepage_id": "12164294",
   "url": "https://www.dot-st.tw/SalePage/Index/12164294",
-  "title": "repipi armario字母印花側抓皺格紋襯衫-三色-1076665",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164294/0/639336314066070000?v=1",
-  "current_price": 916,
+  "title": "repipi armario【網路限定價】字母印花側抓皺格紋襯衫-三色-1076665",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164294/0/639340535503930000?v=1",
+  "current_price": 827,
   "original_price": 2290,
-  "min_price": 855,
+  "min_price": 827,
   "max_price": 2290,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-23",
-    "from": 990,
-    "to": 916,
-    "amount": 74,
-    "pct": 7.5
+    "date": "2026-12-28",
+    "from": 916,
+    "to": 827,
+    "amount": 89,
+    "pct": 9.7
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,19 +8,23 @@
     {
       "date": "2026-12-15",
       "price": 133
+    },
+    {
+      "date": "2026-12-28",
+      "price": 95
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "salepage_id": "12333867",
   "url": "https://www.dot-st.tw/SalePage/Index/12333867",
   "title": "niko and聖誕裝飾Xmas懷舊金屬標籤吊飾-四色-1044340",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333867/0/639337188441930000?v=1",
-  "current_price": 133,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333867/0/639340488415830000?v=1",
+  "current_price": 95,
   "original_price": 190,
   "first_seen": "2026-11-25",
-  "min_price": 133,
+  "min_price": 95,
   "max_price": 190,
   "jp": {
     "checked_at": "2026-12-07",
@@ -35,10 +39,10 @@
     "detail_zh": "復古設計的金屬標籤，為聖誕節增添色彩。\n金屬聖誕標籤具有迷人的復古設計。\n懷舊的插圖和經典的配色方案將活躍聖誕節的氣氛。\n配有紅白扭繩，非常適合作為聖誕樹裝飾品或禮品包裝的點綴。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾品包裝裝飾品\n\n材質：鋼"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 190,
-    "to": 133,
-    "amount": 57,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 133,
+    "to": 95,
+    "amount": 38,
+    "pct": 28.6
   }
 }

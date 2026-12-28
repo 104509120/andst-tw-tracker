@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 231
+    },
+    {
+      "date": "2026-12-28",
+      "price": 165
     }
   ],
   "salepage_id": "12256430",
   "url": "https://www.dot-st.tw/SalePage/Index/12256430",
   "title": "niko and甜點彩繪2027年月記事手帳-二款-1051781",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256430/0/639337188203400000?v=1",
-  "current_price": 231,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256430/0/639340488415830000?v=1",
+  "current_price": 165,
   "original_price": 330,
-  "min_price": 231,
+  "min_price": 165,
   "max_price": 330,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -28,10 +32,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 330,
-    "to": 231,
-    "amount": 99,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 231,
+    "to": 165,
+    "amount": 66,
+    "pct": 28.6
   }
 }

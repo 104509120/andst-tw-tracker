@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-28",
+      "price": 95
     }
   ],
   "salepage_id": "12281410",
   "url": "https://www.dot-st.tw/SalePage/Index/12281410",
   "title": "niko and聖誕裝飾Xmas插畫搖擺造型吊飾-三色-675761",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281410/0/639311265727600000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12281410/0/639340488415830000?v=1",
+  "current_price": 95,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 95,
   "max_price": 190,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "可愛的聖誕裝飾品，帶有滑稽的圖案。帶有可愛插圖的裝飾品，就像從圖畫書中走出來的一樣！\n輕質材料使其非常適合裝飾兒童房間。與 niko and... 的樹木和室內裝飾相結合，享受創造您自己的裝飾的樂趣。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品 ＞＞聖誕樹 ＞＞樹裝飾/花環 ＞＞球裝飾品 ＞＞ 主題裝飾品 ＞＞物件/雪球 ＞＞[點選此處檢視瀏覽器版本]\n\n聖誕節室內陳設裝飾裝飾品聖誕老人花圈掛飾兒童房鈴鐺",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 190,
+    "to": 95,
+    "amount": 95,
+    "pct": 50.0
+  }
 }

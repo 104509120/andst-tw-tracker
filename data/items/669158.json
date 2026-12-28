@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1050
+    },
+    {
+      "date": "2026-12-28",
+      "price": 735
     }
   ],
   "salepage_id": "12272757",
   "url": "https://www.dot-st.tw/SalePage/Index/12272757",
   "title": "niko and線條拼色邊靠墊抱枕-二色-669158",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272757/0/639311265699970000?v=1",
-  "current_price": 1050,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272757/0/639340488414470000?v=1",
+  "current_price": 735,
   "original_price": 1050,
-  "min_price": 1050,
+  "min_price": 735,
   "max_price": 1050,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_zh": "繩紋滾邊坐墊的配色方案將為您的房間增添光彩。除了大膽的印花設計外，這款原始坐墊的邊緣還飾有繩紋滾邊。\n它充滿柔軟的襯墊，非常適合用作沙發或床的靠背，或作為您放鬆時光的伴侶。\n背面是素色，可以依照當天的心情或室內裝潢來使用。\n\n原創室內軟墊靠背沙發客廳改造",
     "translator": "gtx"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1050,
+    "to": 735,
+    "amount": 315,
+    "pct": 30.0
+  }
 }

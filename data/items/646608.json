@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 460
+    },
+    {
+      "date": "2026-12-28",
+      "price": 322
     }
   ],
   "salepage_id": "11974114",
   "url": "https://www.dot-st.tw/SalePage/Index/11974114",
   "title": "niko and原創系列CITY CREEK寶特瓶袋-二色-646608",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11974114/0/639196458279630000?v=1",
-  "current_price": 460,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11974114/0/639340488415830000?v=1",
+  "current_price": 322,
   "original_price": 460,
-  "min_price": 460,
+  "min_price": 322,
   "max_price": 460,
   "listed_date": "2026-07-14",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 460,
+    "to": 322,
+    "amount": 138,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1183
+    },
+    {
+      "date": "2026-12-28",
+      "price": 990
     }
   ],
   "salepage_id": "12237854",
   "url": "https://www.dot-st.tw/SalePage/Index/12237854",
-  "title": "LAKOLE女雙拉鍊空氣棉連帽外套-四色-1069663",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237854/0/639337105954530000?v=1",
-  "current_price": 1183,
+  "title": "LAKOLE【網路限定價】女雙拉鍊空氣棉連帽外套-四色-1069663",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237854/0/639340669138070000?v=1",
+  "current_price": 990,
   "original_price": 1690,
   "min_price": 955,
   "max_price": 1690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-28",
     "from": 1183,
-    "to": 1012,
-    "amount": 171,
-    "pct": 14.5
+    "to": 990,
+    "amount": 193,
+    "pct": 16.3
   },
   "jp": {
     "checked_at": "2026-12-23",

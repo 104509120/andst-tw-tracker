@@ -4,21 +4,31 @@
     {
       "date": "2026-12-10",
       "price": 1183
+    },
+    {
+      "date": "2026-12-28",
+      "price": 990
     }
   ],
   "listed_date": "2026-12-08",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "salepage_id": "12372329",
   "url": "https://www.dot-st.tw/SalePage/Index/12372329",
-  "title": "LAKOLE女抽繩排釦翻領法蘭絨設計上衣-三色-1098193",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12372329/0/639337161575600000?v=1",
-  "current_price": 1183,
+  "title": "LAKOLE【網路限定價】女抽繩排釦翻領法蘭絨設計上衣-三色-1098193",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12372329/0/639340482235000000?v=1",
+  "current_price": 990,
   "original_price": 1690,
   "first_seen": "2026-12-10",
-  "min_price": 1183,
+  "min_price": 990,
   "max_price": 1690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1183,
+    "to": 990,
+    "amount": 193,
+    "pct": 16.3
+  },
   "jp": {
     "checked_at": "2026-12-10",
     "resolver_version": 2,

@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 230
+    },
+    {
+      "date": "2026-12-28",
+      "price": 161
     }
   ],
   "salepage_id": "12272740",
   "url": "https://www.dot-st.tw/SalePage/Index/12272740",
   "title": "niko and居酒屋菜單主題文件夾-二色-1047431",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272740/0/639289672710770000?v=1",
-  "current_price": 230,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272740/0/639340488415830000?v=1",
+  "current_price": 161,
   "original_price": 230,
-  "min_price": 230,
+  "min_price": 161,
   "max_price": 230,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "描繪復古選單和菜餚的獨特文具\n以居酒屋選單和菜餚為主題的原創透明資料夾。\n紅色是居酒屋牆上排列的選單條，藍色是描繪啤酒和小吃的插圖設計。\n小巧的 A5 尺寸，可放入小包中。\n另一個很棒的功能是它有分割槽，因此您可以分離和組織檔案。\n如果與居酒屋同系列的商品搭配使用，可以享受到更多的氛圍。\n原始居酒屋文具獨特昭和復古 A5 文具檔案收據整理\n\n材質：聚氨酯"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 230,
+    "to": 161,
+    "amount": 69,
+    "pct": 30.0
+  }
 }

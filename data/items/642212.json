@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 80
+    },
+    {
+      "date": "2026-12-28",
+      "price": 56
     }
   ],
   "salepage_id": "11815211",
   "url": "https://www.dot-st.tw/SalePage/Index/11815211",
   "title": "niko and品牌OLD SMITH扁平形狀鉛筆-二色-642212",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11815211/0/639148972545570000?v=1",
-  "current_price": 80,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11815211/0/639340488415830000?v=1",
+  "current_price": 56,
   "original_price": 80,
-  "min_price": 80,
+  "min_price": 56,
   "max_price": 80,
   "listed_date": "2026-05-20",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 80,
+    "to": 56,
+    "amount": 24,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

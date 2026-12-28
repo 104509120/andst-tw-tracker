@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1750
+    },
+    {
+      "date": "2026-12-28",
+      "price": 1225
     }
   ],
   "salepage_id": "12256458",
   "url": "https://www.dot-st.tw/SalePage/Index/12256458",
   "title": "niko and防寒保暖外太空主題摺疊收納抱枕毛毯-二款-1048844",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256458/0/639300883803130000?v=1",
-  "current_price": 1750,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256458/0/639340488415830000?v=1",
+  "current_price": 1225,
   "original_price": 1750,
-  "min_price": 1750,
+  "min_price": 1225,
   "max_price": 1750,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "3WAY 毛毯兼作坐墊\n有趣的墊子毛毯，帶有流行太空圖案。\n有趣的原創設計，點綴著火箭、行星、太空人等。\n有兩種型別的坐墊可供選擇：火箭型和土星型，存在感很強。\n毯子有紐扣，採用 3 向設計，可用作膝毯，也可用作裹身裙或斗篷。\n您可以根據場合使用它，例如在家中放鬆或在辦公桌上工作。\n該設計還具有較高的室內設計，可讓您在不使用時將其留在房間中作為墊子。\n此商品不僅適合送給自己，也適合作為寒冷季節的禮物。\n點選此處檢視溫暖配件清單！\n>>點選此處檢視 ST 應用程式\n>>瀏覽器請點這裡\n原廠室內毛毯坐墊太空防寒保暖秋冬3WAY投擲裹身裙\n\n材質：[本體]外部材質：94%聚酯纖維、6%聚氨酯填充物：100%聚酯纖維[內含]100%聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-28",
+    "from": 1750,
+    "to": 1225,
+    "amount": 525,
+    "pct": 30.0
+  }
 }

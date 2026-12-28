@@ -8,18 +8,22 @@
     {
       "date": "2026-12-15",
       "price": 679
+    },
+    {
+      "date": "2026-12-28",
+      "price": 485
     }
   ],
   "salepage_id": "12282323",
   "url": "https://www.dot-st.tw/SalePage/Index/12282323",
   "title": "niko and聖誕裝飾Xmas驚喜馴鹿擺飾-一色-851141",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282323/0/639328380099500000?v=1",
-  "current_price": 679,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12282323/0/639340488415830000?v=1",
+  "current_price": 485,
   "original_price": 970,
-  "min_price": 679,
+  "min_price": 485,
   "max_price": 970,
   "listed_date": "2026-11-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "可愛的馴鹿物體，身體毛茸茸的\n具有獨特表情的馴鹿物品，會讓您多看幾眼。\n它的設計很可愛，毛茸茸的，厚厚的皮毛，大眼睛似乎要突出來，還有稍微拉長的角。\n只需將其展示在您的入口、架子上或客廳中，即可巧妙地為聖誕節增添色彩。\n★聖誕節相關商品請點這裡！\n[點選此處檢視 ST 應用程式版本]\n＞＞所有商品\n>>聖誕樹\n>>樹裝飾/花環\n>>球飾\n>>圖案裝飾品\n>>物體/雪球\n>>[瀏覽器版本請點選此處]\n聖誕節室內展示裝飾裝飾物件裝飾馴鹿\n\n材質：鐵聚酯"
   },
   "last_drop": {
-    "date": "2026-12-15",
-    "from": 970,
-    "to": 679,
-    "amount": 291,
-    "pct": 30.0
+    "date": "2026-12-28",
+    "from": 679,
+    "to": 485,
+    "amount": 194,
+    "pct": 28.6
   }
 }

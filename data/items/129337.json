@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 495
+    },
+    {
+      "date": "2026-12-28",
+      "price": 390
     }
   ],
   "salepage_id": "10100369",
   "url": "https://www.dot-st.tw/SalePage/Index/10100369",
-  "title": "LAKOLE男簡約輕鬆舒適九分長褲-九色-129337",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10100369/0/639337105954530000?v=1",
-  "current_price": 495,
+  "title": "LAKOLE【網路限定價】男簡約輕鬆舒適九分長褲-九色-129337",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10100369/0/639340482231800000?v=1",
+  "current_price": 390,
   "original_price": 990,
-  "min_price": 412,
+  "min_price": 390,
   "max_price": 990,
   "listed_date": "2024-10-14",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 594,
-    "to": 412,
-    "amount": 182,
-    "pct": 30.6
+    "date": "2026-12-28",
+    "from": 495,
+    "to": 390,
+    "amount": 105,
+    "pct": 21.2
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 596
+    },
+    {
+      "date": "2026-12-28",
+      "price": 527
     }
   ],
   "salepage_id": "12164288",
   "url": "https://www.dot-st.tw/SalePage/Index/12164288",
-  "title": "repipi armario側邊縮皺Logo插肩袖長袖T恤-三色-1074225",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164288/0/639336314066070000?v=1",
-  "current_price": 596,
+  "title": "repipi armario【網路限定價】側邊縮皺Logo插肩袖長袖T恤-三色-1074225",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12164288/0/639340535502070000?v=1",
+  "current_price": 527,
   "original_price": 1490,
   "min_price": 412,
   "max_price": 1490,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-28",
     "from": 596,
-    "to": 412,
-    "amount": 184,
-    "pct": 30.9
+    "to": 527,
+    "amount": 69,
+    "pct": 11.6
   },
   "jp": {
     "checked_at": "2026-12-01",
