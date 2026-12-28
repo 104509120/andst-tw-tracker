@@ -38,8 +38,13 @@
     "pct": 5.1
   },
   "jp": {
-    "checked_at": "2026-12-22",
+    "checked_at": "2026-12-29",
     "resolver_version": 2,
-    "status": "not_found"
+    "status": "ok",
+    "url": "https://www.dot-st.com/globalwork/disp/item/612873/",
+    "rendered": true,
+    "parser_version": 3,
+    "detail_ja": "程よくカジュアルなフリルトップス\n両肩から袖にかけてあしらわれたフリルが目を惹くトップス。\n顔回りを華やかかつフェミニンに見せてくれます。\n着まわしやすいベーシックカラーに、気分の上がる明るいカラーを加えた4色展開。\nゆったりめのパンツと合わせた、キレイ目リラックススタイルがおすすめ。\nロンT スウェット\n\n素材：ポリエステル96％ ポリウレタン4％\n洗濯表示：OFF(05)で計測しています。",
+    "detail_source": "rendered"
   }
 }

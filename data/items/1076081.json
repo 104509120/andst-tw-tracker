@@ -20,13 +20,15 @@
   "max_price": 3090,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-29",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/hare/disp/item/1076081/",
     "rendered": false,
     "parser_version": 3,
     "detail_ja": "機能性とデザイン性を両立した、デイリーに頼れるスタイリッシュショルダー\n\nDESIGN マットで柔らかなフェイクレザーを使用した、トレンド感あふれるショルダーバッグ。\nフロントやサイドにあしらわれた豊富なポケットデザインが、シンプルなスタイリングにアクセントをプラスします。\nフロントには斜めに配置されたジップポケットとフラップ付きポケット、両サイドにもポケットを備え、鍵やスマートフォンなどの小物を整理してスマートに収納可能。",
-    "detail_source": "jsonld"
+    "detail_source": "jsonld",
+    "detail_zh": "一款集功能性與設計於一體的時尚單肩包，值得您每天信賴。\n\n設計 這款時尚單肩包採用霧面和柔軟的人造皮革製成。\n正面和側面豐富的口袋設計為簡約造型增添了亮點。\n正面有一個對角放置的拉鍊口袋和一個帶翻蓋的口袋，兩側都有口袋，方便您整理和存放鑰匙和智慧型手機等小物品。",
+    "translator": "gtx"
   }
 }
