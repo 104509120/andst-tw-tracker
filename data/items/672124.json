@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/672124/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\nポーチとエコバッグのセットアイテム。\n今回のエコバッグは３Dで立体感のあるぬいぐるみ仕様にアップデートしました。\nポーチとしてもお使いいただけるアイテムです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
-    "detail_source": "jsonld"
+    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\nポーチとエコバッグのセットアイテム。\n今回のエコバッグは３Dで立体感のあるぬいぐるみ仕様にアップデートしました。\nポーチとしてもお使いいただけるアイテムです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：本体：ポリエステル100％ 付属：ポリウレタン100％",
+    "detail_source": "jsonld",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方が、キティちゃんのエコバッグの可愛さやデザインを高く評価しています。サイズ感がちょうど良く、肩掛けができるため、使いやすいとの意見が多数寄せられています。特にドット柄やブラウンの色味が好評で、普段使いのバッグとしても重宝されているようです。また、キティちゃんのチャームとしても利用できる点が、可愛さを引き立てています。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

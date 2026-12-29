@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/759892/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\nハローキティのキーチャーム。\nリボンパーツとビーズのチェーンもセットにしているので、 1つでじゃらっと合わせていただけるデザインです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
-    "detail_source": "jsonld"
+    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\nハローキティのキーチャーム。\nリボンパーツとビーズのチェーンもセットにしているので、 1つでじゃらっと合わせていただけるデザインです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：樹脂 合金 真鍮",
+    "detail_source": "jsonld",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方がデザインや色合いの可愛さを評価しており、実用性も兼ね備えていると感じているようです。特に、周囲から可愛いと褒められることが多く、愛用することで気分が上がるという意見が多数あります。サイズ感や存在感についても好評で、様々なアイテムに合わせて楽しむことができる点が魅力的です。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

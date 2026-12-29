@@ -30,13 +30,14 @@
     "pct": 33.9
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080712/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ 雫のように揺れるドロップチャームが印象的。\n華奢なコードラインで胸元を軽やかに彩る、ナチュラルシックなネックレスです。",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\n雫のように揺れるドロップチャームが印象的。\n華奢なコードラインで胸元を軽やかに彩る、ナチュラルシックなネックレスです。\n\n素材：合金、真鍮、ガラス、ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

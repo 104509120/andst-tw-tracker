@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/1080710/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "■デザイン■ ビーズチョーカーで首元をコンパクトに見せたり、Y字ネックレスで胸元をすっきり見せたりと、 その日の気分や服のネックラインに合わせてシンプルに楽しめます。",
-    "detail_source": "jsonld"
+    "detail_ja": "■デザイン■\nビーズチョーカーで首元をコンパクトに見せたり、Y字ネックレスで胸元をすっきり見せたりと、\nその日の気分や服のネックラインに合わせてシンプルに楽しめます。\n\n素材：合金 真鍮 樹脂",
+    "detail_source": "rendered",
+    "translator": "gtx",
+    "review_ja": "良い点\n多くの方が、星とハートのデザインが可愛く、2本セットでお得感があると感じています。別々に使えるため、コーディネートの幅が広がり、特にシンプルな洋服に合わせやすいとの声が多く寄せられています。長さやデザインのバリエーションが好評で、愛用したいという意見も多く見受けられます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

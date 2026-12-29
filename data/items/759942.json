@@ -30,13 +30,14 @@
     "pct": 33.9
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/759942/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "7月6日がお誕生日のマイメロディのお友だち、 マイスウィートピアノとLOWRYS FARMが初コラボレーション。\nマイスウィートピアノのキーチャーム。\nリボンパーツとパールやビーズのチェーンもセットにしているので、 1つでじゃらっと合わせていただけるデザインです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
-    "detail_source": "jsonld"
+    "detail_ja": "7月6日がお誕生日のマイメロディのお友だち、 マイスウィートピアノとLOWRYS FARMが初コラボレーション。\nマイスウィートピアノのキーチャーム。\nリボンパーツとパールやビーズのチェーンもセットにしているので、 1つでじゃらっと合わせていただけるデザインです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：樹脂 ポリエステル 合金 真鍮",
+    "detail_source": "jsonld",
+    "translator": "gtx"
   }
 }

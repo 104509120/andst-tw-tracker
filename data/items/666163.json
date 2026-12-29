@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/666163/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\n大き過ぎず、ちょうど良いサイズ感が特徴のぬいぐるみキーホルダー。\nキーホルダーの金具部分が取り外し可能な仕様になっているので、 ミニサイズのぬいぐるみとしてもお使いいただけます。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
-    "detail_source": "jsonld"
+    "detail_ja": "HELLO KITTY×LOWRYS FARMのコラボレーション 今回はオリジナルのHELLO KITTY DOTを中心としたカラーラインアップです。\n大き過ぎず、ちょうど良いサイズ感が特徴のぬいぐるみキーホルダー。\nキーホルダーの金具部分が取り外し可能な仕様になっているので、 ミニサイズのぬいぐるみとしてもお使いいただけます。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：本体:ポリエステル100% 中わた:ポリエステル100%",
+    "detail_source": "jsonld",
+    "translator": "gtx",
+    "review_ja": "良い点\n日焼けキティのチャームは、多くの方から可愛いと評価されており、特に大人でも使いやすいサイズ感が好評です。デザインが大人っぽく、流行のドット柄との組み合わせが特に人気です。カバンやスマホに付けるのにちょうど良いサイズで、プレゼントとしても喜ばれることが多いようです。また、色違いや種類が豊富で、選ぶ楽しさを感じる方もいらっしゃいます。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   }
 }

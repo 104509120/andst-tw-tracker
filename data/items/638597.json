@@ -22,5 +22,16 @@
   "first_seen": "2026-11-26",
   "min_price": 255,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/638597/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "シャーリング素材の主役級パンツ\n・デザイン\n表情豊かなシャーリングフリル素材を使用した、着映え度抜群のフレアパンツです。\n脚のラインを拾いすぎない緩やかなフレアシルエットが魅力。\nウエストはオールゴム仕様で楽な履き心地ながら、ゴム調節口やポケットも備えた実用性の高い一着です。\n100-120cm商品一覧\nはこちら\nアプリの方はこちら\n100-120cm商品一覧\n\n素材：表地：ポリエステル98% ポリウレタン2% 裏地：ポリエステル100%\n洗濯表示：アイボリー08で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

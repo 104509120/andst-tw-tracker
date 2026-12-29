@@ -20,13 +20,15 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "pending_render",
+    "checked_at": "2026-12-30",
+    "status": "ok",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lowrysfarm/disp/item/672138/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "detail_ja": "7月6日がお誕生日のマイメロディのお友だち、 マイスウィートピアノとLOWRYS FARMが初コラボレーション。\nふわふわした素材のフェイスポーチと、リボン柄エコバッグの2点セット。\nフェイスポーチの中にエコバッグを収納して、チャーム感覚で持ち運びできるアイテムです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055",
-    "detail_source": "jsonld"
+    "detail_ja": "7月6日がお誕生日のマイメロディのお友だち、 マイスウィートピアノとLOWRYS FARMが初コラボレーション。\nふわふわした素材のフェイスポーチと、リボン柄エコバッグの2点セット。\nフェイスポーチの中にエコバッグを収納して、チャーム感覚で持ち運びできるアイテムです。\n◆サンリオキャラクターズコラボについて \"サンリオキャラクターズと一緒にPlay fashion!” 『GLOBAL WORK』『LOWRYS FARM』『JEANASIS』『RAGEBLUE』『Heather』『repipi armario』『Apart by』『Elura』『ALAND』『10C REPIPI』の10ブランドに加え、and STオリジナルアイテムが登場！\nサンリオキャラクターズと一緒に新しい\"好き”を見つけにいこう！\n(c)2026 SANRIO CO., LTD. APPROVAL NO. L664055\n\n素材：ポリエステル",
+    "detail_source": "jsonld",
+    "translator": "gtx",
+    "detail_zh": "7月6日生日的My Melody的好友My Sweet Piano與LOWRYS FARM首次合作。\n兩件套裝包括一個由蓬鬆材料製成的小袋和一個絲帶圖案的環保袋。\n該產品可讓您將環保袋存放在面袋內，並像魅力一樣隨身攜帶。\n◆關於三麗鷗角色合作「與三麗鷗角色一起玩時尚！」除了「GLOBAL WORK」、「LOWRYS FARM」、「JEANASIS」、「RAGEBLUE」、「Heather」、「repipi armario」、「Apart by」、「Elura」、「ALAND」、「10C REPIPI」、「Apart by」、「Elura」、「ALAND」、「10C REPIPI」、ST0C REPIPI」、「Elura」、「ALAND」、「10C REPIPI」、ST0C REPIPI」、「Elura」、「ALAND」、「10C REPIPI」、ST0C REPIPI」、「Elura」、「ALAND」、「10C REPIPI」、ST0C REPIPI」、「Elura」、「ALAND」、「10C REPIPI」、ST0C REPIPI」、「Elura」、「ALAND」、「10C REPIPI」、ST0C REPIPI」、「Elura」、「ALAND」、「10C REPIPI」。\n與三麗鷗角色一起尋找新的「愛情」吧！\n(c)2026 三麗鷗株式會社核准文號L664055\n\n材質：聚酯纖維"
   }
 }
