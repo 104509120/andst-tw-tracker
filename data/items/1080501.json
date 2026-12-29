@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 2290
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1890
     }
   ],
   "salepage_id": "12256187",
   "url": "https://www.dot-st.tw/SalePage/Index/12256187",
   "title": "LEPSIM毛料針織開襟罩衫上衣與羅紋魚尾長裙二件組-三色-1080501",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256187/0/639329469006970000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256187/0/639341560599070000?v=1",
+  "current_price": 1890,
   "original_price": 3990,
-  "min_price": 2290,
+  "min_price": 1890,
   "max_price": 3990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都喜歡針織衫蓬鬆的質感和顯瘦的效果，覺得裙子的設計尤其能讓自己看起來更苗條。很多人都說它很超值，因為它易於搭配且價格合理。它們也因其穿戴舒適且即使單獨穿戴也可以混合搭配而廣受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2890,
-    "to": 2290,
-    "amount": 600,
-    "pct": 20.8
+    "date": "2026-12-29",
+    "from": 2290,
+    "to": 1890,
+    "amount": 400,
+    "pct": 17.5
   }
 }

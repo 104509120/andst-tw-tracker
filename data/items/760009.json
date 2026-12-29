@@ -8,26 +8,30 @@
     {
       "date": "2026-11-30",
       "price": 343
+    },
+    {
+      "date": "2026-12-29",
+      "price": 245
     }
   ],
   "salepage_id": "12166452",
   "url": "https://www.dot-st.tw/SalePage/Index/12166452",
   "title": "LAKOLE泡泡紗條紋圍裙-二色-760009",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166452/0/639334591294030000?v=1",
-  "current_price": 343,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166452/0/639341407469130000?v=1",
+  "current_price": 245,
   "original_price": 490,
-  "min_price": 343,
+  "min_price": 245,
   "max_price": 490,
   "listed_date": "2026-09-18",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-30",
-    "from": 490,
-    "to": 343,
-    "amount": 147,
-    "pct": 30.0
+    "date": "2026-12-29",
+    "from": 343,
+    "to": 245,
+    "amount": 98,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

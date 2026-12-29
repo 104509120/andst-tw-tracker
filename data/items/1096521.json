@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1490
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1290
     }
   ],
   "salepage_id": "12265453",
   "url": "https://www.dot-st.tw/SalePage/Index/12265453",
   "title": "LEPSIM立體蕾絲拼接刷毛中長版上衣三色-1096521",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265453/0/639324050421900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265453/0/639341560653670000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 1990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都說蕾絲設計可愛、優雅、看起來很貴。它因穿著舒適、布料柔軟、外套長度遮蓋臀部而廣受歡迎。很多人說它很容易搭配各種下裝，用途廣泛，從休閒穿到外出，尤其因其保暖性和設計感而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1990,
-    "to": 1490,
-    "amount": 500,
-    "pct": 25.1
+    "date": "2026-12-29",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

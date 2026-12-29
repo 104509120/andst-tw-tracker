@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1590
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1290
     }
   ],
   "salepage_id": "12301383",
   "url": "https://www.dot-st.tw/SalePage/Index/12301383",
   "title": "LEPSIM刷毛感高腰繭型休閒長褲-三色-1066047",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301383/0/639325863672930000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301383/0/639341560426000000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1590,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人認為這雙鞋保暖又好穿，優美的輪廓很受歡迎。鬆緊腰身方便穿著，輕鬆搭配各種風格。卡其棕、黑色等顏色特別受歡迎，許多人都在考慮選擇不同的顏色。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2290,
-    "to": 1590,
-    "amount": 700,
-    "pct": 30.6
+    "date": "2026-12-29",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

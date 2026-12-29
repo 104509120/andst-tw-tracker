@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1076
     }
   ],
   "salepage_id": "12270007",
   "url": "https://www.dot-st.tw/SalePage/Index/12270007",
   "title": "LEPSIM麻花針織短版背心與素色長袖襯衫上衣二件組-二色-1067595",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270007/0/639330394434600000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270007/0/639341560969400000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
-  "min_price": 1212,
+  "min_price": 1076,
   "max_price": 2690,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人欣賞這件襯衫的時尚設計和混搭能力。它因其抗皺材料和即使在洗滌後也能保持清潔而特別受歡迎。一套帶有可單獨穿著的吊帶背心的套裝非常有價值，而且很多人都覺得顏色和線條很漂亮。它也因其透過背面的按鈕改變輪廓的能力而受到稱讚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1212,
-    "amount": 278,
-    "pct": 18.7
+    "date": "2026-12-29",
+    "from": 1290,
+    "to": 1076,
+    "amount": 214,
+    "pct": 16.6
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 903
+    },
+    {
+      "date": "2026-12-29",
+      "price": 645
     }
   ],
   "salepage_id": "12266532",
   "url": "https://www.dot-st.tw/SalePage/Index/12266532",
   "title": "GLOBAL WORK童保暖彈性內刷毛工裝長褲(100cm-120cm)-二色-1063702",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266532/0/639318960370670000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266532/0/639341568296100000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "運動自如性出色的雙樂彈性系列\n・材質/功能\n伸展\n抓絨襯裡\n保溫性\n・設計\n採用溫暖的拉絨襯裡材質製成，穿上它的那一刻您不會感到嬌氣。\n雖然輪廓適中，但下擺有彈性，所以即使選擇稍大的尺寸，它也會牢牢地固定在腳踝處，不用擔心下擺被拖曳或被踩到。\n窄下擺可保護您免受寒風侵襲。\n・推薦造型\n休閒的設計和質感，搭配稍微漂亮一點的上衣，例如molle針織衫，立刻就變得更時尚了。\n當然，它也非常適合日常搭配經典運動衫。\n強烈推薦給想要享受男孩風造型的女孩。\n\n材質：（黑色牛仔布10）65％棉，32％聚酯纖維，3％聚氨酯（黑色牛仔布10）65％棉，34％聚酯纖維，1％聚氨酯（55棕色斜紋布，78卡其斜紋布）59％棉，37％聚酯纖維，4％聚氨酯\n洗滌說明：用卡其色斜紋布 78 測量。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-29",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

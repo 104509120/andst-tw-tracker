@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1192
+    },
+    {
+      "date": "2026-12-29",
+      "price": 894
     }
   ],
   "salepage_id": "12285053",
   "url": "https://www.dot-st.tw/SalePage/Index/12285053",
   "title": "GLOBAL WORK女經典幾何圖紋開領針織長袖上衣-二色-759306",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285053/0/639336182178630000?v=1",
-  "current_price": 1192,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285053/0/639341568296100000?v=1",
+  "current_price": 894,
   "original_price": 1490,
-  "min_price": 1192,
+  "min_price": 894,
   "max_price": 1490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人表示他們喜歡它的設計和顏色，尤其是溫暖和柔軟的觸感。顏色非常適合當季，而且很容易與牛仔布和裙子搭配，這一點也很受歡迎。而且，有些人發現厚度恰到好處，柔軟的手感很有吸引力。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1192,
+    "date": "2026-12-29",
+    "from": 1192,
+    "to": 894,
     "amount": 298,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

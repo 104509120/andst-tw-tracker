@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2061
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1603
     }
   ],
   "salepage_id": "12302942",
   "url": "https://www.dot-st.tw/SalePage/Index/12302942",
   "title": "GLOBAL WORK男休閒彈性保暖內刷毛長褲-四色-821717",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302942/0/639318960372800000?v=1",
-  "current_price": 2061,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302942/0/639341568296100000?v=1",
+  "current_price": 1603,
   "original_price": 2290,
-  "min_price": 2061,
+  "min_price": 1603,
   "max_price": 2290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人欣賞鞋子的美麗輪廓和舒適度。很多人說方便搬家又保暖，冬天特別好用。可調節的腰部和高彈性也很受歡迎。關於尺寸，有意見認為適合成長中的孩子，首選寬鬆的設計。有人說，簡單的設計永遠不會無聊，它被視為可以長期使用的物品。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 2061,
-    "amount": 229,
-    "pct": 10.0
+    "date": "2026-12-29",
+    "from": 2061,
+    "to": 1603,
+    "amount": 458,
+    "pct": 22.2
   }
 }

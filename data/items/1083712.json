@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-29",
+      "price": 396
     }
   ],
   "salepage_id": "12265471",
   "url": "https://www.dot-st.tw/SalePage/Index/12265471",
   "title": "LEPSIM童寬鬆大學T圖樣印花長袖上衣-四色-1083712",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265471/0/639334628067200000?v=1",
-  "current_price": 590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265471/0/639341560670630000?v=1",
+  "current_price": 396,
   "original_price": 990,
-  "min_price": 412,
+  "min_price": 396,
   "max_price": 990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "男女皆可穿著的圖案運動衫\n這款運動衫採用蝙蝠廓形，因此具有可愛的錐形輪廓！\n外層布料為棉質，不易起毛球，內層布料為滌綸，輕易易穿。\n這件衛衣很容易搭配褲子或裙子，所以是一件很實用的單品！\n\n材質：主體：78% 棉、20% 聚酯纖維、2% 人造絲\n洗滌說明：使用 Natural 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 790,
-    "to": 412,
-    "amount": 378,
-    "pct": 47.8
+    "date": "2026-12-29",
+    "from": 590,
+    "to": 396,
+    "amount": 194,
+    "pct": 32.9
   }
 }

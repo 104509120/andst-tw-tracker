@@ -16,26 +16,30 @@
     {
       "date": "2026-12-16",
       "price": 1345
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1076
     }
   ],
   "salepage_id": "11996121",
   "url": "https://www.dot-st.tw/SalePage/Index/11996121",
   "title": "RAGEBLUE【官網獨售】男立體剪裁打褶設計牛仔丹寧短褲-三色-1044378",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11996121/0/639330389376330000?v=1",
-  "current_price": 1345,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11996121/0/639341627559700000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
-  "min_price": 1345,
+  "min_price": 1076,
   "max_price": 2690,
   "listed_date": "2026-07-22",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1614,
-    "to": 1345,
+    "date": "2026-12-29",
+    "from": 1345,
+    "to": 1076,
     "amount": 269,
-    "pct": 16.7
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-29",

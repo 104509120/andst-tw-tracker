@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-29",
+      "price": 343
     }
   ],
   "salepage_id": "12304221",
   "url": "https://www.dot-st.tw/SalePage/Index/12304221",
   "title": "LEPSIM毛絨羊羔絨拼接髮帶-四色-1084509",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12304221/0/639313850511570000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12304221/0/639341560614970000?v=1",
+  "current_price": 343,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 343,
   "max_price": 490,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_zh": "由毛皮和蟒蛇材質製成的厚髮帶\n- 只需將它新增到您的造型中，就像帽子一樣，打造成熟的外觀。\n・這是從秋天開始就容易搭配的推薦單品！\n\n材質：聚酯纖維",
     "review_zh": "優點\n許多人欣賞頭巾的柔軟觸感和可愛感。很溫暖，似乎是冬天的好單品。許多人說它很容易造型並且節省時間，特別是如果您購買不同顏色的時候。它也很受歡迎，因為它可以像配件一樣使用，讓您享受與髮型搭配的樂趣。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 490,
+    "to": 343,
+    "amount": 147,
+    "pct": 30.0
+  }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1690
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1290
     }
   ],
   "salepage_id": "12285033",
   "url": "https://www.dot-st.tw/SalePage/Index/12285033",
   "title": "LEPSIM腰部抓皺中長版針織開襟罩衫上衣-四色-1095006",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285033/0/639334628073830000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285033/0/639341560919230000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚它的設計和可愛，尤其對身體的覆蓋性和保暖性感到滿意。它因其遮蓋臀部的長度以及易於與內衣疊搭而受到高度好評。腰部的褶皺讓你​​看起來更修長，據說它可以在從休閒到整潔的各種場合穿著，因此很有吸引力。柔軟的材質和易穿性也很受歡迎，很多人都覺得它增強了自己的女人味。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2490,
-    "to": 1412,
-    "amount": 1078,
-    "pct": 43.3
+    "date": "2026-12-29",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
   }
 }

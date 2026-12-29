@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 390
+    },
+    {
+      "date": "2026-12-29",
+      "price": 273
     }
   ],
   "salepage_id": "11728315",
   "url": "https://www.dot-st.tw/SalePage/Index/11728315",
   "title": "LAKOLE日本製美濃燒橢圓秋刀魚盤-二色-595734",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11728315/0/639124620031800000?v=1",
-  "current_price": 390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11728315/0/639341407430430000?v=1",
+  "current_price": 273,
   "original_price": 390,
-  "min_price": 390,
+  "min_price": 273,
   "max_price": 390,
   "listed_date": "2026-04-22",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 390,
+    "to": 273,
+    "amount": 117,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-29",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 690
+    },
+    {
+      "date": "2026-12-29",
+      "price": 483
     }
   ],
   "salepage_id": "12166451",
   "url": "https://www.dot-st.tw/SalePage/Index/12166451",
   "title": "LAKOLE厚實踏感柔軟廚房地墊45&#215;120cm-一色-680370",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166451/0/639318175561830000?v=1",
-  "current_price": 690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166451/0/639341407312470000?v=1",
+  "current_price": 483,
   "original_price": 690,
-  "min_price": 690,
+  "min_price": 483,
   "max_price": 690,
   "listed_date": "2026-09-18",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 690,
+    "to": 483,
+    "amount": 207,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

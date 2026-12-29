@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1494
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1245
     }
   ],
   "salepage_id": "12272457",
   "url": "https://www.dot-st.tw/SalePage/Index/12272457",
   "title": "GLOBAL WORK男牛仔丹寧俐落喇叭長褲-二色-1074413",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272457/0/639335294926470000?v=1",
-  "current_price": 1494,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272457/0/639341568296100000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1494,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "適合成年人的乾淨喇叭褲，外觀不那麼休閒\n・材質/功能\n採用牛仔材質製成，厚度和硬度恰到好處，適合所有季節。\n保持美麗的喇叭線和中心壓力，以保持三維輪廓。\n它具有牛仔布特有的韌性，但越穿越能融入肌膚，日常穿著也可以毫不猶豫。\n・設計\n最大的魅力在於精心設計的喇叭形廓形，只需穿上它即可提升您的風格。\n透過對正面進行中壓，適度降低了牛仔布的休閒感，呈現出類似休閒褲的優雅乾淨的外觀。\n縫線經過精心挑選，與布料相匹配。\n・推薦造型\n您可以像休閒褲一樣穿著它，非常適合打造美麗的冬季造型。\n搭配長外套或精裁夾克等洋裝式外套，打造精緻成熟的造型。\n\n材質：100% 棉\n洗滌說明：用灰色牛仔布 (08) 測量。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2490,
-    "to": 1494,
-    "amount": 996,
-    "pct": 40.0
+    "date": "2026-12-29",
+    "from": 1494,
+    "to": 1245,
+    "amount": 249,
+    "pct": 16.7
   }
 }

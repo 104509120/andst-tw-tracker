@@ -8,26 +8,30 @@
     {
       "date": "2026-12-03",
       "price": 2093
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1495
     }
   ],
   "salepage_id": "12221918",
   "url": "https://www.dot-st.tw/SalePage/Index/12221918",
   "title": "RAGEBLUE男口袋刺繡寬鬆繭型牛仔丹寧長褲-二色-1063350",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221918/0/639334597725130000?v=1",
-  "current_price": 2093,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12221918/0/639341628016800000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 2093,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2190,
-    "to": 2093,
-    "amount": 97,
-    "pct": 4.4
+    "date": "2026-12-29",
+    "from": 2093,
+    "to": 1495,
+    "amount": 598,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-28",

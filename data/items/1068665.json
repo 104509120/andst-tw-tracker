@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-29",
+      "price": 590
     }
   ],
   "listed_date": "2026-12-01",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "salepage_id": "12353793",
   "url": "https://www.dot-st.tw/SalePage/Index/12353793",
   "title": "LEPSIM童袖抓褶口袋寬版毛圈T恤上衣-三色-1068665",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353793/0/639334628093800000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12353793/0/639341560693570000?v=1",
+  "current_price": 590,
   "original_price": 990,
   "first_seen": "2026-12-03",
   "min_price": 512,
   "max_price": 990,
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 990,
-    "to": 512,
-    "amount": 478,
-    "pct": 48.3
+    "date": "2026-12-29",
+    "from": 790,
+    "to": 590,
+    "amount": 200,
+    "pct": 25.3
   },
   "jp": {
     "checked_at": "2026-12-05",

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1494
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1245
     }
   ],
   "salepage_id": "12272456",
   "url": "https://www.dot-st.tw/SalePage/Index/12272456",
   "title": "GLOBAL WORK男牛仔丹寧寬版繭型長褲-二色-1074412",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272456/0/639324267585070000?v=1",
-  "current_price": 1494,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272456/0/639341568296100000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1494,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "弧形輪廓營造出獨特的圓潤感，帶來清新的外觀。\n・材質/功能\n採用堅韌、厚度適中的牛仔布料製成，適合任何季節穿著。\n它具有像正宗復古牛仔布一樣的厚重外觀，但腰部採用易褶皺（彈性）製成。\n・設計\n最顯著的特徵是像徵本季流行趨勢的三維弧形輪廓。\n透過將側縫大幅向前彎曲，我們創造了一條獨特的圓形線條，該線條向下擺逐漸變細，同時在膝蓋周圍形成精緻的體積。\n・推薦造型\n如果您想充分利用褲子的結構性曲線輪廓，我們建議將其搭配乾淨的短版針織衫或束口上衣。\n它創造出鮮明的外觀，也有望改善您的風格。\n我們還建議搭配大廓形針織衫或運動衫，打造寬鬆造型。\n\n材質：100% 棉\n洗滌說明：以套染牛仔布 (86) 測量。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2490,
-    "to": 1494,
-    "amount": 996,
-    "pct": 40.0
+    "date": "2026-12-29",
+    "from": 1494,
+    "to": 1245,
+    "amount": 249,
+    "pct": 16.7
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1890
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1590
     }
   ],
   "salepage_id": "12322104",
   "url": "https://www.dot-st.tw/SalePage/Index/12322104",
   "title": "LEPSIM復古拿破崙風針織長版上衣-三色-1105657",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322104/0/639324050256830000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12322104/0/639341560494570000?v=1",
+  "current_price": 1590,
   "original_price": 2690,
-  "min_price": 1890,
+  "min_price": 1590,
   "max_price": 2690,
   "listed_date": "2026-11-19",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人發現穿著柔軟、輕便的褲子和長袍可以提升自己的外觀，他們喜歡可愛的設計和寬鬆的款式。尤其是流行拿破崙設計，有人說腰間的上衣看起來更時尚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2690,
-    "to": 1890,
-    "amount": 800,
-    "pct": 29.7
+    "date": "2026-12-29",
+    "from": 1890,
+    "to": 1590,
+    "amount": 300,
+    "pct": 15.9
   }
 }

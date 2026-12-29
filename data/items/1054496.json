@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2061
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1374
     }
   ],
   "salepage_id": "12302943",
   "url": "https://www.dot-st.tw/SalePage/Index/12302943",
   "title": "GLOBAL WORK男柔軟質感燈芯絨寬版長褲-三色-1054496",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302943/0/639334601281970000?v=1",
-  "current_price": 2061,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302943/0/639341568296100000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
-  "min_price": 2061,
+  "min_price": 1374,
   "max_price": 2290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都稱讚燈芯絨褲的舒適度和柔軟度。特別是，它提供溫暖和乾淨的外觀，使其適合日常使用。它們也很受歡迎，因為它們有彈性且易於穿著。很多人說顏色好搭配，也有人說上下搭配同系列看起來很時尚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 2061,
-    "amount": 229,
-    "pct": 10.0
+    "date": "2026-12-29",
+    "from": 2061,
+    "to": 1374,
+    "amount": 687,
+    "pct": 33.3
   }
 }

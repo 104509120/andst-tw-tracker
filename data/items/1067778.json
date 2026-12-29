@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 891
+    },
+    {
+      "date": "2026-12-29",
+      "price": 693
     }
   ],
   "salepage_id": "12266537",
   "url": "https://www.dot-st.tw/SalePage/Index/12266537",
   "title": "GLOBAL WORK童柔軟圖案大學T恤長袖上衣(130cm-160cm)-六色-1067778",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266537/0/639318960370670000?v=1",
-  "current_price": 891,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266537/0/639341568296100000?v=1",
+  "current_price": 693,
   "original_price": 990,
-  "min_price": 891,
+  "min_price": 693,
   "max_price": 990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人對設計和顏色感到滿意，尤其是羊毛襯裡的溫暖和柔軟。很多人因為穿著舒適而反覆購買，可以看到孩子們很喜歡戴它們。尤其是毛茸茸的胸部、珍珠、格紋標誌等可愛細節備受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 990,
-    "to": 891,
-    "amount": 99,
-    "pct": 10.0
+    "date": "2026-12-29",
+    "from": 891,
+    "to": 693,
+    "amount": 198,
+    "pct": 22.2
   }
 }

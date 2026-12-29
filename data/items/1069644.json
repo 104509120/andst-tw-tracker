@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1494
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1245
     }
   ],
   "salepage_id": "12302946",
   "url": "https://www.dot-st.tw/SalePage/Index/12302946",
   "title": "GLOBAL WORK男SOLOTEX毛質感彈性寬版錐形工裝長褲-二色-1069644",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302946/0/639336182223230000?v=1",
-  "current_price": 1494,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302946/0/639341568296100000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1494,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "兼具舒適彈性且易於保養的單品。\n・材質/功能\n不易變形\n易於護理\n可機洗\n2路拉伸\n平紋針織材質具有奢華的羊毛外觀，但抗皺且具有輕微拉絨紋理，親膚感良好。\n我使用的是 TEIJIN 開發的 SOLOTEX。\n・設計\n寬鬆錐形工裝褲。\n亮點是簡約的側袋，帶有一個折邊。\n・推薦造型\n雖然是休閒單品，但卻有成熟的感覺，很容易搭配任何服裝。\n您可以將其搭配相同材質的襯衫，也可以搭配乾淨的外套或休閒夾克。\n兩者是相容的。\n我們建議與針織衫搭配穿著，以獲得更優雅的外觀。\n同材質外套\nSolotex 彈性卡車司機夾克/1069649\nSolotex 彈性 CPO 外套/1069724\n\n材質：主體：40% 棉、25% 聚酯纖維、20% 複合纖維（聚酯纖維）、15% 人造絲。\n洗滌說明： 以麻灰色 16 測量。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2490,
-    "to": 1494,
-    "amount": 996,
-    "pct": 40.0
+    "date": "2026-12-29",
+    "from": 1494,
+    "to": 1245,
+    "amount": 249,
+    "pct": 16.7
   }
 }

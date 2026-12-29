@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 1592
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1393
     }
   ],
   "salepage_id": "12266519",
   "url": "https://www.dot-st.tw/SalePage/Index/12266519",
   "title": "GLOBAL WORK女輕盈燈芯絨寬版直筒長褲-五色-814370",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266519/0/639340484952930000?v=1",
-  "current_price": 1592,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266519/0/639341568296100000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
-  "min_price": 1592,
+  "min_price": 1393,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都稱讚燈芯絨闊腿褲的溫暖和可愛。說到尺寸，很多人都會選S號或M號，尤其是覺得腰圍長度剛好好的人。布料的柔軟度和活動自如性也廣受好評，許多人評論說它很容易搭配各種服裝。另一個優點是無需縫邊即可穿著。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1990,
-    "to": 1592,
-    "amount": 398,
-    "pct": 20.0
+    "date": "2026-12-29",
+    "from": 1592,
+    "to": 1393,
+    "amount": 199,
+    "pct": 12.5
   }
 }

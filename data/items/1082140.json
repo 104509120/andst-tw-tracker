@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1090
+    },
+    {
+      "date": "2026-12-29",
+      "price": 890
     }
   ],
   "salepage_id": "12265465",
   "url": "https://www.dot-st.tw/SalePage/Index/12265465",
   "title": "LEPSIM亮蔥立體短版長袖T恤上衣-四色-1082140",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265465/0/639330394434600000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265465/0/639341560384270000?v=1",
+  "current_price": 890,
   "original_price": 1890,
-  "min_price": 1012,
+  "min_price": 890,
   "max_price": 1890,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n設計和顏色非常吸引人，很多人似乎都喜歡它。特別是，很多人都覺得蹩腳的可愛的存在，很多人說他們喜歡與內衣的混搭和協調是多麼容易。穿著舒適，布料輕盈的質感很受歡迎，許多人評價它適合日常使用和外出。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1290,
-    "to": 1090,
+    "date": "2026-12-29",
+    "from": 1090,
+    "to": 890,
     "amount": 200,
-    "pct": 15.5
+    "pct": 18.3
   }
 }

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-16",
       "price": 745
+    },
+    {
+      "date": "2026-12-29",
+      "price": 447
     }
   ],
   "salepage_id": "12146574",
   "url": "https://www.dot-st.tw/SalePage/Index/12146574",
   "title": "GLOBAL WORK女休閒立體提花寬版長褲-二色-1052073",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146574/0/639336181976130000?v=1",
-  "current_price": 745,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146574/0/639341568220500000?v=1",
+  "current_price": 447,
   "original_price": 1490,
-  "min_price": 655,
+  "min_price": 447,
   "max_price": 1490,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-29",
     "from": 745,
-    "to": 712,
-    "amount": 33,
-    "pct": 4.4
+    "to": 447,
+    "amount": 298,
+    "pct": 40.0
   },
   "jp": {
     "checked_at": "2026-12-01",

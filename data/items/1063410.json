@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 903
+    },
+    {
+      "date": "2026-12-29",
+      "price": 645
     }
   ],
   "salepage_id": "12266525",
   "url": "https://www.dot-st.tw/SalePage/Index/12266525",
   "title": "GLOBAL WORK童保暖內刷毛工裝長褲(130cm-160cm)-三色-1063410",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266525/0/639334601025100000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266525/0/639341568296100000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人發現鬆緊腰帶很容易拉伸並且易於穿著。由於腰部可以用紐扣調節，所以有人說即使尺寸大一點也沒有問題，而且抓絨內襯的保暖性很受歡迎。男女均可穿戴的設計是一大特色，全家大小都可以使用。有人說長度有點長，但由於可以根據生長情況選擇尺寸，所以可以放心使用。它也因其洗後不易起皺、柔軟舒適而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-29",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

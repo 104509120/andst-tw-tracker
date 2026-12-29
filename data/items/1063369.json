@@ -16,26 +16,30 @@
     {
       "date": "2026-12-28",
       "price": 693
+    },
+    {
+      "date": "2026-12-29",
+      "price": 396
     }
   ],
   "salepage_id": "12163417",
   "url": "https://www.dot-st.tw/SalePage/Index/12163417",
   "title": "RAGEBLUE【官網獨售】女日常百搭透膚長袖T恤上衣-三色-1063369",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163417/0/639340485115170000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163417/0/639341627473130000?v=1",
+  "current_price": 396,
   "original_price": 990,
-  "min_price": 625,
+  "min_price": 396,
   "max_price": 990,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 990,
-    "to": 625,
-    "amount": 365,
-    "pct": 36.9
+    "date": "2026-12-29",
+    "from": 693,
+    "to": 396,
+    "amount": 297,
+    "pct": 42.9
   },
   "jp": {
     "checked_at": "2026-12-01",

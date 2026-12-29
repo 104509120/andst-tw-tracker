@@ -20,18 +20,22 @@
     {
       "date": "2026-12-22",
       "price": 745
+    },
+    {
+      "date": "2026-12-29",
+      "price": 596
     }
   ],
   "salepage_id": "12266516",
   "url": "https://www.dot-st.tw/SalePage/Index/12266516",
   "title": "GLOBAL WORK女俐落修身後拼接傘長裙-三色-814110",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266516/0/639336182155300000?v=1",
-  "current_price": 745,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266516/0/639341568296100000?v=1",
+  "current_price": 596,
   "original_price": 1490,
-  "min_price": 712,
+  "min_price": 596,
   "max_price": 1490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n許多人發現它適合辦公室和休閒穿著。它因其易於移動和良好的設計而受到歡迎，許多人評論說其輪廓特別美麗。至於長度，很多人發現長度剛好，可以看到腳踝。因其抗皺性和輕盈舒適性而備受讚譽。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-22",
-    "from": 894,
-    "to": 745,
+    "date": "2026-12-29",
+    "from": 745,
+    "to": 596,
     "amount": 149,
-    "pct": 16.7
+    "pct": 20.0
   }
 }

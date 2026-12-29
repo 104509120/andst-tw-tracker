@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1832
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1374
     }
   ],
   "salepage_id": "12302940",
   "url": "https://www.dot-st.tw/SalePage/Index/12302940",
   "title": "GLOBAL WORK男復古燈芯絨工裝長褲-三色-821634",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302940/0/639336182219400000?v=1",
-  "current_price": 1832,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302940/0/639341568296100000?v=1",
+  "current_price": 1374,
   "original_price": 2290,
-  "min_price": 1832,
+  "min_price": 1374,
   "max_price": 2290,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚這雙鞋的寬鬆和輕盈。燈芯絨材質觸感舒適，因其保暖性而廣受歡迎，非常適合冬季穿著。也有人被寬大、有衝擊力的輪廓和罕見的靛藍色所吸引。腰部有鬆緊帶，可調整尺寸，穿著舒適。事實上，它可以作為一個設定來協調，這似乎也是購買它的決定性因素。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2290,
-    "to": 1832,
+    "date": "2026-12-29",
+    "from": 1832,
+    "to": 1374,
     "amount": 458,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

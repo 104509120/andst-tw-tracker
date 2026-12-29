@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1090
+    },
+    {
+      "date": "2026-12-29",
+      "price": 890
     }
   ],
   "salepage_id": "12265467",
   "url": "https://www.dot-st.tw/SalePage/Index/12265467",
   "title": "LEPSIM刷毛內裡設計LOGO大學T長袖上衣-三色-1082146",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265467/0/639330394434600000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265467/0/639341560418530000?v=1",
+  "current_price": 890,
   "original_price": 1990,
-  "min_price": 1012,
+  "min_price": 890,
   "max_price": 1990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n很多人都欣賞輕薄可愛的設計，尤其是背面的印花和顏色。很多人都說穿起來舒服，尺寸合適，和下裝很容易搭配。尤其是很多人都說適合從秋天穿到冬天，還可以當內層，受到了好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1290,
-    "to": 1090,
+    "date": "2026-12-29",
+    "from": 1090,
+    "to": 890,
     "amount": 200,
-    "pct": 15.5
+    "pct": 18.3
   }
 }

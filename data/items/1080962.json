@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1161
+    },
+    {
+      "date": "2026-12-29",
+      "price": 903
     }
   ],
   "salepage_id": "12317471",
   "url": "https://www.dot-st.tw/SalePage/Index/12317471",
   "title": "GLOBAL WORK女磨毛細褶微喇叭長褲-三色-1080962",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317471/0/639337036324500000?v=1",
-  "current_price": 1161,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317471/0/639341568296100000?v=1",
+  "current_price": 903,
   "original_price": 1290,
-  "min_price": 1161,
+  "min_price": 903,
   "max_price": 1290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人對柔軟溫暖的布料感到滿意，覺得穿著舒適。很多人都說，長長的喇叭形讓腿看起來更長，看起來更漂亮，作為冬天的單品似乎特別有用。此外，不透明的材質和不臃腫的設計也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 1161,
-    "amount": 129,
-    "pct": 10.0
+    "date": "2026-12-29",
+    "from": 1161,
+    "to": 903,
+    "amount": 258,
+    "pct": 22.2
   }
 }

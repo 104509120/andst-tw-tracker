@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 2793
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1995
     }
   ],
   "salepage_id": "12272870",
   "url": "https://www.dot-st.tw/SalePage/Index/12272870",
   "title": "RAGEBLUE男厚底增高拉鍊皮格短靴-一色-1076075",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272870/0/639330167961230000?v=1",
-  "current_price": 2793,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272870/0/639341628009170000?v=1",
+  "current_price": 1995,
   "original_price": 3990,
-  "min_price": 2793,
+  "min_price": 1995,
   "max_price": 3990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "身高+7cm！ ？\n休閒厚底提升您的風格\n■積分\n介紹使用 7 公分鞋底的假皮靴子，預計將增加您的身高。\n鞋底採用EVA材質，柔軟且具有橡膠般的彈性，既輕盈又易於行走。\n此外，鞋底底部採用戰車底，抓地力高，受天氣影響較小。\n如果搭配長度和寬度都比較寬鬆的牛仔褲或休閒褲，就可以整齊地穿著，不會拖累下擺。\n■參考尺寸\n中碼：26~26.5cm\n長：287~27.5cm\n\n材質： 鞋面材質： 合成皮革 鞋底材質： 合成鞋底"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 3990,
-    "to": 2793,
-    "amount": 1197,
-    "pct": 30.0
+    "date": "2026-12-29",
+    "from": 2793,
+    "to": 1995,
+    "amount": 798,
+    "pct": 28.6
   }
 }

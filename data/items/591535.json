@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 890
+    },
+    {
+      "date": "2026-12-29",
+      "price": 623
     }
   ],
   "salepage_id": "11696112",
   "url": "https://www.dot-st.tw/SalePage/Index/11696112",
   "title": "LAKOLE木板裝飾仿真植栽-一色-591535",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11696112/0/639114312942670000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11696112/0/639341407452300000?v=1",
+  "current_price": 623,
   "original_price": 890,
-  "min_price": 890,
+  "min_price": 623,
   "max_price": 890,
   "listed_date": "2026-04-10",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 890,
+    "to": 623,
+    "amount": 267,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

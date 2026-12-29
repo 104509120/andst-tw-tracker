@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1192
     }
   ],
   "salepage_id": "12285075",
   "url": "https://www.dot-st.tw/SalePage/Index/12285075",
   "title": "GLOBAL WORK女撞色LOGO大學T恤長袖上衣-四色-1088941",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285075/0/639334601255900000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285075/0/639341568296100000?v=1",
+  "current_price": 1192,
   "original_price": 1490,
-  "min_price": 1490,
+  "min_price": 1192,
   "max_price": 1490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "色彩和大標誌可提升您的心情\n・設計\n這款引人注目的運動衫採用植絨彩色印花。\n鮮豔的色彩和寬鬆的尺寸，是一款即使只穿也能讓你看起來很性感的單品。\n・推薦造型\n我們推薦今年獨特的款式，搭配蕾絲分層和寬鬆的下裝。\n學校潮流日常外出旅行秋冬彩色衛衣Oversized\n\n材質：主體：55% 棉，45% 聚酯纖維，羅紋：95% 棉，5% 聚氨酯\n洗滌說明：尺寸為象牙色 x 粉紅色 08。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 1490,
+    "to": 1192,
+    "amount": 298,
+    "pct": 20.0
+  }
 }

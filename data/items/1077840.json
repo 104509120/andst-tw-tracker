@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-29",
+      "price": 790
     }
   ],
   "salepage_id": "12198722",
   "url": "https://www.dot-st.tw/SalePage/Index/12198722",
   "title": "LEPSIM條紋腰間抽繩荷葉蕾絲袖上衣-三色-1077840",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198722/0/639330394369000000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198722/0/639341560590570000?v=1",
+  "current_price": 790,
   "original_price": 1690,
-  "min_price": 855,
+  "min_price": 790,
   "max_price": 1690,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-29",
     "from": 990,
-    "to": 912,
-    "amount": 78,
-    "pct": 7.9
+    "to": 790,
+    "amount": 200,
+    "pct": 20.2
   },
   "jp": {
     "checked_at": "2026-12-27",

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-11",
       "price": 1490
+    },
+    {
+      "date": "2026-12-29",
+      "price": 894
     }
   ],
   "listed_date": "2026-12-09",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "salepage_id": "12372998",
   "url": "https://www.dot-st.tw/SalePage/Index/12372998",
   "title": "RAGEBLUE男女簡約混色圈圈紗流蘇圍巾-四色-1051569",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12372998/0/639334598168400000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12372998/0/639341628037770000?v=1",
+  "current_price": 894,
   "original_price": 1490,
   "first_seen": "2026-12-11",
-  "min_price": 1490,
+  "min_price": 894,
   "max_price": 1490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 1490,
+    "to": 894,
+    "amount": 596,
+    "pct": 40.0
+  },
   "jp": {
     "checked_at": "2026-12-11",
     "resolver_version": 2,

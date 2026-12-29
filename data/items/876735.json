@@ -8,26 +8,30 @@
     {
       "date": "2026-12-16",
       "price": 693
+    },
+    {
+      "date": "2026-12-29",
+      "price": 396
     }
   ],
   "salepage_id": "12083336",
   "url": "https://www.dot-st.tw/SalePage/Index/12083336",
   "title": "GLOBAL WORK童可愛動物造型後背包-四色-876735",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12083336/0/639330192373070000?v=1",
-  "current_price": 693,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12083336/0/639341568220500000?v=1",
+  "current_price": 396,
   "original_price": 990,
-  "min_price": 693,
+  "min_price": 396,
   "max_price": 990,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 990,
-    "to": 693,
+    "date": "2026-12-29",
+    "from": 693,
+    "to": 396,
     "amount": 297,
-    "pct": 30.0
+    "pct": 42.9
   },
   "jp": {
     "checked_at": "2026-12-29",

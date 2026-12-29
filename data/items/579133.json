@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 290
+    },
+    {
+      "date": "2026-12-29",
+      "price": 203
     }
   ],
   "salepage_id": "11708086",
   "url": "https://www.dot-st.tw/SalePage/Index/11708086",
   "title": "LAKOLE日本製美濃燒圓潤馬克杯290ml-二色-579133",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11708086/0/639118503296670000?v=1",
-  "current_price": 290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11708086/0/639341407422230000?v=1",
+  "current_price": 203,
   "original_price": 290,
-  "min_price": 290,
+  "min_price": 203,
   "max_price": 290,
   "listed_date": "2026-04-15",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 290,
+    "to": 203,
+    "amount": 87,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-29",
     "resolver_version": 2,

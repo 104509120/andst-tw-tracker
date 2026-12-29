@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 1341
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1043
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "salepage_id": "12336198",
   "url": "https://www.dot-st.tw/SalePage/Index/12336198",
   "title": "GLOBAL WORK女美人系保暖修身錐形長褲-六色-817053",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336198/0/639340485142300000?v=1",
-  "current_price": 1341,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336198/0/639341568296100000?v=1",
+  "current_price": 1043,
   "original_price": 1490,
   "first_seen": "2026-11-26",
-  "min_price": 1341,
+  "min_price": 1043,
   "max_price": 1490,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 1341,
-    "amount": 149,
-    "pct": 10.0
+    "date": "2026-12-29",
+    "from": 1341,
+    "to": 1043,
+    "amount": 298,
+    "pct": 22.2
   },
   "jp": {
     "checked_at": "2026-12-07",

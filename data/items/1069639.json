@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 1494
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1245
     }
   ],
   "salepage_id": "12302945",
   "url": "https://www.dot-st.tw/SalePage/Index/12302945",
   "title": "GLOBAL WORK男SOLOTEX彈性寬版直筒工裝長褲-二色-1069639",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302945/0/639340485115730000?v=1",
-  "current_price": 1494,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12302945/0/639341568296100000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1494,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "具有羊毛般奢華感的成人畫家。\n・材質/功能\n不易變形\n易於護理\n可機洗\n2路拉伸\n平紋針織材質具有奢華的羊毛外觀，但抗皺且具有輕微拉絨紋理，親膚感良好。\n我使用的是 TEIJIN 開發的 SOLOTEX。\n・設計\n畫家褲，寬鬆寬直輪廓。\n縫線配色是一個重點。\n・推薦造型\n雖然是休閒單品，但卻有成熟的感覺，很容易搭配任何服裝。\n相同材料的\nSOLOTEX 汗布/卡車司機夾克/1069649\n這是一個很好的設定，但它也適合搭配 Guard Tech 等帶襯墊的外套。\n最好搭配針織衫輕薄地穿。\n\n材質：主體：40% 棉、25% 聚酯纖維、20% 複合纖維（聚酯纖維）、15% 人造絲。\n洗滌說明：用石南木炭 19 測量。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2490,
-    "to": 1494,
-    "amount": 996,
-    "pct": 40.0
+    "date": "2026-12-29",
+    "from": 1494,
+    "to": 1245,
+    "amount": 249,
+    "pct": 16.7
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 1992
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1494
     }
   ],
   "salepage_id": "12272458",
   "url": "https://www.dot-st.tw/SalePage/Index/12272458",
   "title": "GLOBAL WORK女GOOD牛仔丹寧刺繡繭型長褲-二色-1084754",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272458/0/639340485078000000?v=1",
-  "current_price": 1992,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12272458/0/639341568296100000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 1992,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "我真的很喜歡我的牛仔裝\n優質牛仔布\n我穿著休閒的牛仔褲，在鏡子裡看到了自己的倒影。\n他比平常好一點，我開始喜歡Jibun。\n每一天都變得更加有趣。\n・設計\n這款牛仔褲充滿時尚氣息，各處散佈著花卉刺繡。\n採用棉質牛仔布料製成，厚度適中，硬度適中，維持立體輪廓。\n寬大的版型不會凸顯腿部線條，前部和高腰處的轉折線強調垂直線條，打造乾淨又時尚的造型。\n・推薦造型\n搭配小巧的短版針織衫或運動衫，凸顯褲子的寬鬆輪廓，打造出均衡的外觀。\n花朵潮流牛仔褲滿身圖案外出\n\n材質：主體：100% 棉 繡線：100% 聚酯纖維\n洗滌說明：藍色 x 藍色刺繡 83。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 2490,
-    "to": 1992,
+    "date": "2026-12-29",
+    "from": 1992,
+    "to": 1494,
     "amount": 498,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

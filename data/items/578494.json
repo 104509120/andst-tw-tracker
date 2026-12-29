@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 290
+    },
+    {
+      "date": "2026-12-29",
+      "price": 203
     }
   ],
   "salepage_id": "11234445",
   "url": "https://www.dot-st.tw/SalePage/Index/11234445",
   "title": "LAKOLE針織花朵擺飾《FLOWER系列》-二色-578494",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11234445/0/639288781630800000?v=1",
-  "current_price": 290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11234445/0/639341407584370000?v=1",
+  "current_price": 203,
   "original_price": 290,
-  "min_price": 290,
+  "min_price": 203,
   "max_price": 290,
   "listed_date": "2025-10-17",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 290,
+    "to": 203,
+    "amount": 87,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-29",
     "resolver_version": 2,

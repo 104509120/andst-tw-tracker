@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1590
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1316
     }
   ],
   "salepage_id": "12144532",
   "url": "https://www.dot-st.tw/SalePage/Index/12144532",
   "title": "LEPSIM荷葉邊設計觸感滑順西裝外套-二色-1052071",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144532/0/639311240225270000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12144532/0/639341560935570000?v=1",
+  "current_price": 1316,
   "original_price": 3290,
-  "min_price": 1590,
+  "min_price": 1316,
   "max_price": 3290,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 1590,
+    "to": 1316,
+    "amount": 274,
+    "pct": 17.2
+  },
   "jp": {
     "checked_at": "2026-12-28",
     "url": "https://www.dot-st.com/lepsim/disp/item/1052071/",

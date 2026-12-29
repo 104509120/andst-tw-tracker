@@ -24,26 +24,30 @@
     {
       "date": "2026-12-16",
       "price": 1590
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1290
     }
   ],
   "salepage_id": "12198715",
   "url": "https://www.dot-st.tw/SalePage/Index/12198715",
   "title": "LEPSIM毛絨拼接V領長版背心-三色-839834",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198715/0/639334628046900000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12198715/0/639341560607030000?v=1",
+  "current_price": 1290,
   "original_price": 2990,
-  "min_price": 1512,
+  "min_price": 1290,
   "max_price": 2990,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1790,
-    "to": 1590,
-    "amount": 200,
-    "pct": 11.2
+    "date": "2026-12-29",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   },
   "jp": {
     "checked_at": "2026-12-27",

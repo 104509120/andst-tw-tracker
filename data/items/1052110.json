@@ -12,18 +12,22 @@
     {
       "date": "2026-12-10",
       "price": 1890
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1476
     }
   ],
   "salepage_id": "12240636",
   "url": "https://www.dot-st.tw/SalePage/Index/12240636",
   "title": "LEPSIM排釦隨性荷葉滾邊西裝外套-二色-1052110",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240636/0/639324050285100000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240636/0/639341560518100000?v=1",
+  "current_price": 1476,
   "original_price": 3690,
-  "min_price": 1890,
+  "min_price": 1476,
   "max_price": 3690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人覺得荷葉邊設計可愛、輕盈且易於穿著。特別是它很受歡迎，因為它可以在從休閒到辦公室的各種場合穿著，並且有多種顏色可供選擇。很多人喜歡這個設計，尤其是木炭和黑色。關於材質的舒適度和質感，很多人都說它輕盈舒適，作為可以在多種場合使用的物品而受到了高度評價。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2290,
-    "to": 1890,
-    "amount": 400,
-    "pct": 17.5
+    "date": "2026-12-29",
+    "from": 1890,
+    "to": 1476,
+    "amount": 414,
+    "pct": 21.9
   }
 }

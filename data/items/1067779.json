@@ -8,18 +8,22 @@
     {
       "date": "2026-12-03",
       "price": 801
+    },
+    {
+      "date": "2026-12-29",
+      "price": 623
     }
   ],
   "salepage_id": "12266538",
   "url": "https://www.dot-st.tw/SalePage/Index/12266538",
   "title": "GLOBAL WORK童保暖印花大學T恤長袖上衣(130cm-160cm)-七色-1067779",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266538/0/639336182170770000?v=1",
-  "current_price": 801,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12266538/0/639341568296100000?v=1",
+  "current_price": 623,
   "original_price": 890,
-  "min_price": 801,
+  "min_price": 623,
   "max_price": 890,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚這種布料的保暖性和手感，其中拉絨布料尤其受歡迎。很多人都覺得這種設計簡單又可愛，孩子似乎也很喜歡。而且洗後不易起毛球也很方便，每年都有人購買。很多人會在冬天購買它們，很多人表示他們期待真正穿上它們。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 890,
-    "to": 801,
-    "amount": 89,
-    "pct": 10.0
+    "date": "2026-12-29",
+    "from": 801,
+    "to": 623,
+    "amount": 178,
+    "pct": 22.2
   }
 }

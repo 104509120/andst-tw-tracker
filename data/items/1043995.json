@@ -20,18 +20,22 @@
     {
       "date": "2026-12-28",
       "price": 1490
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1183
     }
   ],
   "salepage_id": "12244506",
   "url": "https://www.dot-st.tw/SalePage/Index/12244506",
   "title": "RAGEBLUE女雪尼爾柔軟光澤感立體麻花針織長袖長版上衣-四色-1043995",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244506/0/639340485115170000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244506/0/639341627890870000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
-  "min_price": 1425,
+  "min_price": 1183,
   "max_price": 1690,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n許多人都稱讚該產品的蓬鬆柔軟的手感，而且沒有任何刺痛感，也適合皮膚敏感的人。溫暖、可愛的設計和寬鬆的袖子很受歡迎，而且尺寸不太貼身，穿著很舒服。許多人覺得這種顏色很可愛，有些人要求換一種顏色。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
+    "date": "2026-12-29",
     "from": 1490,
-    "to": 1425,
-    "amount": 65,
-    "pct": 4.4
+    "to": 1183,
+    "amount": 307,
+    "pct": 20.6
   }
 }

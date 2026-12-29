@@ -4,21 +4,31 @@
     {
       "date": "2026-12-24",
       "price": 2690
+    },
+    {
+      "date": "2026-12-29",
+      "price": 2152
     }
   ],
   "listed_date": "2026-12-23",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "salepage_id": "12412680",
   "url": "https://www.dot-st.tw/SalePage/Index/12412680",
   "title": "GLOBAL WORK男蓬鬆柔軟雙拉鍊連帽外套-三色-1101288",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12412680/0/639336288190330000?v=1",
-  "current_price": 2690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12412680/0/639341568298470000?v=1",
+  "current_price": 2152,
   "original_price": 2690,
   "first_seen": "2026-12-24",
-  "min_price": 2690,
+  "min_price": 2152,
   "max_price": 2690,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 2690,
+    "to": 2152,
+    "amount": 538,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

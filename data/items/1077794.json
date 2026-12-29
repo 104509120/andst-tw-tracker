@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 894
+    },
+    {
+      "date": "2026-12-29",
+      "price": 596
     }
   ],
   "salepage_id": "12317470",
   "url": "https://www.dot-st.tw/SalePage/Index/12317470",
   "title": "GLOBAL WORK女磨毛幾何蕾絲微喇叭長褲-二色-1077794",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317470/0/639328503389170000?v=1",
-  "current_price": 894,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12317470/0/639341568296100000?v=1",
+  "current_price": 596,
   "original_price": 1490,
-  "min_price": 894,
+  "min_price": 596,
   "max_price": 1490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都稱讚鞋子的舒適度和可愛的設計。許多人都認為這種布料柔軟溫暖，適合寒冷的季節。它因其寬鬆的版型和恰到好處的長度而廣受歡迎，而且許多人似乎都欣賞它易於搭配休閒和時尚造型的事實。特別是，有人說它非常出色，因為襯裡是全長的，即使在寒冷的情況下疊穿緊身褲也不會粘在緊身褲上。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1490,
-    "to": 894,
-    "amount": 596,
-    "pct": 40.0
+    "date": "2026-12-29",
+    "from": 894,
+    "to": 596,
+    "amount": 298,
+    "pct": 33.3
   }
 }

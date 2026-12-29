@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 1090
+    },
+    {
+      "date": "2026-12-29",
+      "price": 890
     }
   ],
   "salepage_id": "12301387",
   "url": "https://www.dot-st.tw/SalePage/Index/12301387",
   "title": "LEPSIM亮絲羅紋修身荷葉傘襬上衣-三色-1068711",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301387/0/639330394467370000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301387/0/639341560373630000?v=1",
+  "current_price": 890,
   "original_price": 1890,
-  "min_price": 1012,
+  "min_price": 890,
   "max_price": 1890,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n帶有微妙的閃光感的可愛感受到許多人的評價，而且遮蓋體型的設計也很受歡迎。穿著舒適且保暖，適合寒冷季節。有人說荷葉邊的設計很好看，他們也欣賞它很容易搭配各種下裝。尤其是袖子的設計和長度，很多人都覺得很可愛，整體呈現高階感的單品也很實用。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1290,
-    "to": 1090,
+    "date": "2026-12-29",
+    "from": 1090,
+    "to": 890,
     "amount": 200,
-    "pct": 15.5
+    "pct": 18.3
   }
 }

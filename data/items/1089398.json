@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 990
+    },
+    {
+      "date": "2026-12-29",
+      "price": 495
     }
   ],
   "salepage_id": "12244541",
   "url": "https://www.dot-st.tw/SalePage/Index/12244541",
   "title": "RAGEBLUE女微透膚袖抓皺捲邊內搭長袖上衣-三色-1089398",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244541/0/639325828262270000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244541/0/639341627687600000?v=1",
+  "current_price": 495,
   "original_price": 990,
-  "min_price": 755,
+  "min_price": 495,
   "max_price": 990,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "translator": "gtx",
     "detail_zh": "隆重介紹一款可搭配多種不同服裝的出色上衣。\n■推薦配戴方式\n由於它是高領的，所以最好將其作為內層穿著。\n搭配開襟衫或針織衫，打造成熟造型。\n我們也建議將其與連帽衫或運動衫搭配，打造休閒造型。\n■積分\n女性化的透明上衣，透明度恰到好處。\n雖然它是由輕薄的材料製成的，但它具有彈性並且易於貼合身體，使其成為一件有吸引力的單品。\n領子採用圓潤的設計，直接作為內搭穿，打造出時尚的層次感造型。\n袖口飾有褶皺，使其成為引人注目的單品。\n無論作為上衣還是內搭，這款單品看起來都很棒。\n■材質\n採用透明材質製成，厚度適中且舒適。\n即使裸露在外，成品也柔軟舒適。\n\n材質：100%再生纖維（纖維素）\n洗滌說明：使用 White 02 測量。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 990,
+    "to": 495,
+    "amount": 495,
+    "pct": 50.0
+  }
 }

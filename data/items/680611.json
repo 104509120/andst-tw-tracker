@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 3992
+    },
+    {
+      "date": "2026-12-29",
+      "price": 2495
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "GLOBAL WORK",
   "salepage_id": "12357424",
   "url": "https://www.dot-st.tw/SalePage/Index/12357424",
   "title": "GLOBAL WORK男防風俐落襯衫領大衣-三色-680611",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357424/0/639337293834800000?v=1",
-  "current_price": 3992,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12357424/0/639341568298470000?v=1",
+  "current_price": 2495,
   "original_price": 4990,
   "first_seen": "2026-12-03",
-  "min_price": 3992,
+  "min_price": 2495,
   "max_price": 4990,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 4990,
-    "to": 3992,
-    "amount": 998,
-    "pct": 20.0
+    "date": "2026-12-29",
+    "from": 3992,
+    "to": 2495,
+    "amount": 1497,
+    "pct": 37.5
   },
   "jp": {
     "checked_at": "2026-12-03",

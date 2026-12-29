@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 190
+    },
+    {
+      "date": "2026-12-29",
+      "price": 133
     }
   ],
   "salepage_id": "11846312",
   "url": "https://www.dot-st.tw/SalePage/Index/11846312",
   "title": "LAKOLE彈蓋式隨行保溫瓶單手杯蓋-一色-310069",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11846312/0/639156680557030000?v=1",
-  "current_price": 190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11846312/0/639341407359600000?v=1",
+  "current_price": 133,
   "original_price": 190,
-  "min_price": 190,
+  "min_price": 133,
   "max_price": 190,
   "listed_date": "2026-05-29",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-29",
+    "from": 190,
+    "to": 133,
+    "amount": 57,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

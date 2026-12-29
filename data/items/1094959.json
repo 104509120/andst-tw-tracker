@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1090
+    },
+    {
+      "date": "2026-12-29",
+      "price": 890
     }
   ],
   "salepage_id": "12265464",
   "url": "https://www.dot-st.tw/SalePage/Index/12265464",
   "title": "LEPSIM前抓皺傘狀剪裁大學T上衣-三色-1094959",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265464/0/639330394434600000?v=1",
-  "current_price": 1090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12265464/0/639341560435700000?v=1",
+  "current_price": 890,
   "original_price": 1990,
-  "min_price": 912,
+  "min_price": 890,
   "max_price": 1990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人都覺得抽褶設計很時尚，布料的舒適感和柔軟感很受歡迎。很多人表示，即使是微胖的人也可以放心穿著，很多人發現它可以有效遮蓋自己的體型。長度遮住臀部，給人安全感，也因易於搭配各種下裝而受到好評。尤其是很多人發現它與裙子和褲子都很相配。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1390,
-    "to": 912,
-    "amount": 478,
-    "pct": 34.4
+    "date": "2026-12-29",
+    "from": 1090,
+    "to": 890,
+    "amount": 200,
+    "pct": 18.3
   }
 }

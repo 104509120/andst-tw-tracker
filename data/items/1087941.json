@@ -8,26 +8,30 @@
     {
       "date": "2026-12-16",
       "price": 1043
+    },
+    {
+      "date": "2026-12-29",
+      "price": 596
     }
   ],
   "listed_date": "2026-12-09",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "salepage_id": "12372999",
   "url": "https://www.dot-st.tw/SalePage/Index/12372999",
   "title": "RAGEBLUE男女撞色條紋羅紋針織圍巾-二色-1087941",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12372999/0/639335310708600000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12372999/0/639341628030470000?v=1",
+  "current_price": 596,
   "original_price": 1490,
   "first_seen": "2026-12-11",
-  "min_price": 1043,
+  "min_price": 596,
   "max_price": 1490,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1490,
-    "to": 1043,
+    "date": "2026-12-29",
+    "from": 1043,
+    "to": 596,
     "amount": 447,
-    "pct": 30.0
+    "pct": 42.9
   },
   "jp": {
     "checked_at": "2026-12-11",

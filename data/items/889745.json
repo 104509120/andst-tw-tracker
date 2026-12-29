@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-29",
+      "price": 990
     }
   ],
   "salepage_id": "12240630",
   "url": "https://www.dot-st.tw/SalePage/Index/12240630",
   "title": "LEPSIM【滿足感針織系列】可機洗不易起毛球大V領2WAY針織長袖上衣-四色-889745",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240630/0/639336292142500000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12240630/0/639341560325430000?v=1",
+  "current_price": 990,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 990,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "LEPSIM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1590,
-    "to": 1212,
-    "amount": 378,
-    "pct": 23.8
+    "date": "2026-12-29",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   },
   "jp": {
     "checked_at": "2026-12-27",

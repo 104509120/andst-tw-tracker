@@ -12,18 +12,22 @@
     {
       "date": "2026-12-03",
       "price": 1345
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1076
     }
   ],
   "salepage_id": "12262277",
   "url": "https://www.dot-st.tw/SalePage/Index/12262277",
   "title": "RAGEBLUE男2WAY袖可拆疊穿感格紋襯衫上衣-二色-1069637",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262277/0/639319175245130000?v=1",
-  "current_price": 1345,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12262277/0/639341627897770000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
-  "min_price": 1345,
+  "min_price": 1076,
   "max_price": 2690,
   "listed_date": "2026-10-27",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "brand": "RAGEBLUE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "2WAY規格適合四季\n■設計\n仿分層襯衫，設計看起來像是短袖襯衫和長 T 卹疊在一起。\n袖子和主體（襯衫）是可拆卸的，因此您一年四季都可以將其用作夏季的短袖襯衫，秋季和冬季的長袖襯衫。\n只需一件即可打造潮流疊搭風格，無需考慮搭配即可輕鬆完成街頭風格。\n寬度和長度都稍稍偏大，只需一件就能營造出輕鬆的氛圍。\n■材質\n感覺就像一件法蘭絨襯衫，但厚度恰到好處。\n四季都好用，也有季節感。\n由於它是聚酯材料，因此非常耐用、抗皺且易於處理。\n■參考尺寸\n免費：160cm~\n\n材質：主體：70% 聚酯纖維、25% 人造絲、5% 聚氨酯。羅紋：95% 棉，5% 聚氨酯。其他布料：100% 棉。\n洗滌說明：用 Black 09 測量。"
   },
   "last_drop": {
-    "date": "2026-12-03",
-    "from": 1490,
-    "to": 1345,
-    "amount": 145,
-    "pct": 9.7
+    "date": "2026-12-29",
+    "from": 1345,
+    "to": 1076,
+    "amount": 269,
+    "pct": 20.0
   }
 }
