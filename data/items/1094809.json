@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 450
+    },
+    {
+      "date": "2026-12-30",
+      "price": 315
     }
   ],
   "salepage_id": "12315356",
   "url": "https://www.dot-st.tw/SalePage/Index/12315356",
   "title": "repipi armario波點透膚蝴蝶結髮圈-二色-1094809",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315356/0/639319124210100000?v=1",
-  "current_price": 450,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315356/0/639342378554270000?v=1",
+  "current_price": 315,
   "original_price": 450,
-  "min_price": 450,
+  "min_price": 315,
   "max_price": 450,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "可愛的透明髮圈，讓您看到您的姐姐。\n兩側用細絲帶繃緊\n設計具有少女感的輪廓。\n您不僅可以用它來紮頭髮，還可以將它掛在手腕或包包的手柄上。\n\n材質：主體：聚酯/合成橡膠"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 450,
+    "to": 315,
+    "amount": 135,
+    "pct": 30.0
+  }
 }

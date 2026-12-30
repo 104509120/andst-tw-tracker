@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 903
+    },
+    {
+      "date": "2026-12-30",
+      "price": 645
     }
   ],
   "salepage_id": "12269129",
   "url": "https://www.dot-st.tw/SalePage/Index/12269129",
   "title": "repipi armario品牌LOGO刺繡毛絨耳罩-四色-1056845",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269129/0/639330188185370000?v=1",
-  "current_price": 903,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12269129/0/639342378452570000?v=1",
+  "current_price": 645,
   "original_price": 1290,
-  "min_price": 903,
+  "min_price": 645,
   "max_price": 1290,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "耳罩具有奢華的感覺。\n裡面有一條長長的毛茸茸的圍巾，穿著非常舒適。\n側面的twinR標誌刺繡是焦點！\n由於它適合您的頭部，因此可以保護您的耳朵周圍區域免受寒冷。\n掛在脖子上或掛在包包上也很可愛。\n\n材質：皮草：100% 聚酯纖維 人造麂皮部分：聚酯聚氨酯"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1290,
-    "to": 903,
-    "amount": 387,
-    "pct": 30.0
+    "date": "2026-12-30",
+    "from": 903,
+    "to": 645,
+    "amount": 258,
+    "pct": 28.6
   }
 }

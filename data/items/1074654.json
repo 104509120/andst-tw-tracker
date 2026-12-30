@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1290
     }
   ],
   "salepage_id": "12207338",
   "url": "https://www.dot-st.tw/SalePage/Index/12207338",
   "title": "repipi armario甜美格紋百褶短裙褲-三色-1074654",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12207338/0/639330394369000000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12207338/0/639342378582270000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2490,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1412,
-    "amount": 1078,
-    "pct": 43.3
+    "date": "2026-12-30",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   },
   "jp": {
     "checked_at": "2026-12-28",

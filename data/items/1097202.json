@@ -8,18 +8,22 @@
     {
       "date": "2026-11-30",
       "price": 5490
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2745
     }
   ],
   "salepage_id": "12303893",
   "url": "https://www.dot-st.tw/SalePage/Index/12303893",
   "title": "PAGEBOY仿皮革鋪棉氣球雙頭拉鍊短版夾克外套-二色-1097202",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303893/0/639334628620270000?v=1",
-  "current_price": 5490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303893/0/639342363481600000?v=1",
+  "current_price": 2745,
   "original_price": 5490,
-  "min_price": 5055,
+  "min_price": 2745,
   "max_price": 5490,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -34,5 +38,11 @@
     "detail_source": "rendered",
     "resolver_version": 2
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 5490,
+    "to": 2745,
+    "amount": 2745,
+    "pct": 50.0
+  }
 }

@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 2490
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1495
     }
   ],
   "salepage_id": "12273060",
   "url": "https://www.dot-st.tw/SalePage/Index/12273060",
   "title": "PAGEBOY【網路限定販售】男女PBLIM系列異材質毛料拼接色塊長袖針織上衣-二色-1089496",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273060/0/639341513886900000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273060/0/639342363336530000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 2312,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 2490,
-    "to": 2312,
-    "amount": 178,
-    "pct": 7.1
+    "to": 1495,
+    "amount": 995,
+    "pct": 40.0
   }
 }

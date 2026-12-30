@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 1590
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1095
     }
   ],
   "salepage_id": "12303885",
   "url": "https://www.dot-st.tw/SalePage/Index/12303885",
   "title": "PAGEBOY側抓皺緞面修身短版襯衫上衣-二色-1084570",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303885/0/639340535773000000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303885/0/639342363487370000?v=1",
+  "current_price": 1095,
   "original_price": 2190,
-  "min_price": 1590,
+  "min_price": 1095,
   "max_price": 2190,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2190,
-    "to": 1590,
-    "amount": 600,
-    "pct": 27.4
+    "date": "2026-12-30",
+    "from": 1590,
+    "to": 1095,
+    "amount": 495,
+    "pct": 31.1
   }
 }

@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1290
+    },
+    {
+      "date": "2026-12-30",
+      "price": 916
     }
   ],
   "salepage_id": "12241619",
   "url": "https://www.dot-st.tw/SalePage/Index/12241619",
   "title": "repipi armario撞色線條LOGO針織短洋裝-三色-999573",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241619/0/639330394401570000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241619/0/639342378524830000?v=1",
+  "current_price": 916,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 916,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "detail_zh": "◆設計\n正面標誌和袖子上的線條設計成為您服裝的焦點。\n可愛的迷你長針織連身裙。\n這件單品做工精良，穿上它自然會讓你看起來很昂貴。\n當然你可以單獨穿，但也可以把外層開啟來穿。\n正面標誌將凸顯您的服裝。\n◆材質\n堅固的針織材質。\n◆尺寸感\n只是寬鬆版型\n◆造型\n褶邊短褲、氣球工人短褲、\n不妨搭配牛仔百褶裙等迷你下裝。\n我們建議將其作為單件連身裙穿著。\n穿著及膝襪、高筒襪或寬鬆的襪子。\n繫帶靴、工程師靴、西部靴等\n搭配靴子的穿搭很可愛。\n也可以搭配上面的外套。\n\n材質：[象牙色 08、黑色 09] 100% 腈綸 [灰色 15] 80% 腈綸、20% 聚酯纖維\n洗滌說明：灰色 15 號尺寸。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1590,
-    "to": 1290,
-    "amount": 300,
-    "pct": 18.9
+    "date": "2026-12-30",
+    "from": 1290,
+    "to": 916,
+    "amount": 374,
+    "pct": 29.0
   }
 }

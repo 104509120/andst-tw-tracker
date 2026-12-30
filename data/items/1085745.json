@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 645
+    },
+    {
+      "date": "2026-12-30",
+      "price": 516
     }
   ],
   "salepage_id": "12296238",
   "url": "https://www.dot-st.tw/SalePage/Index/12296238",
   "title": "repipi armario刺繡復古棒球帽-四色-1085745",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12296238/0/639330394467370000?v=1",
-  "current_price": 645,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12296238/0/639342378435030000?v=1",
+  "current_price": 516,
   "original_price": 1290,
-  "min_price": 612,
+  "min_price": 516,
   "max_price": 1290,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "detail_zh": "復古感十足的帽子。\n帽簷採用時尚的桂冠設計，存在感很強。\n背面有一個調節器，可以輕鬆調整尺寸。\n材質質感休閒可愛，提升秋冬情調◎\n\n材質：100% 棉"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 903,
-    "to": 645,
-    "amount": 258,
-    "pct": 28.6
+    "date": "2026-12-30",
+    "from": 645,
+    "to": 516,
+    "amount": 129,
+    "pct": 20.0
   }
 }

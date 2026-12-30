@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1290
     }
   ],
   "salepage_id": "12273061",
   "url": "https://www.dot-st.tw/SalePage/Index/12273061",
   "title": "PAGEBOY混亮蔥毛絨短版開襟罩衫上衣-五色-1089568",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273061/0/639340535760330000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273061/0/639342363956170000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人第一眼就愛上它的設計和色彩，尤其欣賞它的華麗和可愛。連皮膚敏感的人也表示不介意刺痛感，舒適度也廣受好評。另外，很多人覺得長度和尺寸完美平衡，不會太短。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1212,
-    "amount": 1078,
-    "pct": 47.1
+    "date": "2026-12-30",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

@@ -24,18 +24,22 @@
     {
       "date": "2026-12-16",
       "price": 1790
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1290
     }
   ],
   "salepage_id": "12268763",
   "url": "https://www.dot-st.tw/SalePage/Index/12268763",
   "title": "repipi armario復古刷色丹寧毛毛連帽鋪棉外套-二色-910676",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268763/0/639334633500370000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268763/0/639342378491470000?v=1",
+  "current_price": 1290,
   "original_price": 3290,
-  "min_price": 1712,
+  "min_price": 1290,
   "max_price": 3290,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -51,10 +55,10 @@
     "detail_zh": "◆設計\n復古牛仔夾克，打造成熟造型。\n寬鬆的輪廓很可愛♪\n袖子有羅紋，下擺有拉繩，\n旨在抵禦寒冷並避免看起來邋遢。\n背面飾有徽標。\n兜帽上的毛皮可拆卸，並採用 WZIP 設計。\n您可以根據您的服裝、場合和溫度來穿著它來改變外觀。\n◆材質\n純色牛仔布材質。\n◆尺寸感\n放鬆\n◆造型\n搭配寬鬆牛仔褲或運動褲以及厚底運動鞋或靴子\n推薦街頭風。\n百褶裙、寬鬆襪或圓領襪、厚底運動鞋。\n搭配繫帶靴、工程師靴等。\n我們也推薦甜辣MIX的搭配。\n無論是完全閉合或拉開拉鍊露出內衣都是可愛的單品♪\n融入流行色彩，打造時尚造型◎\n\n材質： 外層布料：100% 棉 其他布料：100% 聚酯纖維 填充物：100% 聚酯纖維 羅紋：94% 棉 6% 聚氨酯 襯裡：100% 聚酯纖維\n洗滌說明：用藍色 DNM82 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1990,
-    "to": 1790,
-    "amount": 200,
-    "pct": 10.1
+    "date": "2026-12-30",
+    "from": 1790,
+    "to": 1290,
+    "amount": 500,
+    "pct": 27.9
   }
 }

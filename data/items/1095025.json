@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1690
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1490
     }
   ],
   "salepage_id": "12303890",
   "url": "https://www.dot-st.tw/SalePage/Index/12303890",
   "title": "PAGEBOY水洗仿舊感連帽雙頭拉鍊短版上衣-三色-1095025",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303890/0/639340535774970000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303890/0/639342363947100000?v=1",
+  "current_price": 1490,
   "original_price": 2690,
-  "min_price": 1690,
+  "min_price": 1490,
   "max_price": 2690,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2190,
-    "to": 1690,
-    "amount": 500,
-    "pct": 22.8
+    "date": "2026-12-30",
+    "from": 1690,
+    "to": 1490,
+    "amount": 200,
+    "pct": 11.8
   }
 }

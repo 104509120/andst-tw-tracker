@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 3990
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3490
     }
   ],
   "salepage_id": "12284123",
   "url": "https://www.dot-st.tw/SalePage/Index/12284123",
   "title": "PAGEBOY羊羔毛翻領騎士夾克外套-二色-1074452",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284123/0/639330394450870000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284123/0/639342364143330000?v=1",
+  "current_price": 3490,
   "original_price": 5490,
-  "min_price": 3812,
+  "min_price": 3490,
   "max_price": 5490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n許多人欣賞外套的溫暖和輕盈。寬鬆的設計即使在穿著厚針織品時也能提供充足的空間，而且許多人都覺得蓬鬆的內部很舒服。有人說它比看起來更輕，而且因其出色的防寒效能而特別受歡迎。有些人發現脖子直立戴會感覺很暖和，所以不需要圍巾。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 3990,
-    "to": 3812,
-    "amount": 178,
-    "pct": 4.5
+    "to": 3490,
+    "amount": 500,
+    "pct": 12.5
   }
 }

@@ -24,26 +24,30 @@
     {
       "date": "2026-12-16",
       "price": 1374
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1145
     }
   ],
   "salepage_id": "11927932",
   "url": "https://www.dot-st.tw/SalePage/Index/11927932",
   "title": "PAGEBOY【網路限定販售】男女PBLIM系列格紋寬版運動風下襬抽繩上衣-二色-1017530",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11927932/0/639335484489670000?v=1",
-  "current_price": 1374,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11927932/0/639342363312030000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1374,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-06-25",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1990,
-    "to": 1374,
-    "amount": 616,
-    "pct": 31.0
+    "date": "2026-12-30",
+    "from": 1374,
+    "to": 1145,
+    "amount": 229,
+    "pct": 16.7
   },
   "jp": {
     "checked_at": "2026-12-01",

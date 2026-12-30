@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 2080
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1920
     }
   ],
   "salepage_id": "12325525",
   "url": "https://www.dot-st.tw/SalePage/Index/12325525",
-  "title": "◎index女Couture Brooch前皺摺後綁帶喇叭袖雪紡上衣-三色-50882017 NT$2,080",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325525/0/639330394483530000?v=1",
-  "current_price": 2080,
+  "title": "◎index女Couture Brooch前皺摺後綁帶喇叭袖雪紡上衣-三色-50882017 NT$1,920",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325525/0/639342383599500000?v=1",
+  "current_price": 1920,
   "original_price": 3200,
   "min_price": 1912,
   "max_price": 3200,
   "listed_date": "2026-11-17",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2240,
-    "to": 1912,
-    "amount": 328,
-    "pct": 14.6
+    "date": "2026-12-30",
+    "from": 2080,
+    "to": 1920,
+    "amount": 160,
+    "pct": 7.7
   }
 }

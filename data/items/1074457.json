@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1145
     }
   ],
   "salepage_id": "12273051",
   "url": "https://www.dot-st.tw/SalePage/Index/12273051",
   "title": "PAGEBOY【網路限定販售】前襟打褶設計V領針織外套-二色-1074457",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273051/0/639335483282230000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273051/0/639342363193270000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 1290,
-    "to": 1212,
-    "amount": 78,
-    "pct": 6.0
+    "to": 1145,
+    "amount": 145,
+    "pct": 11.2
   }
 }

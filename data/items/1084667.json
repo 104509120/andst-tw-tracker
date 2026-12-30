@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1290
     }
   ],
   "salepage_id": "12284131",
   "url": "https://www.dot-st.tw/SalePage/Index/12284131",
   "title": "PAGEBOY亮蔥羅紋短版針織上衣-二色-1084667",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284131/0/639340535767800000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284131/0/639342363475870000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
   "min_price": 1212,
   "max_price": 2290,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 1590,
-    "to": 1212,
-    "amount": 378,
-    "pct": 23.8
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 1390
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1145
     }
   ],
   "salepage_id": "12244257",
   "url": "https://www.dot-st.tw/SalePage/Index/12244257",
   "title": "PAGEBOY撞色假兩件針織開襟罩衫短版上衣-三色-1069602",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244257/0/639340535745430000?v=1",
-  "current_price": 1390,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244257/0/639342363922930000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n很多人覺得設計和顏色很可愛，很多人說穿起​​來很舒服。尤其是適合秋季的厚度和輪廓受到好評，與其他單品的輕鬆搭配也廣受好評。總的來說，我很滿意，可水洗，層次感十足的配色很有秋意。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 1390,
-    "to": 1212,
-    "amount": 178,
-    "pct": 12.8
+    "to": 1145,
+    "amount": 245,
+    "pct": 17.6
   }
 }

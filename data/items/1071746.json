@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1603
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1145
     }
   ],
   "salepage_id": "12254115",
   "url": "https://www.dot-st.tw/SalePage/Index/12254115",
   "title": "studio CLIP格紋波浪剪邊連帽襯衫上衣-二色-1071746",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254115/0/639330394032030000?v=1",
-  "current_price": 1603,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254115/0/639341462080630000?v=1",
+  "current_price": 1145,
   "original_price": 2290,
-  "min_price": 1255,
+  "min_price": 1145,
   "max_price": 2290,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,5 +40,11 @@
     "detail_zh": "充滿秋天氣息的單品\n連帽衫，讓你享受時尚造型\n[材質]\n由柔軟的拉絨棉材質製成。\n布料略有褶皺，給人自然的褶皺感。\n【設計】\n秋季格紋設計連帽衫。\n亮點是從前緣一直延伸到兜帽的扇形刺繡。\n尺寸寬鬆，可以單獨穿著，也可以疊穿。\n[造型]\n初秋時可單獨穿著，或內搭 T 卹或背心。\n我們還建議將其作為半拉鍊剪裁或作為運動衫的內層穿著。\n\n材質：99% 棉、1% 聚氨酯\n洗滌說明：使用 Brown Check 50 測量。",
     "review_zh": "優點\n許多人稱讚這種布料的柔軟質感和舒適度。特別是很多人發現它有兜帽，可以當罩衫穿，而且格子圖案很可愛。另外，很多人都說秋天的顏色很適合搭配牛仔、裙子，很容易搭配各種風格。此外，它很受歡迎，因為它很薄且易於分層。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 1603,
+    "to": 1145,
+    "amount": 458,
+    "pct": 28.6
+  }
 }

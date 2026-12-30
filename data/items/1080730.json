@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 1690
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1095
     }
   ],
   "salepage_id": "12244261",
   "url": "https://www.dot-st.tw/SalePage/Index/12244261",
   "title": "PAGEBOY【網路限定販售】大V領雪尼爾柔軟光澤感針織長袖上衣-三色-1080730",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244261/0/639341513748470000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12244261/0/639342363210730000?v=1",
+  "current_price": 1095,
   "original_price": 2190,
-  "min_price": 1512,
+  "min_price": 1095,
   "max_price": 2190,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -47,10 +51,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 1690,
-    "to": 1512,
-    "amount": 178,
-    "pct": 10.5
+    "to": 1095,
+    "amount": 595,
+    "pct": 35.2
   }
 }

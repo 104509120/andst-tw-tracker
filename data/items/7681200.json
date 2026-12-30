@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 1680
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1548
     }
   ],
   "listed_date": "2026-12-15",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "salepage_id": "12392264",
   "url": "https://www.dot-st.tw/SalePage/Index/12392264",
-  "title": "◎index女grove金屬釦立領針織上衣-三色-76812005 NT$1,680",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392264/0/639330243251570000?v=1",
-  "current_price": 1680,
+  "title": "◎index女grove金屬釦立領針織上衣-三色-76812005 NT$1,548",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392264/0/639342383713500000?v=1",
+  "current_price": 1548,
   "original_price": 2580,
   "first_seen": "2026-12-17",
-  "min_price": 1680,
+  "min_price": 1548,
   "max_price": 2580,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 1680,
+    "to": 1548,
+    "amount": 132,
+    "pct": 7.9
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-12",
       "price": 3490
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2990
     }
   ],
   "listed_date": "2026-12-10",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "salepage_id": "12377345",
   "url": "https://www.dot-st.tw/SalePage/Index/12377345",
   "title": "PAGEBOY【網路限定販售】長版風衣外套-二色-1102951",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12377345/0/639335483932300000?v=1",
-  "current_price": 3490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12377345/0/639342363400430000?v=1",
+  "current_price": 2990,
   "original_price": 5990,
   "first_seen": "2026-12-12",
-  "min_price": 3490,
+  "min_price": 2990,
   "max_price": 5990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 3490,
+    "to": 2990,
+    "amount": 500,
+    "pct": 14.3
+  },
   "jp": {
     "checked_at": "2026-12-12",
     "resolver_version": 2,

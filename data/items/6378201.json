@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 2080
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1848
     }
   ],
   "listed_date": "2026-12-15",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "salepage_id": "12392280",
   "url": "https://www.dot-st.tw/SalePage/Index/12392280",
-  "title": "◎index女OPAQUE.CLIP領口皺褶雪紡長袖上衣-三色-63782011 NT$2,080",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392280/0/639330243429000000?v=1",
-  "current_price": 2080,
+  "title": "◎index女OPAQUE.CLIP領口皺褶雪紡長袖上衣-三色-63782011 NT$1,848",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392280/0/639342383722070000?v=1",
+  "current_price": 1848,
   "original_price": 3080,
   "first_seen": "2026-12-17",
-  "min_price": 2080,
+  "min_price": 1848,
   "max_price": 3080,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 2080,
+    "to": 1848,
+    "amount": 232,
+    "pct": 11.2
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

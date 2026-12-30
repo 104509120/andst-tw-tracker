@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 3480
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3108
     }
   ],
   "listed_date": "2026-12-15",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "salepage_id": "12392265",
   "url": "https://www.dot-st.tw/SalePage/Index/12392265",
-  "title": "◎index女OPAQUE.CLIP異材質拼接百摺吊帶裙-二色-63752023 NT$3,480",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392265/0/639330243254030000?v=1",
-  "current_price": 3480,
+  "title": "◎index女OPAQUE.CLIP異材質拼接百摺吊帶裙-二色-63752023 NT$3,108",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392265/0/639342383733330000?v=1",
+  "current_price": 3108,
   "original_price": 5180,
   "first_seen": "2026-12-17",
-  "min_price": 3480,
+  "min_price": 3108,
   "max_price": 5180,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 3480,
+    "to": 3108,
+    "amount": 372,
+    "pct": 10.7
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

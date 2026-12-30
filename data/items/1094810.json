@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 400
+    },
+    {
+      "date": "2026-12-30",
+      "price": 280
     }
   ],
   "salepage_id": "12315357",
   "url": "https://www.dot-st.tw/SalePage/Index/12315357",
   "title": "repipi armario十字架水鑽造型髮夾-二色-1094810",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315357/0/639325824411330000?v=1",
-  "current_price": 400,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12315357/0/639342378441170000?v=1",
+  "current_price": 280,
   "original_price": 400,
-  "min_price": 400,
+  "min_price": 280,
   "max_price": 400,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "translator": "gtx",
     "detail_zh": "帶有水鑽設計的夾子，讓它看起來很昂貴。\n緊緻的髮型和盤發，\n只需將其新增到您平常的髮型中即可打造成熟的外觀。\n非常適合日常使用以及演奏會等特殊場合。\n\n材質：主體：壓克力/鐵"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 400,
+    "to": 280,
+    "amount": 120,
+    "pct": 30.0
+  }
 }

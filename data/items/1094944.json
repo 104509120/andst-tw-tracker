@@ -24,18 +24,22 @@
     {
       "date": "2026-12-16",
       "price": 1690
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1345
     }
   ],
   "salepage_id": "12284136",
   "url": "https://www.dot-st.tw/SalePage/Index/12284136",
   "title": "PAGEBOY男女PBLIM系列報紙圖樣古著風針織寬版上衣-二色 -1094944",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284136/0/639331205512770000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284136/0/639342363980530000?v=1",
+  "current_price": 1345,
   "original_price": 2690,
-  "min_price": 1690,
+  "min_price": 1345,
   "max_price": 2690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -51,10 +55,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2190,
-    "to": 1690,
-    "amount": 500,
-    "pct": 22.8
+    "date": "2026-12-30",
+    "from": 1690,
+    "to": 1345,
+    "amount": 345,
+    "pct": 20.4
   }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-03",
       "price": 2190
+    },
+    {
+      "date": "2026-12-30",
+      "price": 990
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "salepage_id": "12359042",
   "url": "https://www.dot-st.tw/SalePage/Index/12359042",
   "title": "PAGEBOY不對稱打褶抓皺拼接網紗開襟罩衫短版上衣-二色-1102824",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359042/0/639340535783900000?v=1",
-  "current_price": 2190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359042/0/639342363470470000?v=1",
+  "current_price": 990,
   "original_price": 2190,
   "first_seen": "2026-12-03",
-  "min_price": 2190,
+  "min_price": 990,
   "max_price": 2190,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 2190,
+    "to": 990,
+    "amount": 1200,
+    "pct": 54.8
+  },
   "jp": {
     "checked_at": "2026-12-03",
     "resolver_version": 2,

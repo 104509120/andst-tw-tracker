@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 833
+    },
+    {
+      "date": "2026-12-30",
+      "price": 595
     }
   ],
   "salepage_id": "12241658",
   "url": "https://www.dot-st.tw/SalePage/Index/12241658",
   "title": "repipi armario麻花編織毛毛2WAY手套-五色-1050660",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241658/0/639330188876670000?v=1",
-  "current_price": 833,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241658/0/639342378861730000?v=1",
+  "current_price": 595,
   "original_price": 1190,
-  "min_price": 833,
+  "min_price": 595,
   "max_price": 1190,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "可愛的絞花針織手套。\n透過手背上的按鈕固定，無需手指即可使用的 2 路型。\nRepipiro 標誌牌和皮毛是亮點。\n相信今年冬天一定會大熱！\n\n材質：主體：51% 人造絲、32% 聚酯纖維、17% 尼龍 毛：92% 尼龍、5% 人造絲、3% 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1190,
-    "to": 833,
-    "amount": 357,
-    "pct": 30.0
+    "date": "2026-12-30",
+    "from": 833,
+    "to": 595,
+    "amount": 238,
+    "pct": 28.6
   }
 }

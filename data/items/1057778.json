@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 2214
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1845
     }
   ],
   "salepage_id": "12216485",
   "url": "https://www.dot-st.tw/SalePage/Index/12216485",
   "title": "studio CLIP翻領中長款大衣外套-二色-1057778",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12216485/0/639319749078730000?v=1",
-  "current_price": 2214,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12216485/0/639342251917600000?v=1",
+  "current_price": 1845,
   "original_price": 3690,
   "min_price": 1755,
   "max_price": 3690,
   "listed_date": "2026-10-06",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-30",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 2214,
+    "to": 1845,
+    "amount": 369,
+    "pct": 16.7
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

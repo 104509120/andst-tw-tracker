@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 4490
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2845
     }
   ],
   "salepage_id": "12284124",
   "url": "https://www.dot-st.tw/SalePage/Index/12284124",
   "title": "PAGEBOY皮革立領率性騎士夾克外套-二色-1080258",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284124/0/639330394450870000?v=1",
-  "current_price": 4490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284124/0/639342364081930000?v=1",
+  "current_price": 2845,
   "original_price": 5690,
-  "min_price": 4312,
+  "min_price": 2845,
   "max_price": 5690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n很多人都被這件外套的精美色彩和設計所迷住。該單品之所以受歡迎，是因為它能夠根據你的穿著方式改變外觀，而且寬鬆，很多人評論說落肩恰到好處。另一個好印像是皮帶可以拆卸，讓您可以客製化設計。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 4490,
-    "to": 4312,
-    "amount": 178,
-    "pct": 4.0
+    "to": 2845,
+    "amount": 1645,
+    "pct": 36.6
   }
 }

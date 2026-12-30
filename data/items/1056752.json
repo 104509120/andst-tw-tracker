@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 5090
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3563
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "BARNYARDSTORM",
   "salepage_id": "12344205",
   "url": "https://www.dot-st.tw/SalePage/Index/12344205",
   "title": "BARNYARDSTORM棉花糖柔軟打褶防潑水長褲-三色-1056752",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344205/0/639330394499630000?v=1",
-  "current_price": 5090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344205/0/639342326600670000?v=1",
+  "current_price": 3563,
   "original_price": 5090,
   "first_seen": "2026-11-28",
-  "min_price": 4612,
+  "min_price": 3563,
   "max_price": 5090,
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-30",
     "from": 5090,
-    "to": 4612,
-    "amount": 478,
-    "pct": 9.4
+    "to": 3563,
+    "amount": 1527,
+    "pct": 30.0
   },
   "jp": {
     "checked_at": "2026-12-01",

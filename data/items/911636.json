@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 1990
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1590
     }
   ],
   "salepage_id": "12268766",
   "url": "https://www.dot-st.tw/SalePage/Index/12268766",
   "title": "repipi armario燈芯絨刺繡棒球外套-三色-911636",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268766/0/639330394434600000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268766/0/639342378566870000?v=1",
+  "current_price": 1590,
   "original_price": 3290,
-  "min_price": 1912,
+  "min_price": 1590,
   "max_price": 3290,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "◆設計\nRepipi 的經典體育場夾克現已推出燈芯絨材質。\n材質柔軟且觸感舒適，穿戴起來極其舒適，並且易於移動。\n袖子和下擺的線條看起來很時尚。\n前胸、背面繡有 Repipi 標誌\n大刺繡設計將為您的服裝增添亮點。\n按扣設計方便穿脫。\n看起來和感覺都很溫暖的冬季外套。\n◆材質\n燈芯絨柔軟且易於移動。\n◆尺寸感\n只是寬鬆版型\n◆造型\n鉤扣牛仔褲、曲線牛仔褲、百褶裙等。\n我們建議與牛仔褲搭配，打造休閒造型。\n也可以搭配運動褲，打造寬鬆寬鬆的造型。\n您也可以穿一件帶兜帽的上衣，以展示兜帽。\n腳上穿繫帶靴和寬鬆的運動鞋，\n與工程師靴或西部靴搭配時看起來很可愛。\n\n材質： 外層材質：100% 聚酯纖維 羅紋：97% 聚酯纖維 3% 聚氨酯 填充物、滾邊、繡線、襯裡：100% 聚酯纖維\n洗滌說明：用芥末 68 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2190,
-    "to": 1990,
-    "amount": 200,
-    "pct": 9.1
+    "date": "2026-12-30",
+    "from": 1990,
+    "to": 1590,
+    "amount": 400,
+    "pct": 20.1
   }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-28",
       "price": 2290
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1990
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "salepage_id": "12343772",
   "url": "https://www.dot-st.tw/SalePage/Index/12343772",
   "title": "PAGEBOY經典西裝短褲裙-二色-1077574",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343772/0/639340535781500000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343772/0/639342364117230000?v=1",
+  "current_price": 1990,
   "original_price": 2290,
   "first_seen": "2026-11-28",
-  "min_price": 2290,
+  "min_price": 1990,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 2290,
+    "to": 1990,
+    "amount": 300,
+    "pct": 13.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

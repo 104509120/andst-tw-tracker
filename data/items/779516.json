@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2890
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2312
     }
   ],
   "salepage_id": "12251776",
   "url": "https://www.dot-st.tw/SalePage/Index/12251776",
   "title": "BARNYARDSTORM高領領口開衩針織上衣-五色-779516",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251776/0/639330394418430000?v=1",
-  "current_price": 2890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251776/0/639342326634300000?v=1",
+  "current_price": 2312,
   "original_price": 2890,
-  "min_price": 2612,
+  "min_price": 2312,
   "max_price": 2890,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人喜歡長袖、可愛的設計和柔軟的手感。每年都有很多人購買它，並且因為簡單易用而很受歡迎。有些人發現頸部和口領處的開衩使其穿著舒適且適合分層穿著。許多人對顏色也很滿意，其中紅色和灰色色調尤其受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-30",
     "from": 2890,
-    "to": 2612,
-    "amount": 278,
-    "pct": 9.6
+    "to": 2312,
+    "amount": 578,
+    "pct": 20.0
   }
 }

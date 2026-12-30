@@ -12,18 +12,22 @@
     {
       "date": "2026-12-04",
       "price": 4990
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3990
     }
   ],
   "salepage_id": "12303882",
   "url": "https://www.dot-st.tw/SalePage/Index/12303882",
   "title": "PAGEBOY附腰帶WOOLLYTEC機能性羊毛質感可立領長版雙排釦大衣-三色-839832",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303882/0/639319752348100000?v=1",
-  "current_price": 4990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12303882/0/639342364239570000?v=1",
+  "current_price": 3990,
   "original_price": 5690,
-  "min_price": 4990,
+  "min_price": 3990,
   "max_price": 5690,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人稱讚長度和袖長，穿著的便利性和輕盈性也很受歡迎。頸部溫暖，設計易於搭配休閒裝。它也因其柔軟的質地和能夠享受變化的輪廓的能力而受到好評。特別是，有人表示，無論體型如何，穿著都足夠舒適，並且經常受到周圍人的稱讚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 5690,
-    "to": 4990,
-    "amount": 700,
-    "pct": 12.3
+    "date": "2026-12-30",
+    "from": 4990,
+    "to": 3990,
+    "amount": 1000,
+    "pct": 20.0
   }
 }

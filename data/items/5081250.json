@@ -20,18 +20,22 @@
     {
       "date": "2026-12-15",
       "price": 1885
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1740
     }
   ],
   "listed_date": "2026-11-23",
   "salepage_id": "12327974",
   "url": "https://www.dot-st.tw/SalePage/Index/12327974",
-  "title": "◎index女Couture Brooch雛菊香水長袖T恤-二色-50812504 NT$1,885",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12327974/0/639330394483530000?v=1",
-  "current_price": 1885,
+  "title": "◎index女Couture Brooch雛菊香水長袖T恤-二色-50812504 NT$1,740",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12327974/0/639342383611070000?v=1",
+  "current_price": 1740,
   "original_price": 2900,
   "min_price": 1712,
   "max_price": 2900,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "first_seen": "2026-11-23",
   "jp": {
@@ -40,10 +44,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2030,
-    "to": 1712,
-    "amount": 318,
-    "pct": 15.7
+    "date": "2026-12-30",
+    "from": 1885,
+    "to": 1740,
+    "amount": 145,
+    "pct": 7.7
   }
 }

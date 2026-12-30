@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 3562
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3288
     }
   ],
   "salepage_id": "12309328",
   "url": "https://www.dot-st.tw/SalePage/Index/12309328",
-  "title": "◎index女OPAQUE.CLIP無領拉鍊中長版大衣-一色-63792003 NT$3,562",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12309328/0/639330394467370000?v=1",
-  "current_price": 3562,
+  "title": "◎index女OPAQUE.CLIP無領拉鍊中長版大衣-一色-63792003 NT$3,288",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12309328/0/639342383553000000?v=1",
+  "current_price": 3288,
   "original_price": 5480,
   "min_price": 3212,
   "max_price": 5480,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3836,
-    "to": 3212,
-    "amount": 624,
-    "pct": 16.3
+    "date": "2026-12-30",
+    "from": 3562,
+    "to": 3288,
+    "amount": 274,
+    "pct": 7.7
   }
 }

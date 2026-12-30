@@ -12,20 +12,24 @@
     {
       "date": "2026-12-18",
       "price": 1872
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2067
     }
   ],
   "listed_date": "2026-09-07",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
-  "salepage_id": "12102650",
-  "url": "https://www.dot-st.tw/SalePage/Index/12102650",
-  "title": "◎index女grove亮絲線條針織百褶裙-兩色-76875012 NT$1,872",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102650/0/639332033246030000?v=1",
-  "current_price": 1872,
-  "original_price": 2880,
+  "salepage_id": "12102642",
+  "url": "https://www.dot-st.tw/SalePage/Index/12102642",
+  "title": "◎index女grove剪裁斜紋打摺窄裙-二色-76875018 NT$2,067",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12102642/0/639332033212600000?v=1",
+  "current_price": 2067,
+  "original_price": 3180,
   "first_seen": "2026-11-27",
   "min_price": 1728,
-  "max_price": 2880,
+  "max_price": 3180,
   "last_drop": {
     "date": "2026-12-18",
     "from": 2016,

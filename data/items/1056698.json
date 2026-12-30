@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 4790
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3353
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "BARNYARDSTORM",
   "salepage_id": "12344199",
   "url": "https://www.dot-st.tw/SalePage/Index/12344199",
   "title": "BARNYARDSTORM內刷毛保暖V領俐落襯衫上衣-三色-1056698",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344199/0/639330394499630000?v=1",
-  "current_price": 4790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344199/0/639342326530870000?v=1",
+  "current_price": 3353,
   "original_price": 4790,
   "first_seen": "2026-11-28",
-  "min_price": 4312,
+  "min_price": 3353,
   "max_price": 4790,
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-30",
     "from": 4790,
-    "to": 4312,
-    "amount": 478,
-    "pct": 10.0
+    "to": 3353,
+    "amount": 1437,
+    "pct": 30.0
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,26 +8,30 @@
     {
       "date": "2026-12-10",
       "price": 890
+    },
+    {
+      "date": "2026-12-30",
+      "price": 690
     }
   ],
   "listed_date": "2026-12-03",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "salepage_id": "12360674",
   "url": "https://www.dot-st.tw/SalePage/Index/12360674",
   "title": "repipi armario品牌LOGO羅紋修身長袖上衣-三色-1098152",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360674/0/639334633518600000?v=1",
-  "current_price": 890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12360674/0/639342378458470000?v=1",
+  "current_price": 690,
   "original_price": 1190,
   "first_seen": "2026-12-04",
-  "min_price": 890,
+  "min_price": 690,
   "max_price": 1190,
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1190,
-    "to": 890,
-    "amount": 300,
-    "pct": 25.2
+    "date": "2026-12-30",
+    "from": 890,
+    "to": 690,
+    "amount": 200,
+    "pct": 22.5
   },
   "jp": {
     "checked_at": "2026-12-05",

@@ -4,21 +4,31 @@
     {
       "date": "2026-12-13",
       "price": 550
+    },
+    {
+      "date": "2026-12-30",
+      "price": 385
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "salepage_id": "12381471",
   "url": "https://www.dot-st.tw/SalePage/Index/12381471",
   "title": "repipi armario亮絲粗花呢髮箍-三色-1098679",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381471/0/639334633523630000?v=1",
-  "current_price": 550,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12381471/0/639342378392070000?v=1",
+  "current_price": 385,
   "original_price": 550,
   "first_seen": "2026-12-13",
-  "min_price": 550,
+  "min_price": 385,
   "max_price": 550,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 550,
+    "to": 385,
+    "amount": 165,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

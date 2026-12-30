@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 5090
+    },
+    {
+      "date": "2026-12-30",
+      "price": 3563
     }
   ],
   "salepage_id": "12251819",
   "url": "https://www.dot-st.tw/SalePage/Index/12251819",
   "title": "BARNYARDSTORM彈性直筒西裝長褲-三色-911927",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251819/0/639330394418430000?v=1",
-  "current_price": 5090,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12251819/0/639342326590730000?v=1",
+  "current_price": 3563,
   "original_price": 5090,
-  "min_price": 4612,
+  "min_price": 3563,
   "max_price": 5090,
   "listed_date": "2026-11-10",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "BARNYARDSTORM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚這款褲子的舒適度和優美的輪廓。許多人發現這種布料非常柔軟且有彈性，穿著舒適。特別是它因其彈性特性而受到好評，這使得它易於移動，而且簡單的設計使其易於混合搭配。此外，拉絨襯裡和奢華的材質觸感提供溫暖和良好的外觀，這也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-30",
     "from": 5090,
-    "to": 4612,
-    "amount": 478,
-    "pct": 9.4
+    "to": 3563,
+    "amount": 1527,
+    "pct": 30.0
   }
 }

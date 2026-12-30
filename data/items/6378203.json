@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 2780
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2568
     }
   ],
   "listed_date": "2026-12-15",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "salepage_id": "12392270",
   "url": "https://www.dot-st.tw/SalePage/Index/12392270",
-  "title": "◎index女OPAQUE.CLIP兩件式條紋襯衫+外搭短背心-二色-63782037 NT$2,780",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392270/0/639330243334500000?v=1",
-  "current_price": 2780,
+  "title": "◎index女OPAQUE.CLIP兩件式條紋襯衫+外搭短背心-二色-63782037 NT$2,568",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392270/0/639342383715270000?v=1",
+  "current_price": 2568,
   "original_price": 4280,
   "first_seen": "2026-12-17",
-  "min_price": 2780,
+  "min_price": 2568,
   "max_price": 4280,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 2780,
+    "to": 2568,
+    "amount": 212,
+    "pct": 7.6
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1885
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1740
     }
   ],
   "salepage_id": "12325521",
   "url": "https://www.dot-st.tw/SalePage/Index/12325521",
-  "title": "◎index女Couture Brooch心型領口後綁帶雪紡上衣-三色-50812538 NT$1,885",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325521/0/639330394483530000?v=1",
-  "current_price": 1885,
+  "title": "◎index女Couture Brooch心型領口後綁帶雪紡上衣-三色-50812538 NT$1,740",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325521/0/639342383561470000?v=1",
+  "current_price": 1740,
   "original_price": 2900,
   "min_price": 1712,
   "max_price": 2900,
   "listed_date": "2026-11-17",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "resolver_version": 2
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2030,
-    "to": 1712,
-    "amount": 318,
-    "pct": 15.7
+    "date": "2026-12-30",
+    "from": 1885,
+    "to": 1740,
+    "amount": 145,
+    "pct": 7.7
   }
 }

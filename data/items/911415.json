@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-30",
+      "price": 990
     }
   ],
   "salepage_id": "12241618",
   "url": "https://www.dot-st.tw/SalePage/Index/12241618",
   "title": "repipi armario復古刷破短版針織上衣-四色-911415",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241618/0/639330394401570000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241618/0/639342378484570000?v=1",
+  "current_price": 990,
   "original_price": 1890,
-  "min_price": 1212,
+  "min_price": 990,
   "max_price": 1890,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人對可愛的設計和顏色感到滿意，尤其是做舊的飾面和寬鬆的輪廓。它經常被選為送給侄女和孫子的禮物，人們欣賞它穿戴時的可愛和舒適。它作為一種可用於日常使用或特殊場合的物品而特別有價值。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1890,
-    "to": 1212,
-    "amount": 678,
-    "pct": 35.9
+    "date": "2026-12-30",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

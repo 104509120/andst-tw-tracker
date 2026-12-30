@@ -4,21 +4,31 @@
     {
       "date": "2026-12-17",
       "price": 1880
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1728
     }
   ],
   "listed_date": "2026-12-15",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "salepage_id": "12392287",
   "url": "https://www.dot-st.tw/SalePage/Index/12392287",
-  "title": "◎index女grove華麗百褶雙層雪紡上衣-三色-76882013 NT$1,880",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392287/0/639330243492700000?v=1",
-  "current_price": 1880,
+  "title": "◎index女grove華麗百褶雙層雪紡上衣-三色-76882013 NT$1,728",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12392287/0/639342383696170000?v=1",
+  "current_price": 1728,
   "original_price": 2880,
   "first_seen": "2026-12-17",
-  "min_price": 1880,
+  "min_price": 1728,
   "max_price": 2880,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-30",
+    "from": 1880,
+    "to": 1728,
+    "amount": 152,
+    "pct": 8.1
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

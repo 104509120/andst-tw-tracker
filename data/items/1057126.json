@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 3990
+    },
+    {
+      "date": "2026-12-30",
+      "price": 2845
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "salepage_id": "12343767",
   "url": "https://www.dot-st.tw/SalePage/Index/12343767",
   "title": "PAGEBOY前襟雙層設計下擺抽繩鋪棉短版外套-三色-1057126",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343767/0/639334628632970000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12343767/0/639342363504930000?v=1",
+  "current_price": 2845,
   "original_price": 5690,
   "first_seen": "2026-11-28",
-  "min_price": 3812,
+  "min_price": 2845,
   "max_price": 5690,
   "last_drop": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "from": 3990,
-    "to": 3812,
-    "amount": 178,
-    "pct": 4.5
+    "to": 2845,
+    "amount": 1145,
+    "pct": 28.7
   },
   "jp": {
     "checked_at": "2026-12-01",

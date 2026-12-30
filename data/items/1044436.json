@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1990
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1245
     }
   ],
   "salepage_id": "12177380",
   "url": "https://www.dot-st.tw/SalePage/Index/12177380",
   "title": "PAGEBOY【網路限定販售】雙拉鍊麂皮質感連帽外套-三色-1044436",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177380/0/639341513729870000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12177380/0/639342363416570000?v=1",
+  "current_price": 1245,
   "original_price": 2490,
-  "min_price": 1912,
+  "min_price": 1245,
   "max_price": 2490,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "PAGEBOY",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1912,
-    "amount": 578,
-    "pct": 23.2
+    "date": "2026-12-30",
+    "from": 1990,
+    "to": 1245,
+    "amount": 745,
+    "pct": 37.4
   },
   "jp": {
     "checked_at": "2026-11-27",

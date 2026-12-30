@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1290
     }
   ],
   "salepage_id": "12241617",
   "url": "https://www.dot-st.tw/SalePage/Index/12241617",
   "title": "repipi armario滿版LOGO破壞感針織上衣-四色-880473",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241617/0/639330394401570000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241617/0/639342378560270000?v=1",
+  "current_price": 1290,
   "original_price": 2290,
-  "min_price": 1412,
+  "min_price": 1290,
   "max_price": 2290,
   "listed_date": "2026-10-16",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "◆設計\n整體設計有 twinR 標誌的針織上衣。\n領口、袖子和下擺都是仿舊的，所以\n只要穿上就能給人一種成熟感的單品。\n它的長度緊湊，適合搭配任何物品。\n◆材質\n堅固的針織材質。\n可機洗\n◆尺寸感\n只是\n◆造型\n緊湊型短褲和氣球短褲，\n搭配牛仔百褶裙，甜辣混搭。\n鉤扣牛仔褲、轉換牛仔布、運動褲等。\n搭配寬鬆的長褲，打造街頭風格。\n包括項鍊、髮飾、配件等。\n讓你的裝扮更加成熟。\n\n材質：100% 棉\n洗滌說明：用 Blue 85 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1412,
-    "amount": 878,
-    "pct": 38.3
+    "date": "2026-12-30",
+    "from": 1590,
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

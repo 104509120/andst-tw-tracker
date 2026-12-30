@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 1183
+    },
+    {
+      "date": "2026-12-30",
+      "price": 845
     }
   ],
   "salepage_id": "12268769",
   "url": "https://www.dot-st.tw/SalePage/Index/12268769",
   "title": "repipi armario毛毛LOGO刺繡飛行帽- 三色-1063746",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268769/0/639341513316100000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12268769/0/639342378548100000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1183,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-10-29",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "repipi armario",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "秋冬季節非常有用的飛行帽。\n耳罩由蓬鬆的人造毛皮材料製成。\n看起來很可愛，還能禦寒的絕佳單品。\n正面繡有 twinR 標誌。\n它有一種體積感，所以只要戴上它就能自然地讓你的臉看起來更小。\n即使在夏天，我們也建議您提前準備好配件！\n搭配靴子和帽子，打造短袖造型。\n放在碗裡，最新搭配◎\n\n材質：主體：100% 棉 / 毛皮：100% 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1690,
-    "to": 1183,
-    "amount": 507,
-    "pct": 30.0
+    "date": "2026-12-30",
+    "from": 1183,
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   }
 }

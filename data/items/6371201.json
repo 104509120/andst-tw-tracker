@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1612
+    },
+    {
+      "date": "2026-12-30",
+      "price": 1668
     }
   ],
-  "salepage_id": "12325524",
-  "url": "https://www.dot-st.tw/SalePage/Index/12325524",
-  "title": "◎index女OPAQUE.CLIP袖口紗面拼接長袖上衣-三色-63712018 NT$1,612",
-  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325524/0/639330394483530000?v=1",
-  "current_price": 1612,
-  "original_price": 2480,
+  "salepage_id": "12325520",
+  "url": "https://www.dot-st.tw/SalePage/Index/12325520",
+  "title": "◎index女OPAQUE.CLIP撞色配色側開針織上衣-二色-63712019 NT$1,668",
+  "image": "http://img.91app.com/webapi/imagesV3/Original/SalePage/12325520/0/639342383561530000?v=1",
+  "current_price": 1668,
+  "original_price": 2780,
   "min_price": 1412,
-  "max_price": 2480,
+  "max_price": 2780,
   "listed_date": "2026-11-17",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "brand": "◎index",
   "first_seen": "2026-11-24",
   "jp": {
