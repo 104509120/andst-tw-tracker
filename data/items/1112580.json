@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 2890,
   "max_price": 2890,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1112580/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "筒周りをリブニット素材で切り替えたショートブーツ。\n足にフィットし、すっきり華奢見えを叶えてくれるアイテム◎\nゴツゴツとした厚底デザインでコーデに馴染みつつアクセントにもなってくれます。\nインヒールがあることによって自然とスタイルアップを叶えつつ、\n見た目よりも軽くてストレスフリーな履き心地がポイント！\n\n素材：甲材：合成皮革 底材：合成底",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

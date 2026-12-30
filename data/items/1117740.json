@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 1590,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lepsim/disp/item/1117740/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ヴィンテージライクな加工感が特徴的なデザインプルオーバー\n【デザイン】\nトレンド感のあるセーラー襟がポイントになる1枚です。\n素材の風合いも柔らかく、肌触りも◎\n顔周りがすっきり見えるので抜け感も演出できます。\n【スタイリング】\n・ショート丈なのでボリュームボトムスとも合わせてスタイリングすることができます。\n\n素材：本体：綿100％ リブ：綿95％ ポリウレタン5％\n洗濯表示：オフホワイト05で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

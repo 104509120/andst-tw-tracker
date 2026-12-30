@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078471/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ぺたっと貼るだけでコジコジのアイテムに大変身\n蛍光カラーで描いたコジコジたちの立体感を楽しめるアクリルステッカー。\nスマホや小物に貼れば自分だけのコジコジアイテムに！\n簡単にデコレーションが楽しめます。\n■原産国：中国\n※貼る面の材質によって剥がれやすい、剥がれにくい場合がございます。\n※インク飛びがある場合がございます。\nCOJI-COJI コジコジ ステッカー アクリル シール\n\n素材：樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

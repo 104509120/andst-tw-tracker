@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 450,
   "max_price": 450,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/repipiarmario/disp/item/1117013/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "存在感バツグン！大きめリボンが目を惹くヘアアクセが登場！\nTwinRのロゴデザインがワンポイント。\nふんわりとしたシルエットと長めのリボンが、ヘアスタイルを華やかにアップデート♪\nポニーテールやハーフアップにプラスするだけで、いつものヘアアレンジも一気におしゃれ見え◎\n\n素材：表記なし",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 790,
   "max_price": 790,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1076418/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "お気に入りのデザインでカードをタッチ\nコジコジや仲間たちをICカードケースチャームにしました。\nイラストの形をそのままダイカットにカットした大胆なデザインに。\nキーリングが付いているので、バッグの持ち手やDカンなどに取り付けてスマートに持ち歩くことが可能。\n毎日の通勤・通学のタッチが楽しくなる、実用性とデザインを兼ね備えたアイテムです。\n■原産国：中国\nCOJI-COJI コジコジ ICカード カードケース キーホルダー チャーム ダイカット\n\n素材：合成皮革 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

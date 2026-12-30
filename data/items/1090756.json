@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1090756/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "コジコジと一緒に芸術の秋を楽しもう\nコジコジの可愛いイラストが描かれたスケッチブック。\n表紙や裏表紙、めくって1枚目にもコジコジがたっぷり描かれています。\n持ち運びに便利なB5タイプで、アイデアが浮かんだ時や出先で描きたいと思った時にさっとスケッチすることが出来ます。\n他にも、アイデア帳や日記帳などとしてお使いしたり\nお子様のお絵描き帳として\nクレパス\nと一緒にプレゼントしても喜ばれること間違いなしです。\n■サイズ：B5\n■原産国：日本\nCOJI-COJI コジコジ スケッチブック ノート B5 アイデア帳\n\n素材：紙",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

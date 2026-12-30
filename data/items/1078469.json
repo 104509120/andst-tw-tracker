@@ -18,5 +18,16 @@
   "first_seen": "2026-12-30",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2026-12-30",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/studioclip/disp/item/1078469/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ご利益がありそうな！？キーホルダー\nクリア素材のお守りキーホルダー。\nカラーによって添えている言葉やコジコジの表情が異なります。\n一緒に展開しているチャームやバッグに付けてお守りの様に持ち歩くのが◎\nメッセージを込めてプレゼントやお友達とお揃いにするのもおすすめです。\n■原産国：中国\nCOJI-COJI コジコジ チャーム お守り キーホルダー\n\n素材：樹脂 合金",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
