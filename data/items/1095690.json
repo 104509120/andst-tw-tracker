@@ -38,8 +38,8 @@
     "pct": 12.5
   },
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "ok",
+    "checked_at": "2026-12-31",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/studioclip/disp/item/1095690/",
     "rendered": true,

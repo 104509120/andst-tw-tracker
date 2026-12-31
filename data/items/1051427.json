@@ -20,8 +20,8 @@
   "max_price": 860,
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
-    "status": "ok",
+    "checked_at": "2026-12-31",
+    "status": "not_found",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/nikoand/disp/item/1051427/",
     "rendered": true,
