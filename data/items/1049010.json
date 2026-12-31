@@ -16,18 +16,22 @@
     {
       "date": "2026-12-28",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12270192",
   "url": "https://www.dot-st.tw/SalePage/Index/12270192",
   "title": "LOWRYS FARM女半月翻蓋肩背包-二色-1049010",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270192/0/639342289067200000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270192/0/639343243327870000?v=1",
+  "current_price": 990,
   "original_price": 2490,
-  "min_price": 1325,
+  "min_price": 990,
   "max_price": 2490,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "detail_zh": "■設計■\n具有獨特半月形狀的大單肩包。\n其中一點是連線到翻蓋上的皮帶。\n翻蓋很大，所以如果你想稍微開啟它，你可以從背面的拉鍊中取出東西。\n尺寸足夠大，可以容納您需要的一切，例如塑膠瓶和折疊傘。\n推薦成人外出時使用。\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1990,
-    "to": 1325,
-    "amount": 665,
-    "pct": 33.4
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
   }
 }

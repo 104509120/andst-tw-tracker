@@ -4,21 +4,31 @@
     {
       "date": "2026-12-16",
       "price": 2290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1790
     }
   ],
   "listed_date": "2026-12-15",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "salepage_id": "12388527",
   "url": "https://www.dot-st.tw/SalePage/Index/12388527",
   "title": "Heather可拆式毛絨2WAY亮蔥連帽雙拉鍊針織外套-四色-1106579",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12388527/0/639340533754130000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12388527/0/639343132383670000?v=1",
+  "current_price": 1790,
   "original_price": 2290,
   "first_seen": "2026-12-16",
-  "min_price": 2290,
+  "min_price": 1790,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 2290,
+    "to": 1790,
+    "amount": 500,
+    "pct": 21.8
+  },
   "jp": {
     "checked_at": "2026-12-17",
     "resolver_version": 2,

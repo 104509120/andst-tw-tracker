@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1590
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "salepage_id": "12273214",
   "url": "https://www.dot-st.tw/SalePage/Index/12273214",
   "title": "Heather附罩杯蕾絲寬領露肩長袖上衣-二色-1094284",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273214/0/639341423205000000?v=1",
-  "current_price": 1590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12273214/0/639343068275930000?v=1",
+  "current_price": 1290,
   "original_price": 1590,
   "min_price": 1212,
   "max_price": 1590,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人欣賞蕾絲的設計和可愛，尤其是它可以作為內層或上衣穿著。有人說因為防滑所以可以放心穿著，也有人發現提升了風格。他們也喜歡織物的溫暖和光滑的感覺。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 1590,
-    "to": 1212,
-    "amount": 378,
-    "pct": 23.8
+    "to": 1290,
+    "amount": 300,
+    "pct": 18.9
   }
 }

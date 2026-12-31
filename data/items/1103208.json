@@ -8,26 +8,30 @@
     {
       "date": "2026-12-16",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12336163",
   "url": "https://www.dot-st.tw/SalePage/Index/12336163",
   "title": "LOWRYS FARM女復古拿破崙風翻領泡泡袖針織迷你洋裝-三色-1103208",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336163/0/639336470129100000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336163/0/639343080624630000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
   "first_seen": "2026-11-26",
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 2490,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2490,
-    "to": 1990,
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 1490,
     "amount": 500,
-    "pct": 20.1
+    "pct": 25.1
   },
   "jp": {
     "checked_at": "2026-12-07",

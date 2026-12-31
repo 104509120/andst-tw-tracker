@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1245
+    },
+    {
+      "date": "2026-12-31",
+      "price": 996
     }
   ],
   "salepage_id": "12176177",
   "url": "https://www.dot-st.tw/SalePage/Index/12176177",
   "title": "studio CLIP荷葉邊蓬裙罩衫外套-三色-829314",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176177/0/639342251903300000?v=1",
-  "current_price": 1245,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12176177/0/639343077370870000?v=1",
+  "current_price": 996,
   "original_price": 2490,
-  "min_price": 1155,
+  "min_price": 996,
   "max_price": 2490,
   "listed_date": "2026-09-22",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 1494,
-    "to": 1155,
-    "amount": 339,
-    "pct": 22.7
+    "date": "2026-12-31",
+    "from": 1245,
+    "to": 996,
+    "amount": 249,
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-01",

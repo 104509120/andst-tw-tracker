@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "salepage_id": "12285568",
   "url": "https://www.dot-st.tw/SalePage/Index/12285568",
   "title": "Heather毛領針織短版麻花外套與細肩長洋裝二件組-三色-1077821",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285568/0/639342241374670000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285568/0/639343068275930000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 2290,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "[積分]\n1. 設計\n這件衣服是搭配本季流行的毛領針織的套裝！\n也可以單穿開襟衫♪\n脖子上的毛皮增添了女人味。\n狹縫位置為\n「571563 中跟彈性長靴」\n搭配起來就更顯時尚感啦~\n2. 風格提升\n開襟衫的短款將視線向上吸引，非常適合提升您的風格！\n[造型]\n絕對適合搭配長靴！經典的風格搭配♪\n搭配洋裝和長外套，打造成熟又甜美的女人味！\n\n材質：（針織）92% 聚酯纖維、5% 聚氨酯、2% 羊毛、1% 腈綸（領子） 毛皮：100% 聚酯纖維 襯裡：100% 聚酯纖維\n洗滌說明：象牙色 08 年測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2990,
-    "to": 2290,
-    "amount": 700,
-    "pct": 23.4
+    "date": "2026-12-31",
+    "from": 2290,
+    "to": 1490,
+    "amount": 800,
+    "pct": 34.9
   }
 }

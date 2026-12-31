@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12270220",
   "url": "https://www.dot-st.tw/SalePage/Index/12270220",
   "title": "LOWRYS FARM女棉質下襬蕾絲拼接長袖上衣-二色-1091869",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270220/0/639342289086400000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270220/0/639343243333300000?v=1",
+  "current_price": 990,
   "original_price": 1290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -32,5 +36,11 @@
     "detail_zh": "■材質■\n100%純棉汗布，具有緊緻張力和肉感。\n■設計■\n下擺有蕾絲的上衣。漂亮的材質讓它不會顯得過於隨意，單獨穿著也很輕鬆。\n此尺寸使其易於用作針織物和襯裡的內層。\n■造型■\n可單獨穿著或與夾克、針織品、襯裡等疊穿的單品。\n與牛仔褲等休閒褲很相配，只要多穿一層，就能穿出時尚感。\n\n材質：主體：100% 棉 蕾絲部分：100% 尼龍\n洗滌說明：使用 White 05 測量。",
     "review_zh": "優點\n很多人覺得蕾絲設計很可愛，很多人說它適合當內層或單層穿著。由於這種布料很堅固，有人說它非常適合分層穿搭，而且許多人發現它特別適合在夏天疊穿。寬鬆的設計親膚感極佳，長長的蕾絲部分方便疊搭。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
+  }
 }

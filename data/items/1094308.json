@@ -12,18 +12,22 @@
     {
       "date": "2026-12-11",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "salepage_id": "12300275",
   "url": "https://www.dot-st.tw/SalePage/Index/12300275",
   "title": "Heather蓬鬆毛絨雙拉鍊連帽休閒外套-二色-1094308",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300275/0/639342241385530000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12300275/0/639343132364100000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
-  "min_price": 1855,
+  "min_price": 1490,
   "max_price": 2490,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "[積分]\n1. 設計\n雙拉鍊連帽衫，凸顯腰線，打造休閒造型。\n其魅力在於，您可以透過開啟和關閉拉鍊來自由調整服裝的細微差別。\n蓬鬆的皮毛會為你的裝扮增添亮點♪\n2. 風格提升\n如果把底部的拉鍊露出來，腰部會顯得更細♪\n皮毛的體積創造了更小的臉部效果。\n[造型]\n短褲和長靴讓你的整個身體看起來很乾淨。\n搭配豐滿迷你緊身褲，打造甜美風格又帶著潮流感！\n搭配乾淨的喇叭牛仔褲，打造休閒造型◎\n\n材質：主體：74% 聚酯纖維、21% 人造絲、5% 聚氨酯、毛皮：100% 聚酯纖維\n洗滌說明：灰色 18 號尺寸。"
   },
   "last_drop": {
-    "date": "2026-12-11",
-    "from": 2490,
-    "to": 1990,
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 1490,
     "amount": 500,
-    "pct": 20.1
+    "pct": 25.1
   }
 }

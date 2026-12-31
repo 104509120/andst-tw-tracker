@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 3890
+    },
+    {
+      "date": "2026-12-31",
+      "price": 3290
     }
   ],
   "salepage_id": "12290297",
   "url": "https://www.dot-st.tw/SalePage/Index/12290297",
   "title": "JEANASIS混色蓬鬆毛絨短版拉鍊外套-三色-1051659",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290297/0/639342289125130000?v=1",
-  "current_price": 3890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12290297/0/639343080624630000?v=1",
+  "current_price": 3290,
   "original_price": 5990,
-  "min_price": 3812,
+  "min_price": 3290,
   "max_price": 5990,
   "listed_date": "2026-11-06",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人對外套的設計和可愛感到滿意，尤其是蓬鬆的手感和保暖性。它輕巧、穿著舒適，雙拉鍊功能也很受歡迎。許多人喜歡選擇具有個體差異的圖案，有些人建議在商店試穿。總的來說，許多評論都認為這款單品是冬季搭配的完美單品。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 4290,
-    "to": 3890,
-    "amount": 400,
-    "pct": 9.3
+    "date": "2026-12-31",
+    "from": 3890,
+    "to": 3290,
+    "amount": 600,
+    "pct": 15.4
   }
 }

@@ -8,21 +8,31 @@
     {
       "date": "2026-11-30",
       "price": 495
+    },
+    {
+      "date": "2026-12-31",
+      "price": 327
     }
   ],
   "salepage_id": "11569870",
   "url": "https://www.dot-st.tw/SalePage/Index/11569870",
-  "title": "GLOBAL WORK男質感字母T恤長袖上衣-四色-601223",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11569870/0/639341557683200000?v=1",
-  "current_price": 495,
+  "title": "GLOBAL WORK【網路限定價】男質感字母T恤長袖上衣-四色-601223",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11569870/0/639343080385500000?v=1",
+  "current_price": 327,
   "original_price": 990,
-  "min_price": 355,
+  "min_price": 327,
   "max_price": 990,
   "listed_date": "2026-02-23",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 495,
+    "to": 327,
+    "amount": 168,
+    "pct": 33.9
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

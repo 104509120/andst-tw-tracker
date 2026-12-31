@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 2093
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1495
     }
   ],
   "salepage_id": "12264860",
   "url": "https://www.dot-st.tw/SalePage/Index/12264860",
   "title": "JEANASIS多WAY抓皺鋪棉肩背包-三色-1084723",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264860/0/639337289219770000?v=1",
-  "current_price": 2093,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264860/0/639343080624630000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 2093,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "detail_zh": "可依當天的心情改變握法♪\n輪廓寬大的包款\n■設計\n隆重介紹一款讓季節氣氛活躍起來的羽絨包★\n雖然體積不大，但空間足夠存放外出必備物品。\n手柄上有一條拉繩，因此您可以根據自己的喜好收集和調整。\n即使造型簡單，褶皺手把也能脫穎而出，成為造型亮點。\n您可以透過多種方式攜帶它，例如手提、肩背或斜挎，這樣您就可以根據當天的心情來設計它。\n■材質\n使用大號吹氣器。\n蓬鬆柔軟，即使碰到身體也可以毫無壓力地使用。\n它由易於防水的尼龍材料製成，方便日常使用。\n\n材質：主體：尼龍 襯裡：聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2990,
-    "to": 2093,
-    "amount": 897,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 2093,
+    "to": 1495,
+    "amount": 598,
+    "pct": 28.6
   }
 }

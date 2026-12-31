@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1045
+    },
+    {
+      "date": "2026-12-31",
+      "price": 836
     }
   ],
   "salepage_id": "11610291",
   "url": "https://www.dot-st.tw/SalePage/Index/11610291",
   "title": "studio CLIP立體蕾絲刺繡V領襯衫-三色-642138",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11610291/0/639342252462800000?v=1",
-  "current_price": 1045,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11610291/0/639343077370870000?v=1",
+  "current_price": 836,
   "original_price": 2090,
   "min_price": 755,
   "max_price": 2090,
   "listed_date": "2026-03-16",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-31",
     "from": 1045,
-    "to": 912,
-    "amount": 133,
-    "pct": 12.7
+    "to": 836,
+    "amount": 209,
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-08",

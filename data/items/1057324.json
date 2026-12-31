@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1043
+    },
+    {
+      "date": "2026-12-31",
+      "price": 745
     }
   ],
   "salepage_id": "12125253",
   "url": "https://www.dot-st.tw/SalePage/Index/12125253",
   "title": "JEANASIS日常實用手機肩背小包-三色-1057324",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125253/0/639336470413500000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12125253/0/639343080621970000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

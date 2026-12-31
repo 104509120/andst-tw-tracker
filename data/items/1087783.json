@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12260791",
   "url": "https://www.dot-st.tw/SalePage/Index/12260791",
   "title": "Heather簡約高腰毛呢修身短褲-四色-1087783",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260791/0/639342241356200000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12260791/0/639343068275930000?v=1",
+  "current_price": 990,
   "original_price": 1690,
-  "min_price": 1212,
+  "min_price": 990,
   "max_price": 1690,
   "listed_date": "2026-10-23",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人認為短褲的形狀和顏色易於穿著，尤其欣賞其易於穿著的鬆緊腰帶。展現風格的設計、布料的堅固感和保暖性也很受歡迎，很多人說即使在冬天穿著也很舒服。另外，很多人都覺得長度和尺寸剛剛好，可愛的設計很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1212,
-    "amount": 478,
-    "pct": 28.3
+    "date": "2026-12-31",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

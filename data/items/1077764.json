@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 790
+    },
+    {
+      "date": "2026-12-31",
+      "price": 590
     }
   ],
   "salepage_id": "12223443",
   "url": "https://www.dot-st.tw/SalePage/Index/12223443",
   "title": "Heather澎澎鬆緊腰氣球短褲-三色-1077764",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12223443/0/639341423190900000?v=1",
-  "current_price": 790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12223443/0/639343068275930000?v=1",
+  "current_price": 590,
   "original_price": 1790,
   "min_price": 512,
   "max_price": 1790,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 990,
-    "to": 512,
-    "amount": 478,
-    "pct": 48.3
+    "date": "2026-12-31",
+    "from": 790,
+    "to": 590,
+    "amount": 200,
+    "pct": 25.3
   },
   "jp": {
     "checked_at": "2026-12-24",

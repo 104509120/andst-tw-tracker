@@ -20,26 +20,30 @@
     {
       "date": "2026-12-15",
       "price": 1445
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1156
     }
   ],
   "salepage_id": "12160056",
   "url": "https://www.dot-st.tw/SalePage/Index/12160056",
   "title": "studio CLIP【品牌好友｜曾敬驊 江齊著用款】澎袖牛仔短版夾克-二色-828732",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160056/0/639342252449330000?v=1",
-  "current_price": 1445,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12160056/0/639343077370870000?v=1",
+  "current_price": 1156,
   "original_price": 2890,
-  "min_price": 1355,
+  "min_price": 1156,
   "max_price": 2890,
   "listed_date": "2026-09-16",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-10",
+    "date": "2026-12-31",
     "from": 1445,
-    "to": 1412,
-    "amount": 33,
-    "pct": 2.3
+    "to": 1156,
+    "amount": 289,
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-01",

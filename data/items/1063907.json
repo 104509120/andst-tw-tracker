@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "salepage_id": "12193931",
   "url": "https://www.dot-st.tw/SalePage/Index/12193931",
   "title": "Heather【品牌好友｜曾敬驊 江齊著用款】可拆式毛絨2WAY牛仔丹寧喇叭長褲-三色-1063907",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12193931/0/639341423185970000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12193931/0/639343132339470000?v=1",
+  "current_price": 1290,
   "original_price": 2390,
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 2390,
   "listed_date": "2026-09-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
+  },
   "jp": {
     "checked_at": "2026-12-30",
     "status": "ok",

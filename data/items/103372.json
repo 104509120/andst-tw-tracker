@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 790
     }
   ],
   "salepage_id": "12325722",
   "url": "https://www.dot-st.tw/SalePage/Index/12325722",
   "title": "JEANASIS百搭羅紋圓領長袖上衣-四色-103372",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325722/0/639342289320830000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325722/0/639343080624630000?v=1",
+  "current_price": 790,
   "original_price": 1290,
-  "min_price": 912,
+  "min_price": 790,
   "max_price": 1290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚其柔軟的布料和舒適度。頸部的開口恰到好處，讓肩部看起來很漂亮的設計很受歡迎。很多人說它作為內層好用，適合疊搭，也有人考慮購買不同顏色的。它也因其洗滌後不易起毛球以及易於混合和搭配而受到好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1290,
-    "to": 912,
-    "amount": 378,
-    "pct": 29.3
+    "date": "2026-12-31",
+    "from": 990,
+    "to": 790,
+    "amount": 200,
+    "pct": 20.2
   }
 }

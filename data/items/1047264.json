@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 4490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 3490
     }
   ],
   "salepage_id": "12318484",
   "url": "https://www.dot-st.tw/SalePage/Index/12318484",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列AIRTHERMAL保暖可拆式連帽外套-三色-1047264",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318484/0/639334662108230000?v=1",
-  "current_price": 4490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318484/0/639343080624630000?v=1",
+  "current_price": 3490,
   "original_price": 5490,
-  "min_price": 4490,
+  "min_price": 3490,
   "max_price": 5490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都欣賞它的溫暖和可愛，似乎覺得它特別耐冬天的寒冷。許多人評論說，它很適合上班或上學，因為它重量輕，可以承受一些雨水。此外，許多人認為其設計和顏色很有吸引力，並且似乎已經獲得了支援，尤其是年輕人的支援。口袋的尺寸和功能也很受歡迎，許多人認為它們非常實用。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 5490,
-    "to": 4490,
+    "date": "2026-12-31",
+    "from": 4490,
+    "to": 3490,
     "amount": 1000,
-    "pct": 18.2
+    "pct": 22.3
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12270216",
   "url": "https://www.dot-st.tw/SalePage/Index/12270216",
   "title": "LOWRYS FARM女半拉鍊撞色滾邊刷毛上衣-三色-1080423",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270216/0/639336469842430000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270216/0/639343080624630000?v=1",
+  "current_price": 990,
   "original_price": 1990,
-  "min_price": 1490,
+  "min_price": 990,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人稱讚羊毛製品的溫暖和舒適。顏色和設計也很受歡迎，特別是可愛且易於搭配。在袖長和衣長方面，寬鬆但輪廓分明的設計很受歡迎。它以其輕盈和柔軟而吸引人，許多人說它很容易搭配各種風格。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1490,
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 990,
     "amount": 500,
-    "pct": 25.1
+    "pct": 33.6
   }
 }

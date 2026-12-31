@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 445
+    },
+    {
+      "date": "2026-12-31",
+      "price": 327
     }
   ],
   "salepage_id": "11523139",
   "url": "https://www.dot-st.tw/SalePage/Index/11523139",
-  "title": "GLOBAL WORK童舒適彈性工裝長褲(100cm-120cm)-二色-611230",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11523139/0/639342239559970000?v=1",
-  "current_price": 445,
+  "title": "GLOBAL WORK【網路限定價】童舒適彈性工裝長褲(100cm-120cm)-二色-611230",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11523139/0/639343080385500000?v=1",
+  "current_price": 327,
   "original_price": 890,
-  "min_price": 355,
+  "min_price": 327,
   "max_price": 890,
   "listed_date": "2026-01-29",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 445,
-    "to": 412,
-    "amount": 33,
-    "pct": 7.4
+    "to": 327,
+    "amount": 118,
+    "pct": 26.5
   },
   "jp": {
     "checked_at": "2026-12-01",

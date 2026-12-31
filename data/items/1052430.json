@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 1533
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1095
     }
   ],
   "salepage_id": "12146902",
   "url": "https://www.dot-st.tw/SalePage/Index/12146902",
   "title": "studio CLIP【官網/統一時代限定】純棉羅紗格紋五分褲《natural by clip》-二色-1052430",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146902/0/639310379626200000?v=1",
-  "current_price": 1533,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146902/0/639343077370870000?v=1",
+  "current_price": 1095,
   "original_price": 2190,
-  "min_price": 1533,
+  "min_price": 1095,
   "max_price": 2190,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1533,
+    "to": 1095,
+    "amount": 438,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

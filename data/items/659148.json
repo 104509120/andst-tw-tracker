@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 245
+    },
+    {
+      "date": "2026-12-31",
+      "price": 227
     }
   ],
   "salepage_id": "11629468",
   "url": "https://www.dot-st.tw/SalePage/Index/11629468",
-  "title": "GLOBAL WORK童印花圖案T恤短袖上衣(100cm-120cm)-四色-659148",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629468/0/639341557683200000?v=1",
-  "current_price": 245,
+  "title": "GLOBAL WORK【網路限定價】童印花圖案T恤短袖上衣(100cm-120cm)-四色-659148",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629468/0/639343080385500000?v=1",
+  "current_price": 227,
   "original_price": 490,
-  "min_price": 245,
+  "min_price": 227,
   "max_price": 490,
   "listed_date": "2026-03-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 245,
+    "to": 227,
+    "amount": 18,
+    "pct": 7.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

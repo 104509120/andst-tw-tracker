@@ -16,26 +16,30 @@
     {
       "date": "2026-12-16",
       "price": 796
+    },
+    {
+      "date": "2026-12-31",
+      "price": 727
     }
   ],
   "salepage_id": "12124524",
   "url": "https://www.dot-st.tw/SalePage/Index/12124524",
-  "title": "GLOBAL WORK女【365天天穿】長版長袖襯衫上衣-五色-815997",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124524/0/639341557683200000?v=1",
-  "current_price": 796,
+  "title": "GLOBAL WORK【網路限定價】女【365天天穿】長版長袖襯衫上衣-五色-815997",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12124524/0/639343080416200000?v=1",
+  "current_price": 727,
   "original_price": 1990,
   "min_price": 555,
   "max_price": 1990,
   "listed_date": "2026-09-02",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 796,
-    "to": 712,
-    "amount": 84,
-    "pct": 10.6
+    "to": 727,
+    "amount": 69,
+    "pct": 8.7
   },
   "jp": {
     "checked_at": "2026-12-29",

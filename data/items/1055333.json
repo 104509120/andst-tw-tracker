@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1345
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1076
     }
   ],
   "salepage_id": "12099242",
   "url": "https://www.dot-st.tw/SalePage/Index/12099242",
   "title": "studio CLIP純棉透膚浪漫層次蛋糕裙-三色-1055333",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099242/0/639334624705230000?v=1",
-  "current_price": 1345,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12099242/0/639343077370870000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
-  "min_price": 1255,
+  "min_price": 1076,
   "max_price": 2690,
   "listed_date": "2026-08-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1345,
+    "to": 1076,
+    "amount": 269,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

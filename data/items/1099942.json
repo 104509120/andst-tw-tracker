@@ -4,21 +4,31 @@
     {
       "date": "2026-12-24",
       "price": 1790
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "listed_date": "2026-12-23",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "salepage_id": "12413380",
   "url": "https://www.dot-st.tw/SalePage/Index/12413380",
   "title": "Heather甜美澎鬆荷葉拼接格紋針織上衣-三色-1099942",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12413380/0/639342241552500000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12413380/0/639343068275930000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
   "first_seen": "2026-12-24",
-  "min_price": 1790,
+  "min_price": 1290,
   "max_price": 2490,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1790,
+    "to": 1290,
+    "amount": 500,
+    "pct": 27.9
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

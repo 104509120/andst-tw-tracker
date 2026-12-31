@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 2990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1990
     }
   ],
   "salepage_id": "12301575",
   "url": "https://www.dot-st.tw/SalePage/Index/12301575",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列柔軟蓬鬆感狩獵夾克外套-四色-812589",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301575/0/639342289275570000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12301575/0/639343080624630000?v=1",
+  "current_price": 1990,
   "original_price": 3990,
-  "min_price": 2990,
+  "min_price": 1990,
   "max_price": 3990,
   "listed_date": "2026-11-11",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "review_ja": "良い点\nデザインが可愛らしく、一目惚れして購入する方が多いです。着心地が良く、軽やかさを感じるとの声が多数あります。ゆったりとしたシルエットで、中にニットを着用しても着膨れしない点が評価されています。襟部分が取り外し可能で、カジュアルにもキレイめにも合わせやすいとの意見が多く、裾を絞ることでスタイルの幅が広がると感じる方が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 3990,
-    "to": 2990,
+    "date": "2026-12-31",
+    "from": 2990,
+    "to": 1990,
     "amount": 1000,
-    "pct": 25.1
+    "pct": 33.4
   }
 }

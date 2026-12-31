@@ -12,26 +12,30 @@
     {
       "date": "2026-12-28",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 790
     }
   ],
   "listed_date": "2026-12-02",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12359074",
   "url": "https://www.dot-st.tw/SalePage/Index/12359074",
   "title": "LOWRYS FARM女混織圓領抓皺袖長袖上衣-三色-1092808",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359074/0/639342289517670000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12359074/0/639343243580970000?v=1",
+  "current_price": 790,
   "original_price": 1690,
   "first_seen": "2026-12-03",
-  "min_price": 1125,
+  "min_price": 790,
   "max_price": 1690,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1690,
-    "to": 1125,
-    "amount": 565,
-    "pct": 33.4
+    "date": "2026-12-31",
+    "from": 1290,
+    "to": 790,
+    "amount": 500,
+    "pct": 38.8
   },
   "jp": {
     "checked_at": "2026-12-03",

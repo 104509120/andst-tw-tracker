@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1743
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1494
     }
   ],
   "salepage_id": "12284485",
   "url": "https://www.dot-st.tw/SalePage/Index/12284485",
   "title": "studio CLIP寬鬆連帽針織外套【CLIP BY STAFF】-三色-1090218",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284485/0/639330390888630000?v=1",
-  "current_price": 1743,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284485/0/639343077370870000?v=1",
+  "current_price": 1494,
   "original_price": 2490,
-  "min_price": 1743,
+  "min_price": 1494,
   "max_price": 2490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人都被開心果色所吸引，並欣賞它的輕盈和溫暖的感覺。很多人喜歡它的設計和質感，覺得連帽針織衫特別可愛。顏色很容易搭配，與裙子和褲子完美搭配，所以有些人喜歡分層風格。適合旅行和日常使用，作為提升心情的物品很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1992,
-    "to": 1743,
+    "date": "2026-12-31",
+    "from": 1743,
+    "to": 1494,
     "amount": 249,
-    "pct": 12.5
+    "pct": 14.3
   }
 }

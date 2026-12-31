@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 2093
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1495
     }
   ],
   "salepage_id": "12264857",
   "url": "https://www.dot-st.tw/SalePage/Index/12264857",
   "title": "JEANASIS雙背帶抽繩抓皺肩背包-二色-1080937",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264857/0/639334661868030000?v=1",
-  "current_price": 2093,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264857/0/639343080624630000?v=1",
+  "current_price": 1495,
   "original_price": 2990,
-  "min_price": 2093,
+  "min_price": 1495,
   "max_price": 2990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "detail_zh": "重點是奢華的外觀和時尚的輪廓。\n為您的風格增添時尚感的單肩包\n我們新增了兩種型別的手柄，以便您可以根據自己的風格和當天的心情享受它。\n每個手柄都是可拆卸的，因此您可以根據自己的風格將其取下。\n袋子開口較寬，方便放入取出物品。\n附有內袋，可存放小物品。\n重點是鏈條肩上的鏈條根據顏色不同★\n[黑色(09)]\n經典顏色，易於融入您的造型。\n它採用柔軟的人造皮革製成，易於搭配任何風格。\n金鍊賦予它 JEANASIS 風格的外觀。\n[黑色其他(絎縫)(10)]\n由柔軟的絎縫皮革製成。\n亮點是蓬鬆豐盈的布料。\n配有銀色鏈條，打造奢華外觀。\n▼不同材質/同款包包\nChain Drost 人造毛皮包\n點選此處檢視該應用程式\n按一下此處檢視瀏覽器\n\n材質： 外層材質： 合成革 裡料： 聚酯纖維"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 2990,
-    "to": 2093,
-    "amount": 897,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 2093,
+    "to": 1495,
+    "amount": 598,
+    "pct": 28.6
   }
 }

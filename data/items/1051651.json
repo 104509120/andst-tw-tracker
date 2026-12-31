@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1690
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "salepage_id": "12270196",
   "url": "https://www.dot-st.tw/SalePage/Index/12270196",
   "title": "LOWRYS FARM女2WAY斜背肩背包-三色-1051651",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270196/0/639342366664430000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270196/0/639343080624630000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
-  "min_price": 1690,
+  "min_price": 1290,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "review_ja": "良い点\n多くの方がバッグの可愛さやデザインを評価しており、特に収納力が高い点が好評です。ペットボトルや財布が入る大きさで、シンプルで使いやすいと感じる方が多数いらっしゃいます。柔らかい生地感や高見えするレザーの質感も好評で、季節を問わず使用できる点が魅力とされています。内ポケットの存在や、ショルダーとしても使用できる点が便利と感じる方も多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1690,
-    "amount": 300,
-    "pct": 15.1
+    "date": "2026-12-31",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
   }
 }

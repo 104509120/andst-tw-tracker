@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "salepage_id": "12241493",
   "url": "https://www.dot-st.tw/SalePage/Index/12241493",
   "title": "Heather領口蝴蝶結合身針織長袖上衣-三色-1075101",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241493/0/639342241345700000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241493/0/639343068275930000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
   "min_price": 1212,
   "max_price": 1990,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n絲帶設計很可愛，白色尤其受歡迎。布料堅固且柔軟，因此許多人覺得穿著舒適。它的輪廓緊湊，不會顯得笨重，並因易於搭配各種下裝而受到好評。由於可以調節胸口的開口和繫帶的方式，許多人說它可以穿成休閒裝或工作裝，也有人因為一見鍾情而購買了它。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1212,
-    "amount": 778,
-    "pct": 39.1
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   }
 }

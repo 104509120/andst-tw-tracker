@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1352
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1183
     }
   ],
   "listed_date": "2026-11-26",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "salepage_id": "12338984",
   "url": "https://www.dot-st.tw/SalePage/Index/12338984",
   "title": "studio CLIP蕾絲連帽套頭上衣-四色-1081463",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338984/0/639342252216300000?v=1",
-  "current_price": 1352,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12338984/0/639343077370870000?v=1",
+  "current_price": 1183,
   "original_price": 1690,
   "first_seen": "2026-11-27",
   "min_price": 1112,
   "max_price": 1690,
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1112,
-    "amount": 578,
-    "pct": 34.2
+    "date": "2026-12-31",
+    "from": 1352,
+    "to": 1183,
+    "amount": 169,
+    "pct": 12.5
   },
   "jp": {
     "checked_at": "2026-12-05",

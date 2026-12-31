@@ -8,26 +8,30 @@
     {
       "date": "2026-12-04",
       "price": 412
+    },
+    {
+      "date": "2026-12-31",
+      "price": 396
     }
   ],
   "salepage_id": "12142598",
   "url": "https://www.dot-st.tw/SalePage/Index/12142598",
-  "title": "GLOBAL WORK【網路限定12價】女內附胸墊絲絨細肩帶背心-二色-1051642",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12142598/0/639319752254630000?v=1",
-  "current_price": 412,
+  "title": "GLOBAL WORK女內附胸墊絲絨細肩帶背心-二色-1051642",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12142598/0/639342241833400000?v=1",
+  "current_price": 396,
   "original_price": 990,
-  "min_price": 412,
+  "min_price": 396,
   "max_price": 990,
   "listed_date": "2026-09-09",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 495,
-    "to": 412,
-    "amount": 83,
-    "pct": 16.8
+    "date": "2026-12-31",
+    "from": 412,
+    "to": 396,
+    "amount": 16,
+    "pct": 3.9
   },
   "jp": {
     "checked_at": "2026-12-01",

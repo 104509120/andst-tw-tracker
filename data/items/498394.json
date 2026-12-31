@@ -16,26 +16,30 @@
     {
       "date": "2026-12-29",
       "price": 796
+    },
+    {
+      "date": "2026-12-31",
+      "price": 727
     }
   ],
   "salepage_id": "11027857",
   "url": "https://www.dot-st.tw/SalePage/Index/11027857",
-  "title": "GLOBAL WORK女GOOD DENIM系列仿舊腰鬆緊丹寧長褲-五色-498394",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11027857/0/639341568220500000?v=1",
-  "current_price": 796,
+  "title": "GLOBAL WORK【網路限定價】女GOOD DENIM系列仿舊腰鬆緊丹寧長褲-五色-498394",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11027857/0/639343080385500000?v=1",
+  "current_price": 727,
   "original_price": 1990,
-  "min_price": 796,
+  "min_price": 727,
   "max_price": 1990,
   "listed_date": "2025-08-14",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-29",
-    "from": 995,
-    "to": 796,
-    "amount": 199,
-    "pct": 20.0
+    "date": "2026-12-31",
+    "from": 796,
+    "to": 727,
+    "amount": 69,
+    "pct": 8.7
   },
   "jp": {
     "checked_at": "2026-12-01",

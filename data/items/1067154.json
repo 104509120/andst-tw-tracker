@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "salepage_id": "12256513",
   "url": "https://www.dot-st.tw/SalePage/Index/12256513",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列異材質拼接羅紋針織套指長袖上衣-三色-1067154",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256513/0/639342289014900000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256513/0/639343080624630000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "■材質\n100% 腈綸針織品，採用蓬鬆的脊線針織，賦予其三維外觀。\n其特點是厚度適中，質地柔軟，雖然簡單，但針織布料的凹凸營造出存在感。\n材質重量輕，配戴舒適，可輕鬆融入您的日常生活。\n■設計\n針織主體採用羅紋針織立體外觀，肩部和肘部採用尼龍材質製成的命令針織。\n不同材質的對比營造出軍事風格，為針織品的柔和印象增添了硬朗氣息。\n雖然它的堅固程度適中，但它的設計很容易融入日常生活。\n\n材質：主體：100% 腈綸 其他布料：100% 聚酯纖維\n洗滌說明：灰色 15 號尺寸。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2490,
-    "to": 1990,
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 1490,
     "amount": 500,
-    "pct": 20.1
+    "pct": 25.1
   }
 }

@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1194
+    },
+    {
+      "date": "2026-12-31",
+      "price": 995
     }
   ],
   "salepage_id": "12284479",
   "url": "https://www.dot-st.tw/SalePage/Index/12284479",
   "title": "studio CLIP雙面穿仿馬海毛花紋針織外套-四色-1078862",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284479/0/639342251965730000?v=1",
-  "current_price": 1194,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284479/0/639343077369000000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1194,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -48,10 +52,10 @@
     "detail_zh": "2 向設計讓您可以依照當天的心情享受不同的造型。\n觸感柔軟的開襟衫\n[材質]\n雙面鏤空針織開襟衫，採用 7 針馬海毛材質製成。\n由具有類似馬海毛的細膩拉絨觸感的材料製成。\n【設計】\n重點是精緻的鏤空圖案，讓你看起來成熟又不會太女性化。\n上衣 針織開襟衫 2WAY\n[造型]\n這款單品可以前後兩種穿著方式，擴大您的造型選擇。\n\n材質：63% 滌綸、30% 尼龍、7% 羊毛\n洗滌說明：用 Ivory 52 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1393,
-    "to": 1194,
+    "date": "2026-12-31",
+    "from": 1194,
+    "to": 995,
     "amount": 199,
-    "pct": 14.3
+    "pct": 16.7
   }
 }

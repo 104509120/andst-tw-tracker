@@ -8,21 +8,31 @@
     {
       "date": "2026-12-04",
       "price": 1545
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1236
     }
   ],
   "salepage_id": "11629478",
   "url": "https://www.dot-st.tw/SalePage/Index/11629478",
   "title": "studio CLIP透膚蕾絲拉鍊外套夾克-二色-639771",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629478/0/639330394017070000?v=1",
-  "current_price": 1545,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629478/0/639343077370870000?v=1",
+  "current_price": 1236,
   "original_price": 3090,
   "min_price": 1155,
   "max_price": 3090,
   "listed_date": "2026-03-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1545,
+    "to": 1236,
+    "amount": 309,
+    "pct": 20.0
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1992
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1743
     }
   ],
   "salepage_id": "12316146",
   "url": "https://www.dot-st.tw/SalePage/Index/12316146",
   "title": "studio CLIP流蘇透孔針織衫上衣-二色-1075674",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316146/0/639334624227170000?v=1",
-  "current_price": 1992,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316146/0/639343077370870000?v=1",
+  "current_price": 1743,
   "original_price": 2490,
-  "min_price": 1992,
+  "min_price": 1743,
   "max_price": 2490,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n設計很可愛，很多人都滿意。很多人說可以疊穿，也可以單穿，擴大搭配範圍。有些人覺得流蘇和袖長設計很有趣。有人說，穿起來寬鬆舒適，長度也好，搭配褲裙都好。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1992,
-    "amount": 498,
-    "pct": 20.0
+    "date": "2026-12-31",
+    "from": 1992,
+    "to": 1743,
+    "amount": 249,
+    "pct": 12.5
   }
 }

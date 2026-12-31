@@ -4,21 +4,31 @@
     {
       "date": "2026-12-12",
       "price": 2990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1990
     }
   ],
   "listed_date": "2026-12-10",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12378911",
   "url": "https://www.dot-st.tw/SalePage/Index/12378911",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列細條紋打褶寬版西裝長褲-二色-1094285",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12378911/0/639325135656630000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12378911/0/639343080624630000?v=1",
+  "current_price": 1990,
   "original_price": 2990,
   "first_seen": "2026-12-12",
-  "min_price": 2990,
+  "min_price": 1990,
   "max_price": 2990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 2990,
+    "to": 1990,
+    "amount": 1000,
+    "pct": 33.4
+  },
   "jp": {
     "checked_at": "2026-12-12",
     "resolver_version": 2,

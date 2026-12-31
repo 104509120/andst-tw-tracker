@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1190
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12241391",
   "url": "https://www.dot-st.tw/SalePage/Index/12241391",
   "title": "JEANASIS圓弧下襬華夫格長袖上衣-三色-1092778",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241391/0/639341564571330000?v=1",
-  "current_price": 1190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241391/0/639343080624630000?v=1",
+  "current_price": 990,
   "original_price": 1490,
   "min_price": 912,
   "max_price": 1490,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人都稱讚這種布料的手感和舒適度，尤其是100%純棉布料。其設計和迷人的色彩使其易於混搭，而且它可以作為內層穿著或單獨穿著，非常有價值。而且很多人都說它空間大，穿起來不用擔心體型。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 1190,
-    "to": 912,
-    "amount": 278,
-    "pct": 23.4
+    "to": 990,
+    "amount": 200,
+    "pct": 16.8
   }
 }

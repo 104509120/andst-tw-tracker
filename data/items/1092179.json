@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1672
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1463
     }
   ],
   "listed_date": "2026-12-04",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "salepage_id": "12365149",
   "url": "https://www.dot-st.tw/SalePage/Index/12365149",
   "title": "studio CLIP類羊毛感氣球針織長褲-三色-1092179",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12365149/0/639341415662800000?v=1",
-  "current_price": 1672,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12365149/0/639343077369000000?v=1",
+  "current_price": 1463,
   "original_price": 2090,
   "first_seen": "2026-12-05",
   "min_price": 1412,
   "max_price": 2090,
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2090,
-    "to": 1412,
-    "amount": 678,
-    "pct": 32.4
+    "date": "2026-12-31",
+    "from": 1672,
+    "to": 1463,
+    "amount": 209,
+    "pct": 12.5
   },
   "jp": {
     "checked_at": "2026-12-06",

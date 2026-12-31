@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 590
+    },
+    {
+      "date": "2026-12-31",
+      "price": 327
     }
   ],
   "salepage_id": "11941660",
   "url": "https://www.dot-st.tw/SalePage/Index/11941660",
-  "title": "GLOBAL WORK童復古刷色T恤短袖上衣與短褲二件組(100cm-120cm)-三色-739789",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11941660/0/639341557683200000?v=1",
-  "current_price": 590,
+  "title": "GLOBAL WORK【網路限定價】童復古刷色T恤短袖上衣與短褲二件組(100cm-120cm)-三色-739789",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11941660/0/639343080416200000?v=1",
+  "current_price": 327,
   "original_price": 790,
-  "min_price": 512,
+  "min_price": 327,
   "max_price": 790,
   "listed_date": "2026-07-01",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 590,
-    "to": 512,
-    "amount": 78,
-    "pct": 13.2
+    "to": 327,
+    "amount": 263,
+    "pct": 44.6
   },
   "jp": {
     "checked_at": "2026-12-01",

@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 3283
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2345
     }
   ],
   "salepage_id": "12241384",
   "url": "https://www.dot-st.tw/SalePage/Index/12241384",
   "title": "JEANASIS尖頭復古刺繡西部中筒靴-二色-1063790",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241384/0/639334661837830000?v=1",
-  "current_price": 3283,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12241384/0/639343080624630000?v=1",
+  "current_price": 2345,
   "original_price": 4690,
-  "min_price": 3283,
+  "min_price": 2345,
   "max_price": 4690,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人都稱讚這款靴子的穿著舒適性，尤其是那些腳寬或腳背高的人。很多人說穿脫方便，設計可愛，很容易搭配褲子、裙子等多種風格。中跟鞋還有拉長雙腿的效果，很多人似乎對它的外觀很滿意。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 4690,
-    "to": 3283,
-    "amount": 1407,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 3283,
+    "to": 2345,
+    "amount": 938,
+    "pct": 28.6
   }
 }

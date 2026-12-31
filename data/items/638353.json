@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 632
+    },
+    {
+      "date": "2026-12-31",
+      "price": 395
     }
   ],
   "salepage_id": "11564210",
   "url": "https://www.dot-st.tw/SalePage/Index/11564210",
   "title": "JEANASIS字樣手機掛繩吊飾-二色-638353",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11564210/0/639307793925800000?v=1",
-  "current_price": 632,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11564210/0/639343080620870000?v=1",
+  "current_price": 395,
   "original_price": 790,
-  "min_price": 632,
+  "min_price": 395,
   "max_price": 790,
   "listed_date": "2026-02-12",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 632,
+    "to": 395,
+    "amount": 237,
+    "pct": 37.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

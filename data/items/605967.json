@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "11212402",
   "url": "https://www.dot-st.tw/SalePage/Index/11212402",
   "title": "Heather附罩杯蕾絲背心-二色-605967",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11212402/0/639335310742130000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11212402/0/639343068275930000?v=1",
+  "current_price": 990,
   "original_price": 1290,
   "min_price": 912,
   "max_price": 1290,
   "listed_date": "2025-10-09",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 1290,
-    "to": 912,
-    "amount": 378,
-    "pct": 29.3
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   },
   "jp": {
     "checked_at": "2026-12-01",

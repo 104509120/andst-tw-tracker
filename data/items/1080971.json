@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 2583
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1845
     }
   ],
   "salepage_id": "12224829",
   "url": "https://www.dot-st.tw/SalePage/Index/12224829",
   "title": "JEANASIS復古柔軟大容量翻蓋肩背包-二色-1080971",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224829/0/639334661700770000?v=1",
-  "current_price": 2583,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12224829/0/639343080624630000?v=1",
+  "current_price": 1845,
   "original_price": 3690,
-  "min_price": 2583,
+  "min_price": 1845,
   "max_price": 3690,
   "listed_date": "2026-10-08",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 2583,
+    "to": 1845,
+    "amount": 738,
+    "pct": 28.6
+  },
   "jp": {
     "checked_at": "2026-12-23",
     "status": "ok",

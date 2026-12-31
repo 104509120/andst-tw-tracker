@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 2303
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1645
     }
   ],
   "salepage_id": "12264855",
   "url": "https://www.dot-st.tw/SalePage/Index/12264855",
   "title": "JEANASIS尼龍拼接合成皮抽繩後背包-二色-1077743",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264855/0/639330376955330000?v=1",
-  "current_price": 2303,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264855/0/639343080624630000?v=1",
+  "current_price": 1645,
   "original_price": 3290,
-  "min_price": 2303,
+  "min_price": 1645,
   "max_price": 3290,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -36,10 +40,10 @@
     "review_ja": "良い点\nジーナシスのリュックは、可愛らしいデザインやブラウンカラーが多くの方に好評です。ポケットが多く、整理整頓しやすい点が評価されています。また、両手が空くことで利便性が高く、背中部分にポケットがあるため、背負ったままでも物の出し入れが簡単です。小ぶりながらも必要なポケットが揃っており、使いやすいと感じる方が多いようです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 3290,
-    "to": 2303,
-    "amount": 987,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 2303,
+    "to": 1645,
+    "amount": 658,
+    "pct": 28.6
   }
 }

@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 445
+    },
+    {
+      "date": "2026-12-31",
+      "price": 327
     }
   ],
   "salepage_id": "12083348",
   "url": "https://www.dot-st.tw/SalePage/Index/12083348",
-  "title": "GLOBAL WORK童透膚輕透襯衫上衣(130cm-160cm)-二色-1051676",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12083348/0/639341557683200000?v=1",
-  "current_price": 445,
+  "title": "GLOBAL WORK【網路限定價】童透膚輕透襯衫上衣(130cm-160cm)-二色-1051676",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12083348/0/639343102055870000?v=1",
+  "current_price": 327,
   "original_price": 890,
-  "min_price": 445,
+  "min_price": 327,
   "max_price": 890,
   "listed_date": "2026-08-19",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 445,
+    "to": 327,
+    "amount": 118,
+    "pct": 26.5
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "status": "pending_render",

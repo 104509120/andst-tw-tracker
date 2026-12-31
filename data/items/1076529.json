@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 4590
+    },
+    {
+      "date": "2026-12-31",
+      "price": 3990
     }
   ],
   "salepage_id": "12299887",
   "url": "https://www.dot-st.tw/SalePage/Index/12299887",
   "title": "HARE女側邊百褶設計拼色寬版長褲-三色-1076529",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299887/0/639328392788870000?v=1",
-  "current_price": 4590,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299887/0/639343080212170000?v=1",
+  "current_price": 3990,
   "original_price": 4590,
-  "min_price": 4590,
+  "min_price": 3990,
   "max_price": 4590,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "側褶會在您每次行走時改變您的表情。時尚闊腿褲，配色精緻\n點\n□兩側精緻褶皺打造動感華麗輪廓\n□明亮的配色強調垂直線條，延長腿部線條\n□腰部安裝有金屬配件的扣環腰帶，塞入後顯得更加鮮明。\n□使用質地光滑的材質，營造出美麗的懸垂感。\n□有襯裡，不用擔心透視，穿著舒適。\n造型\n自然骨架：分層款式，上面搭配寬鬆的超大馬甲或大廓形夾克。搭配厚底靴或樂福鞋，展現高貴氣質。\n骨架波浪：鮮明的外觀，適合搭配短針織品和小巧的透明針織布料。透過展示腰帶，您可以與纖細的上半身形成美麗的平衡。\n直骨結構：塞進V領針織衫或簡單的V領襯衫，打造俐落外觀。展現腰帶細節可形成對比，打造高品質、精緻的時尚風格。\n\nMaterial: Outer material: 100% polyester Lining: 100% polyester\n洗滌說明：灰色 11 號尺寸。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 4590,
+    "to": 3990,
+    "amount": 600,
+    "pct": 13.1
+  }
 }

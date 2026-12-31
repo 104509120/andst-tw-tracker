@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1014
+    },
+    {
+      "date": "2026-12-31",
+      "price": 845
     }
   ],
   "salepage_id": "12284490",
   "url": "https://www.dot-st.tw/SalePage/Index/12284490",
   "title": "studio CLIP雙面穿混色V領針織套頭衫上衣-三色-1098056",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284490/0/639342251972700000?v=1",
-  "current_price": 1014,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284490/0/639343077369000000?v=1",
+  "current_price": 845,
   "original_price": 1690,
-  "min_price": 1014,
+  "min_price": 845,
   "max_price": 1690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -48,10 +52,10 @@
     "detail_zh": "雙正面設計擴大了款式範圍\nMIX 顏色 V 領套頭衫\n[材質]\n使用像木槌這樣具有啞光質感的材料和混合顏色。\n它還具有柔軟的手感。\n【設計】\n雙面 V 領套頭衫，採用 6 號布料製成。\n可以享受V領和圓領的雙前設計也是一大特色◎\n由於其簡約的設計，它是一件讓材料的顏色混合脫穎而出的作品。\n[造型]\n因為它很簡單，所以它可以與任何下裝搭配。\n您也可以將它與襯衫或透明剪裁內搭搭配。\n\n材質：100%聚酯纖維\n洗滌說明：用 Greige 12 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1183,
-    "to": 1014,
+    "date": "2026-12-31",
+    "from": 1014,
+    "to": 845,
     "amount": 169,
-    "pct": 14.3
+    "pct": 16.7
   }
 }

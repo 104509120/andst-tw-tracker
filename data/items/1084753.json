@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 1043
+    },
+    {
+      "date": "2026-12-31",
+      "price": 745
     }
   ],
   "salepage_id": "12264861",
   "url": "https://www.dot-st.tw/SalePage/Index/12264861",
   "title": "JEANASIS串珠鍊手機肩背包-二色-1084753",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264861/0/639340764274100000?v=1",
-  "current_price": 1043,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264861/0/639343080624630000?v=1",
+  "current_price": 745,
   "original_price": 1490,
-  "min_price": 1043,
+  "min_price": 745,
   "max_price": 1490,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "串珠鍊是今年的流行款式★\n方便的智慧型手機肩背\n這款單品給人一種配件般的感覺，並且很容易與您的造型搭配。\n您可以存放您的智慧型手機和您想要快速取出的小物品。\n\n材質：樹脂黃銅"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1490,
-    "to": 1043,
-    "amount": 447,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 1043,
+    "to": 745,
+    "amount": 298,
+    "pct": 28.6
   }
 }

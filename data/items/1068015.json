@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 1254
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1045
     }
   ],
   "salepage_id": "12254111",
   "url": "https://www.dot-st.tw/SalePage/Index/12254111",
   "title": "studio CLIP基本款百搭襯衫上衣-四色-1068015",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254111/0/639342251944430000?v=1",
-  "current_price": 1254,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254111/0/639343077370870000?v=1",
+  "current_price": 1045,
   "original_price": 2090,
-  "min_price": 1155,
+  "min_price": 1045,
   "max_price": 2090,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n很多人覺得圓點設計很可愛，簡單的造型也很容易搭配。很多人都說布料質感好，摸起來溫暖舒適。它因其洗滌後的抗皺性和分層使用的能力而受到稱讚。尤其是很多人都覺得尺寸剛剛好，男女都可以穿也很受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1463,
-    "to": 1254,
+    "date": "2026-12-31",
+    "from": 1254,
+    "to": 1045,
     "amount": 209,
-    "pct": 14.3
+    "pct": 16.7
   }
 }

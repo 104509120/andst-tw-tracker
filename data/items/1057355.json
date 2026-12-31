@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12285539",
   "url": "https://www.dot-st.tw/SalePage/Index/12285539",
   "title": "Heather修身俐落高腰側拉鍊短褲-三色-1057355",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285539/0/639334597861170000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285539/0/639343068275930000?v=1",
+  "current_price": 990,
   "original_price": 1990,
   "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "review_ja": "良い点\n多くの方が、他のブランドにはない可愛いデザインを評価しています。生地が分厚く、冬でも着用できる点が好評です。ぽっちゃり体型の方でもMサイズがゆったりと履けることが喜ばれています。また、ショートパンツでも暖かみがあり、ロングブーツとの組み合わせが素晴らしいと感じる方もいらっしゃいます。綺麗めコーデにも適しており、冬のコーディネートにぴったりとの意見が多いです。\nお客さまの投稿に基づきAIで生成されたものです。\n商品レビューは、お客さま自身による感想や意見であり、and STの見解を示すものではありません。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 912,
-    "amount": 1078,
-    "pct": 54.2
+    "date": "2026-12-31",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

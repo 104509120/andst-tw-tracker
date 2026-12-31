@@ -4,21 +4,31 @@
     {
       "date": "2026-12-12",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-10",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12378914",
   "url": "https://www.dot-st.tw/SalePage/Index/12378914",
   "title": "LOWRYS FARM女不對稱抓皺排釦設計針織開襟上衣-五色-1107927",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12378914/0/639342289535030000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12378914/0/639343080624630000?v=1",
+  "current_price": 1490,
   "original_price": 1990,
   "first_seen": "2026-12-12",
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 1990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
+  },
   "jp": {
     "checked_at": "2026-12-12",
     "resolver_version": 2,

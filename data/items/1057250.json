@@ -16,18 +16,22 @@
     {
       "date": "2026-12-28",
       "price": 990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 790
     }
   ],
   "salepage_id": "12287606",
   "url": "https://www.dot-st.tw/SalePage/Index/12287606",
   "title": "LOWRYS FARM女可踩後跟蓬鬆鋪棉休閒鞋-三色-1057250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287606/0/639340764338070000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287606/0/639343080624630000?v=1",
+  "current_price": 790,
   "original_price": 1690,
-  "min_price": 825,
+  "min_price": 790,
   "max_price": 1690,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "detail_zh": "■設計■\n這款模擬鞋可快速穿上、保暖並讓您倍感舒適。\n可以踩在腳跟上穿著，所以也建議一英里穿著。\n至於功能性，腳趾背面有除臭抗菌膠帶。\n只有 10（圓點圖案）和 09（黑色）具有防水功能。 *58（豹紋）不防水。\n\n材質：[黑色 09，圓點 10] 鞋面材質：尼龍 鞋底材質：合成鞋底 [Leopard 58] 鞋面材質：聚酯 鞋底材質：合成鞋底"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1290,
-    "to": 825,
-    "amount": 465,
-    "pct": 36.0
+    "date": "2026-12-31",
+    "from": 990,
+    "to": 790,
+    "amount": 200,
+    "pct": 20.2
   }
 }

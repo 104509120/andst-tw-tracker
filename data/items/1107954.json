@@ -4,21 +4,31 @@
     {
       "date": "2026-12-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-23",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "salepage_id": "12413385",
   "url": "https://www.dot-st.tw/SalePage/Index/12413385",
   "title": "Heather氣質蕾絲拼接POLO領傘襬上衣-三色-1107954",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12413385/0/639342241557370000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12413385/0/639343132385070000?v=1",
+  "current_price": 1490,
   "original_price": 2290,
   "first_seen": "2026-12-24",
-  "min_price": 2290,
+  "min_price": 1490,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 2290,
+    "to": 1490,
+    "amount": 800,
+    "pct": 34.9
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

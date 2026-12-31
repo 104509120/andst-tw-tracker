@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1990
     }
   ],
   "salepage_id": "12287594",
   "url": "https://www.dot-st.tw/SalePage/Index/12287594",
   "title": "LOWRYS FARM【品牌好友｜曾敬驊 江齊著用款】女WOOLLYTEC機能性領中長版外套-四色-812326",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287594/0/639342289096770000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287594/0/639343243337100000?v=1",
+  "current_price": 1990,
   "original_price": 3990,
-  "min_price": 2812,
+  "min_price": 1990,
   "max_price": 3990,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "detail_zh": "■材質■\n我們使用開發的材料「Woolly Tech」。\n雖然它具有像羊毛一樣優雅、蓬鬆、蓬鬆的感覺，\n由中空纖維混合製成，重量極輕，即使長時間穿戴也不會造成肩部僵硬。\n蓬鬆的表面和柔軟的質地，穿上它就能增強您的時尚感和心情。\n■設計■\n大立領和圓潤的輪廓，襯托出女性的可愛感。\n它採用寬鬆版型，寬度和袖孔有足夠的空間，同時密切注意袖子的曲線。\n背部立體的體積感，襯托出女性的圓潤感，穿上就能打造出精緻時尚的造型。\n■造型■\n由於是寬鬆的外套，可以搭配緊身裙或短褲將其收緊，以獲得良好的平衡。\n您可以將高領毛衣從脖子上露出來，或稍微拉開拉鍊，露出內衣，打造輕鬆的外觀。\n\n材質：外層材質 100% 聚酯纖維，襯裡 100% 聚酯纖維\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 3990,
-    "to": 2812,
-    "amount": 1178,
-    "pct": 29.5
+    "date": "2026-12-31",
+    "from": 2990,
+    "to": 1990,
+    "amount": 1000,
+    "pct": 33.4
   }
 }

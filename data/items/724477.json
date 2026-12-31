@@ -16,26 +16,30 @@
     {
       "date": "2026-12-28",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12181946",
   "url": "https://www.dot-st.tw/SalePage/Index/12181946",
   "title": "LOWRYS FARM【品牌好友｜曾敬驊 江齊著用款】【LFM(U)】男女UNISEX系列質感側打褶鬆緊腰寬褲-三色-724477",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181946/0/639342288729530000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12181946/0/639343243278870000?v=1",
+  "current_price": 990,
   "original_price": 2990,
-  "min_price": 1325,
+  "min_price": 990,
   "max_price": 2990,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1990,
-    "to": 1325,
-    "amount": 665,
-    "pct": 33.4
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
   },
   "jp": {
     "checked_at": "2026-12-01",

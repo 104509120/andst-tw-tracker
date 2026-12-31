@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1393
+    },
+    {
+      "date": "2026-12-31",
+      "price": 995
     }
   ],
   "salepage_id": "12270869",
   "url": "https://www.dot-st.tw/SalePage/Index/12270869",
   "title": "studio CLIP防潑水仿羊毛穆勒休閒鞋-四色-1047583",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270869/0/639341415432400000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270869/0/639343077370870000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1212,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人都稱讚這款靴子的溫暖和可愛的設計。在舒適度方面，很多人發現其抓地力強，行走起來也很輕鬆。特別是裡面的毛皮很溫暖，被稱讚可以保護雙腳免受寒冷的冬季影響。還有人認為它有多種顏色和設計，可以輕鬆搭配任何服裝。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1990,
-    "to": 1212,
-    "amount": 778,
-    "pct": 39.1
+    "date": "2026-12-31",
+    "from": 1393,
+    "to": 995,
+    "amount": 398,
+    "pct": 28.6
   }
 }

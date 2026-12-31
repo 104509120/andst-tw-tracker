@@ -4,21 +4,31 @@
     {
       "date": "2026-12-13",
       "price": 1890
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "listed_date": "2026-12-11",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "salepage_id": "12383659",
   "url": "https://www.dot-st.tw/SalePage/Index/12383659",
   "title": "JEANASIS側邊抽繩寬版船領休閒上衣-四色-1099358",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12383659/0/639342289536870000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12383659/0/639343080624630000?v=1",
+  "current_price": 1490,
   "original_price": 2290,
   "first_seen": "2026-12-13",
-  "min_price": 1890,
+  "min_price": 1490,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 1890,
+    "to": 1490,
+    "amount": 400,
+    "pct": 21.2
+  },
   "jp": {
     "checked_at": "2026-12-13",
     "resolver_version": 2,

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-13",
       "price": 912
+    },
+    {
+      "date": "2026-12-31",
+      "price": 995
     }
   ],
   "salepage_id": "11544833",
   "url": "https://www.dot-st.tw/SalePage/Index/11544833",
-  "title": "niko and【網路限定12價】女【MODE NORM CORE】前後兩穿針織長袖上衣-三色-625662",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544833/0/639325998709230000?v=1",
-  "current_price": 912,
+  "title": "niko and女【MODE NORM CORE】前後兩穿針織長袖上衣-三色-625662",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11544833/0/639342401274970000?v=1",
+  "current_price": 995,
   "original_price": 1990,
   "min_price": 912,
   "max_price": 1990,
   "listed_date": "2026-02-05",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-31",
   "brand": "niko and ...",
   "first_seen": "2026-11-24",
   "last_drop": {

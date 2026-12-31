@@ -20,26 +20,30 @@
     {
       "date": "2026-12-16",
       "price": 845
+    },
+    {
+      "date": "2026-12-31",
+      "price": 676
     }
   ],
   "salepage_id": "12062023",
   "url": "https://www.dot-st.tw/SalePage/Index/12062023",
   "title": "studio CLIP舒適棉質抓褶寬褲-四色-672858",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12062023/0/639340545560330000?v=1",
-  "current_price": 845,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12062023/0/639343077370870000?v=1",
+  "current_price": 676,
   "original_price": 1690,
-  "min_price": 755,
+  "min_price": 676,
   "max_price": 1690,
   "listed_date": "2026-08-12",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1014,
-    "to": 845,
+    "date": "2026-12-31",
+    "from": 845,
+    "to": 676,
     "amount": 169,
-    "pct": 16.7
+    "pct": 20.0
   },
   "jp": {
     "checked_at": "2026-12-01",

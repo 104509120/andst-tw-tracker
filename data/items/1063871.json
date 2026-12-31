@@ -20,18 +20,22 @@
     {
       "date": "2026-12-16",
       "price": 1445
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1156
     }
   ],
   "salepage_id": "12278194",
   "url": "https://www.dot-st.tw/SalePage/Index/12278194",
   "title": "studio CLIP純棉刺繡短版小外套-二色-1063871",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278194/0/639341415435930000?v=1",
-  "current_price": 1445,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278194/0/639343077370870000?v=1",
+  "current_price": 1156,
   "original_price": 2890,
   "min_price": 1055,
   "max_price": 2890,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -49,10 +53,10 @@
     "review_zh": "優點\n許多人欣賞這種布料的輕盈、柔軟的手感和奢華的刺繡設計。它之所以受歡迎，是因為它易於穿著，可以搭配各種服裝。特別是，許多人發現木炭色、米色等顏色很符合季節，而且透過繫上絲帶來改變風格也很有吸引力。有些人注意到它有口袋，這也很實用。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2023,
-    "to": 1445,
-    "amount": 578,
-    "pct": 28.6
+    "date": "2026-12-31",
+    "from": 1445,
+    "to": 1156,
+    "amount": 289,
+    "pct": 20.0
   }
 }

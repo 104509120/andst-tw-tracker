@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 2443
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2094
     }
   ],
   "salepage_id": "12284476",
   "url": "https://www.dot-st.tw/SalePage/Index/12284476",
   "title": "studio CLIP混羊毛西裝外套大衣-二色-829329",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284476/0/639342251962000000?v=1",
-  "current_price": 2443,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284476/0/639343077370870000?v=1",
+  "current_price": 2094,
   "original_price": 3490,
-  "min_price": 2312,
+  "min_price": 2094,
   "max_price": 3490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "detail_zh": "易於混搭的百搭外套\n搭配量身訂製的顏色，穿出時尚感\n[材質]\n由中等克重的聚酯纖維和羊毛材質製成的夾克外套（俗稱jacot）\n【設計】\n關鍵是尺寸寬鬆，像大衣一樣，剪裁簡單，顏色也很寬鬆。\n基本的夾克型設計，讓你可以長時間穿著，而不受潮流影響。\n[造型]\n我們建議穿戴時將正面開啟並快速穿上，但在寒冷的天氣中，您也可以將衣領向上並關閉頸部的紐扣來穿戴。\n袖口也有紐帶開口，因此我們建議將其捲起以展示內袖。\n\n材質：外層材質：76% 聚酯纖維、17% 羊毛、4% 腈綸、2% 尼龍、1% 人造絲，內襯：100% 聚酯纖維\n洗滌說明：用木炭 18 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2355,
-    "to": 2312,
-    "amount": 43,
-    "pct": 1.8
+    "date": "2026-12-31",
+    "from": 2443,
+    "to": 2094,
+    "amount": 349,
+    "pct": 14.3
   }
 }

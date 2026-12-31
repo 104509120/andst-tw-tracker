@@ -12,19 +12,23 @@
     {
       "date": "2026-12-15",
       "price": 1790
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "listed_date": "2026-11-24",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "salepage_id": "12333397",
   "url": "https://www.dot-st.tw/SalePage/Index/12333397",
   "title": "Heather閃鑽高腰直筒打褶西裝長褲-二色-1097661",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333397/0/639341423216000000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12333397/0/639343068275930000?v=1",
+  "current_price": 1490,
   "original_price": 2490,
   "first_seen": "2026-11-25",
-  "min_price": 1512,
+  "min_price": 1490,
   "max_price": 2490,
   "jp": {
     "checked_at": "2026-12-07",
@@ -39,10 +43,10 @@
     "detail_zh": "[積分]\n1. 設計\n背面內側有一個按鈕，可以調整腰圍。\n鑲滿水鑽的休閒褲成為主角。\n2. 風格提升\n輪廓遮蓋腰部，即使在擔心臀部和腰部的部位也能整齊地穿著。\n另一個很棒的特點是前面的褶皺強調了垂直線條，讓你的雙腿看起來很漂亮。\n[造型]\n與緊湊型上衣搭配營造出簡潔的平衡感，閃閃發光的水鑽增添了一絲魅力！\n即使是寬鬆的設計上衣，也不會顯得厚重！\n也建議腳上搭配高跟鞋，打造休閒造型◎\n\n材質：80% 滌綸，20% 人造絲\n洗滌說明：灰色 測量值 18。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2490,
-    "to": 1512,
-    "amount": 978,
-    "pct": 39.3
+    "date": "2026-12-31",
+    "from": 1790,
+    "to": 1490,
+    "amount": 300,
+    "pct": 16.8
   }
 }

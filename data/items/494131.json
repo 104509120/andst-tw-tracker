@@ -12,18 +12,22 @@
     {
       "date": "2026-12-28",
       "price": 2990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2490
     }
   ],
   "salepage_id": "12287593",
   "url": "https://www.dot-st.tw/SalePage/Index/12287593",
   "title": "LOWRYS FARM女WOOLLYTEC機能性蓬鬆立領寬版外套-四色-494131",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287593/0/639342289094370000?v=1",
-  "current_price": 2990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287593/0/639343080624630000?v=1",
+  "current_price": 2490,
   "original_price": 3490,
-  "min_price": 2825,
+  "min_price": 2490,
   "max_price": 3490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "detail_zh": "■材質■\n我們使用觸感溫暖且柔軟的蓬鬆布料。\n蓬鬆的表面和柔軟的質地，穿上它就能增強您的時尚感和心情。\n■設計■\n大立領和圓潤的輪廓，襯托出女性的可愛感。\n它採用寬鬆版型，寬度和袖孔有足夠的空間，同時密切注意袖子的曲線。\n■造型■\n我們也建議與運動衫搭配，打造休閒造型。\n搭配緊身裙也顯得俏皮可愛。\n搭配短褲或裙子等。\n只要穿上它，就能打造出成熟的造型。\n。\n\nMaterial: Outer material: 100% polyester Lining: 100% polyester\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 3490,
-    "to": 2825,
-    "amount": 665,
-    "pct": 19.1
+    "date": "2026-12-31",
+    "from": 2990,
+    "to": 2490,
+    "amount": 500,
+    "pct": 16.7
   }
 }

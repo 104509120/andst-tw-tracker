@@ -16,18 +16,22 @@
     {
       "date": "2026-12-15",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12285555",
   "url": "https://www.dot-st.tw/SalePage/Index/12285555",
   "title": "Heather百搭喇叭袖合身羅紋針織上衣-五色-1084704",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285555/0/639342241369070000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12285555/0/639343068275930000?v=1",
+  "current_price": 990,
   "original_price": 1490,
   "min_price": 912,
   "max_price": 1490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -43,10 +47,10 @@
     "detail_zh": "【設計】\n基本款皮塔針織衫，是每個季節的必備單品。\n這個季節，你可以依照自己的喜好選擇圓領。\n我們有兩種高領圖案可供選擇。\n這是一款可以搭配多種服飾的百搭單品！\n袖口喇叭線延伸至袖口。\n雖然它的設計很簡單，但卻為您的手增添了微妙的魅力。\n該布料由吸濕排汗和發熱材料製成，可保持溫暖。\n親膚觸感良好，冬季配戴也舒適◎\n[造型]\n搭配寬鬆的下裝造型，\n造型的可能性是無限的，例如使用 Janska 作為內層！\n\n材質：50% 人造絲、30% 聚酯纖維、20% 尼龍\n洗滌說明：使用 Ivory Turtle 05 測量。"
   },
   "last_drop": {
-    "date": "2026-12-11",
+    "date": "2026-12-31",
     "from": 1290,
-    "to": 912,
-    "amount": 378,
-    "pct": 29.3
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 2190
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1990
     }
   ],
   "salepage_id": "12275915",
   "url": "https://www.dot-st.tw/SalePage/Index/12275915",
   "title": "HARE男花朵圖樣長袖休閒T恤上衣-三色-1083225",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12275915/0/639328392554270000?v=1",
-  "current_price": 2190,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12275915/0/639343080212170000?v=1",
+  "current_price": 1990,
   "original_price": 2790,
-  "min_price": 2190,
+  "min_price": 1990,
   "max_price": 2790,
   "listed_date": "2026-11-02",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "設計出色的運動衫，正面的逼真花朵印花和立體刺繡技術的運用，熠熠生輝。\n設計\n立體藝術設計，採用精緻的線條刺繡，在清晰逼真的圖形印花上勾勒出花朵的輪廓。\n水平放置在胸前的花卉藝術即使作為內層穿著也能彰顯個性。\n單品輪廓寬鬆，空間恰到好處，領口飾有窄滾邊，打造優雅現代的外觀。\n我們建議將其單層穿著，或作為夾克或束腰外衣的內層穿著。\n材質\n運動衫布料表面光滑美觀。聚氨酯混合物提供恰到好處的彈性，使其易於移動且穿著舒適。\n採用高度耐用的繡花線，保持美麗的繡花線條輪廓，使印刷藝術脫穎而出。\n\n材質：主體：48% 聚酯纖維、46% 棉、6% 聚氨酯、繡線：100% 聚酯纖維\n洗滌說明：使用 White 05 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2790,
-    "to": 2190,
-    "amount": 600,
-    "pct": 21.5
+    "date": "2026-12-31",
+    "from": 2190,
+    "to": 1990,
+    "amount": 200,
+    "pct": 9.1
   }
 }

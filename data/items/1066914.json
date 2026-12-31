@@ -12,26 +12,30 @@
     {
       "date": "2026-12-29",
       "price": 596
+    },
+    {
+      "date": "2026-12-31",
+      "price": 527
     }
   ],
   "salepage_id": "12179396",
   "url": "https://www.dot-st.tw/SalePage/Index/12179396",
-  "title": "GLOBAL WORK女細肩帶小背心與素色T恤長袖上衣二件組-二色-1066914",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179396/0/639342239824500000?v=1",
-  "current_price": 596,
+  "title": "GLOBAL WORK【網路限定價】女細肩帶小背心與素色T恤長袖上衣二件組-二色-1066914",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12179396/0/639343080416200000?v=1",
+  "current_price": 527,
   "original_price": 1490,
-  "min_price": 596,
+  "min_price": 527,
   "max_price": 1490,
   "listed_date": "2026-09-23",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-29",
-    "from": 745,
-    "to": 596,
-    "amount": 149,
-    "pct": 20.0
+    "date": "2026-12-31",
+    "from": 596,
+    "to": 527,
+    "amount": 69,
+    "pct": 11.6
   },
   "jp": {
     "checked_at": "2026-12-01",

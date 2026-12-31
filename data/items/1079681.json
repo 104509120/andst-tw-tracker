@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 590
     }
   ],
   "salepage_id": "12270213",
   "url": "https://www.dot-st.tw/SalePage/Index/12270213",
   "title": "LOWRYS FARM女短版寬鬆立體打褶長袖上衣-四色-1079681",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270213/0/639342289083630000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270213/0/639343080621970000?v=1",
+  "current_price": 590,
   "original_price": 1990,
-  "min_price": 990,
+  "min_price": 590,
   "max_price": 1990,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -45,10 +49,10 @@
     "review_zh": "優點\n許多人對短長、休閒的設計感到滿意，尤其欣賞設計的舒適和可愛。袖子的設計和布料的質感也很受歡迎，許多人評論說，柔軟的材質讓它們很容易移動。很多人購買打折的商品時都覺得很划算。另一個吸引力是它易於混搭，可以與其他單品協調。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1490,
-    "to": 990,
-    "amount": 500,
-    "pct": 33.6
+    "date": "2026-12-31",
+    "from": 990,
+    "to": 590,
+    "amount": 400,
+    "pct": 40.4
   }
 }

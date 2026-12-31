@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 2490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1990
     }
   ],
   "salepage_id": "12256526",
   "url": "https://www.dot-st.tw/SalePage/Index/12256526",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列燈芯絨打褶寬版長褲-三色-1074741",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256526/0/639330377676570000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256526/0/639343080624630000?v=1",
+  "current_price": 1990,
   "original_price": 3490,
-  "min_price": 2490,
+  "min_price": 1990,
   "max_price": 3490,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "■材質\n由 100% 棉 8 孔燈芯絨製成。\n不太厚，肉量恰到好處，溫暖的立體感，讓人愛不釋手。\n這是一種你穿得越多就越習慣的材料。\n燈芯絨特有的柔軟質感和光澤，為秋冬增添了季節感。\n■設計\n這款燈芯絨褲子採用直筒寬廓形，與厚羅紋燈芯絨材質的紋理相匹配。\n腰帶兩側都有鬆緊帶，腰部有拉繩，所以\n這些褲子易於調整並適合您的尺寸，因此易於穿著。\n\n材質：100% 棉\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 3490,
-    "to": 2490,
-    "amount": 1000,
-    "pct": 28.7
+    "date": "2026-12-31",
+    "from": 2490,
+    "to": 1990,
+    "amount": 500,
+    "pct": 20.1
   }
 }

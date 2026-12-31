@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 1393
+    },
+    {
+      "date": "2026-12-31",
+      "price": 995
     }
   ],
   "salepage_id": "12097964",
   "url": "https://www.dot-st.tw/SalePage/Index/12097964",
   "title": "JEANASIS金屬孔眼造型腰包-二色-1049645",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12097964/0/639312241103330000?v=1",
-  "current_price": 1393,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12097964/0/639343080621970000?v=1",
+  "current_price": 995,
   "original_price": 1990,
-  "min_price": 1393,
+  "min_price": 995,
   "max_price": 1990,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 1990,
-    "to": 1393,
-    "amount": 597,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 1393,
+    "to": 995,
+    "amount": 398,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

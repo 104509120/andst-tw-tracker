@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 7690
+    },
+    {
+      "date": "2026-12-31",
+      "price": 6190
     }
   ],
   "salepage_id": "12299890",
   "url": "https://www.dot-st.tw/SalePage/Index/12299890",
   "title": "HARE男金屬釦連帽丹寧下襬縮口夾克外套-三色-1077836",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299890/0/639328392791570000?v=1",
-  "current_price": 7690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12299890/0/639343080212170000?v=1",
+  "current_price": 6190,
   "original_price": 7690,
-  "min_price": 7690,
+  "min_price": 6190,
   "max_price": 7690,
   "listed_date": "2026-11-12",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "融合時尚與工作風格的牛仔外套，正面飾有消防員扣，展現強烈個性。\n設計\n這款個性單品的正面飾有金屬消防員搭扣，將成為您造型的焦點。\n長度短而俐落，下擺和袖口採用平行縐縫設計，打造出銳利的立體輪廓。\n風帽設計具有強烈的存在感，正面的雙拉鍊設計讓您可以透過開合來享受改變輪廓和層次感的樂趣。\n令人印象深刻的縫線和切換線條營造出現代氣息，也建議搭配同材質的褲子。\n材質\n由 100% 棉、堅固耐用的牛仔布料製成。\n利用加工的優勢，具有深邃的表情和復古般的質感，越穿越能享受到隨著時間的推移而發生的變化。\n設定專案\n[與設定相容的褲子：點選此處取得應用程式]\n[與設定相容的褲子：對於瀏覽器使用者，請按此處]\n\n材質：100% 棉\n洗滌說明：灰色 12 號尺寸。"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 7690,
+    "to": 6190,
+    "amount": 1500,
+    "pct": 19.5
+  }
 }

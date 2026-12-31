@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 1592
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1194
     }
   ],
   "salepage_id": "12316109",
   "url": "https://www.dot-st.tw/SalePage/Index/12316109",
   "title": "studio CLIP質感翻蓋側背包-四色-801186",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316109/0/639342251994970000?v=1",
-  "current_price": 1592,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12316109/0/639343077370870000?v=1",
+  "current_price": 1194,
   "original_price": 1990,
-  "min_price": 1592,
+  "min_price": 1194,
   "max_price": 1990,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人欣賞其簡單的設計和柔軟的材料，並且不會引起肩膀疼痛。很多人說它收納能力高，口袋好用，特別適合旅行和日常使用。可愛的外觀和時尚的金屬配件也很受歡迎，整體滿意度很高。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 1990,
-    "to": 1592,
+    "date": "2026-12-31",
+    "from": 1592,
+    "to": 1194,
     "amount": 398,
-    "pct": 20.0
+    "pct": 25.0
   }
 }

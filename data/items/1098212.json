@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 790
     }
   ],
   "salepage_id": "12264874",
   "url": "https://www.dot-st.tw/SalePage/Index/12264874",
   "title": "JEANASIS柔軟羅紋長袖T恤-五色-1098212",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264874/0/639342289058370000?v=1",
-  "current_price": 990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264874/0/639343243325230000?v=1",
+  "current_price": 790,
   "original_price": 1490,
-  "min_price": 912,
+  "min_price": 790,
   "max_price": 1490,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "detail_zh": "可以穿很多季的長T卹今年又來了★\n羅紋 TEE 可單獨穿著或疊穿\n■設計\n柔軟羅紋TEE採用柔軟彈性布料製成，穿著極為舒適。\n雖然很簡單，但我們專注於創造一個美麗的輪廓，但不會過度強調身體的線條。\n它尺寸剛剛好，可以單獨穿著，也可以作為內層穿著，打造分層風格。\n根據您的著裝，您可以享受從秋天到春天的漫長季節。\n■材質\n棉質布料觸感柔軟，提供無壓力的舒適感。\n它具有恰到好處的彈性，因此易於穿脫。\n■造型\n我們建議將其作為開襟衫或運動衫的內層穿著，並從袖子或下擺可見。\n它也可以用作工作服或緊身胸衣的內層。\n\n材質：100% 棉\n洗滌說明：白色 (05)。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1190,
-    "to": 990,
+    "date": "2026-12-31",
+    "from": 990,
+    "to": 790,
     "amount": 200,
-    "pct": 16.8
+    "pct": 20.2
   }
 }

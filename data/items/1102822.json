@@ -8,26 +8,30 @@
     {
       "date": "2026-12-16",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12336156",
   "url": "https://www.dot-st.tw/SalePage/Index/12336156",
   "title": "LOWRYS FARM女復古光澤絲絨彈性微喇叭長褲-二色-1102822",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336156/0/639342289327870000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336156/0/639343080624630000?v=1",
+  "current_price": 990,
   "original_price": 2290,
   "first_seen": "2026-11-26",
-  "min_price": 1990,
+  "min_price": 990,
   "max_price": 2290,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2290,
-    "to": 1990,
-    "amount": 300,
-    "pct": 13.1
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 990,
+    "amount": 1000,
+    "pct": 50.3
   },
   "jp": {
     "checked_at": "2026-12-07",

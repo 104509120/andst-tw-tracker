@@ -16,18 +16,22 @@
     {
       "date": "2026-12-16",
       "price": 1890
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "salepage_id": "12264873",
   "url": "https://www.dot-st.tw/SalePage/Index/12264873",
   "title": "JEANASIS撞色側條紋直筒寬褲-二色-1096060",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264873/0/639342289056130000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12264873/0/639343080624630000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 1812,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-10-28",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -44,10 +48,10 @@
     "detail_zh": "不太寬的輪廓增強您的風格★\nA字褲，給你今年的風格\n■設計\n商品採用優雅的布料製成，其配色方案讓您可以穿出運動風格的線條褲，打造成熟的外觀。\n筆直寬大的輪廓既增添了美麗的印象，又不會顯得過於隨意。\n腰部採用鬆緊帶製成，穿脫方便。\n■材質\n布料光滑，穿著舒適◎\n厚度適中的布料不會過多凸顯腿部線條，保持優美的輪廓。\n■造型\n我們建議將其與夾克或蕾絲等甜美款式搭配。\n輪廓不太寬，適合搭配超大上衣。\n\n材質：主體：94% 聚酯纖維、6% 聚氨酯、帶子：100% 聚酯纖維、滾邊：100% 聚酯纖維\n洗滌說明： 尺寸為棕色 (58)。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2290,
-    "to": 1890,
+    "date": "2026-12-31",
+    "from": 1890,
+    "to": 1490,
     "amount": 400,
-    "pct": 17.5
+    "pct": 21.2
   }
 }

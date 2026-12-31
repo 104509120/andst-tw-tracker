@@ -4,21 +4,31 @@
     {
       "date": "2026-12-24",
       "price": 2290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1790
     }
   ],
   "listed_date": "2026-12-23",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "salepage_id": "12413382",
   "url": "https://www.dot-st.tw/SalePage/Index/12413382",
   "title": "Heather氣質雙排釦立體荷葉一字領針織上衣-三色-1106198",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12413382/0/639341316284000000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12413382/0/639343068275930000?v=1",
+  "current_price": 1790,
   "original_price": 2290,
   "first_seen": "2026-12-24",
-  "min_price": 2290,
+  "min_price": 1790,
   "max_price": 2290,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 2290,
+    "to": 1790,
+    "amount": 500,
+    "pct": 21.8
+  },
   "jp": {
     "checked_at": "2026-12-24",
     "resolver_version": 2,

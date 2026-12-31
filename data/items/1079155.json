@@ -12,26 +12,30 @@
     {
       "date": "2026-12-15",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12237960",
   "url": "https://www.dot-st.tw/SalePage/Index/12237960",
   "title": "LOWRYS FARM女【日本人氣店員企劃】高腰剪接荷葉針織上衣罩衫-三色-1079155",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237960/0/639340764113170000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12237960/0/639343080624630000?v=1",
+  "current_price": 990,
   "original_price": 2290,
-  "min_price": 1212,
+  "min_price": 990,
   "max_price": 2290,
   "listed_date": "2026-10-15",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1212,
-    "amount": 1078,
-    "pct": 47.1
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 990,
+    "amount": 500,
+    "pct": 33.6
   },
   "jp": {
     "checked_at": "2026-12-22",

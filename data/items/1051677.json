@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 3983
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2845
     }
   ],
   "salepage_id": "12166114",
   "url": "https://www.dot-st.tw/SalePage/Index/12166114",
   "title": "JEANASIS【品牌好友｜曾敬驊 江齊著用款】多WAY皺褶寬筒長靴-二色-1051677",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166114/0/639325979984900000?v=1",
-  "current_price": 3983,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12166114/0/639343080624630000?v=1",
+  "current_price": 2845,
   "original_price": 5690,
-  "min_price": 3983,
+  "min_price": 2845,
   "max_price": 5690,
   "listed_date": "2026-09-17",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 5690,
-    "to": 3983,
-    "amount": 1707,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 3983,
+    "to": 2845,
+    "amount": 1138,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

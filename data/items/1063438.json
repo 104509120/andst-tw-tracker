@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1592
+    },
+    {
+      "date": "2026-12-31",
+      "price": 727
     }
   ],
   "salepage_id": "12183686",
   "url": "https://www.dot-st.tw/SalePage/Index/12183686",
-  "title": "GLOBAL WORK童牛仔丹寧背心與素色長袖上衣與腰鬆緊長褲三件組(130cm-160cm)-二色-1063438",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12183686/0/639342239830530000?v=1",
-  "current_price": 1592,
+  "title": "GLOBAL WORK【網路限定價】童牛仔丹寧背心與素色長袖上衣與腰鬆緊長褲三件組(130cm-160cm)-二色-1063438",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12183686/0/639343080416200000?v=1",
+  "current_price": 727,
   "original_price": 1990,
-  "min_price": 912,
+  "min_price": 727,
   "max_price": 1990,
   "listed_date": "2026-09-24",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 1592,
-    "to": 912,
-    "amount": 680,
-    "pct": 42.7
+    "to": 727,
+    "amount": 865,
+    "pct": 54.3
   },
   "jp": {
     "checked_at": "2026-12-01",

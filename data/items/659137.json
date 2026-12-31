@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 295
+    },
+    {
+      "date": "2026-12-31",
+      "price": 227
     }
   ],
   "salepage_id": "11672436",
   "url": "https://www.dot-st.tw/SalePage/Index/11672436",
-  "title": "GLOBAL WORK童HEAVY ROCK荷葉短袖長版上衣(100cm-120cm)-二色-659137",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11672436/0/639341557683200000?v=1",
-  "current_price": 295,
+  "title": "GLOBAL WORK【網路限定價】童HEAVY ROCK荷葉短袖長版上衣(100cm-120cm)-二色-659137",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11672436/0/639343080413030000?v=1",
+  "current_price": 227,
   "original_price": 590,
-  "min_price": 295,
+  "min_price": 227,
   "max_price": 590,
   "listed_date": "2026-03-31",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 295,
+    "to": 227,
+    "amount": 68,
+    "pct": 23.1
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

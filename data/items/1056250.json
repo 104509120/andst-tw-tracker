@@ -8,18 +8,22 @@
     {
       "date": "2026-12-04",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12270203",
   "url": "https://www.dot-st.tw/SalePage/Index/12270203",
   "title": "LOWRYS FARM童花卉蕾絲直筒丹寧長褲-四色-1056250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270203/0/639319743298630000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270203/0/639343080621970000?v=1",
+  "current_price": 990,
   "original_price": 1690,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 1690,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "您一定會找到您的最愛！ 4 種牛仔設計可供選擇\n■デザイン/sutaiiringu■\n經典直筒廓形，易於搭配任何服裝。\n我們有四種獨特設計的陣容。\n可愛的花卉圖案，壓花加工具有時尚復古的感覺，\n極其成熟的蕾絲和優雅的深藍色一洗。\n根據孩子的喜好和當天的心情來選擇很有趣！\n簡約永恆的直筒廓形適合搭配從 T 恤到針織衫等各種單品。\n適合搭配任何上衣。\n這是您想要不同顏色的物品。\n還有類似的成人單品，甚至可以一起穿！\n比賽⇒\n蕾絲牛仔布\n花卉圖案⇒\n各式裝飾牛仔布\n按此處檢視兒童尺寸指南\n點選此處檢視兒童商店\n\n材質：[藍色蕾絲（85）] 主體：100% 棉 蕾絲部分：100% 棉 [其他顏色] 100% 棉\n洗滌說明：以淺藍色 (82) 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 1690,
-    "to": 1290,
-    "amount": 400,
-    "pct": 23.7
+    "date": "2026-12-31",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

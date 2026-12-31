@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1183
+    },
+    {
+      "date": "2026-12-31",
+      "price": 845
     }
   ],
   "salepage_id": "12067659",
   "url": "https://www.dot-st.tw/SalePage/Index/12067659",
   "title": "LAKOLE女格紋收腰鬆緊A字長裙-二色-888991",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12067659/0/639330394265070000?v=1",
-  "current_price": 1183,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12067659/0/639342505199770000?v=1",
+  "current_price": 845,
   "original_price": 1690,
   "min_price": 612,
   "max_price": 1690,
   "listed_date": "2026-08-14",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-31",
   "brand": "LAKOLE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 1183,
-    "to": 612,
-    "amount": 571,
-    "pct": 48.3
+    "to": 845,
+    "amount": 338,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

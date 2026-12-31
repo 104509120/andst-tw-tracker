@@ -8,26 +8,30 @@
     {
       "date": "2026-12-16",
       "price": 2490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1990
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12336152",
   "url": "https://www.dot-st.tw/SalePage/Index/12336152",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列翻領V開口寬鬆針織上衣-三色-1096995",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336152/0/639330377709600000?v=1",
-  "current_price": 2490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336152/0/639343243381930000?v=1",
+  "current_price": 1990,
   "original_price": 2990,
   "first_seen": "2026-11-26",
-  "min_price": 2490,
+  "min_price": 1990,
   "max_price": 2990,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2990,
-    "to": 2490,
+    "date": "2026-12-31",
+    "from": 2490,
+    "to": 1990,
     "amount": 500,
-    "pct": 16.7
+    "pct": 20.1
   },
   "jp": {
     "checked_at": "2026-12-07",

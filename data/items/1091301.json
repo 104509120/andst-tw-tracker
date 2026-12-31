@@ -8,18 +8,22 @@
     {
       "date": "2026-11-25",
       "price": 3003
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2145
     }
   ],
   "salepage_id": "12325697",
   "url": "https://www.dot-st.tw/SalePage/Index/12325697",
   "title": "JEANASIS復古綁帶尖頭粗跟短靴-二-1091301",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325697/0/639324319338530000?v=1",
-  "current_price": 3003,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325697/0/639343080624630000?v=1",
+  "current_price": 2145,
   "original_price": 4290,
-  "min_price": 3003,
+  "min_price": 2145,
   "max_price": 4290,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -35,10 +39,10 @@
     "detail_zh": "為雙腳增添精緻時尚的印象♪\n尖頭短靴，可與任何下裝搭配\n重點是尖頭，表面鋒利。\n繫帶的立體細節搭配簡單的造型看起來很棒。\n短款打造百搭輪廓，輕鬆融入您的造型。\n鞋跟厚而穩定，比看起來更容易走路。\n另一個很棒的功能是它有一個鉤環緊韌體，可以輕鬆穿脫。\n有兩種顏色可供選擇：基本黑色和帶有復古效果的深黑色。\n*本產品的質地和顏色可能因生產過程而異。\n\n材質： 鞋面材質： 合成皮革 鞋底材質： 合成鞋底"
   },
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 4290,
-    "to": 3003,
-    "amount": 1287,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 3003,
+    "to": 2145,
+    "amount": 858,
+    "pct": 28.6
   }
 }

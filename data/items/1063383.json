@@ -12,26 +12,30 @@
     {
       "date": "2026-12-28",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "salepage_id": "12336145",
   "url": "https://www.dot-st.tw/SalePage/Index/12336145",
   "title": "LOWRYS FARM女柔軟彈性絲絨花卉刺繡長褲-二色-1063383",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336145/0/639342289322700000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12336145/0/639343243377970000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
   "first_seen": "2026-11-26",
-  "min_price": 1825,
+  "min_price": 1490,
   "max_price": 2990,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2990,
-    "to": 1825,
-    "amount": 1165,
-    "pct": 39.0
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 1490,
+    "amount": 500,
+    "pct": 25.1
   },
   "jp": {
     "checked_at": "2026-12-07",

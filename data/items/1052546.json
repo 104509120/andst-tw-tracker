@@ -8,26 +8,30 @@
     {
       "date": "2026-11-25",
       "price": 3703
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2645
     }
   ],
   "salepage_id": "12097965",
   "url": "https://www.dot-st.tw/SalePage/Index/12097965",
   "title": "JEANASIS皺褶釦帶厚底中筒靴-二色-1052546",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12097965/0/639312240976930000?v=1",
-  "current_price": 3703,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12097965/0/639343080621970000?v=1",
+  "current_price": 2645,
   "original_price": 5290,
-  "min_price": 3703,
+  "min_price": 2645,
   "max_price": 5290,
   "listed_date": "2026-08-25",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-11-25",
-    "from": 5290,
-    "to": 3703,
-    "amount": 1587,
-    "pct": 30.0
+    "date": "2026-12-31",
+    "from": 3703,
+    "to": 2645,
+    "amount": 1058,
+    "pct": 28.6
   },
   "jp": {
     "checked_at": "2026-12-01",

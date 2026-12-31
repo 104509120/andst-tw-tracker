@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "salepage_id": "12256524",
   "url": "https://www.dot-st.tw/SalePage/Index/12256524",
   "title": "LOWRYS FARM【LFM(U)】男女UNISEX系列寬羅紋絲絨感POLO針織上衣-三色-1074439",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256524/0/639330377289530000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12256524/0/639343080624630000?v=1",
+  "current_price": 1490,
   "original_price": 2990,
-  "min_price": 1990,
+  "min_price": 1490,
   "max_price": 2990,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "■材質\n一種針織材料，具有光滑、柔軟的質感和商場紗線特有的優雅光澤。\n寬肋骨的不均勻感是一個重點，賦予它一種個性的外觀。\n■設計\n柔軟的 molle 針織物與寬羅紋針織而成，打造出富有表現力的 Polo 針織物。\n設計簡單，所有按鈕都是黑色的，給人一種色調的感覺。\n材質的柔軟質感和筋骨的立體感是這款單品的亮點。\n\n材質：100%聚酯纖維\n洗滌說明：採用象牙色 08 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 2490,
-    "to": 1990,
+    "date": "2026-12-31",
+    "from": 1990,
+    "to": 1490,
     "amount": 500,
-    "pct": 20.1
+    "pct": 25.1
   }
 }

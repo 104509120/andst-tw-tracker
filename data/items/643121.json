@@ -4,21 +4,31 @@
     {
       "date": "2026-11-24",
       "price": 745
+    },
+    {
+      "date": "2026-12-31",
+      "price": 527
     }
   ],
   "salepage_id": "11629451",
   "url": "https://www.dot-st.tw/SalePage/Index/11629451",
-  "title": "GLOBAL WORK男彈性輕薄錐形長褲-二色-643121",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629451/0/639341557683200000?v=1",
-  "current_price": 745,
+  "title": "GLOBAL WORK【網路限定價】男彈性輕薄錐形長褲-二色-643121",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11629451/0/639343080385500000?v=1",
+  "current_price": 527,
   "original_price": 1490,
-  "min_price": 745,
+  "min_price": 527,
   "max_price": 1490,
   "listed_date": "2026-03-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
-  "last_drop": null,
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 745,
+    "to": 527,
+    "amount": 218,
+    "pct": 29.3
+  },
   "jp": {
     "checked_at": "2026-12-01",
     "resolver_version": 2,

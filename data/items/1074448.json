@@ -12,26 +12,30 @@
     {
       "date": "2026-12-04",
       "price": 1890
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1590
     }
   ],
   "salepage_id": "12220863",
   "url": "https://www.dot-st.tw/SalePage/Index/12220863",
   "title": "HARE女2WAY前後兩穿宮廷風圖樣緹花短版長袖上衣-三色-1074448",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220863/0/639341482782430000?v=1",
-  "current_price": 1890,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12220863/0/639343228048670000?v=1",
+  "current_price": 1590,
   "original_price": 3090,
-  "min_price": 1890,
+  "min_price": 1590,
   "max_price": 3090,
   "listed_date": "2026-10-07",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "HARE",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2190,
-    "to": 1890,
+    "date": "2026-12-31",
+    "from": 1890,
+    "to": 1590,
     "amount": 300,
-    "pct": 13.7
+    "pct": 15.9
   },
   "jp": {
     "checked_at": "2026-12-29",

@@ -8,26 +8,30 @@
     {
       "date": "2026-12-16",
       "price": 1490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "listed_date": "2026-12-09",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "salepage_id": "12375009",
   "url": "https://www.dot-st.tw/SalePage/Index/12375009",
   "title": "Heather荷葉下襬粗花呢修身短褲-三色-1102425",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12375009/0/639342241534330000?v=1",
-  "current_price": 1490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12375009/0/639343068275930000?v=1",
+  "current_price": 1290,
   "original_price": 1990,
   "first_seen": "2026-12-11",
-  "min_price": 1490,
+  "min_price": 1290,
   "max_price": 1990,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1990,
-    "to": 1490,
-    "amount": 500,
-    "pct": 25.1
+    "date": "2026-12-31",
+    "from": 1490,
+    "to": 1290,
+    "amount": 200,
+    "pct": 13.4
   },
   "jp": {
     "checked_at": "2026-12-11",

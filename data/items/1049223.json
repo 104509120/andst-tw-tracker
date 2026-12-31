@@ -20,26 +20,30 @@
     {
       "date": "2026-12-29",
       "price": 597
+    },
+    {
+      "date": "2026-12-31",
+      "price": 527
     }
   ],
   "salepage_id": "12146571",
   "url": "https://www.dot-st.tw/SalePage/Index/12146571",
-  "title": "GLOBAL WORK女柔軟垂墜工裝寬版長褲-二色-1049223",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146571/0/639341568220500000?v=1",
-  "current_price": 597,
+  "title": "GLOBAL WORK【網路限定價】女柔軟垂墜工裝寬版長褲-二色-1049223",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12146571/0/639343080416200000?v=1",
+  "current_price": 527,
   "original_price": 1990,
-  "min_price": 597,
+  "min_price": 527,
   "max_price": 1990,
   "listed_date": "2026-09-10",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-29",
-    "from": 995,
-    "to": 597,
-    "amount": 398,
-    "pct": 40.0
+    "date": "2026-12-31",
+    "from": 597,
+    "to": 527,
+    "amount": 70,
+    "pct": 11.7
   },
   "jp": {
     "checked_at": "2026-12-01",

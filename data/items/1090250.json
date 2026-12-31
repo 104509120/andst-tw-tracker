@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1254
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1045
     }
   ],
   "salepage_id": "12284486",
   "url": "https://www.dot-st.tw/SalePage/Index/12284486",
   "title": "studio CLIP馬海毛荷葉邊套頭針織外套-四色-1090250",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284486/0/639336182941600000?v=1",
-  "current_price": 1254,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12284486/0/639343077369000000?v=1",
+  "current_price": 1045,
   "original_price": 2090,
-  "min_price": 1254,
+  "min_price": 1045,
   "max_price": 2090,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -40,10 +44,10 @@
     "detail_zh": "隆重推出與造型師荻野玲子的合作單品！\n荷葉邊套頭開襟衫，正面飾有引人注目的荷葉邊設計。\n[材質]\n由馬海毛等毛質材料製成。\n材質柔軟蓬鬆。\n【設計】\n荷葉邊設計成熟又可愛的套頭開襟衫。\n領子和門襟上的荷葉邊是這件單品的亮點，針織打造出襯衫般的輪廓。\n左袖口的心形頂部紐帶給人一種微妙的感覺。\n[造型]\n給人甜美的印象，建議搭配牛仔布或斜紋棉布褲等休閒單品。\n裡面有透明剪裁和縫製的分層服裝也很棒。\n\n材質：58% 腈綸、32% 尼龍、6% 羊毛、4% 馬海毛。\n洗滌說明：用淺粉紅色20號測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1463,
-    "to": 1254,
+    "date": "2026-12-31",
+    "from": 1254,
+    "to": 1045,
     "amount": 209,
-    "pct": 14.3
+    "pct": 16.7
   }
 }

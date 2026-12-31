@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 990
     }
   ],
   "salepage_id": "12270190",
   "url": "https://www.dot-st.tw/SalePage/Index/12270190",
   "title": "LOWRYS FARM童輕量保暖吊帶洋裝-三色-1046622",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270190/0/639342289063270000?v=1",
-  "current_price": 1290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12270190/0/639343080621970000?v=1",
+  "current_price": 990,
   "original_price": 2290,
-  "min_price": 1290,
+  "min_price": 990,
   "max_price": 2290,
   "listed_date": "2026-10-30",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "柔軟的三維輪廓！\n可以享受層疊穿搭的絎縫洋裝\n■デザイン/sutaiiringu■\n可愛的吊帶背心連身裙，採用溫暖的絎縫材料製成。\nA 字輪廓從過渡處蔓延開來，讓你每次走路都充滿可愛感。\n沉穩的「黑」、自然的「卡其」，\n有 3 種顏色可供選擇：增添可愛感的「黑花」。\n配戴輕盈舒適，不會限制孩子的活動，用途廣泛，從日常外出到特殊場合的時尚造型。\n長T卹、高領毛衣、運動衫、襯衫等\n只需更換內衣即可完成秋冬疊穿風格。\n按此處檢視兒童尺寸指南\n點選此處檢視兒童商店\n\n材質：正面：100% 尼龍 背面：100% 聚酯纖維 填充物：100% 聚酯纖維\n洗滌說明：以卡其色 (78) 測量。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1690,
-    "to": 1290,
-    "amount": 400,
-    "pct": 23.7
+    "date": "2026-12-31",
+    "from": 1290,
+    "to": 990,
+    "amount": 300,
+    "pct": 23.3
   }
 }

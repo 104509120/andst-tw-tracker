@@ -20,26 +20,30 @@
     {
       "date": "2026-12-29",
       "price": 645
+    },
+    {
+      "date": "2026-12-31",
+      "price": 527
     }
   ],
   "listed_date": "2026-10-22",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "salepage_id": "12257970",
   "url": "https://www.dot-st.tw/SalePage/Index/12257970",
-  "title": "GLOBAL WORK女法蘭絨格紋襯衫上衣-二色-1074909",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12257970/0/639341568296100000?v=1",
-  "current_price": 645,
+  "title": "GLOBAL WORK【網路限定價】女法蘭絨格紋襯衫上衣-二色-1074909",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12257970/0/639343080411000000?v=1",
+  "current_price": 527,
   "original_price": 1290,
   "first_seen": "2026-11-26",
-  "min_price": 612,
+  "min_price": 527,
   "max_price": 1290,
   "last_drop": {
-    "date": "2026-12-29",
-    "from": 903,
-    "to": 645,
-    "amount": 258,
-    "pct": 28.6
+    "date": "2026-12-31",
+    "from": 645,
+    "to": 527,
+    "amount": 118,
+    "pct": 18.3
   },
   "jp": {
     "checked_at": "2026-12-29",

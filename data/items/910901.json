@@ -8,18 +8,22 @@
     {
       "date": "2026-12-16",
       "price": 3990
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2990
     }
   ],
   "salepage_id": "12318476",
   "url": "https://www.dot-st.tw/SalePage/Index/12318476",
   "title": "LOWRYS FARM女再生纖維AIRTHERMAL輕量保暖2WAY雙面兩穿氣球版型外套-五色-910901",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318476/0/639342471799400000?v=1",
-  "current_price": 3990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318476/0/639343080624630000?v=1",
+  "current_price": 2990,
   "original_price": 4990,
-  "min_price": 3990,
+  "min_price": 2990,
   "max_price": 4990,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n很多人都覺得它輕盈又溫暖，其中雙面設計尤其受歡迎。可愛的設計和色彩很吸引人，而且因其舒適性而受到高度讚揚。很多人說短款看起來很時尚，而且口袋的易用性和雙拉鍊的功能性也得到了支援。由於可以不用擔心肩寬或體型而穿著，因此特別受歡迎。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 4990,
-    "to": 3990,
+    "date": "2026-12-31",
+    "from": 3990,
+    "to": 2990,
     "amount": 1000,
-    "pct": 20.0
+    "pct": 25.1
   }
 }

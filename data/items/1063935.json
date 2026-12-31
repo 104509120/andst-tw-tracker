@@ -16,26 +16,30 @@
     {
       "date": "2026-12-15",
       "price": 1374
+    },
+    {
+      "date": "2026-12-31",
+      "price": 727
     }
   ],
   "salepage_id": "12235615",
   "url": "https://www.dot-st.tw/SalePage/Index/12235615",
-  "title": "GLOBAL WORK男【Honda聯名】印花長袖T恤上衣-一色-1063935",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235615/0/639341557683200000?v=1",
-  "current_price": 1374,
+  "title": "GLOBAL WORK【網路限定價】男【Honda聯名】印花長袖T恤上衣-一色-1063935",
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12235615/0/639343102250070000?v=1",
+  "current_price": 727,
   "original_price": 2290,
-  "min_price": 1155,
+  "min_price": 727,
   "max_price": 2290,
   "listed_date": "2026-10-14",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "GLOBAL WORK",
   "first_seen": "2026-11-24",
   "last_drop": {
-    "date": "2026-12-04",
+    "date": "2026-12-31",
     "from": 1374,
-    "to": 1212,
-    "amount": 162,
-    "pct": 11.8
+    "to": 727,
+    "amount": 647,
+    "pct": 47.1
   },
   "jp": {
     "checked_at": "2026-12-23",

@@ -16,26 +16,30 @@
     {
       "date": "2026-12-16",
       "price": 1690
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1290
     }
   ],
   "listed_date": "2026-11-27",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "salepage_id": "12344156",
   "url": "https://www.dot-st.tw/SalePage/Index/12344156",
   "title": "JEANASIS柔軟親膚毛絨感圓領針織上衣-四色-1096072",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344156/0/639342289341670000?v=1",
-  "current_price": 1690,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12344156/0/639343080624630000?v=1",
+  "current_price": 1290,
   "original_price": 2490,
   "first_seen": "2026-11-28",
-  "min_price": 1612,
+  "min_price": 1290,
   "max_price": 2490,
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1890,
-    "to": 1690,
-    "amount": 200,
-    "pct": 10.6
+    "date": "2026-12-31",
+    "from": 1690,
+    "to": 1290,
+    "amount": 400,
+    "pct": 23.7
   },
   "jp": {
     "checked_at": "2026-12-31",

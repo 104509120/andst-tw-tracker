@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 2290
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1890
     }
   ],
   "salepage_id": "12325698",
   "url": "https://www.dot-st.tw/SalePage/Index/12325698",
   "title": "JEANASIS保暖復古口袋圓弧休閒長褲-五色-1099416",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325698/0/639342289313400000?v=1",
-  "current_price": 2290,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12325698/0/639343080624630000?v=1",
+  "current_price": 1890,
   "original_price": 2690,
-  "min_price": 2212,
+  "min_price": 1890,
   "max_price": 2690,
   "listed_date": "2026-11-20",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "JEANASIS",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n許多人稱讚這些運動褲的溫暖和舒適。尤其是很多人都說，鬆緊腰身，穿起來輕鬆無壓力，優美的設計，無論是休閒還是俐落的風格，都很容易搭配。新推出的棕色特別受歡迎，因其良好的色彩和輪廓而受到好評。它還因其輕盈舒適和高保暖性而吸引人。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2690,
-    "to": 2212,
-    "amount": 478,
-    "pct": 17.8
+    "date": "2026-12-31",
+    "from": 2290,
+    "to": 1890,
+    "amount": 400,
+    "pct": 17.5
   }
 }

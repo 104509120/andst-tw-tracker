@@ -4,18 +4,22 @@
     {
       "date": "2026-11-24",
       "price": 490
+    },
+    {
+      "date": "2026-12-31",
+      "price": 290
     }
   ],
   "salepage_id": "12287615",
   "url": "https://www.dot-st.tw/SalePage/Index/12287615",
   "title": "LOWRYS FARM女簡約雙色條紋針織髮圈-二色-1090226",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287615/0/639312229930630000?v=1",
-  "current_price": 490,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12287615/0/639343080621970000?v=1",
+  "current_price": 290,
   "original_price": 490,
-  "min_price": 490,
+  "min_price": 290,
   "max_price": 490,
   "listed_date": "2026-11-05",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "LOWRYS FARM",
   "first_seen": "2026-11-24",
   "jp": {
@@ -30,5 +34,11 @@
     "detail_source": "rendered",
     "detail_zh": "■設計■\n別緻的雙色條紋圖案。設計有一種脆脆的三維感覺！\n\n材質：聚酯纖維"
   },
-  "last_drop": null
+  "last_drop": {
+    "date": "2026-12-31",
+    "from": 490,
+    "to": 290,
+    "amount": 200,
+    "pct": 40.8
+  }
 }

@@ -12,18 +12,22 @@
     {
       "date": "2026-12-16",
       "price": 1345
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1076
     }
   ],
   "salepage_id": "12278197",
   "url": "https://www.dot-st.tw/SalePage/Index/12278197",
   "title": "studio CLIP雙面穿荷葉邊提花抓褶上衣-二色-1075679",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278197/0/639330394032030000?v=1",
-  "current_price": 1345,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12278197/0/639343077369000000?v=1",
+  "current_price": 1076,
   "original_price": 2690,
-  "min_price": 1345,
+  "min_price": 1076,
   "max_price": 2690,
   "listed_date": "2026-11-03",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人喜歡提花布料的設計感和透明度，尤其覺得袖子的體積很時尚。雙正面設計和可排列絲帶的設計也很受歡迎，並因能夠在各種場合穿戴而受到好評。許多評論都提到了該產品的觸感和舒適度，許多人似乎特別喜歡將其與內衣搭配。可愛的色彩和設計也廣受好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-16",
-    "from": 1883,
-    "to": 1345,
-    "amount": 538,
-    "pct": 28.6
+    "date": "2026-12-31",
+    "from": 1345,
+    "to": 1076,
+    "amount": 269,
+    "pct": 20.0
   }
 }

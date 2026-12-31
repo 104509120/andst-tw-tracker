@@ -12,18 +12,22 @@
     {
       "date": "2026-12-15",
       "price": 1790
+    },
+    {
+      "date": "2026-12-31",
+      "price": 1490
     }
   ],
   "salepage_id": "12318191",
   "url": "https://www.dot-st.tw/SalePage/Index/12318191",
   "title": "Heather側綁帶設計喇叭丹寧牛仔褲-三色-1094865",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318191/0/639341423212130000?v=1",
-  "current_price": 1790,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12318191/0/639343068275930000?v=1",
+  "current_price": 1490,
   "original_price": 2290,
-  "min_price": 1512,
+  "min_price": 1490,
   "max_price": 2290,
   "listed_date": "2026-11-18",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "brand": "Heather",
   "first_seen": "2026-11-24",
   "jp": {
@@ -39,10 +43,10 @@
     "detail_zh": "側面的繫帶引人注目！\n時尚的喇叭褲，凸顯你的美腿。\n新商品來了♪\n【設計】\n側面強調繫帶設計\n牛仔褲的設計在人群中脫穎而出。\n採用喇叭線和高腰設計，打造從膝蓋以下延伸的美麗輪廓。\n它對改善你的風格和拉長雙腿有壓倒性的效果。\n腰部有可調式按鈕，所以\n您可以根據自己喜歡的合身程度來穿戴。\n[造型]\n搭配短版寬鬆針織衫和甜美設計的針織衫。\n推薦犀利的造型◎\n關鍵是腳上穿穆勒鞋和襪子不要太隨意！\n\n材質：主體：97% 棉，3% 聚氨酯，袋布：80% 聚酯纖維，20% 棉\n洗滌說明：用 Brown 55 測量。"
   },
   "last_drop": {
-    "date": "2026-12-04",
-    "from": 2290,
-    "to": 1512,
-    "amount": 778,
-    "pct": 34.0
+    "date": "2026-12-31",
+    "from": 1790,
+    "to": 1490,
+    "amount": 300,
+    "pct": 16.8
   }
 }
