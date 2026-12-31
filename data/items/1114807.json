@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 1192,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/1114807/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "2色の奥深い色合いが魅力のスウェット\n・素材/機能\n裏側を配色にしたスウェット素材。\n裏側の配色が表に響いており、\n2色の色が混ざった奥深い色合いを楽しんでいただけます。\n裏側はポリエステル糸を使用することで洗濯後乾きやすいです。\n・デザイン\n日常をテーマにしたメッセージをチェーン刺繍で表現しています。\n杢グレー15 quiet affinity 私たちは穏やかな親近感をシェアしている。\nチャコール19 new landscape 新しい視点は新たな風景を見せてくれる。\nブラウン58 our youth is now called retro 私たちの青春時代はいま平成レトロと呼ばれている。\n・おすすめスタイリング\nワイドスラックスと合わせたスタイリングがおすすめです。\nデニムやチノ等のカジュアルボトムスとも相性が良いです。\n\n素材：本体：ポリエステル65％ 綿35％ リブ：綿97％ ポリウレタン3％\n洗濯表示：杢グレー15で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

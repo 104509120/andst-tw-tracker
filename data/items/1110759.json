@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 792,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1110759/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ふわふわな素材感が心地よい、ファービーニー。\n■ポイント\n暖かみのあるファー素材が心地よい、ニットビーニー。\nスタイリングに取り入れるだけで、女性らしい着こなしが叶います◎\n柔らかい素材感なので、窮屈さがないのも嬉しいポイント。\nベーシックなブラックと、トレンド感満載なブルー×ブラウンのボーダー柄をご用意しました。\n綺麗めからカジュアルまで、幅広く楽しめるビーニーです。\n\n素材：ナイロン100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

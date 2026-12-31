@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1116380/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "フロントロゴがポイントの万能キャップ。\n■ポイント\nフロントにロゴ刺繍を施した、カラーキャップ◎\nブラウンとホワイトの2色展開なのでお好みのスタイルに合わせて着用いただけます。\nアジャスター付きなのでサイズ調節可能なのも嬉しいポイント◎\nデイリーユースにぴったりなアイテムに仕上がりました。\n\n素材：表地:綿100% 裏地:ポリエステル100% 刺繍部分:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

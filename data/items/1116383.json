@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1116383/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "刺繍ロゴが目を惹くキャップが登場。\n■ポイント\nデイリーユースにぴったりなデニムキャップ。\nフロントにはカウ柄ロゴデザインが施されているので、スタイリングのアクセントに◎\nアジャスター付きなので、サイズの調整も可能なのも嬉しいポイントです。\nベーシックなカラー展開なので、幅広いスタイルと相性抜群。\n綺麗めからカジュアルまで楽しめるキャップに仕上がりました。\n\n素材：表地:綿100% 裏地:ポリエステル100% 刺繍部分:ポリエステル100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

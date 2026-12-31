@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 2490,
   "max_price": 2490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1117052/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "こなれ感抜群の巾着バッグが登場。\n■ポイント\n存在感抜群な2WAYバッグが登場。\nフェイクレザー・デニムから選べるので、お好みのスタイルに合わせて身に着けていただけます。\n大小さまざまなスタッズを散りばめることで、華やかさのあるアイテムに。\nチェーン付きなので、2WAYで使えるのも嬉しいポイントです◎\n綺麗めからカジュアルまで幅広く楽しめるバッグに仕上がりました。\n\n素材：表地 合成皮革 裏地 ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

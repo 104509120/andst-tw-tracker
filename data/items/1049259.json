@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1049259/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "大人可愛いモチーフアクセ\nシルバーカラーのフラワーモチーフとビーズの組み合わせが爽やかな印象のネックレス。\n程よいボリューム感で、デコルテラインのアクセントぴったりです。\nキレイめからカジュアルまで、幅広いコーディネートに合わせていただけます。\n▼新作＆おすすめアイテムを紹介しています！▼\n>>[tiny tiny(ティニーティニー)] 公式Instagram\n【tiny tiny(ティニーティニー)】\nFeminine convenience stand\nスタイリストは、じぶんがいい。\ntiny tinyはフェミニンテイストの服飾雑貨が揃う\nセルフスタイリストのためのコンビニスタンド。\nコンパクトだけどたくさんの「好き」が詰まった空間で、立ち寄るといつも新しい「自分」のヒントがもらえる。\nタイニーな「好き」の積み重ねが\n毎日をハッピーに変えてくれる。\nたったひとりのわたしらしさを作ってくれる。\n今日も tiny tinyに寄って行きませんか？\ntiny tiny ティニーティニー アクセサリー ネックレス ビーズ 花\n\n素材：ガラス 合金 真鍮",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 1290,
   "max_price": 1290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/heather/disp/item/1111791/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "【デザイン】\n毛足の長い柔らかなシャギー素材が、\n季節感たっぷりのレディライクなムードを引き立てるファーハット。\n丸みのある上品なシルエットで、かぶるだけでクラシカルで愛らしい雰囲気を演出してくれます。\n深めの被り心地と顔まわりを優しく包み込むつばのデザインにより、小顔効果も抜群◎\n\n素材：本体：ナイロン38％ ポリエステル34％ 毛27％ ポリウレタン1％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -20,7 +20,7 @@
   "first_seen": "2026-11-24",
   "last_drop": null,
   "jp": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2027-01-01",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/660760/",
     "rendered": true,
@@ -28,6 +28,7 @@
     "status": "ok",
     "detail_ja": "チェーンに連なるマルチトップがアクセントのブレスレット。\nひとつつけるだけで、華やかなスタイリングになるアイテムです。\n\n素材：真鍮 合金",
     "translator": "gtx",
-    "detail_source": "rendered"
+    "detail_source": "rendered",
+    "detail_zh": "手鍊飾有多頂鍊。\n是一件只要穿上就能打造出華麗風格的單品。\n\n材質：黃銅合金"
   }
 }

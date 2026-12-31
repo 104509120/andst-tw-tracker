@@ -18,5 +18,16 @@
   "first_seen": "2026-12-31",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-01",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/rageblue/disp/item/1116985/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ボール装飾が目を惹くネックレス。\n■ポイント\nシルバーのチェーンにボールチャームをあしらった、存在感抜群のネックレス。\n女性らしいパールと、カジュアルからモードまで使えるシルバーボールの2色展開です。\nアクセントの効いたデザインなので、\nシンプルなスタイルに合わせるだけでこなれ度アップ◎\n幅広いアイテムと相性が合うので、ロングシーズン使えること間違いなしなネックレスです。\n\n素材：チェーン：鉄 その他器具：真鍮 玉：合成樹脂",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
