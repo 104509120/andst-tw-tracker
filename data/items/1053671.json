@@ -12,18 +12,22 @@
     {
       "date": "2026-12-08",
       "price": 1463
+    },
+    {
+      "date": "2027-01-01",
+      "price": 1254
     }
   ],
   "salepage_id": "12254105",
   "url": "https://www.dot-st.tw/SalePage/Index/12254105",
   "title": "studio CLIP貓咪印花長袖T恤上衣《CAT BY CLIP》-三色-1053671",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254105/0/639336182917600000?v=1",
-  "current_price": 1463,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254105/0/639343078421430000?v=1",
+  "current_price": 1254,
   "original_price": 2090,
-  "min_price": 1455,
+  "min_price": 1254,
   "max_price": 2090,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-23",
+  "updated_at": "2027-01-01",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -41,10 +45,10 @@
     "review_zh": "優點\n很多人喜歡可愛的設計和貓的插圖，覺得它很柔軟，適合日常使用。很多人都說它尺寸好，而且很容易疊穿，其中獨特的貓插畫特別受歡迎。洗滌後的快速乾燥時間和基於捐贈的購買方式也受到了好評。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-11-26",
-    "from": 2090,
-    "to": 1455,
-    "amount": 635,
-    "pct": 30.4
+    "date": "2027-01-01",
+    "from": 1463,
+    "to": 1254,
+    "amount": 209,
+    "pct": 14.3
   }
 }

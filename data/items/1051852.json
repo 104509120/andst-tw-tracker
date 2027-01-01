@@ -4,21 +4,31 @@
     {
       "date": "2026-11-26",
       "price": 1990
+    },
+    {
+      "date": "2027-01-01",
+      "price": 1393
     }
   ],
   "listed_date": "2026-11-25",
-  "updated_at": "2026-12-23",
+  "updated_at": "2027-01-01",
   "brand": "studio CLIP",
   "salepage_id": "12337049",
   "url": "https://www.dot-st.tw/SalePage/Index/12337049",
   "title": "studio CLIP附吊飾斜背包【HONGAMA聯名】-一色-1051852",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337049/0/639312221444630000?v=1",
-  "current_price": 1990,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12337049/0/639343078120600000?v=1",
+  "current_price": 1393,
   "original_price": 1990,
   "first_seen": "2026-11-26",
-  "min_price": 1990,
+  "min_price": 1393,
   "max_price": 1990,
-  "last_drop": null,
+  "last_drop": {
+    "date": "2027-01-01",
+    "from": 1990,
+    "to": 1393,
+    "amount": 597,
+    "pct": 30.0
+  },
   "jp": {
     "checked_at": "2026-12-07",
     "status": "ok",

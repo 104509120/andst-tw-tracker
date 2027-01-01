@@ -8,18 +8,22 @@
     {
       "date": "2026-12-10",
       "price": 2152
+    },
+    {
+      "date": "2027-01-01",
+      "price": 1883
     }
   ],
   "salepage_id": "12254110",
   "url": "https://www.dot-st.tw/SalePage/Index/12254110",
   "title": "studio CLIP優雅格紋傘狀長裙-二色-1068001",
-  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254110/0/639325835575700000?v=1",
-  "current_price": 2152,
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12254110/0/639343078297770000?v=1",
+  "current_price": 1883,
   "original_price": 2690,
-  "min_price": 2152,
+  "min_price": 1883,
   "max_price": 2690,
   "listed_date": "2026-10-21",
-  "updated_at": "2026-12-23",
+  "updated_at": "2027-01-01",
   "brand": "studio CLIP",
   "first_seen": "2026-11-24",
   "jp": {
@@ -37,10 +41,10 @@
     "review_zh": "優點\n許多人欣賞裙子的設計和輪廓。尤其是輪廓優美，鬆緊腰頻寬鬆，穿著舒適。格子圖案可愛又適合工作的設計很受歡迎。另外，下擺和口袋的設計也很精緻，很多人覺得很時尚。\n本摘要由 AI 根據顧客的投稿生成。\n商品評論為顧客本人的感想與意見，不代表 and ST 的立場。"
   },
   "last_drop": {
-    "date": "2026-12-10",
-    "from": 2690,
-    "to": 2152,
-    "amount": 538,
-    "pct": 20.0
+    "date": "2027-01-01",
+    "from": 2152,
+    "to": 1883,
+    "amount": 269,
+    "pct": 12.5
   }
 }
