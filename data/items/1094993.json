@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1094993/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "天然木を使用した鏡餅オブジェ。\n木目や色味が一点一点異なる、世界にひとつだけの表情を持つお正月飾りです。\n木の温もりある風合いがインテリアにやさしく馴染みます。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：ポプラ",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

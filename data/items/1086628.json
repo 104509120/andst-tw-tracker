@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086628/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "花の形をした可愛い箸置き\n貫入と呼ばれるヒビの様な模様が入っていて小物なのに味のある商品になっています。\n■食洗機：可\n■電子レンジ、オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。\n※ご使用にあたり問題はございません。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体：ポーセリン（磁器）",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

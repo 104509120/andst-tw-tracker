@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1064931/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "素朴な焼き物の風合いとモダンな立体フォルムがインテリアに映えるフラワーベース。\n高さのあるロングタイプで、インテリアに自然に溶け込み、生花もドライも美しく引き立てます。\nお部屋のオブジェとしてそのまま置いておくだけでも洗練された存在感を放ち、韓国インテリアやモダンインテリアに馴染みます。",
+    "detail_source": "jsonld"
+  }
 }

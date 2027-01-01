@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 250,
   "max_price": 250,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1094512/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ガジェット心をくすぐる、光るキーキャップチャーム\nキーボードのスイッチをモチーフにした、遊び心たっぷりのクリックライトキーホルダー。\nカチッとクセになる押し心地とともに、スイッチ部分がふんわりと光り音が鳴ります。\nホワイトにはとぼけた表情が愛らしいカモメ、イエローにはキュートなアヒルをデザインしました。\n鍵やバッグにつけるだけで、ちょっとした気分転換や癒やしアイテムとして活躍。\nご自身用にはもちろん、プチギフトにもおすすめです。\n※電池交換はできません。ご使用前に絶縁シートを抜いてお使いください。\nキーリング アヒル キーチャーム カモメ ストラップ クリッカー\n\n素材：合金 ABS樹脂 塩化ビニル樹脂（PVC）",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

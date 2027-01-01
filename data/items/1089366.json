@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1089366/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ふわふわとカールした愛らしいファーが髪に程よいボリューム感をプラスするヘアゴム。\n結び目をサッと隠して華やかに仕上げてくれるので、ヘアアレンジが得意でない方でも簡単にトレンド感のあるスタイルを楽しめます。\n髪留めとしてはもちろん、使わないときは手首につけてシュシュやブレスレットのようなアクセントとしてもおすすめです。",
+    "detail_source": "jsonld"
+  }
 }

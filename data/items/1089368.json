@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1089368/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "くるくると渦を巻くような立体的なコイル状フォルムに、柔らかいファー素材をあわせたヘアゴム。\n結んだ髪にしっかりとフィットし、髪に跡がつきにくく痛くなりにくいストレスフリーな使い心地が魅力です。\nさっとひとつ結びにするだけで華やかなボリューム感が生まれ、手首にブレスレット感覚でつけてもキュートなアクセントになります。",
+    "detail_source": "jsonld"
+  }
 }

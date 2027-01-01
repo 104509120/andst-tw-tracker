@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/634844/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "廃棄するコーヒー殻、もみ殻、ポリレジンを使用したサスティナブルなポット。\nインテリアに馴染むナチュラルなデザイン。\n別売りのソーサーと一緒にお使いいただけます。\n\n※リサイクル原料を使用しているため、色の濃淡・シミ・ムラなどの個体差がございます。予めご了承くださいませ。\n▼一緒にお使いいただけるソーサーはこちら\n・エコソーサーアール(M) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら ▼サイズ違いはこちら\n・エコポットアール(XS) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら\n・エコポットアール(S) ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
+    "detail_source": "jsonld"
+  }
 }

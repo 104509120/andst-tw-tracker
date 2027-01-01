@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1064992/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "濡れた傘を収納できる、伸縮タイプの傘ケース。\nお手持ちの傘の長さに応じて伸縮するので、折りたたみ傘にもお使いいただけます。\nコンパクトに縮めて、バッグなどへの取り付けに便利なカラビナ付き。\n雨水は下のキャップを外して捨てることが出来ます。\n\n【対応傘サイズ】\n直径約5cm以内、長さ65cm以内（持ち手含まず）\n※対応サイズは目安です。",
+    "detail_source": "jsonld"
+  }
 }

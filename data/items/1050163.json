@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 1240,
   "max_price": 1240,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1050163/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "パッカブル仕様で使い勝手も◎\nユニークなデザインが魅力のコットンエプロン\n個性的なハコフグのイラストが目を惹くコットンエプロン。\n畳んでポケットに入れられるパッカブル仕様で、使わない時はすっきり収納できます！\n首の紐の結び目を変えることで、お好みの長さに調整可能。\nキッチンやアウトドアでもサッと着られる軽やかなデザインで、ギフトにもおすすめ。\n【AND PACKABLE(アンドパッカブル) 】のアイテムはこちらからチェック！\n＞＞and ST アプリの方はこちら\n＞＞ブラウザの方はこちら\nオリジナル AND PACKABLE アンドパッカブル エプロン パッカブル ポケッタブル アウトドア キッチン ガーデニング ユニセックス 折り畳み\n\n素材：綿100%",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 1090,
   "max_price": 1090,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1048857/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "植物の育成やテラリウム・フィギュアの間接照明として使用できます。\n※設置台にライトを取り付け、滑り止めを取り付けてください。\n※LEDは明るさや色にばらつきがある場合があるのでご了承ください。\n\n素材：ポリカーボネート、アルミニウム合金、アルミニウム、鉄、シリコーンゴム",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

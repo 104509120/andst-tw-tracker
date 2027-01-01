@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086596/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "相良刺繍がポイントのインテリアパネル。ボリュームのある刺繍が目を引くデザインです。\nコンパクトなので、お部屋はもちろん玄関等などにも飾れるサイズ感。\n小スペースでお正月の雰囲気をお楽しみいただけます。\n■洗濯機、手洗い、乾燥機：不可\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体:天然木 :MDF（中密度繊維板） 綿",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

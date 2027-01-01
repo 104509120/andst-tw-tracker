@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/674937/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "アンティークな雰囲気を、暮らしのアクセントに\nアンティークな雰囲気が魅力の天秤オブジェ。\nゴールドカラーの真鍮と、温かみのあるアカシア材を組み合わせた、上品でクラシカルなデザイン。\n繊細なチェーンや左右に揺れる天秤皿など、細部までこだわった仕上がりが魅力です。\nコンパクトなサイズ感で、デスクや棚、玄関などのちょっとしたスペースにもぴったり。\n置くだけで空間にさりげない存在感をプラスし、インテリアのアクセントとして楽しめます。\nアンティーク調やヴィンテージテイストのインテリアとも相性抜群です。\nオリジナル インテリア 天秤 アンティーク風 オブジェ\n\n素材：真鍮 天然木(アカシア)",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

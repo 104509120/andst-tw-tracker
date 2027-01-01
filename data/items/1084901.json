@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1084901/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "軽やかなチュール素材と艶やかなパールモチーフを贅沢にあしらった、華やかなヘアゴム。\nさっとひとつ結びにするだけで立体感のあるフェミニンな雰囲気が生まれ、後ろ姿を華やかに演出します。\n普段使いはもちろん、パーティーや結婚式、お呼ばれなどのフォーマルなシーンにもぴったりなアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1023224/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "パーツを差し込むだけの簡単組み立て仕様。\nソファ横のサイドテーブルやディスプレイ台としてはもちろん、簡易スツールとしても活躍します。\n観葉植物・照明・雑貨などを飾ることで、おしゃれな空間演出が可能です。",
+    "detail_source": "jsonld"
+  }
 }

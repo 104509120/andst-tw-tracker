@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 990,
   "max_price": 990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1088678/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "ウエストマークしながら小物も収納できる、トレンドライクなポーチ付きファッションベルト。\nレター型のフラップポーチがスタイリングのワンポイントになり、コーディネートを引き締めてスタイルアップを叶えます。\nリップやカード、鍵などのミニマルな必需品を入れて身軽にお出かけできるアイテムです。",
+    "detail_source": "jsonld"
+  }
 }

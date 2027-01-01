@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1056967/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ベイク調の焦がした様な色合いが食卓をお洒落に演出してくれる御箸。\nお祝いや日常使いにもおすすめなデザインです。\n塗箸の一大産地、福井県小浜市（若狭塗箸）になります。\n■箸先：すべり止め加工\n■食洗機：可\n■電子レンジ、オーブン、IH、直火：不可\n※天然素材を使用した商品ですので、色や形に多少の個体差が出るございます。\n※手造りの風合いとしてお楽しみください。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：箸：天然木 コーティング：ポリエステルウレタン塗装",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

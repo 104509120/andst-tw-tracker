@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 1490,
   "max_price": 1990,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/pageboy/disp/item/1126932/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "＼NEW YEAR, NEW MOOD -2027-／\n上げたい運勢によって選べる、カラーニットカーディガン！\nCITRINE YELLOW\n金運\nポジティブなオーラで、明るい未来と豊かさも引き寄せる。毎日に輝きと幸運を。\nLUCK WHITE\nスタート運\n新しい自分へアップデート。まっさらな未来に、次の幸運を呼び込む。\nGUARD BLACK\nオンナマエ運\n誰にも染まらない、揺るぎない自分軸を確立する。心を整え、タフに毎日を生き抜くためのカラー。\nICE LAVENDER\n魅力運\n媚びない色気と、研ぎ澄まされた直感。自分のセンスを信じることで、まだ見ぬ新しい可能性を引き寄せる。\nSIGNAL RED\n勝負運\n迷いを断ち切り、一歩踏み出す勇気をくれる。チャンスを掴み取り、前向きなエネルギーを高める。\n年始は運気を上げるカラーニットを着てみませんか…？？\n\n素材：ポリエステル47% ナイロン44% アクリル9%\n洗濯表示：オフホワイト05で計測しています。",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

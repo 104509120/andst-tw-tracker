@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086593/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "優しい音色が特徴の根付け鈴。\nLAKOLEオリジナルデザインのだるまで、縁起の良いアイテムです。\nギフトにもおすすめのアイテムです。\n▼同シリーズの柄違いはこちら\n・根付け鈴[招き猫]\nブラウザでご覧の方はこちら\nアプリでご覧の方はこちら\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体:真鍮:鉄",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

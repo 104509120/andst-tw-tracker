@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1096490/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "脚付きの美濃焼き小鉢。\n貫入という繊細なひび割れ模様が入る釉薬と、エンカという釉薬と呉須の影響で少しぼやけた縁になる技法を用いています。\n美濃焼きの職人技がつまった高級感のある鉢です。和食だけでなくデザートボウルとしてもおすすめです。\n【容量】140ml\n■食洗機、電子レンジ：可\n■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。\n※ご使用にあたり問題はございません。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：陶磁器",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

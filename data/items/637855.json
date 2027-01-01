@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 245,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/globalwork/disp/item/637855/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "夏に最適な機能がたくさん\n\n・素材/機能 遮熱 アンチピリング 吸水速乾 イージーケア 接触冷感 抗菌防臭 サラサラした肌触りが続く快適なポリエステル素材です。\n・デザイン 日常使いに嬉しい、吸水速乾でシワになりにくいTシャツです。\nカジュアルなコーディネートを引き立てる一枚として、スタイリングの主役にするのもおすすめです。\n\n・おすすめスタイリング デイリーなカジュアルスタイルはもちろん、機能性を活かしたアクティブなシーンにも最適。\nシンプルなデザインのため、合わせるボトムスを選ばず、幅広く活躍する一着です。",
+    "detail_source": "jsonld"
+  }
 }

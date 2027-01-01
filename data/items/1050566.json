@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1050566/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "キッズサイズのサコッシュ。\nカラフルなクリア素材でおでかけも楽しくなります。\n\n素材：本体：塩化ビニル樹脂（PVC） テープ：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

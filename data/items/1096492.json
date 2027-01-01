@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1096492/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "金縁がポイントのアンティーク感のあるガラス小鉢。\n薬味入れやちょっとした一品の盛り付け、酒器としてもお使いいただけます。\n食卓を華やかに彩る縁起のよい桜型の小鉢は、お正月料理を入れるのにもおすすめです。\n■食洗機、電子レンジ、オーブン、IH、直火：不可\n※ガラスでできておりますので、強い衝撃を与えると破損する恐れがあります。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体:ソーダガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

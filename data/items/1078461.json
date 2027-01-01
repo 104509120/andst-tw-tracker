@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 930,
   "max_price": 930,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1078461/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ゲームの世界に飛び込む、ポップなフォトフレーム\nレトロゲーム機をモチーフにした、オリジナルのフォトフレームSサイズ。\n鮮やかなレッドカラーに、カラフルなボタンやポップな刺繍をあしらった、遊び心たっぷりのデザイン。\nそのまま飾っても素敵ですが、お気に入りの写真を飾れば、まるでゲームのワンシーンのような雰囲気に。\n背面にはスタンドと壁掛け用の金具が付いているので、デスクや棚に置いたり、壁に飾ったりと、お好みのスタイルで楽しめます。\nお部屋のアクセントにはもちろん、ゲーム好きな方へのギフトにもおすすめです。\nインテリア 写真立て ギフト プレゼント ゲーム 子供部屋 推し活\n\n素材：MDF 合成皮革",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 490,
   "max_price": 490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1096009/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "大人可愛く、印象的な後ろ姿に\nシックなカラーのベロア生地が上品な印象のシュシュ。\nポニーテール、ハーフアップの仕上げにプラスするだけで、華やかなヘアアレンジが完成♪\nデイリーからオケージョンまで、幅広いシーンでお使いいただけます。\nヘアアクセサリー シュシュ ベロア\n\n素材：ポリエステル",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

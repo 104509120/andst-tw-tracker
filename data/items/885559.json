@@ -18,5 +18,15 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/885559/",
+    "rendered": false,
+    "parser_version": 3,
+    "status": "pending_render",
+    "detail_ja": "アロマストーンやポプリに垂らして使える、手軽で機能的なアロマオイル。\nやさしい香りがふんわり広がり、空間を心地よく彩ります。\n自分へのご褒美やギフト用にもおすすめです◎\n\n【内容量】\n30ml\n【使用方法】\nお好みのアロマストーンやポプリなどに数滴垂らしてご使用ください。\n香りの強さは使用量によって調整できます。\n【香りの説明】\nCITRUS MINT/柑橘の爽やかさとミントの清涼感が広がるフレッシュな香り。\n※値札シールが剥がれる仕様です。\n※商品の特性上、内容液に変色や濁り、沈殿物が生じる場合がありますが、使用上問題はありません。\n※製品の仕様は改良や原材料の都合により、予告なく変更される場合があります。",
+    "detail_source": "jsonld"
+  }
 }

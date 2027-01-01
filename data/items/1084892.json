@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 1010,
   "max_price": 1010,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1084892/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "大切な思い出を、おしゃれに飾るインテリアアイテム\n映画やライブ、旅行のチケットなどを収納しながら、ディスプレイとしても楽しめるチケットボックスＬサイズ。\n上部のスリットからチケットや半券を入れて、思い出をコレクションできます。\nシンプルでレトロなデザインは、お部屋のインテリアにも馴染みやすく、推し活アイテムとしても◎\nオリジナル インテリア ギフト 旅行 プレゼント 収納ボックス 思い出 推し活\n\n素材：繊維板 ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,17 @@
   "first_seen": "2027-01-01",
   "min_price": 390,
   "max_price": 390,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1094992/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "来年の干支である、ひつじをモチーフにしたガラスオブジェ。\n透明感のある素材と愛らしいフォルムで、棚や窓辺に置くだけで空間にやさしいアクセントを添えてくれます。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "以明年的生肖羊為主題的玻璃製品。\n憑藉其透明的材料和可愛的形狀，只需將其放置在架子上或窗戶旁即可為您的空間增添柔和的氣息。\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：玻璃"
+  }
 }

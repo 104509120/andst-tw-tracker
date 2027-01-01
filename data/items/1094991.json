@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 690,
   "max_price": 690,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1094991/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ガラス製の鏡餅オブジェ。\n透明感のあるガラス素材でお正月の縁起物をモダンに仕上げました。\n棚や玄関に飾るだけでさりげなくお正月ムードを演出できます。\n※ガラス製品のため、強い衝撃を与えると割れる恐れがあります。取り扱いにはご注意ください。\n※製造工程上、ガラス表面に微細な気泡や揺らぎが生じる場合がありますが、品質上の問題はありません。\n▼同シリーズのサイズ違いはこちら\n・ガラス鏡餅[S]\nブラウザでご覧の方はこちら\nアプリでご覧の方はこちら\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：ガラス",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

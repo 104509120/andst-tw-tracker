@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 1490,
   "max_price": 1490,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/nikoand/disp/item/1098194/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "ポンポンが目を引く、あったかニット帽\nニュアンス感のあるミックスカラー糸を使用したニット帽。\n奥行きのある色合いでポップになりすぎず、大人のカジュアルスタイルを彩ってくれる防寒アイテムです。\n大きめのポンポンがアクセントになり、サイドの紐はそのまま垂らすのはもちろん、顎の下で結んでも可愛く仕上がります。\n帽子 ニット帽 ポンポン\n\n素材：本体：アクリル66％ ポリエステル33％ ポリウレタン1％ ファー：ポリエステル100％",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

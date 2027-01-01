@@ -18,5 +18,17 @@
   "first_seen": "2027-01-01",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1092804/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "細かく入った削ぎ模様が特徴の、美濃焼テーブルウェア『KACHO-SEN/華蝶扇(かちょうせん)』シリーズ。\nSSサイズのプレートは、ちょっとした副菜やお漬物、薬味皿にぴったり。\nアクセサリートレーなどにもおすすめです。\n■食洗機、電子レンジ：可\n■オーブン、IH、直火：不可\n※生産工程上（手作業で釉薬をどぶ付け）、釉薬のムラなど多少の個体差があります。\n※ご使用にあたり問題はございません。\n\n素材：本体：ポーセリン（磁器）",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "「KACHO-SEN」美濃燒餐具系列的特點是精美的雕刻圖案。\nSS 尺寸的盤子非常適合盛放小配菜、泡菜和調味品。\n也推薦作為配件託盤。\n■洗碗機、微波爐：可以\n■烤箱、IH、明火：不可能\n*由於製作過程（釉料是手工施塗），可能會存在釉面不均勻等輕微的個體差異。\n*使用上沒有問題。\n\n材質：本體：瓷器（瓷器）"
+  }
 }

@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1096495/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "和モダンな箸袋に、金の箔押しと水引が目を惹く祝箸。\nご家庭でも使いやすい5膳セットです。\n華やかさがありながら上品な佇まいで、お正月の食卓やお食い初めなど、ハレの日の食卓を彩ります。\n■食洗機、電子レンジ、オーブン、IH、直火：不可\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体：天然木 カバー：紙",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }

@@ -18,5 +18,17 @@
   "first_seen": "2027-01-01",
   "min_price": 190,
   "max_price": 190,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1086597/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "立体感のある相良刺繍で縁起の良いモチーフ柄のタフトマット。\nコースターとしてもお使いいただけるミニサイズです。\nインテリアのアクセントになるアイテム。\n■洗濯機、手洗い、乾燥機：不可\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：本体：アクリル",
+    "translator": "gtx",
+    "detail_source": "rendered",
+    "detail_zh": "帶有吉祥圖案和立體相良刺繡的簇絨墊。\n它是迷你尺寸，也可以用作杯墊。\n一款可以凸顯您的室內裝潢的物品。\n■洗衣機、手洗、烘乾機：不可\n▼系列的陣容請點這裡\n如果您使用瀏覽器檢視，請點選此處\n點選此處在應用程式上檢視\n\n材質：主體：亞克力"
+  }
 }

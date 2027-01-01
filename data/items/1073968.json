@@ -18,5 +18,16 @@
   "first_seen": "2027-01-01",
   "min_price": 290,
   "max_price": 290,
-  "last_drop": null
+  "last_drop": null,
+  "jp": {
+    "checked_at": "2027-01-02",
+    "resolver_version": 2,
+    "url": "https://www.dot-st.com/lakole/disp/item/1073968/",
+    "rendered": true,
+    "parser_version": 3,
+    "status": "ok",
+    "detail_ja": "古伊万里風の文様をプリントした、ラコレオリジナル柄のうつわ。\n日本製の美濃焼き取り皿で、新柄は底面までデザインが入ってより華やかな印象に。\n品のあるゴールドの装飾がアクセントになり、食卓を華やかにしてくれるアイテム。\n和食以外の盛り付けにも合わせやすく、ハレの日の食卓はもちろんデイリーにもお使いいただけます。\n■食洗機、電子レンジ：可\n■オーブン、IH、直火：不可\n※生産工程上、窯の微妙な温度変化により若干の色合いに個体差が生じますが、問題のない色合いの範囲内です。\n▼同シリーズのラインナップはコチラ\nブラウザでご覧の方はコチラ\nアプリでご覧の方はコチラ\n\n素材：材質:ポーセリン（磁器）",
+    "translator": "gtx",
+    "detail_source": "rendered"
+  }
 }
