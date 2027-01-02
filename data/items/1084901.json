@@ -23,10 +23,11 @@
     "checked_at": "2027-01-02",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1084901/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "軽やかなチュール素材と艶やかなパールモチーフを贅沢にあしらった、華やかなヘアゴム。\nさっとひとつ結びにするだけで立体感のあるフェミニンな雰囲気が生まれ、後ろ姿を華やかに演出します。\n普段使いはもちろん、パーティーや結婚式、お呼ばれなどのフォーマルなシーンにもぴったりなアイテムです。",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "軽やかなチュール素材と艶やかなパールモチーフを贅沢にあしらった、華やかなヘアゴム。\nさっとひとつ結びにするだけで立体感のあるフェミニンな雰囲気が生まれ、後ろ姿を華やかに演出します。\n普段使いはもちろん、パーティーや結婚式、お呼ばれなどのフォーマルなシーンにもぴったりなアイテムです。\n\n素材：プラスチック ポリエステル",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

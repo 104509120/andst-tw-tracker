@@ -23,10 +23,11 @@
     "checked_at": "2027-01-02",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/1069704/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "ふんわりとしたボアが足元をやさしく包み込み、あたたかく快適な履き心地。\nキルティングの上品な質感が、お部屋に落ち着いた雰囲気を添えてくれます。\n軽くて歩きやすく、リラックスタイムにぴったりのスリッパです。\n\n■洗濯機、手洗い、乾燥機：不可",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "ふんわりとしたボアが足元をやさしく包み込み、あたたかく快適な履き心地。\nキルティングの上品な質感が、お部屋に落ち着いた雰囲気を添えてくれます。\n軽くて歩きやすく、リラックスタイムにぴったりのスリッパです。\n■洗濯機、手洗い、乾燥機：不可\n\n素材：甲表・中敷き:ポリエステル100% 甲裏・底:ポリエステル100% 中材:ウレタンフォーム EVA",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }

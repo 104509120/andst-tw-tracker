@@ -23,10 +23,11 @@
     "checked_at": "2027-01-02",
     "resolver_version": 2,
     "url": "https://www.dot-st.com/lakole/disp/item/628321/",
-    "rendered": false,
+    "rendered": true,
     "parser_version": 3,
-    "status": "pending_render",
-    "detail_ja": "水はけのよい凹凸が付いた皿・底ネットがセットになった、植木ポット。\nシックな色合いがグリーンにインテリアにマッチします。\n\n▼サイズ違い(4号)はこちら ＞ブラウザでご覧の方はこちら ＞アプリでご覧の方はこちら",
-    "detail_source": "jsonld"
+    "status": "ok",
+    "detail_ja": "水はけのよい凹凸が付いた皿・底ネットがセットになった、植木ポット。\nシックな色合いがグリーンにインテリアにマッチします。\n▼サイズ違い(4号)はこちら\nブラウザでご覧の方はこちら\nアプリでご覧の方はこちら\n\n素材：ポリプロピレン 石粉",
+    "detail_source": "rendered",
+    "translator": "gtx"
   }
 }
